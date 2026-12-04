@@ -8,6 +8,8 @@ O cabeçalho contém somente “CEFAVELA Research” e “MVP experimental · Pe
 
 ## Cores e desenho
 
+Orientação confirmada em 04/12/2026: conservar a aparência e as referências de identidade, com composição própria, sem reproduzir telas idênticas. A paleta mantém os azuis e a terracota conferidos nas fontes; a interface Research usa cabeçalho compacto, nome textual com pesos distintos, fundo claro levemente quente, indicadores agrupados e destaque discreto para o mapa. Proporções, espaçamento e componentes são adaptados ao acervo científico. Não há logotipo institucional ou cópia de uma tela do Preditor/MetaFavela.
+
 - Azul institucional `#264263`, azul claro `#477DB2` e terracota `#A32C00`, conferidos nos CSS públicos [main.38af4723b9ef.css](https://metafavela.pesquisa.ufabc.edu.br/static/css/main.38af4723b9ef.css) e [home.8f39a9a18f64.css](https://metafavela.pesquisa.ufabc.edu.br/static/css/home.8f39a9a18f64.css).
 - Azul profundo `#0b3d5c`, ciano `#13839c` e referência lilás `#705588`, presentes no `con-app.css` do Preditor FCU. Somente os valores cromáticos orientam a nova interface, sem importar telas de autenticação ou dados do sistema original.
 - Fundo claro, margens amplas, contornos discretos, tipografia do sistema operacional. Nenhuma requisição externa de fontes.

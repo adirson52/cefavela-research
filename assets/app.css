@@ -15,4 +15,24 @@ dialog{border:1px solid #d9e2ea;border-radius:20px;padding:0;color:var(--ink);ba
 /* Readable controls and secondary metadata at every viewport. */
 .eyebrow,.intro .eyebrow,.study-meta,.study-place,.map-legend,.map-context p:last-child,.coverage-note,.filter-chip,.export-menu p,.result-tools p,.result-tools select,.overview dt,.breadcrumbs,.place-results button small,.metadata-grid dt,.source-links small,footer,footer a,footer button.text-button{font-size:.75rem}
 .field label{font-size:.875rem}.field-note,.field>small,.methodology-link{font-size:.75rem}.study-authors,.study-actions .text-button,.study-actions a{font-size:.8125rem}.study-summary{font-size:.875rem}.research-word>span{font-size:.75rem}.map-context .cartographic-note{margin:10px 0;padding:10px 12px;border-left:3px solid var(--rust);border-radius:4px;background:#fff5ee;color:#743e26;font-size:.75rem}.territory-tooltip{max-width:280px;white-space:normal}
+/* Shared colour references, with a distinct editorial composition for Research. */
+body{background:#f7f6f3}
+.site-header{min-height:82px;border-top:3px solid var(--rust);box-shadow:0 3px 14px #2642630a}
+.research-word{font-weight:650;letter-spacing:-.035em}
+.research-word em{font-style:normal;font-weight:400;color:#fcead8}
+.research-word>span{color:#e1e7f0;letter-spacing:.025em}
+.intro{padding-top:4px}
+.intro .eyebrow{color:var(--rust);letter-spacing:.13em}
+.overview{padding:14px 20px;border:1px solid #e4e3df;border-radius:14px;background:#ffffffa8}
+.panel{border-color:#dde3e8;border-radius:16px}
+.map-panel{box-shadow:0 10px 30px #2642630c}
+.map-heading .eyebrow{display:flex;align-items:center;gap:8px;color:var(--navy)}
+.map-heading .eyebrow::before{content:"";width:18px;height:3px;border-radius:2px;background:var(--rust);flex-shrink:0}
+.map-stage,#map{background:#eef2f3}
+#map{background:radial-gradient(ellipse at 48% 45%,#fafbf9,#eaf0f3)}
+.filter-panel .panel-heading,.results-heading{background:#fafbfc;border-radius:16px 16px 0 0}
+.study-meta .theme-tag{background:#edf3f7;color:var(--navy)}
+@media(max-width:1050px){.overview{gap:14px;padding:13px 16px}.overview>div+div{padding-left:14px}}
+@media(max-width:720px){.site-header{min-height:78px}.overview{padding:14px 16px;margin-top:20px}.intro{padding-top:0}}
+@media(max-width:430px){.research-word{font-size:1.17rem}.overview{padding:13px 12px;gap:8px}.overview>div+div{padding-left:10px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;scroll-behavior:auto!important;transition:none!important}}
