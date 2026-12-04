@@ -1,0 +1,469 @@
+import { normalize, filterStudies, territorialMatches, toCSV } from './core.js';
+
+const $ = id => document.getElementById(id);
+const number = value => Number(value).toLocaleString('pt-BR');
+const asList = value => Array.isArray(value) ? value : [];
+const PAGE_SIZE = 12;
+const filterNames = ['q', 'theme', 'year', 'type', 'scope', 'uf', 'municipality', 'fcu'];
+const scientificNames = ['q', 'theme', 'year', 'type', 'scope'];
+const state = {
+  status: 'loading', studies: [], catalog: { states: [], municipalities: [], fcus: [] },
+  filters: Object.fromEntries(filterNames.map(key => [key, ''])), rows: [], page: 1,
+  counts: { uf: new Map(), municipality: new Map(), fcu: new Map() },
+  geometry: { status: 'loading', level: 'state', path: '', featureCount: 0 },
+  map: null, layer: null, tiles: null, geometrySequence: 0, controller: null
+};
+const geometryCache = new Map();
+let municipalities = new Map(), fcus = new Map(), states = new Map(), places = [];
+let activeStudyTrigger = null;
+
+// The same state powers the interface, exports and cartographic integrations.
+window.CefavelaResearch = Object.freeze({
+  getState: () => ({
+    status: state.status, filters: { ...state.filters }, selected: { uf: state.filters.uf, municipality: state.filters.municipality, fcu: state.filters.fcu },
+    resultIds: state.rows.map(row => row.id), filteredCount: state.rows.length, totalCount: state.studies.length,
+    geometry: { ...state.geometry }, page: state.page
+  }),
+  get map() { return state.map; }
+});
+
+function element(tag, text, className) {
+  const node = document.createElement(tag);
+  if (text != null) node.textContent = text;
+  if (className) node.className = className;
+  return node;
+}
+function button(text, onClick, className = 'text-button') {
+  const node = element('button', text, className);
+  node.type = 'button';
+  node.addEventListener('click', onClick);
+  return node;
+}
+function safeURL(value) {
+  try { const url = new URL(value); return ['https:', 'http:'].includes(url.protocol) ? url.href : null; }
+  catch { return null; }
+}
+function externalLink(text, value, className) {
+  const href = safeURL(value);
+  if (!href) return null;
+  const link = element('a', text, className);
+  link.href = href; link.target = '_blank'; link.rel = 'noopener noreferrer';
+  return link;
+}
+function isValidated(study) {
+  return ['conferido na fonte', 'validado', 'validada', 'validated', 'verified', 'verificado', 'conferido'].includes(normalize(study.bibliographic_status));
+}
+function authorText(study) {
+  return asList(study.authors_full).length ? study.authors_full.join('; ') : study.authors || 'Autoria não informada na fonte';
+}
+async function fetchJSON(path, signal) {
+  const response = await fetch(path, { signal });
+  if (!response.ok) throw new Error(`Não foi possível carregar ${path} (HTTP ${response.status}).`);
+  return response.json();
+}
+function fillSelect(id, items, placeholder, selected = '') {
+  const select = $(id), fragment = document.createDocumentFragment();
+  fragment.append(new Option(placeholder, ''));
+  for (const [value, label] of items) fragment.append(new Option(label, String(value)));
+  select.replaceChildren(fragment); select.value = selected;
+}
+function uniqueValues(field) {
+  return [...new Set(state.studies.map(study => study[field]).filter(Boolean))].sort((a, b) => String(a).localeCompare(String(b), 'pt-BR'));
+}
+function buildIndexes() {
+  municipalities = new Map(state.catalog.municipalities.map(item => [String(item.id), item]));
+  fcus = new Map(state.catalog.fcus.map(item => [String(item.id), item]));
+  states = new Map(state.catalog.states.map(item => [item.uf, item]));
+  places = [
+    ...state.catalog.states.map(item => ({ ...item, level: 'state', key: item.uf, label: `${item.name} · ${item.uf}`, context: 'Estado' })),
+    ...state.catalog.municipalities.map(item => ({ ...item, level: 'municipality', key: String(item.id), label: item.name, context: `Município · ${item.uf}` })),
+    ...state.catalog.fcus.map(item => ({ ...item, level: 'fcu', key: String(item.id), label: item.name, context: `${municipalities.get(String(item.municipality_id))?.name || item.municipality_id} · ${item.uf} · FCU` }))
+  ].map(item => ({ ...item, search: normalize(`${item.label} ${item.context} ${item.id}`), searchName: normalize(item.name) }));
+}
+function getStudyTerritories(study) {
+  const evidence = asList(study.territories);
+  const fcuIds = new Set([...asList(study.fcu_ids), ...evidence.map(item => item.fcu_id).filter(Boolean)].map(String));
+  const cityIds = new Set([...asList(study.municipality_ids), ...evidence.map(item => item.municipality_id).filter(Boolean), ...[...fcuIds].map(id => fcus.get(id)?.municipality_id).filter(Boolean)].map(String));
+  const ufs = new Set([...evidence.map(item => item.uf), ...[...cityIds].map(id => municipalities.get(id)?.uf), ...[...fcuIds].map(id => fcus.get(id)?.uf)].filter(Boolean));
+  return { fcuIds, cityIds, ufs };
+}
+function countTerritories(rows) {
+  const counts = { uf: new Map(), municipality: new Map(), fcu: new Map() };
+  const add = (map, ids) => { for (const id of ids) map.set(id, (map.get(id) || 0) + 1); };
+  for (const row of rows) {
+    const { fcuIds, cityIds, ufs } = getStudyTerritories(row);
+    add(counts.uf, ufs); add(counts.municipality, cityIds); add(counts.fcu, fcuIds);
+  }
+  return counts;
+}
+function updateTerritoryControls() {
+  const selected = state.filters;
+  fillSelect('uf', state.catalog.states.map(item => [item.uf, `${item.name} · ${state.counts.uf.get(item.uf) || 0}`]), 'Todo o Brasil', selected.uf);
+  const cities = state.catalog.municipalities.filter(item => item.uf === selected.uf);
+  fillSelect('municipality', cities.map(item => [item.id, `${item.name} · ${state.counts.municipality.get(String(item.id)) || 0}`]), selected.uf ? 'Todos os municípios' : 'Selecione um estado', selected.municipality);
+  $('municipality').disabled = !selected.uf;
+  const communities = state.catalog.fcus.filter(item => String(item.municipality_id) === selected.municipality);
+  fillSelect('fcu', communities.map(item => [item.id, `${item.name} · ${state.counts.fcu.get(String(item.id)) || 0}`]), selected.municipality ? (communities.length ? 'Todas as FCUs' : 'Sem FCUs na base cartográfica') : 'Selecione um município', selected.fcu);
+  $('fcu').disabled = !selected.municipality || !communities.length;
+}
+function locationName() {
+  return fcus.get(state.filters.fcu)?.name || municipalities.get(state.filters.municipality)?.name || states.get(state.filters.uf)?.name || 'Brasil';
+}
+function updateContext() {
+  const f = state.filters;
+  $('map-title').textContent = locationName();
+  $('result-context').textContent = f.uf ? [locationName(), f.uf].join(' · ') : 'Todo o Brasil';
+  const trail = $('breadcrumbs'); trail.replaceChildren();
+  const entries = [{ name: 'Brasil', selection: {} }];
+  if (f.uf) entries.push({ name: f.uf, selection: { uf: f.uf } });
+  if (f.municipality) entries.push({ name: municipalities.get(f.municipality)?.name || f.municipality, selection: { uf: f.uf, municipality: f.municipality } });
+  if (f.fcu) entries.push({ name: fcus.get(f.fcu)?.name || f.fcu, selection: { uf: f.uf, municipality: f.municipality, fcu: f.fcu } });
+  entries.forEach((entry, index) => {
+    if (index) trail.append(element('span', '/', 'separator'));
+    if (index === entries.length - 1) { const label = element('span', entry.name); label.setAttribute('aria-current', 'location'); trail.append(label); }
+    else trail.append(button(entry.name, () => selectTerritory(entry.selection)));
+  });
+  const hasFCUs = state.catalog.fcus.some(item => String(item.municipality_id) === f.municipality);
+  $('map-instruction').textContent = f.fcu ? 'FCU selecionada. A consulta mostra apenas vínculos documentados com este território.' : f.municipality ? (hasFCUs ? 'Selecione uma FCU no mapa ou no filtro para consultar seus estudos.' : 'Este município não tem FCUs no recorte cartográfico disponível.') : f.uf ? 'Selecione um município para explorar suas favelas e comunidades urbanas.' : 'Selecione um estado para explorar os municípios.';
+  const cartographicNote = fcus.get(f.fcu)?.cartographic_note;
+  $('cartographic-note').textContent = cartographicNote ? `Nota cartográfica: ${cartographicNote}` : '';
+  $('cartographic-note').hidden = !cartographicNote;
+}
+function renderChips() {
+  const box = $('active-filters'); box.replaceChildren();
+  const labels = { q: 'Busca', theme: 'Tema', year: 'Ano', type: 'Tipo', scope: 'Abrangência' };
+  for (const key of scientificNames) if (state.filters[key]) {
+    const chip = button(`${labels[key]}: ${state.filters[key]} ×`, () => {
+      state.filters[key] = ''; $(key).value = ''; state.page = 1; render();
+    }, 'filter-chip');
+    chip.setAttribute('aria-label', `Remover filtro ${labels[key]}: ${state.filters[key]}`); box.append(chip);
+  }
+}
+function studyLocation(study) {
+  const cityNames = [...getStudyTerritories(study).cityIds].map(id => municipalities.get(id)?.name).filter(Boolean);
+  const names = [...new Set([...asList(study.communities), ...cityNames])];
+  return [study.scope || 'Abrangência indeterminada', ...names.slice(0, 2), names.length > 2 ? `+${names.length - 2} territórios` : ''].filter(Boolean).join(' · ');
+}
+function studyCard(study) {
+  const card = element('article', null, 'study-card'); card.dataset.studyId = study.id;
+  const meta = element('div', null, 'study-meta');
+  meta.append(element('span', study.theme || 'Tema não classificado', 'theme-tag'), element('span', study.year || 'Sem data', 'year'), element('span', '·'), element('span', study.publication_type || 'Publicação'));
+  const h3 = element('h3', null, 'study-title');
+  const title = button(study.title, event => openStudy(study, event.currentTarget), ''); title.dataset.studyId = study.id; h3.append(title);
+  card.append(meta, h3, element('p', authorText(study), 'study-authors'));
+  if (study.summary) card.append(element('p', study.summary, 'study-summary'));
+  const place = element('p', studyLocation(study), 'study-place');
+  card.append(place);
+  const actions = element('div', null, 'study-actions');
+  const details = button('Ver estudo e fontes', event => openStudy(study, event.currentTarget)); details.dataset.studyId = study.id; actions.append(details);
+  const link = externalLink('Publicação original', study.url || (study.doi ? `https://doi.org/${study.doi}` : null)); if (link) actions.append(link);
+  card.append(actions); return card;
+}
+function renderResults() {
+  const sorted = [...state.rows];
+  const sort = $('sort').value;
+  sorted.sort((a, b) => sort === 'title' ? a.title.localeCompare(b.title, 'pt-BR') : ((Number(a.year) || 0) - (Number(b.year) || 0)) * (sort === 'oldest' ? 1 : -1) || a.title.localeCompare(b.title, 'pt-BR'));
+  const pages = Math.max(1, Math.ceil(sorted.length / PAGE_SIZE)); state.page = Math.min(state.page, pages);
+  $('result-count').textContent = number(sorted.length); $('result-word').textContent = sorted.length === 1 ? 'estudo' : 'estudos';
+  $('results').dataset.count = String(sorted.length); $('results').setAttribute('aria-busy', 'false');
+  const fragment = document.createDocumentFragment();
+  if (!sorted.length) {
+    const empty = element('div', null, 'empty-state');
+    empty.append(element('h3', 'Nenhum estudo neste recorte'), element('p', 'Não há registros para a combinação selecionada. Experimente ampliar o território ou remover um filtro de pesquisa.'));
+    if (scientificNames.some(key => state.filters[key])) empty.append(button('Limpar filtros de pesquisa', clearScientific, 'button'));
+    else if (state.filters.uf) empty.append(button('Consultar todo o Brasil', () => selectTerritory({}), 'button'));
+    fragment.append(empty);
+  } else for (const study of sorted.slice((state.page - 1) * PAGE_SIZE, state.page * PAGE_SIZE)) fragment.append(studyCard(study));
+  $('results').replaceChildren(fragment);
+  $('pagination').hidden = pages <= 1; $('page-label').textContent = `${state.page} de ${pages}`;
+  $('previous-page').disabled = state.page <= 1; $('next-page').disabled = state.page >= pages;
+  $('export-csv').disabled = $('export-json').disabled = !sorted.length;
+  $('announcement').textContent = `${number(sorted.length)} ${sorted.length === 1 ? 'estudo encontrado' : 'estudos encontrados'}. Território: ${locationName()}.`;
+}
+function render() {
+  const scienceFilters = Object.fromEntries(scientificNames.map(key => [key, state.filters[key]]));
+  const scienceRows = filterStudies(state.studies, scienceFilters, state.catalog);
+  state.counts = countTerritories(scienceRows);
+  state.rows = scienceRows.filter(study => territorialMatches(study, state.filters, state.catalog));
+  updateTerritoryControls(); updateContext(); renderChips(); renderResults();
+  if (state.layer) state.layer.eachLayer(layer => {
+    if (layer.setStyle) layer.setStyle(featureStyle(layer.feature));
+    layer.setTooltipContent(tooltipContent(layer.feature));
+  });
+}
+function clearScientific() {
+  for (const name of scientificNames) { state.filters[name] = ''; $(name).value = ''; }
+  state.page = 1; render();
+}
+function selectTerritory(selection) {
+  let { uf = '', municipality = '', fcu = '' } = selection;
+  if (fcu) { const found = fcus.get(String(fcu)); if (found) { municipality = String(found.municipality_id); uf = found.uf; } }
+  if (municipality) { const found = municipalities.get(String(municipality)); if (found) uf = found.uf; }
+  state.filters.uf = uf; state.filters.municipality = String(municipality); state.filters.fcu = String(fcu);
+  state.page = 1; $('territory-search').value = ''; $('territory-search-results').hidden = true;
+  render(); loadGeometry();
+}
+function searchPlaces() {
+  const query = normalize($('territory-search').value), box = $('territory-search-results');
+  if (query.length < 2) { box.hidden = true; box.replaceChildren(); return; }
+  const tokens = query.split(' ');
+  const matches = places.filter(item => tokens.every(token => item.search.includes(token)));
+  matches.sort((a, b) => Number(b.searchName === query) - Number(a.searchName === query) || Number(b.searchName.startsWith(query)) - Number(a.searchName.startsWith(query)) || ({ state: 0, municipality: 1, fcu: 2 }[a.level] - { state: 0, municipality: 1, fcu: 2 }[b.level]) || a.name.localeCompare(b.name, 'pt-BR'));
+  box.replaceChildren(); box.hidden = false;
+  if (!matches.length) { box.append(element('p', 'Nenhum território encontrado. Tente outro nome ou código IBGE.')); return; }
+  box.append(element('p', `${number(matches.length)} territórios${matches.length > 10 ? ' · refine para ver outros' : ''}`));
+  for (const match of matches.slice(0, 10)) {
+    const item = button('', () => {
+      selectTerritory(match.level === 'state' ? { uf: match.uf } : match.level === 'municipality' ? { municipality: match.key } : { fcu: match.key });
+      $(match.level === 'state' ? 'uf' : match.level).focus();
+    }, '');
+    item.append(element('strong', match.label), element('small', match.context)); item.dataset.placeLevel = match.level; item.dataset.placeId = match.key; box.append(item);
+  }
+}
+
+function featureLevel(feature) { return feature._level || state.geometry.level; }
+function featureKey(feature) {
+  const props = feature.properties;
+  return featureLevel(feature) === 'state' ? props.uf : String(props.id);
+}
+function featureCount(feature) {
+  const level = featureLevel(feature);
+  return state.counts[level === 'state' ? 'uf' : level].get(featureKey(feature)) || 0;
+}
+function featureStyle(feature) {
+  const level = featureLevel(feature), key = featureKey(feature), count = featureCount(feature);
+  const selected = level === 'state' ? key === state.filters.uf : key === state.filters[level];
+  return { color: selected ? '#a32c00' : '#ffffff', weight: selected ? 2.5 : level === 'fcu' ? 1 : .9, opacity: 1,
+    fillColor: level === 'fcu' ? (count ? '#705588' : '#ddd7e6') : count ? '#477db2' : '#d7e1eb', fillOpacity: selected && level !== 'fcu' ? .2 : count ? .78 : .78 };
+}
+function tooltipContent(feature) {
+  const box = element('div', null, 'territory-tooltip');
+  box.append(element('strong', feature.properties.name), element('span', `${number(featureCount(feature))} ${featureCount(feature) === 1 ? 'estudo' : 'estudos'} no recorte`));
+  if (featureLevel(feature) === 'fcu' && fcus.get(featureKey(feature))?.municipality_geometry_conflict) box.append(element('span', 'Limite municipal divergente na fonte. Consulte a nota ao selecionar.'));
+  return box;
+}
+function onEachFeature(feature, layer) {
+  layer.bindTooltip(tooltipContent(feature), { sticky: true, direction: 'top' });
+  const activate = () => {
+    const level = featureLevel(feature), key = featureKey(feature);
+    selectTerritory(level === 'state' ? { uf: key } : level === 'municipality' ? { municipality: key } : { fcu: key });
+  };
+  layer.on('click', activate);
+  layer.on('mouseover', () => { layer.setStyle({ weight: 2, color: '#13839c' }); });
+  layer.on('mouseout', () => layer.setStyle(featureStyle(feature)));
+  layer.on('add', () => {
+    const path = layer.getElement?.();
+    if (path) {
+      path.setAttribute('tabindex', '0'); path.setAttribute('role', 'button');
+      path.setAttribute('aria-label', `${feature.properties.name}. Selecionar território.`);
+      path.dataset.territoryId = featureKey(feature); path.dataset.territoryLevel = featureLevel(feature);
+      path.addEventListener('keydown', event => { if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); activate(); } });
+    }
+  });
+}
+function initMap() {
+  if (!window.L) throw new Error('A biblioteca do mapa não foi carregada. Recarregue a página.');
+  if (state.map) return;
+  state.map = L.map('map', { zoomControl: false, minZoom: 3, maxZoom: 19, preferCanvas: false, scrollWheelZoom: false, attributionControl: true });
+  L.control.zoom({ position: 'bottomright' }).addTo(state.map);
+  state.map.attributionControl.setPrefix('<a href="https://leafletjs.com" target="_blank" rel="noopener noreferrer">Leaflet</a>');
+  state.map.attributionControl.addAttribution('Limites: <a href="https://www.ibge.gov.br/geociencias/" target="_blank" rel="noopener noreferrer">IBGE</a>');
+  state.map.fitBounds([[-34.0, -74.0], [5.5, -34.5]], { padding: [15, 15], animate: false });
+  new ResizeObserver(() => {
+    state.map?.invalidateSize({ pan: false });
+    if (state.geometry.status === 'ready') fitSelection();
+  }).observe($('map'));
+}
+function fitSelection() {
+  if (!state.map) return;
+  const item = fcus.get(state.filters.fcu) || municipalities.get(state.filters.municipality) || states.get(state.filters.uf);
+  if (item?.bbox?.length === 4) {
+    const [west, south, east, north] = item.bbox;
+    state.map.fitBounds([[south, west], [north, east]], { padding: [30, 35], maxZoom: state.filters.fcu ? 17 : state.filters.municipality ? 13 : 8, animate: false });
+  } else if (state.layer?.getBounds().isValid()) state.map.fitBounds(state.layer.getBounds(), { padding: [25, 25], maxZoom: state.filters.fcu ? 17 : 13, animate: false });
+}
+function setMapStatus(message, error = false) {
+  const box = $('map-status'); box.replaceChildren(); box.hidden = !message; box.classList.toggle('error', error);
+  if (message) { if (!error) box.append(element('span', null, 'spinner')); box.append(document.createTextNode(message)); }
+  $('retry-map').hidden = !error;
+}
+async function getGeometry(path, signal) {
+  if (geometryCache.has(path)) return geometryCache.get(path);
+  const json = await fetchJSON(path, signal);
+  if (json.type !== 'FeatureCollection' || !Array.isArray(json.features)) throw new Error('A geometria recebida não pôde ser interpretada.');
+  geometryCache.set(path, json); return json;
+}
+async function loadGeometry() {
+  const sequence = ++state.geometrySequence;
+  state.controller?.abort(); state.controller = new AbortController();
+  const { signal } = state.controller;
+  state.geometry = { status: 'loading', level: state.filters.municipality ? 'fcu' : state.filters.uf ? 'municipality' : 'state', path: '', featureCount: 0 };
+  $('map').dataset.state = 'loading'; setMapStatus('Carregando os limites do território…');
+  try {
+    initMap();
+    if (state.layer) { state.map.removeLayer(state.layer); state.layer = null; }
+    const selected = { ...state.filters }; let features = [], paths = [];
+    if (!selected.uf) {
+      paths = ['data/brazil-states.geojson'];
+      const data = await getGeometry(paths[0], signal);
+      features = data.features.map(feature => ({ ...feature, _level: 'state' }));
+    } else {
+      const city = municipalities.get(selected.municipality);
+      const stateCity = city || state.catalog.municipalities.find(item => item.uf === selected.uf);
+      const cityPath = stateCity?.geometry_path || `data/municipalities/${selected.uf}.geojson`;
+      paths.push(cityPath);
+      const data = await getGeometry(cityPath, signal);
+      features = data.features.filter(feature => !selected.municipality || String(feature.properties.id) === selected.municipality).map(feature => ({ ...feature, _level: 'municipality' }));
+      if (sequence !== state.geometrySequence) return;
+      if (city?.fcu_path) {
+        paths.push(city.fcu_path);
+        const fcuData = await getGeometry(city.fcu_path, signal);
+        features.push(...fcuData.features.map(feature => ({ ...feature, _level: 'fcu' })));
+      }
+    }
+    if (sequence !== state.geometrySequence || signal.aborted) return;
+    state.geometry.path = paths.join(' + ');
+    if (!features.length) throw new Error('Não há geometrias disponíveis para este território.');
+    state.layer = L.geoJSON({ type: 'FeatureCollection', features }, { style: featureStyle, onEachFeature }).addTo(state.map);
+    state.geometry.status = 'ready'; state.geometry.featureCount = features.length;
+    $('map').dataset.state = 'ready'; $('map').dataset.level = state.geometry.level; $('map').dataset.featureCount = String(features.length);
+    fitSelection(); setMapStatus('');
+  } catch (error) {
+    if (sequence !== state.geometrySequence || error.name === 'AbortError') return;
+    state.geometry.status = 'error'; state.geometry.error = error.message;
+    $('map').dataset.state = 'error';
+    setMapStatus('Não foi possível abrir o mapa deste território. A consulta aos estudos continua disponível.', true);
+  }
+}
+function toggleTiles() {
+  if (!state.map) return;
+  if ($('show-tiles').checked) {
+    state.tiles ||= L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19, attribution: '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap</a>', crossOrigin: true });
+    state.tiles.on('tileerror', () => {
+      $('announcement').textContent = 'O mapa de ruas não está disponível. Os limites territoriais continuam funcionando.';
+    });
+    state.tiles.addTo(state.map);
+  } else if (state.tiles) state.map.removeLayer(state.tiles);
+}
+
+function metadataItem(label, value) {
+  const item = element('div'); item.append(element('dt', label), element('dd', value || 'Não informado')); return item;
+}
+function addSource(box, label, value) {
+  const link = externalLink(label, value); if (!link) return;
+  link.append(element('small', new URL(link.href).hostname)); box.append(link);
+}
+function openStudy(study, trigger) {
+  activeStudyTrigger = trigger;
+  const body = element('div', null, 'dialog-body');
+  const meta = element('div', null, 'study-meta');
+  meta.append(element('span', study.theme, 'theme-tag'), element('span', study.year), element('span', '·'), element('span', study.publication_type));
+  const title = element('h2', study.title); title.id = 'study-title';
+  body.append(meta, title, element('p', authorText(study), 'full-authors'));
+  if (study.summary) { body.append(element('h3', 'Síntese'), element('div', study.summary, 'detail-summary')); }
+  const metadata = element('dl', null, 'metadata-grid');
+  metadata.append(metadataItem('Abrangência', study.scope), metadataItem('Tema e subtema', [study.theme, study.subtheme].filter(Boolean).join(' · ')), metadataItem('Validação bibliográfica', study.bibliographic_status), metadataItem('Revisão territorial', study.territory_status));
+  if (study.doi) metadata.append(metadataItem('DOI', study.doi));
+  if (study.validation?.checked_at) metadata.append(metadataItem('Fonte conferida em', study.validation.checked_at));
+  body.append(metadata);
+  body.append(element('h3', 'Territórios e evidências'));
+  const territories = asList(study.territories);
+  if (!territories.length) {
+    body.append(element('p', 'A fonte territorial pode ser consultada nos links abaixo. A ausência de um vínculo com uma FCU não autoriza atribuir o estudo a todas as comunidades do município.'));
+  } else for (const item of territories) {
+    const evidence = element('section', null, 'territory-evidence');
+    const levelLabels = { national: 'Nacional', regional: 'Regional', state: 'Estadual', metropolitan: 'Metropolitana', municipality: 'Municipal', fcu: 'FCU', undetermined: 'Abrangência indeterminada' };
+    evidence.append(element('strong', item.name || levelLabels[item.level] || 'Território não determinado'));
+    evidence.append(element('small', [levelLabels[item.level], item.uf, item.municipality_id ? `Município IBGE ${item.municipality_id}` : '', item.fcu_id ? `FCU ${item.fcu_id}` : ''].filter(Boolean).join(' · ')));
+    if (item.evidence_excerpt) evidence.append(element('blockquote', item.evidence_excerpt));
+    if (item.evidence_kind) evidence.append(element('small', `Evidência: ${item.evidence_kind}`));
+    if (item.note) evidence.append(element('p', item.note));
+    const source = externalLink('Consultar evidência territorial', item.evidence_url); if (source) evidence.append(source);
+    body.append(evidence);
+  }
+  if (asList(study.communities).length) body.append(element('p', `Comunidades citadas: ${study.communities.join('; ')}.`));
+  body.append(element('h3', 'Fontes da publicação'));
+  const sources = element('div', null, 'source-links');
+  addSource(sources, 'Publicação original', study.url || (study.doi ? `https://doi.org/${study.doi}` : null));
+  addSource(sources, 'Fonte de validação bibliográfica', study.validation?.source_url || study.source_url);
+  addSource(sources, 'Metadados na fonte bibliográfica', study.validation?.metadata_api_url);
+  if (study.evidence_url) addSource(sources, 'Fonte de evidência territorial', study.evidence_url);
+  body.append(sources);
+  if (study.bibliographic_source) body.append(element('p', `Origem bibliográfica: ${study.bibliographic_source}.`));
+  if (study.validation?.method) body.append(element('p', `Conferência: ${study.validation.method}.`));
+  if (asList(study.related_versions).length) body.append(element('p', `Versões relacionadas: ${study.related_versions.join('; ')}.`));
+  $('study-content').replaceChildren(body); $('study-dialog').showModal(); $('study-dialog').scrollTop = 0;
+}
+function download(type) {
+  if (!state.rows.length) return;
+  const content = type === 'csv' ? toCSV(state.rows) : JSON.stringify(state.rows, null, 2);
+  const blob = new Blob([content], { type: type === 'csv' ? 'text/csv;charset=utf-8' : 'application/json;charset=utf-8' });
+  const url = URL.createObjectURL(blob), link = element('a'); link.href = url;
+  link.download = `cefavela-research-${new Date().toISOString().slice(0, 10)}.${type}`;
+  document.body.append(link); link.click(); link.remove(); setTimeout(() => URL.revokeObjectURL(url), 1000);
+  document.querySelector('.export-menu').open = false;
+  $('announcement').textContent = `Exportação de ${number(state.rows.length)} estudos preparada em ${type.toUpperCase()}.`;
+}
+
+function wireEvents() {
+  $('filters').addEventListener('submit', event => event.preventDefault());
+  for (const key of scientificNames) $(key).addEventListener(key === 'q' ? 'input' : 'change', () => { state.filters[key] = $(key).value; state.page = 1; render(); });
+  $('uf').addEventListener('change', () => selectTerritory({ uf: $('uf').value }));
+  $('municipality').addEventListener('change', () => selectTerritory({ uf: state.filters.uf, municipality: $('municipality').value }));
+  $('fcu').addEventListener('change', () => selectTerritory({ uf: state.filters.uf, municipality: state.filters.municipality, fcu: $('fcu').value }));
+  $('clear-all').addEventListener('click', () => { for (const key of scientificNames) { state.filters[key] = ''; $(key).value = ''; } selectTerritory({}); });
+  $('reset-map').addEventListener('click', () => selectTerritory({}));
+  $('fit-map').addEventListener('click', fitSelection); $('retry-map').addEventListener('click', loadGeometry);
+  $('show-tiles').addEventListener('change', toggleTiles);
+  $('sort').addEventListener('change', () => { state.page = 1; renderResults(); });
+  $('territory-search').addEventListener('input', searchPlaces);
+  $('territory-search').addEventListener('keydown', event => {
+    if (event.key === 'Escape') $('territory-search-results').hidden = true;
+    if (event.key === 'ArrowDown') { event.preventDefault(); $('territory-search-results').querySelector('button')?.focus(); }
+  });
+  document.addEventListener('click', event => { if (!event.target.closest('.search-field')) $('territory-search-results').hidden = true; });
+  $('previous-page').addEventListener('click', () => { state.page--; renderResults(); $('results').scrollTop = 0; });
+  $('next-page').addEventListener('click', () => { state.page++; renderResults(); $('results').scrollTop = 0; });
+  $('export-csv').addEventListener('click', () => download('csv')); $('export-json').addEventListener('click', () => download('json'));
+  for (const opener of document.querySelectorAll('[data-open-methodology]')) opener.addEventListener('click', () => $('methodology-dialog').showModal());
+  for (const closer of document.querySelectorAll('[data-close-dialog]')) closer.addEventListener('click', () => closer.closest('dialog').close());
+  for (const dialog of document.querySelectorAll('dialog')) dialog.addEventListener('click', event => {
+    if (event.target !== dialog) return;
+    const rect = dialog.getBoundingClientRect();
+    if (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom) dialog.close();
+  });
+  $('study-dialog').addEventListener('close', () => activeStudyTrigger?.focus());
+}
+async function init() {
+  state.status = 'loading'; document.body.dataset.state = 'loading'; $('app-status').hidden = false; $('app-status').classList.remove('error');
+  $('app-status').replaceChildren(element('span', null, 'spinner'), document.createTextNode('Carregando o acervo e os territórios…'));
+  $('results').setAttribute('aria-busy', 'true');
+  try {
+    const [studies, catalog] = await Promise.all([fetchJSON('studies.json'), fetchJSON('data/territories.json')]);
+    if (!Array.isArray(studies) || !Array.isArray(catalog.states) || !Array.isArray(catalog.municipalities) || !Array.isArray(catalog.fcus)) throw new Error('Os arquivos do acervo não estão no formato esperado.');
+    state.studies = studies.filter(isValidated); state.catalog = catalog;
+    state.catalog.states.sort((a, b) => a.name.localeCompare(b.name, 'pt-BR'));
+    state.catalog.municipalities.sort((a, b) => a.name.localeCompare(b.name, 'pt-BR'));
+    state.catalog.fcus.sort((a, b) => a.name.localeCompare(b.name, 'pt-BR'));
+    buildIndexes();
+    for (const [id, field, label] of [['theme', 'theme', 'Todos os temas'], ['year', 'year', 'Todos'], ['type', 'publication_type', 'Todos os tipos'], ['scope', 'scope', 'Todas as escalas']]) {
+      const values = uniqueValues(field); if (id === 'year') values.sort((a, b) => b - a);
+      fillSelect(id, values.map(value => [value, value]), label);
+    }
+    const totals = countTerritories(state.studies);
+    $('total-studies').textContent = number(state.studies.length); $('total-municipalities').textContent = number(totals.municipality.size); $('total-fcus').textContent = number(totals.fcu.size);
+    for (const id of [...scientificNames, 'uf', 'territory-search', 'clear-all', 'reset-map', 'sort']) $(id).disabled = false;
+    render(); await loadGeometry();
+    state.status = 'ready'; document.body.dataset.state = 'ready'; $('app-status').hidden = true;
+  } catch (error) {
+    state.status = 'error'; document.body.dataset.state = 'error';
+    const box = $('app-status'); box.classList.add('error');
+    box.replaceChildren(element('span', 'Não foi possível carregar o acervo. Verifique sua conexão e tente novamente.'), button('Tentar novamente', init, 'button'));
+    const empty = element('div', null, 'empty-state'); empty.append(element('h3', 'Acervo indisponível'), element('p', 'A consulta será liberada assim que os arquivos puderem ser carregados.'));
+    $('results').replaceChildren(empty); $('results').setAttribute('aria-busy', 'false');
+    setMapStatus('O mapa aguarda o carregamento do catálogo territorial.', true);
+  }
+}
+
+wireEvents();
+init();

@@ -1,0 +1,54 @@
+{
+  "checked_at": "2026-12-04",
+  "validated_studies": 110,
+  "municipalities_linked": 14,
+  "fcus_linked": 12,
+  "study_fcu_links": 17,
+  "studies_with_fcu": 14,
+  "themes": {
+    "Mobilidade e acessibilidade": 1,
+    "Participação e cultura": 11,
+    "Cartografia e métodos": 7,
+    "Urbanização e habitação": 12,
+    "Ambiente e riscos": 8,
+    "Saneamento e infraestrutura": 11,
+    "Território e sociedade": 13,
+    "Saúde e bem-estar": 33,
+    "Políticas públicas e direitos": 12,
+    "Trabalho e economia": 1,
+    "Educação e juventude": 1
+  },
+  "scopes": {
+    "Múltiplas FCUs": 2,
+    "Municipal": 75,
+    "FCU específica": 9,
+    "Abrangência indeterminada": 6,
+    "Metropolitana": 3,
+    "Estadual": 2,
+    "Nacional": 10,
+    "Regional": 3
+  },
+  "publication_types": {
+    "Artigo científico": 94,
+    "Artigo de dados": 1,
+    "Preprint": 5,
+    "Revisão": 3,
+    "Relato de experiência": 2,
+    "Ensaio": 1,
+    "Trabalho em anais": 2,
+    "Capítulo de livro": 1,
+    "Protocolo de estudo": 1
+  },
+  "cartography": {
+    "states": 27,
+    "municipalities": 5570,
+    "fcus": 14511,
+    "reference_year": 2022
+  },
+  "studies_sha256": "52a49d94d8a04aca0d3b430ee5a04f398bed449d300aab278c394389eaa0c028",
+  "limitations": [
+    "Acervo exploratório, sem pretensão de revisão sistemática exaustiva.",
+    "Associações nominais sem correspondência oficial inequívoca ficam no nível territorial comprovado.",
+    "Polígono de referência 2022 não é delimitação da amostra ou garantia de estabilidade histórica."
+  ]
+}

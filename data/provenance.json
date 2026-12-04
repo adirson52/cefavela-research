@@ -1,0 +1,4693 @@
+{
+  "generated_at": "2026-12-04T16:07:45Z",
+  "reference_year": 2022,
+  "output_crs": "EPSG:4326",
+  "axis_order": "longitude, latitude",
+  "attribution": "Fonte: IBGE, Censo Demográfico 2022 e Malha Municipal 2022. Generalização cartográfica: CEFAVELA Research.",
+  "sources": [
+    {
+      "filename": "poligonos_FCUs_shp.zip",
+      "url": "https://ftp.ibge.gov.br/Censos/Censo_Demografico_2022/Favelas_e_comunidades_urbanas_Resultados_do_universo/arquivos_vetoriais/poligonos_FCUs_shp.zip",
+      "retrieved_at": "2026-12-04T15:53:48Z",
+      "bytes": 9090709,
+      "sha256": "db65c89c2fd90b67df6d8726a920bb73eaffe59a1cccc7ac963ac4422c5bc2d9",
+      "last_modified": "Fri, 08 Nov 2024 13:00:01 GMT",
+      "etag": "\"8ab695-62666543b8671\"",
+      "content_type": "application/zip",
+      "publisher": "Instituto Brasileiro de Geografia e Estatística (IBGE)",
+      "license": "Uso público com atribuição ao IBGE",
+      "license_evidence_url": "https://metafavela.pesquisa.ufabc.edu.br/catalogo/favelas-e-comunidades-urbanas-2022/"
+    },
+    {
+      "filename": "FCUs_nao_setorizadas_shp_20260410.zip",
+      "url": "https://ftp.ibge.gov.br/Censos/Censo_Demografico_2022/Favelas_e_comunidades_urbanas_Resultados_do_universo/arquivos_vetoriais/FCUs_nao_setorizadas_shp_20260410.zip",
+      "retrieved_at": "2026-12-04T15:53:47Z",
+      "bytes": 538307,
+      "sha256": "40131c9e32d015fc583ba79e0fa1eb18f5b4079a31da6401c2d44ab943aed8e6",
+      "last_modified": "Fri, 10 Apr 2026 16:23:33 GMT",
+      "etag": "\"836c3-64f1d8ddd4b40\"",
+      "content_type": "application/zip",
+      "publisher": "Instituto Brasileiro de Geografia e Estatística (IBGE)",
+      "license": "Uso público com atribuição ao IBGE",
+      "license_evidence_url": "https://metafavela.pesquisa.ufabc.edu.br/catalogo/favelas-e-comunidades-urbanas-2022/"
+    },
+    {
+      "filename": "BR_UF_2022.zip",
+      "url": "https://geoftp.ibge.gov.br/organizacao_do_territorio/malhas_territoriais/malhas_municipais/municipio_2022/Brasil/BR/BR_UF_2022.zip",
+      "retrieved_at": "2026-12-04T15:53:51Z",
+      "bytes": 13717460,
+      "sha256": "282ec7f0f0beeeead45e6609f4ffffce161bda04cb8ee0afcad2316d1c841bcb",
+      "last_modified": "Tue, 28 Mar 2023 12:50:59 GMT",
+      "etag": "\"d14fd4-5f7f54faa2fd9\"",
+      "content_type": "application/zip",
+      "publisher": "Instituto Brasileiro de Geografia e Estatística (IBGE)",
+      "license": "CC BY 4.0 (compatível)",
+      "license_evidence_url": "https://www.ibge.gov.br/biblioteca/visualizacao/livros/liv102152.pdf#page=10"
+    },
+    {
+      "filename": "BR_Municipios_2022.zip",
+      "url": "https://geoftp.ibge.gov.br/organizacao_do_territorio/malhas_territoriais/malhas_municipais/municipio_2022/Brasil/BR/BR_Municipios_2022.zip",
+      "retrieved_at": "2026-12-04T15:54:26Z",
+      "bytes": 203627589,
+      "sha256": "9c904fa1feb978a89042bfecd7758e571266f285d6122a4ff02ffe37bffb76a2",
+      "last_modified": "Tue, 28 Mar 2023 12:51:07 GMT",
+      "etag": "\"c231c45-5f7f5502a44e9\"",
+      "content_type": "application/zip",
+      "publisher": "Instituto Brasileiro de Geografia e Estatística (IBGE)",
+      "license": "CC BY 4.0 (compatível)",
+      "license_evidence_url": "https://www.ibge.gov.br/biblioteca/visualizacao/livros/liv102152.pdf#page=10"
+    }
+  ],
+  "statistics": {
+    "states": 27,
+    "municipalities": 5570,
+    "fcus": 14511,
+    "fcus_setorizadas": 12348,
+    "fcus_nao_setorizadas": 2163,
+    "municipalities_with_fcus": 707,
+    "municipalities_with_setorized_fcus": 656,
+    "total_files": 736,
+    "total_bytes": 52634459,
+    "total_gzip_bytes": 15594850,
+    "largest_municipality_layer": {
+      "path": "data/municipalities/MG.geojson",
+      "bytes": 4945740,
+      "gzip_bytes": 1604376,
+      "sha256": "8c2acbf0b9a161e9265238a7e389ea25fbd69601b7366c3e1f99a9acdc8d3b72"
+    },
+    "largest_fcu_layer": {
+      "path": "data/fcus/3550308.geojson",
+      "bytes": 1462648,
+      "gzip_bytes": 347403,
+      "sha256": "606e2f109892aedcfa26fb73a421e11186679b013b34c640bec74bf5dd9c3bf6"
+    }
+  },
+  "license_evidence": [
+    {
+      "filename": "mmd_informacoes_tecnicas_legais_2023.pdf",
+      "url": "https://www.ibge.gov.br/biblioteca/visualizacao/livros/liv102152.pdf",
+      "retrieved_at": "2026-12-04T15:53:49Z",
+      "bytes": 537268,
+      "sha256": "544fcb146c859b403a8e5e9bb10a9bdbdab0fada20437c30e356a34453654aec",
+      "last_modified": "Wed, 18 Dec 2024 13:00:01 GMT",
+      "etag": "W/\"832b4-6298afde15acc-gzip\"",
+      "content_type": "application/pdf",
+      "scope": "Condições gerais de uso da Malha Municipal Digital, página 8 (10 do PDF)."
+    },
+    {
+      "url": "https://metafavela.pesquisa.ufabc.edu.br/catalogo/favelas-e-comunidades-urbanas-2022/",
+      "bytes": 34887,
+      "sha256": "de071a2300e0aa24b4d3e5641c13b127cf2268f7c38b34b4a7171e50f1594cdc",
+      "retrieved_at": "2026-12-04T16:04:05Z",
+      "purpose": "Public use and attribution conditions stated by institutional CEFAVELA/UFABC catalogue.",
+      "filename": "metafavela_fcu_licenca.html",
+      "scope": "Catálogo institucional MetaFavela/CEFAVELA/UFABC, seção Licença das FCUs 2022."
+    }
+  ],
+  "simplification": {
+    "states": {
+      "features": 27,
+      "source_vertices": 1138650,
+      "derived_vertices": 28411,
+      "tolerance_meters": 600,
+      "metric_crs": "EPSG:5880",
+      "coordinate_decimals": 6,
+      "area_relative_error_max": 0.0019967720763664396,
+      "area_relative_error_p95": 0.000792339348303171,
+      "area_relative_error_median": 9.229886878697814e-05,
+      "total_source_area_km2": 8606386.898654629,
+      "total_derived_area_km2": 8607006.03162769
+    },
+    "municipalities": {
+      "features": 5570,
+      "source_vertices": 16910220,
+      "derived_vertices": 1443125,
+      "tolerance_meters": 80,
+      "metric_crs": "EPSG:5880",
+      "coordinate_decimals": 6,
+      "area_relative_error_max": 0.0332751815065307,
+      "area_relative_error_p95": 0.0018764150101835682,
+      "area_relative_error_median": 0.0003051770758118904,
+      "total_source_area_km2": 8593292.552597838,
+      "total_derived_area_km2": 8593331.862000344
+    },
+    "fcus": {
+      "features": 14511,
+      "source_vertices": 740231,
+      "derived_vertices": 470786,
+      "tolerance_meters": 1,
+      "metric_crs": "EPSG:5880",
+      "coordinate_decimals": 6,
+      "area_relative_error_max": 0.011827643415054372,
+      "area_relative_error_p95": 0.003208568260820283,
+      "area_relative_error_median": 0.0005194206272423389,
+      "total_source_area_km2": 2131.5162404528205,
+      "total_derived_area_km2": 2131.513270495535
+    }
+  },
+  "original_compatibility": {
+    "id_matches": 14511,
+    "attribute_mismatches": {
+      "cd_fcu": [],
+      "nm_fcu": [],
+      "cd_uf": [],
+      "nm_uf": [],
+      "sigla_uf": [],
+      "cd_mun": [],
+      "nm_mun": [],
+      "setorizado": [],
+      "partes_origem": []
+    },
+    "topologically_equal_geometries": 14511,
+    "comparison": "Public source parts repaired and dissolved by official code, then compared with Preditor source; topological equality in EPSG:4674."
+  },
+  "source_metadata_corrections": [
+    {
+      "fcu_id": "27043020357",
+      "fcu_name": "Rua Manoel Araújo",
+      "source_cd_mun": "2704032",
+      "municipality_id": "2704302",
+      "municipality_name": "Maceió",
+      "fraction_of_original_polygon_inside_corrected_municipality": 1.0,
+      "reason": "Prefixo de 7 dígitos do código FCU, nome oficial e polígono integral confirmam o município; cd_mun contém erro na fonte."
+    },
+    {
+      "fcu_id": "27043020358",
+      "fcu_name": "Travessa Mensageiro Nedson",
+      "source_cd_mun": "2704032",
+      "municipality_id": "2704302",
+      "municipality_name": "Maceió",
+      "fraction_of_original_polygon_inside_corrected_municipality": 1.0,
+      "reason": "Prefixo de 7 dígitos do código FCU, nome oficial e polígono integral confirmam o município; cd_mun contém erro na fonte."
+    },
+    {
+      "fcu_id": "29199260002",
+      "fcu_name": "Terra Prometida",
+      "source_cd_mun": "2903201",
+      "municipality_id": "2919926",
+      "municipality_name": "Madre de Deus",
+      "fraction_of_original_polygon_inside_corrected_municipality": 1.0,
+      "reason": "Prefixo de 7 dígitos do código FCU, nome oficial e polígono integral confirmam o município; cd_mun contém erro na fonte."
+    },
+    {
+      "fcu_id": "52087070185",
+      "fcu_name": "Ocupação Recanto do Bosque",
+      "source_cd_mun": "5008707",
+      "municipality_id": "5208707",
+      "municipality_name": "Goiânia",
+      "fraction_of_original_polygon_inside_corrected_municipality": 1.0,
+      "reason": "Prefixo de 7 dígitos do código FCU, nome oficial e polígono integral confirmam o município; cd_mun contém erro na fonte."
+    },
+    {
+      "fcu_id": "52087070186",
+      "fcu_name": "Ocupação São Marcos",
+      "source_cd_mun": "5008707",
+      "municipality_id": "5208707",
+      "municipality_name": "Goiânia",
+      "fraction_of_original_polygon_inside_corrected_municipality": 1.0,
+      "reason": "Prefixo de 7 dígitos do código FCU, nome oficial e polígono integral confirmam o município; cd_mun contém erro na fonte."
+    },
+    {
+      "fcu_id": "52087070188",
+      "fcu_name": "Ocupação Padre Pereira (Parte I)",
+      "source_cd_mun": "5008707",
+      "municipality_id": "5208707",
+      "municipality_name": "Goiânia",
+      "fraction_of_original_polygon_inside_corrected_municipality": 1.0,
+      "reason": "Prefixo de 7 dígitos do código FCU, nome oficial e polígono integral confirmam o município; cd_mun contém erro na fonte."
+    },
+    {
+      "fcu_id": "52087070190",
+      "fcu_name": "Ocupação Solar Ville",
+      "source_cd_mun": "5008707",
+      "municipality_id": "5208707",
+      "municipality_name": "Goiânia",
+      "fraction_of_original_polygon_inside_corrected_municipality": 0.9999999999999998,
+      "reason": "Prefixo de 7 dígitos do código FCU, nome oficial e polígono integral confirmam o município; cd_mun contém erro na fonte."
+    }
+  ],
+  "spatial_parent_check": {
+    "checked": 14511,
+    "representative_point_inside_official_municipality": 14509,
+    "discrepancies": [
+      {
+        "fcu_id": "27043020215",
+        "fcu_name": "Coqueiral",
+        "official_municipality_id_preserved": "2704302",
+        "official_municipality_name_preserved": "Maceió",
+        "representative_point_municipalities": [
+          {
+            "id": "2708907",
+            "name": "Satuba"
+          }
+        ],
+        "approximate_fraction_inside_official_municipality": 0.0,
+        "action": "Vínculo oficial do código FCU preservado; divergência espacial entre as fontes oficiais registrada, sem deslocar ou reassociar o polígono."
+      },
+      {
+        "fcu_id": "33039060046",
+        "fcu_name": "Vila São Joaquim - Quitandinha",
+        "official_municipality_id_preserved": "3303906",
+        "official_municipality_name_preserved": "Petrópolis",
+        "representative_point_municipalities": [
+          {
+            "id": "3301702",
+            "name": "Duque de Caxias"
+          }
+        ],
+        "approximate_fraction_inside_official_municipality": 0.0677304370334707,
+        "action": "Vínculo oficial do código FCU preservado; divergência espacial entre as fontes oficiais registrada, sem deslocar ou reassociar o polígono."
+      }
+    ]
+  },
+  "method": "Geometrias FCU originais do Preditor, verificadas contra downloads públicos oficiais. Partes de um mesmo código dissolvidas. Geometrias inválidas reparadas; simplificação Douglas-Peucker preserva a topologia de cada feição, em SIRGAS 2000 / Brazil Polyconic. Retorno a WGS 84 e precisão de seis casas decimais. Nenhuma feição substituída por centroide.",
+  "limits": [
+    "A malha municipal representa 2022; não é a divisão territorial corrente de 2026.",
+    "As 12.348 FCUs setorizadas e 2.163 não setorizadas são categorias distintas; o total não é o número de FCUs setorizadas divulgado no Censo.",
+    "O arquivo público de FCUs não setorizadas foi atualizado pelo IBGE em 10/04/2026, mantendo a referência censitária 2022.",
+    "A simplificação é somente para navegação. Não use estes derivados para cálculo de área, limites cadastrais ou avaliação de risco.",
+    "As divisas compartilhadas não são uma cobertura topológica para análise: a simplificação individual pode introduzir pequenas diferenças entre limites contíguos.",
+    "Ausência de estudos no acervo não significa ausência de pesquisa no território; ausência de FCU nesta base também não comprova ausência de ocupação informal.",
+    "Áreas operacionais Lagoa Mirim (4300001) e Lagoa dos Patos (4300002) não entram na lista de municípios.",
+    "Sete valores cd_mun incorretos na fonte não setorizada foram normalizados apenas no vínculo de navegação, com prefixo do código FCU, nome e localização conferidos; os valores recebidos estão preservados em source_cd_mun.",
+    "Duas FCUs têm divergência espacial entre o município atribuído oficialmente e a malha municipal: Coqueiral (27043020215) e Vila São Joaquim - Quitandinha (33039060046). Os códigos, vínculos oficiais e polígonos foram preservados; consulte spatial_parent_check."
+  ],
+  "files": [
+    {
+      "path": "data/territories.json",
+      "bytes": 3226624,
+      "gzip_bytes": 637855,
+      "sha256": "f88e89e626d71fda41ccdf961b01d884030f21250583d0f3fb9b722aa4a7253a"
+    },
+    {
+      "path": "data/brazil-states.geojson",
+      "bytes": 669715,
+      "gzip_bytes": 221189,
+      "sha256": "cc3ae0d124043b8e2e23351333e7c42fcc11e111005e761d53aa54b46eb004a4"
+    },
+    {
+      "path": "data/municipalities/AC.geojson",
+      "bytes": 357183,
+      "gzip_bytes": 115434,
+      "sha256": "ab27c10fad043aeb1378047fec8f0977dca4b4d931f745a122ee494c9fca34e8"
+    },
+    {
+      "path": "data/municipalities/AL.geojson",
+      "bytes": 190472,
+      "gzip_bytes": 58961,
+      "sha256": "1dedc6c98ea6cae3ff95b44f8a4e361751cab31a087c027df09141f97e224e12"
+    },
+    {
+      "path": "data/municipalities/AM.geojson",
+      "bytes": 1628264,
+      "gzip_bytes": 564021,
+      "sha256": "84b86c3254773ded9fd7988a3be8b976a54f94a9475e3c1b370d1e84757db41a"
+    },
+    {
+      "path": "data/municipalities/AP.geojson",
+      "bytes": 316987,
+      "gzip_bytes": 110964,
+      "sha256": "1fd62b314b6e8bfdcddc2d3c4392c9cfd6524071162448101adb4a12ca580bf7"
+    },
+    {
+      "path": "data/municipalities/BA.geojson",
+      "bytes": 2224035,
+      "gzip_bytes": 724578,
+      "sha256": "1f226c427daf1b36d69af39aac997756f2eec1d5dd5fb0d25d2d7c6a878d56d0"
+    },
+    {
+      "path": "data/municipalities/CE.geojson",
+      "bytes": 793307,
+      "gzip_bytes": 265161,
+      "sha256": "e019c7ad67d341ec73e79ce803b97ecfca08b8a3c2c8ed92e1820735653464e6"
+    },
+    {
+      "path": "data/municipalities/DF.geojson",
+      "bytes": 14385,
+      "gzip_bytes": 4559,
+      "sha256": "acc7cf1653431c45586a4e665ea8d95267b14fc97906c20217383cd1eba5af61"
+    },
+    {
+      "path": "data/municipalities/ES.geojson",
+      "bytes": 496663,
+      "gzip_bytes": 154275,
+      "sha256": "686654e4565a1aeb6e08ff90e11c4b5cf0e48eba194abdde6832ac9f0f4515b1"
+    },
+    {
+      "path": "data/municipalities/GO.geojson",
+      "bytes": 2722228,
+      "gzip_bytes": 870422,
+      "sha256": "81322c8bb47c6fbcfe79b7eab68cdb5f38a08065e1ebd7ffff3f2236c159ccda"
+    },
+    {
+      "path": "data/municipalities/MA.geojson",
+      "bytes": 1170101,
+      "gzip_bytes": 395468,
+      "sha256": "afdf52c0af17601cb7f613925d61151ff28e7f25801385fc0e091e27a7cd91f5"
+    },
+    {
+      "path": "data/municipalities/MG.geojson",
+      "bytes": 4945740,
+      "gzip_bytes": 1604376,
+      "sha256": "8c2acbf0b9a161e9265238a7e389ea25fbd69601b7366c3e1f99a9acdc8d3b72"
+    },
+    {
+      "path": "data/municipalities/MS.geojson",
+      "bytes": 1213136,
+      "gzip_bytes": 391835,
+      "sha256": "9d7df0df1a9ba8559fd1b46d7344205cfaa71b364dd94e237e9bd1ee2fe1fc0e"
+    },
+    {
+      "path": "data/municipalities/MT.geojson",
+      "bytes": 2590997,
+      "gzip_bytes": 847244,
+      "sha256": "0534b4b01e20af73e144752aac01f3d4ec0aa3ae90fad7c41fca7cdf80675a19"
+    },
+    {
+      "path": "data/municipalities/PA.geojson",
+      "bytes": 1534732,
+      "gzip_bytes": 531929,
+      "sha256": "2e02a51729965ed32c632598c52c6ce89ea9d3cdb8baf12820ba049c7604f629"
+    },
+    {
+      "path": "data/municipalities/PB.geojson",
+      "bytes": 534426,
+      "gzip_bytes": 173220,
+      "sha256": "a0dae753ef7ab9d289e4417954103cf021d0f288f59eac6e22d24b77277d6f6e"
+    },
+    {
+      "path": "data/municipalities/PE.geojson",
+      "bytes": 515088,
+      "gzip_bytes": 169742,
+      "sha256": "216c361f2dd6116b859a5460dac0293633fb8d9b33e413244947f66b807031e6"
+    },
+    {
+      "path": "data/municipalities/PI.geojson",
+      "bytes": 582280,
+      "gzip_bytes": 194697,
+      "sha256": "91c41eeef77e6f17c64c7a37989ff3f4178928af9439b8a8918af34c5b1b69a9"
+    },
+    {
+      "path": "data/municipalities/PR.geojson",
+      "bytes": 2315550,
+      "gzip_bytes": 736981,
+      "sha256": "74d284e340e12a1734e49feeac801d0ec02d03e99bd57329b325af66cb89a01f"
+    },
+    {
+      "path": "data/municipalities/RJ.geojson",
+      "bytes": 554664,
+      "gzip_bytes": 170179,
+      "sha256": "bad73af3fc14fed0f6185d4a0498c1a0afc28212bf360869b3b3cd7ea677bf1e"
+    },
+    {
+      "path": "data/municipalities/RN.geojson",
+      "bytes": 240021,
+      "gzip_bytes": 76356,
+      "sha256": "ec6ff6404e91c09c4071ab0e7c54d017d45343fd8414e79bafd8e3debc73dd80"
+    },
+    {
+      "path": "data/municipalities/RO.geojson",
+      "bytes": 574537,
+      "gzip_bytes": 185642,
+      "sha256": "787dcc66df6fbce07f8e420f4b8c67b14033460408c709b169cf81961c7dee8d"
+    },
+    {
+      "path": "data/municipalities/RR.geojson",
+      "bytes": 324738,
+      "gzip_bytes": 104216,
+      "sha256": "afdae08c9d95266afb864962befe827afc61c756b61d35cb07c15dd415efdad4"
+    },
+    {
+      "path": "data/municipalities/RS.geojson",
+      "bytes": 2624770,
+      "gzip_bytes": 840115,
+      "sha256": "81c4f0d5ffb53d3f9b9eefb97264296d530b13398535d282eb8011e4e9e0d265"
+    },
+    {
+      "path": "data/municipalities/SC.geojson",
+      "bytes": 1472882,
+      "gzip_bytes": 464939,
+      "sha256": "a65bb21e5df9b2be3953e84fe6f86563d040b9fea9409854c6fe38217e7add8f"
+    },
+    {
+      "path": "data/municipalities/SE.geojson",
+      "bytes": 245259,
+      "gzip_bytes": 73931,
+      "sha256": "9f1c1d1037068b496ade1430ffa788259292f8255dc9aac29545cb0582ab8a14"
+    },
+    {
+      "path": "data/municipalities/SP.geojson",
+      "bytes": 2839537,
+      "gzip_bytes": 913158,
+      "sha256": "01fc19159d6179cb8c243cbafed7cfe979e44f1a03bcd98160f1908835ed515e"
+    },
+    {
+      "path": "data/municipalities/TO.geojson",
+      "bytes": 1663005,
+      "gzip_bytes": 545197,
+      "sha256": "ce4d7d79cd571d948ac6b1dcf97f24a10ff942d1ea2db9bb38d20970962505e1"
+    },
+    {
+      "path": "data/fcus/1100023.geojson",
+      "bytes": 2232,
+      "gzip_bytes": 683,
+      "sha256": "9c73ba4377bf44abedcd7943f03393fc96878a4bffb01f7bd647fcf8648a2859"
+    },
+    {
+      "path": "data/fcus/1100049.geojson",
+      "bytes": 4430,
+      "gzip_bytes": 1156,
+      "sha256": "1681951e23f7b9a40761d407f0ced8d24ccd74a56fb7c469d624500618437a9e"
+    },
+    {
+      "path": "data/fcus/1100106.geojson",
+      "bytes": 4337,
+      "gzip_bytes": 1228,
+      "sha256": "caedb581fa126f9134f4d2649412c28dd41679d50df0c56de98218cef8f1d5b6"
+    },
+    {
+      "path": "data/fcus/1100205.geojson",
+      "bytes": 72861,
+      "gzip_bytes": 16862,
+      "sha256": "5d7a36e822f96e6f7b6ad4b926106d7acd8197ea5a1d50e850951059098a2fab"
+    },
+    {
+      "path": "data/fcus/1100304.geojson",
+      "bytes": 3294,
+      "gzip_bytes": 961,
+      "sha256": "2661fb8ce6f7fb83dbe8f408a25b4e588f7f2804ed6761fe68400a8ba402fa21"
+    },
+    {
+      "path": "data/fcus/1200104.geojson",
+      "bytes": 8457,
+      "gzip_bytes": 2183,
+      "sha256": "53c407064488c720c324ef69b8fa67944cdf23a8725548e22b8d3905985c8cf9"
+    },
+    {
+      "path": "data/fcus/1200203.geojson",
+      "bytes": 22464,
+      "gzip_bytes": 5621,
+      "sha256": "81c8e8fd81572699cdb46cb7a184126cb01756470f198bda35e9fc897e427eb6"
+    },
+    {
+      "path": "data/fcus/1200252.geojson",
+      "bytes": 7358,
+      "gzip_bytes": 1904,
+      "sha256": "1bbcd6c9e36aedca131ab6d4213e3629f263deb5a0d8502988d2b016b7316685"
+    },
+    {
+      "path": "data/fcus/1200401.geojson",
+      "bytes": 82248,
+      "gzip_bytes": 19566,
+      "sha256": "2b223db60d3f474f63b9ad959668acfc7ff12c35a1f0a31ae04b9779cb15bb59"
+    },
+    {
+      "path": "data/fcus/1300060.geojson",
+      "bytes": 2119,
+      "gzip_bytes": 692,
+      "sha256": "8d2eb4ac712c61be9ed76df3a31e7e10cc560f4ee0619fee965fab3c2a51554e"
+    },
+    {
+      "path": "data/fcus/1300102.geojson",
+      "bytes": 2927,
+      "gzip_bytes": 900,
+      "sha256": "ce195de73ac51997ffea50b22ea4213f9cfd08b423e67d50a99da8a2830aa67a"
+    },
+    {
+      "path": "data/fcus/1300409.geojson",
+      "bytes": 3265,
+      "gzip_bytes": 959,
+      "sha256": "fc59ed8ce5b3fe916acc7eda99e72ec6e0f9602225b107a347713138d499b5e4"
+    },
+    {
+      "path": "data/fcus/1300508.geojson",
+      "bytes": 1792,
+      "gzip_bytes": 641,
+      "sha256": "71cc8712a45901f500092d18a48a7d5bb4826fa6c556e0b2d57ee0d234b93bb9"
+    },
+    {
+      "path": "data/fcus/1300607.geojson",
+      "bytes": 5792,
+      "gzip_bytes": 1638,
+      "sha256": "c4f3ee0818568447b951eb83a0136091c7d4a0828a83ae484201b29260c63f94"
+    },
+    {
+      "path": "data/fcus/1300680.geojson",
+      "bytes": 1538,
+      "gzip_bytes": 538,
+      "sha256": "dcc09c1f2ac3917a65327b9ed82482b5c446394c4ed40e9074348d37c2d1616c"
+    },
+    {
+      "path": "data/fcus/1300706.geojson",
+      "bytes": 3260,
+      "gzip_bytes": 930,
+      "sha256": "c8b9afa2057d509f9288ee05087ea332f796ce60b5b797bca7b7ced133a44c17"
+    },
+    {
+      "path": "data/fcus/1301001.geojson",
+      "bytes": 4138,
+      "gzip_bytes": 1275,
+      "sha256": "b81a31f3e75ccd99b30f1666077a2b51e94d611d0306504b309e2c0ecd73405d"
+    },
+    {
+      "path": "data/fcus/1301209.geojson",
+      "bytes": 16901,
+      "gzip_bytes": 4080,
+      "sha256": "4e2495e8bafedd7985e597885aeb55124498b111f25a087121bd6b7d71010f8a"
+    },
+    {
+      "path": "data/fcus/1301308.geojson",
+      "bytes": 2371,
+      "gzip_bytes": 650,
+      "sha256": "3f020e24b919bc1fd76d257f94015bf07cdcef1c29514c5e4a94040168e4b72e"
+    },
+    {
+      "path": "data/fcus/1301407.geojson",
+      "bytes": 8561,
+      "gzip_bytes": 2207,
+      "sha256": "60b1758ac0a7b319e7ffc5ecf24d695a8aab5207554bd7b321780615c3cea9a0"
+    },
+    {
+      "path": "data/fcus/1301506.geojson",
+      "bytes": 1146,
+      "gzip_bytes": 468,
+      "sha256": "3a6a8f1e989a234179be88988015a27875efa575840d63a81f6e4a2939f82d5d"
+    },
+    {
+      "path": "data/fcus/1301654.geojson",
+      "bytes": 1140,
+      "gzip_bytes": 491,
+      "sha256": "f74e55a92f014a0028743b9d38009548d37475ba1a847a728687889b893ee8f3"
+    },
+    {
+      "path": "data/fcus/1301803.geojson",
+      "bytes": 3089,
+      "gzip_bytes": 947,
+      "sha256": "12117d2e0775225e5dbacc72ccbf6a3847875cec5a50ba5bba3a5041f9c4dce3"
+    },
+    {
+      "path": "data/fcus/1301852.geojson",
+      "bytes": 10891,
+      "gzip_bytes": 2920,
+      "sha256": "315e8cf189ba5135b0b1da007f61873794783162c1fa73a574ba960f76372814"
+    },
+    {
+      "path": "data/fcus/1301902.geojson",
+      "bytes": 18896,
+      "gzip_bytes": 4472,
+      "sha256": "45ef66a704e4dec8993631c00ef58463e2d08ba63bd6e3f070bdd7311271aaf9"
+    },
+    {
+      "path": "data/fcus/1302405.geojson",
+      "bytes": 7147,
+      "gzip_bytes": 1906,
+      "sha256": "f515f169594e1be2e1d00dd20b6de5f2622b64736f2ecf8c3e98776579073385"
+    },
+    {
+      "path": "data/fcus/1302504.geojson",
+      "bytes": 17289,
+      "gzip_bytes": 4156,
+      "sha256": "b53ed8cfdaf5f3b3684fe5fca8b8b28a869dca5429f7b5dff19968e21b0a195d"
+    },
+    {
+      "path": "data/fcus/1302603.geojson",
+      "bytes": 345601,
+      "gzip_bytes": 88757,
+      "sha256": "11a54085c40d8af838e5afe2dbcf9c22bdabd9eb9ce179b691e67061cbac4fea"
+    },
+    {
+      "path": "data/fcus/1302900.geojson",
+      "bytes": 848,
+      "gzip_bytes": 398,
+      "sha256": "b13a91d8aa50ef162e0c5e7e7527a2933c7bf6762d8c5fd983aaf779c1bf0a68"
+    },
+    {
+      "path": "data/fcus/1303205.geojson",
+      "bytes": 1262,
+      "gzip_bytes": 493,
+      "sha256": "9fa1b2543fc438e942388070c048d9005025e182190461f6f24d43035aeae8bf"
+    },
+    {
+      "path": "data/fcus/1303403.geojson",
+      "bytes": 16284,
+      "gzip_bytes": 3879,
+      "sha256": "35365620a834c961301d4068527c8a406152c65f8ca09ed28fe3c7d2d567e1f3"
+    },
+    {
+      "path": "data/fcus/1303536.geojson",
+      "bytes": 10332,
+      "gzip_bytes": 2793,
+      "sha256": "f30302bf335a34e6c3b5145b49c6a081d24bd4711b81d8aabec382be34fb6549"
+    },
+    {
+      "path": "data/fcus/1303569.geojson",
+      "bytes": 6402,
+      "gzip_bytes": 1581,
+      "sha256": "f10f99abd89bfbb45d4b77e57d1f1a073c88cb53b36a13d10f225b85e756db0a"
+    },
+    {
+      "path": "data/fcus/1303700.geojson",
+      "bytes": 10034,
+      "gzip_bytes": 2561,
+      "sha256": "ff0bdeedddef1cf7cc5b67fbacb89d796501b6a245057824432d87f65a561bff"
+    },
+    {
+      "path": "data/fcus/1304062.geojson",
+      "bytes": 8771,
+      "gzip_bytes": 2078,
+      "sha256": "8287af954f9597d40d3b5c6676e3834ebee51ba82f07e0e0f32aea84ce6fe036"
+    },
+    {
+      "path": "data/fcus/1304203.geojson",
+      "bytes": 13587,
+      "gzip_bytes": 3427,
+      "sha256": "a8d79c4940f451dbd85ec955b42f982c5a2b73a3c292ba65b0b7a46d5d188f56"
+    },
+    {
+      "path": "data/fcus/1304237.geojson",
+      "bytes": 2061,
+      "gzip_bytes": 681,
+      "sha256": "28679e30b76051a1c165ad02c41a9f25614b0ee867c299676152897c1c4ad835"
+    },
+    {
+      "path": "data/fcus/1304302.geojson",
+      "bytes": 1226,
+      "gzip_bytes": 479,
+      "sha256": "7f134933efb60697cb95732ad0dec9c614745915d971c4d4247959dce7fe83b1"
+    },
+    {
+      "path": "data/fcus/1304401.geojson",
+      "bytes": 3725,
+      "gzip_bytes": 1105,
+      "sha256": "b731ce436f18ceeba8be264cd42fc711e11fab05925079ea6fcb44c186a9b367"
+    },
+    {
+      "path": "data/fcus/1400100.geojson",
+      "bytes": 9414,
+      "gzip_bytes": 2468,
+      "sha256": "c9725915d0cd821618e754c82f495924e62888bd9fa7daab025517aec01c2103"
+    },
+    {
+      "path": "data/fcus/1500107.geojson",
+      "bytes": 1523,
+      "gzip_bytes": 546,
+      "sha256": "286f72f7c8753429cc94bccc558ce39fed4a346c12df3052cf1d2871acf27890"
+    },
+    {
+      "path": "data/fcus/1500206.geojson",
+      "bytes": 6004,
+      "gzip_bytes": 1547,
+      "sha256": "915fe6592e7b7ca031f1c33e2272f6d4720e6eb73b659f8edf7f54f179e8b3c1"
+    },
+    {
+      "path": "data/fcus/1500305.geojson",
+      "bytes": 612,
+      "gzip_bytes": 326,
+      "sha256": "d9f4da607c8e17007e1a5040952013041267eedcb7686d36b2c669be3d05e683"
+    },
+    {
+      "path": "data/fcus/1500503.geojson",
+      "bytes": 3106,
+      "gzip_bytes": 919,
+      "sha256": "de7ec2c2cc1c09deb7566aeb65b8184b2488b5c0f4809c17d8d31d8d4b222ada"
+    },
+    {
+      "path": "data/fcus/1500602.geojson",
+      "bytes": 5338,
+      "gzip_bytes": 1422,
+      "sha256": "11e4202142b85e76cbc9e923f32c17e40750a40fc3f65929c24f0756812f6ec2"
+    },
+    {
+      "path": "data/fcus/1500800.geojson",
+      "bytes": 121274,
+      "gzip_bytes": 28498,
+      "sha256": "90d777cb781ba626c1b38d02e455fc1ddf62f1d8ee63ca8a0e007177e41a3818"
+    },
+    {
+      "path": "data/fcus/1501105.geojson",
+      "bytes": 1354,
+      "gzip_bytes": 518,
+      "sha256": "0b6cc2cae13582e10108a627517e6c34c419b75db2af850cf98d472788f26bc9"
+    },
+    {
+      "path": "data/fcus/1501303.geojson",
+      "bytes": 4734,
+      "gzip_bytes": 1371,
+      "sha256": "4bd0bf7808d5f2617855a1c36c36a053cec6dbae23e108d0469131995f8bd818"
+    },
+    {
+      "path": "data/fcus/1501402.geojson",
+      "bytes": 191443,
+      "gzip_bytes": 45067,
+      "sha256": "3c38ab4e061101fb2e616898f53d0e0de75357bf41eab82878b3bd04f034699a"
+    },
+    {
+      "path": "data/fcus/1501501.geojson",
+      "bytes": 17659,
+      "gzip_bytes": 4134,
+      "sha256": "3255130b013c0ef14909809400b8083649c2c36b856eaa200da2df0645039aff"
+    },
+    {
+      "path": "data/fcus/1501709.geojson",
+      "bytes": 7082,
+      "gzip_bytes": 1692,
+      "sha256": "9e3df541e6818b46d98a14b786e9e798a1ba3c7434a410059e02bcc3f158e624"
+    },
+    {
+      "path": "data/fcus/1501782.geojson",
+      "bytes": 4219,
+      "gzip_bytes": 1139,
+      "sha256": "d8c061b614b269ba04d3155a6de53d01fe3f0fd87ec4383d97c1c1d08fc76d06"
+    },
+    {
+      "path": "data/fcus/1501808.geojson",
+      "bytes": 4882,
+      "gzip_bytes": 1362,
+      "sha256": "c35d88800e549deae057ab43b5e5b02b11746aeb53ced186b5ab6aee831fa1bc"
+    },
+    {
+      "path": "data/fcus/1502103.geojson",
+      "bytes": 6233,
+      "gzip_bytes": 1503,
+      "sha256": "304f8887484a996f68d4068a319de4250f23d4a1c17d94cccc36ba437a9e904b"
+    },
+    {
+      "path": "data/fcus/1502202.geojson",
+      "bytes": 12829,
+      "gzip_bytes": 2996,
+      "sha256": "712e825917cc67802580554d2a392bae0782c076af40ec7500115f44708b25dd"
+    },
+    {
+      "path": "data/fcus/1502400.geojson",
+      "bytes": 20203,
+      "gzip_bytes": 4686,
+      "sha256": "b8261f681fef891996edb9d65f1c9fe92b402dd8ec69e34b8d2f15f5015f6a57"
+    },
+    {
+      "path": "data/fcus/1502939.geojson",
+      "bytes": 763,
+      "gzip_bytes": 361,
+      "sha256": "f361adb59b470618a342a5ca3e40f14f2227732e11164e5625ac14a0ad9397fe"
+    },
+    {
+      "path": "data/fcus/1503309.geojson",
+      "bytes": 1257,
+      "gzip_bytes": 470,
+      "sha256": "b9682f3f3503f8f249f0d8c7cd737e5154e71dce2afa6b2aa096fca2f4cf36a7"
+    },
+    {
+      "path": "data/fcus/1503457.geojson",
+      "bytes": 2128,
+      "gzip_bytes": 699,
+      "sha256": "8b1f83c7f6458102fe740f8f9e5d5b6402f3ceef437eb297c14886c142b30187"
+    },
+    {
+      "path": "data/fcus/1503606.geojson",
+      "bytes": 2077,
+      "gzip_bytes": 693,
+      "sha256": "eec8c197c736754ce87a8f0f391a06973c6063c23efaad16cea13c8601367cd7"
+    },
+    {
+      "path": "data/fcus/1503705.geojson",
+      "bytes": 2776,
+      "gzip_bytes": 803,
+      "sha256": "f5a041ddafd74d3ec61718e59dda9cb437ee38742b209d940761637b038966ae"
+    },
+    {
+      "path": "data/fcus/1503804.geojson",
+      "bytes": 13071,
+      "gzip_bytes": 3336,
+      "sha256": "c303b45acbcce943718c8f4404418abd6f9ff8cc37c818a48c4f233f479eab8f"
+    },
+    {
+      "path": "data/fcus/1504208.geojson",
+      "bytes": 19642,
+      "gzip_bytes": 5070,
+      "sha256": "164e25299177aeb400c301e2e47e1bdd35e94cff2c69f7a5c0ad64aeeb1abf36"
+    },
+    {
+      "path": "data/fcus/1504422.geojson",
+      "bytes": 47888,
+      "gzip_bytes": 10684,
+      "sha256": "c165a38b332df63b674f03b0e4680e52ff3f756d38d48f41e70e227da9ce54e5"
+    },
+    {
+      "path": "data/fcus/1504505.geojson",
+      "bytes": 861,
+      "gzip_bytes": 380,
+      "sha256": "2e4c1e3d674695b915237815d67d35b538483250605d779d0cfd0084ab68a38d"
+    },
+    {
+      "path": "data/fcus/1504703.geojson",
+      "bytes": 1314,
+      "gzip_bytes": 459,
+      "sha256": "d64a1fc075f818ec924951967c64d373dad09345548909fa7e4203ea5848e23e"
+    },
+    {
+      "path": "data/fcus/1504802.geojson",
+      "bytes": 6291,
+      "gzip_bytes": 1530,
+      "sha256": "d017457f65a7b30889c33412ebf6221c4b8ef72891e2404f73b384e7f666c9d9"
+    },
+    {
+      "path": "data/fcus/1505106.geojson",
+      "bytes": 1467,
+      "gzip_bytes": 555,
+      "sha256": "341e8474c5ca4856d1f98dc409a796f2269256bd38a0594244471ab73c432f9c"
+    },
+    {
+      "path": "data/fcus/1505304.geojson",
+      "bytes": 543,
+      "gzip_bytes": 306,
+      "sha256": "9ef1ae2907ff024a7c00e91a82ea4e48bc75d1d17c7fb482c56867af969462d6"
+    },
+    {
+      "path": "data/fcus/1505502.geojson",
+      "bytes": 15675,
+      "gzip_bytes": 3949,
+      "sha256": "4cdf31fdd452725f2848c03ba8396d8e38833d13824faa4a7bea7a6dec417c0e"
+    },
+    {
+      "path": "data/fcus/1505536.geojson",
+      "bytes": 16974,
+      "gzip_bytes": 4090,
+      "sha256": "608931642b972c922578bdd3e26ef9434ab7d5e5d707d4cfc7b473b91d8cfd03"
+    },
+    {
+      "path": "data/fcus/1506005.geojson",
+      "bytes": 1649,
+      "gzip_bytes": 585,
+      "sha256": "3abcd1cc616fe84a40d979c9f56f31203cd3791e5505bb127e977526e8334f47"
+    },
+    {
+      "path": "data/fcus/1506138.geojson",
+      "bytes": 10975,
+      "gzip_bytes": 2986,
+      "sha256": "a40eb5192a6a63747690aa4ebdb866cecb145d9ee298522fe2b1a59edb2f9751"
+    },
+    {
+      "path": "data/fcus/1506351.geojson",
+      "bytes": 3496,
+      "gzip_bytes": 947,
+      "sha256": "05c83e91abfc084f6eb3a6822f76c1db3bb0753576f7f5d39b93f5e15f0c5df7"
+    },
+    {
+      "path": "data/fcus/1506500.geojson",
+      "bytes": 10167,
+      "gzip_bytes": 2419,
+      "sha256": "7e48aa07f549ecc68d136c7b4dd0edd053df2391b0c5e234048f5399b9766834"
+    },
+    {
+      "path": "data/fcus/1506807.geojson",
+      "bytes": 33109,
+      "gzip_bytes": 7745,
+      "sha256": "7023b498c78e2b1569dcab7bc19714075b3ad4a23c17857558c62babae103cde"
+    },
+    {
+      "path": "data/fcus/1507003.geojson",
+      "bytes": 4650,
+      "gzip_bytes": 1317,
+      "sha256": "974c9a9779f1e6b07be2f772b7db7c0fa9dbc227c375d026b32082ef7603e598"
+    },
+    {
+      "path": "data/fcus/1507300.geojson",
+      "bytes": 566,
+      "gzip_bytes": 300,
+      "sha256": "340e2e30f03e839e888c6f4491702c4c8d9a1f9d94433016388969e92ccce806"
+    },
+    {
+      "path": "data/fcus/1507607.geojson",
+      "bytes": 7639,
+      "gzip_bytes": 1932,
+      "sha256": "c6881fd367a317d5e83fcb27b4cafc71b907f330bc4234e4fbd5b9597551741e"
+    },
+    {
+      "path": "data/fcus/1508001.geojson",
+      "bytes": 8916,
+      "gzip_bytes": 2050,
+      "sha256": "b37cdf95d68f38638d5df7934fd40c90324b32cd162baae95db51a22c7660a96"
+    },
+    {
+      "path": "data/fcus/1508100.geojson",
+      "bytes": 22217,
+      "gzip_bytes": 5265,
+      "sha256": "20ac8d0094e1af1e8debe5b3c191caac0365623fe4dc2929749d73140a092f4d"
+    },
+    {
+      "path": "data/fcus/1508209.geojson",
+      "bytes": 7517,
+      "gzip_bytes": 2085,
+      "sha256": "0f998f83d335ccf44f09f8afb660b93661e7b2c3ea7e5909dad7931fae9ca6bc"
+    },
+    {
+      "path": "data/fcus/1508308.geojson",
+      "bytes": 3626,
+      "gzip_bytes": 996,
+      "sha256": "8b837d1101ec7f65e08123e20e5afb9a4e28f62b25f8d8ec2400bb988f724291"
+    },
+    {
+      "path": "data/fcus/1600105.geojson",
+      "bytes": 566,
+      "gzip_bytes": 300,
+      "sha256": "40c3623c9a3723965d269d4c4114256808fc52dd734f3f82c4b9a46940eff9fd"
+    },
+    {
+      "path": "data/fcus/1600212.geojson",
+      "bytes": 1074,
+      "gzip_bytes": 451,
+      "sha256": "a86af226862da6b466e415ebeda61e2263baee6014350e9e8b1c971474f1e296"
+    },
+    {
+      "path": "data/fcus/1600279.geojson",
+      "bytes": 8859,
+      "gzip_bytes": 2162,
+      "sha256": "aa6facdf93d439f5a29cb9f6d2a151917aef11fc04afc48b169480cc308c0dd6"
+    },
+    {
+      "path": "data/fcus/1600303.geojson",
+      "bytes": 79529,
+      "gzip_bytes": 20316,
+      "sha256": "d337844211396ab4895ab50ea67ecb84d0ca57eef9b7f29ee97dd2734a86d0a9"
+    },
+    {
+      "path": "data/fcus/1600600.geojson",
+      "bytes": 21771,
+      "gzip_bytes": 5373,
+      "sha256": "b24b6cfc4db5e3136af14dc952f51657eaa493f476e60bcaf95f1d59ee76f7ba"
+    },
+    {
+      "path": "data/fcus/1600808.geojson",
+      "bytes": 7094,
+      "gzip_bytes": 1557,
+      "sha256": "1c00a73112004ee53f4a9793ed124111fdef86a601370ef5c040fba2ed14744b"
+    },
+    {
+      "path": "data/fcus/1702109.geojson",
+      "bytes": 9226,
+      "gzip_bytes": 2475,
+      "sha256": "6b6681c7ef768aa33e779772773e5e164c210d9a686f759aae2338a974191d53"
+    },
+    {
+      "path": "data/fcus/1709005.geojson",
+      "bytes": 627,
+      "gzip_bytes": 312,
+      "sha256": "e6eb1cdc77cef7f1ee6763c6d6c0378c41f7a6bba25e0bf58713871892877bd8"
+    },
+    {
+      "path": "data/fcus/1709500.geojson",
+      "bytes": 1399,
+      "gzip_bytes": 509,
+      "sha256": "deac73406720d1e16038197d44bb77ed5d6ed19223b494199ca584acd2017e67"
+    },
+    {
+      "path": "data/fcus/1716505.geojson",
+      "bytes": 693,
+      "gzip_bytes": 340,
+      "sha256": "6ab221a1d9874de08aa3ee0b7633bcbb9a26ec3e212a81e975c4a7edb7d4b64b"
+    },
+    {
+      "path": "data/fcus/1721000.geojson",
+      "bytes": 34962,
+      "gzip_bytes": 8476,
+      "sha256": "b0cf83480c1fc0d12fb540fe36cf81de8bba4533834d35b291b712e797ad6385"
+    },
+    {
+      "path": "data/fcus/1722107.geojson",
+      "bytes": 1364,
+      "gzip_bytes": 506,
+      "sha256": "0382169ad4f8821b6c4d3d9b099b889d6e6af140358c2b2a4e92a66eeaa21e03"
+    },
+    {
+      "path": "data/fcus/2100055.geojson",
+      "bytes": 4272,
+      "gzip_bytes": 1168,
+      "sha256": "2d992b4541af5ed1eb7a442a977c9b1412abd201e541a94b4679eb12fd4cfe62"
+    },
+    {
+      "path": "data/fcus/2102325.geojson",
+      "bytes": 1746,
+      "gzip_bytes": 538,
+      "sha256": "fb0745f1222cb9984fae78a9d5cda5d21dd0d43c77079bbe68db651c906b0271"
+    },
+    {
+      "path": "data/fcus/2103000.geojson",
+      "bytes": 3482,
+      "gzip_bytes": 1091,
+      "sha256": "e2cb9171c468b4a54bef49d5b33912f1ebd428c35b3af39b0685a2d0b07e7fca"
+    },
+    {
+      "path": "data/fcus/2103208.geojson",
+      "bytes": 446,
+      "gzip_bytes": 260,
+      "sha256": "80ed45015284232ed324dc3cb1bc0647f19a08146388a01ee060885f5d28b539"
+    },
+    {
+      "path": "data/fcus/2105302.geojson",
+      "bytes": 9376,
+      "gzip_bytes": 2588,
+      "sha256": "f2ca5367e106c0c53b56fc683420e760d7033d11846fe17fe366a4aebc9ed5bd"
+    },
+    {
+      "path": "data/fcus/2105401.geojson",
+      "bytes": 1352,
+      "gzip_bytes": 482,
+      "sha256": "5ee4eb256b80705deef583022eb97bdc5ee471fd9a286ccb35d0181dbbf56adb"
+    },
+    {
+      "path": "data/fcus/2107506.geojson",
+      "bytes": 30674,
+      "gzip_bytes": 7193,
+      "sha256": "1d42c8223844b88dc62a57bcd65f71d28e1b85dc3da4262f96ff9777f4bae90c"
+    },
+    {
+      "path": "data/fcus/2108207.geojson",
+      "bytes": 408,
+      "gzip_bytes": 256,
+      "sha256": "cc8d42338fc348a020b7467ab5a78b6f768672683f900a4689edeb8d1c52d196"
+    },
+    {
+      "path": "data/fcus/2108603.geojson",
+      "bytes": 520,
+      "gzip_bytes": 295,
+      "sha256": "ffccf83e453d792afa241a3fdbdbe2c122efd453ac6314db12e7c7906e69ff9d"
+    },
+    {
+      "path": "data/fcus/2109452.geojson",
+      "bytes": 17949,
+      "gzip_bytes": 4790,
+      "sha256": "141c61444123d42ebed3fccdb6a18bdd874ebb29f3200b3cf5c9be076261ba7e"
+    },
+    {
+      "path": "data/fcus/2109908.geojson",
+      "bytes": 1102,
+      "gzip_bytes": 429,
+      "sha256": "992ec55917122a9d83ab11c2917e1f763c77c0085a918cbb39c988a3069466aa"
+    },
+    {
+      "path": "data/fcus/2110005.geojson",
+      "bytes": 420,
+      "gzip_bytes": 259,
+      "sha256": "51af9f85529f139e8a22a962fd5e180e3f5b4b370420491e7df5dc02aef64053"
+    },
+    {
+      "path": "data/fcus/2111201.geojson",
+      "bytes": 36587,
+      "gzip_bytes": 8745,
+      "sha256": "d63f546578c23316bfed3349a43d0cacf442508e84fd1014f64d5adc259cad07"
+    },
+    {
+      "path": "data/fcus/2111300.geojson",
+      "bytes": 175917,
+      "gzip_bytes": 44914,
+      "sha256": "3d4fd3e1bf43f2a6820686a9c37eac411dd4822237e05112849d78bd2e53e322"
+    },
+    {
+      "path": "data/fcus/2112209.geojson",
+      "bytes": 2432,
+      "gzip_bytes": 823,
+      "sha256": "891402b5b441d25767772a095c40144e27398cfd85acba27cabf8047af6412fb"
+    },
+    {
+      "path": "data/fcus/2112506.geojson",
+      "bytes": 1379,
+      "gzip_bytes": 493,
+      "sha256": "ef111a9639870ba003e52106a7b4f6ac939f3a9a15ba0eab746cd7bfaad60370"
+    },
+    {
+      "path": "data/fcus/2114007.geojson",
+      "bytes": 812,
+      "gzip_bytes": 347,
+      "sha256": "af4e7516be56d679c5419306a756db01a840b1bb82896de140054d0c7afa1869"
+    },
+    {
+      "path": "data/fcus/2207702.geojson",
+      "bytes": 1212,
+      "gzip_bytes": 475,
+      "sha256": "178211f81095a6e049366d2c49419649999964f9f09b831d188b7cb86ee25ad5"
+    },
+    {
+      "path": "data/fcus/2208007.geojson",
+      "bytes": 3599,
+      "gzip_bytes": 936,
+      "sha256": "2f61cdb4488c139ea3f2899fbaea44f73239481befd268b17814ad311c71de4f"
+    },
+    {
+      "path": "data/fcus/2211001.geojson",
+      "bytes": 114899,
+      "gzip_bytes": 26324,
+      "sha256": "33b2708293a1ec777067b1bc33ac8a622c093a23f11264bfeadef51ab369c9b5"
+    },
+    {
+      "path": "data/fcus/2300200.geojson",
+      "bytes": 2433,
+      "gzip_bytes": 732,
+      "sha256": "0d72e55172f3bc3080073cdadeee81fff181a2263b6492e37114a44c192a92a4"
+    },
+    {
+      "path": "data/fcus/2301000.geojson",
+      "bytes": 5163,
+      "gzip_bytes": 1284,
+      "sha256": "3e65e8f2d3065e2930f69135d29dbe3f2ce21ab2134fbbdf9ba6aae4bccd9d4c"
+    },
+    {
+      "path": "data/fcus/2301109.geojson",
+      "bytes": 3575,
+      "gzip_bytes": 969,
+      "sha256": "48cff2243a9856e3f5b4bd1917c680549d7d1958ecff2de05b3478b3cebbb884"
+    },
+    {
+      "path": "data/fcus/2301901.geojson",
+      "bytes": 9080,
+      "gzip_bytes": 2361,
+      "sha256": "d8466f7c27ab7f94fd42c31bab884cf9f70a8db4af37ea28256307090a3c5199"
+    },
+    {
+      "path": "data/fcus/2302602.geojson",
+      "bytes": 782,
+      "gzip_bytes": 345,
+      "sha256": "002a11e8deb5fb7931a3fc7f51a32f8d17da0dcd8659999be61fb96c49ff67bc"
+    },
+    {
+      "path": "data/fcus/2302800.geojson",
+      "bytes": 6158,
+      "gzip_bytes": 1685,
+      "sha256": "5a8fe4f22eb9ce89285614fd84fce26f9f63bfe0c5888f06fbd9fed55dde3024"
+    },
+    {
+      "path": "data/fcus/2303204.geojson",
+      "bytes": 551,
+      "gzip_bytes": 291,
+      "sha256": "1ff997b0ddee52f920963d9762a9b7fad84558e12c4b80baca906dc21ddafba5"
+    },
+    {
+      "path": "data/fcus/2303709.geojson",
+      "bytes": 44800,
+      "gzip_bytes": 10175,
+      "sha256": "1cc8d634e6c3239dd3eea25abf59f16179f39a31c44a2daef7babfaa02601c34"
+    },
+    {
+      "path": "data/fcus/2304103.geojson",
+      "bytes": 1727,
+      "gzip_bytes": 597,
+      "sha256": "08f337cb85c8260f5d5b054763c2a2768ef0786e6772612c193e68726277d7cd"
+    },
+    {
+      "path": "data/fcus/2304202.geojson",
+      "bytes": 12648,
+      "gzip_bytes": 3075,
+      "sha256": "959404514cec03af6b8df9d5bdf42cfba992b26787f4791cb3ee1a00e8fe5f5c"
+    },
+    {
+      "path": "data/fcus/2304285.geojson",
+      "bytes": 3751,
+      "gzip_bytes": 951,
+      "sha256": "b282a33ce79e453b10c691a70e49bdacadb344eb593ca38fe59517422db59e22"
+    },
+    {
+      "path": "data/fcus/2304301.geojson",
+      "bytes": 401,
+      "gzip_bytes": 252,
+      "sha256": "cfaf49415c0a5bec4ead0a1d9e1bdd8edf1ccc68cd25b669e0f3ba672e517077"
+    },
+    {
+      "path": "data/fcus/2304350.geojson",
+      "bytes": 430,
+      "gzip_bytes": 263,
+      "sha256": "1d3c62f8b8270218da835bf93af60814af07eae10187d3335823af8fa033d3ca"
+    },
+    {
+      "path": "data/fcus/2304400.geojson",
+      "bytes": 364031,
+      "gzip_bytes": 84335,
+      "sha256": "c574dcafca913914f008f6c76843397f8d3d013692a273d40f4234f682019680"
+    },
+    {
+      "path": "data/fcus/2304707.geojson",
+      "bytes": 602,
+      "gzip_bytes": 304,
+      "sha256": "27cf30d4eddcc62b2250ea3f2df67c328d04c402191856c635b0f36ae4c2fcdf"
+    },
+    {
+      "path": "data/fcus/2304954.geojson",
+      "bytes": 2404,
+      "gzip_bytes": 722,
+      "sha256": "a7afc646c7e55717d86d49f6758a4ab4306b54112c40ff840bc2f349b8146ea2"
+    },
+    {
+      "path": "data/fcus/2305506.geojson",
+      "bytes": 470,
+      "gzip_bytes": 266,
+      "sha256": "24ff6fccd21e8e94abd74231dd0ba0efbefc4d27c2b8b87df9dd1a91d84c8c46"
+    },
+    {
+      "path": "data/fcus/2305803.geojson",
+      "bytes": 3896,
+      "gzip_bytes": 1205,
+      "sha256": "977e800b0ae25183ac2b58189526b95ad0c47c2a0658adf7a8a98410451d8d41"
+    },
+    {
+      "path": "data/fcus/2305902.geojson",
+      "bytes": 2080,
+      "gzip_bytes": 637,
+      "sha256": "3a15ca1f7386cdd5937a3bfefff5e21686d36e6204d3c14f7a63712b79392769"
+    },
+    {
+      "path": "data/fcus/2306256.geojson",
+      "bytes": 441,
+      "gzip_bytes": 254,
+      "sha256": "97d77a726d4b1f0226ba8c5c9fb1c267997d0b555386d80a380d639f928c79d5"
+    },
+    {
+      "path": "data/fcus/2306405.geojson",
+      "bytes": 11931,
+      "gzip_bytes": 3003,
+      "sha256": "1e8aa5392b52b12d395a8b507c49604743041b2d6ccff961e78fca173e0d6933"
+    },
+    {
+      "path": "data/fcus/2307304.geojson",
+      "bytes": 6040,
+      "gzip_bytes": 1559,
+      "sha256": "50a3dc93e7209284c7c1d47229d65d612b89463ca39a5f363ec5d1e3710e62d1"
+    },
+    {
+      "path": "data/fcus/2307601.geojson",
+      "bytes": 2619,
+      "gzip_bytes": 816,
+      "sha256": "0417ce0f32ba1015086cfe51d5e58f7276b9f319c8ef0791062db9eccc35a9d8"
+    },
+    {
+      "path": "data/fcus/2307650.geojson",
+      "bytes": 7147,
+      "gzip_bytes": 1701,
+      "sha256": "6a83d05dc8b1514fd727d542d1bc5a68498ff197e41242070c30ca07ab77a4ed"
+    },
+    {
+      "path": "data/fcus/2307700.geojson",
+      "bytes": 11256,
+      "gzip_bytes": 2724,
+      "sha256": "2df5bd6cf70208c84c6449dbe42b6f54c6c29ab08461ab6ad235f3aaadf62c69"
+    },
+    {
+      "path": "data/fcus/2308104.geojson",
+      "bytes": 365,
+      "gzip_bytes": 241,
+      "sha256": "6aab0bb16acee561f1135471c6d9b048438d439e0b71c864690f9aab9e7be97d"
+    },
+    {
+      "path": "data/fcus/2308708.geojson",
+      "bytes": 2378,
+      "gzip_bytes": 735,
+      "sha256": "71d0dbc8e73812feda50401ba46758e9205cd8706c1c4af52438c7a3a02a04c4"
+    },
+    {
+      "path": "data/fcus/2309607.geojson",
+      "bytes": 4108,
+      "gzip_bytes": 1111,
+      "sha256": "4be7a7e7bf06b1d1eb164dc4d0bc8bc59b56354f65481ddc22b0aec32433c22d"
+    },
+    {
+      "path": "data/fcus/2309706.geojson",
+      "bytes": 2944,
+      "gzip_bytes": 828,
+      "sha256": "fa72ac4512451d391b434d4849d9ca56363e9424af37ec548d1d25f7edcf0ac7"
+    },
+    {
+      "path": "data/fcus/2310704.geojson",
+      "bytes": 3396,
+      "gzip_bytes": 979,
+      "sha256": "28228be2c001797978aa0d10aa17d5587eac43062ca53852a3f0beb836d920b5"
+    },
+    {
+      "path": "data/fcus/2311306.geojson",
+      "bytes": 1431,
+      "gzip_bytes": 518,
+      "sha256": "3dc0ff2956927154cd375d212a71b1f3700d5fcba8999cb5218d8147290af124"
+    },
+    {
+      "path": "data/fcus/2312106.geojson",
+      "bytes": 366,
+      "gzip_bytes": 243,
+      "sha256": "877e9f22c4c61b83eae0a582119162bbeaa14f05eb871f0a275c038b7b3e2dc3"
+    },
+    {
+      "path": "data/fcus/2312403.geojson",
+      "bytes": 3263,
+      "gzip_bytes": 995,
+      "sha256": "7f5068de1d71357c03fe17b6110931dbfc075396bede3ab8299eed0861c954be"
+    },
+    {
+      "path": "data/fcus/2312908.geojson",
+      "bytes": 7635,
+      "gzip_bytes": 1933,
+      "sha256": "b31a24b799b8bcd30910803f3a8c5ed4dd44cf82a0d281233e4c2d4103d56cca"
+    },
+    {
+      "path": "data/fcus/2313203.geojson",
+      "bytes": 365,
+      "gzip_bytes": 245,
+      "sha256": "b648290931f88323d08cdc3bd0c7287ee1eb8483a92c843d00ef567e5a3019c8"
+    },
+    {
+      "path": "data/fcus/2313401.geojson",
+      "bytes": 428,
+      "gzip_bytes": 263,
+      "sha256": "cc15e26445313918d50685d1195f77625ddec936533a7c99a53d5e011cc642ad"
+    },
+    {
+      "path": "data/fcus/2313500.geojson",
+      "bytes": 1895,
+      "gzip_bytes": 647,
+      "sha256": "2748eb783cf414115c6525d025c0b7eb838cd862ef91fd7a8a0be4576300bf8d"
+    },
+    {
+      "path": "data/fcus/2403251.geojson",
+      "bytes": 5892,
+      "gzip_bytes": 1450,
+      "sha256": "9d37437876ac23c43e8c811e9ad91e104b0a5081ac4d53329cbf1a1f79998dc3"
+    },
+    {
+      "path": "data/fcus/2403608.geojson",
+      "bytes": 4760,
+      "gzip_bytes": 1328,
+      "sha256": "501b048198d500a573902832a786ac58f5a8998caec67e7e9ab5f0b649ebd073"
+    },
+    {
+      "path": "data/fcus/2408003.geojson",
+      "bytes": 13652,
+      "gzip_bytes": 3564,
+      "sha256": "850c0913cbbe8dc563f32aebfec19df68aebe3acea6d63f4ed9d721352e98f4a"
+    },
+    {
+      "path": "data/fcus/2408102.geojson",
+      "bytes": 56321,
+      "gzip_bytes": 13297,
+      "sha256": "d8066f44217c62e91daa0ea422530b867120bb79ca776108ff8aed39a01641dd"
+    },
+    {
+      "path": "data/fcus/2412005.geojson",
+      "bytes": 6623,
+      "gzip_bytes": 1749,
+      "sha256": "1a86a4c94b32e540c62ce599f1874043844ddfe828f0efc354fa8c595f6a8fc1"
+    },
+    {
+      "path": "data/fcus/2501807.geojson",
+      "bytes": 27970,
+      "gzip_bytes": 6417,
+      "sha256": "15ceaa35d5338c292e988f4c18715534717d9babbff6ca630d275066a0de1f98"
+    },
+    {
+      "path": "data/fcus/2503209.geojson",
+      "bytes": 19680,
+      "gzip_bytes": 4600,
+      "sha256": "1fcbdbe8c52e0a7194de63074e57c2e5141890884c7ba47d84912e8f659b757d"
+    },
+    {
+      "path": "data/fcus/2503704.geojson",
+      "bytes": 4690,
+      "gzip_bytes": 1230,
+      "sha256": "220eeafd8c9a1d2265e665cc65e4dfc75a3b38298c1bd9a28120f7853da1460d"
+    },
+    {
+      "path": "data/fcus/2504009.geojson",
+      "bytes": 21163,
+      "gzip_bytes": 5351,
+      "sha256": "64d3f1b62c8b3f34d1954be7c454a90be8691577a7d9951fcb7083e1f08327ee"
+    },
+    {
+      "path": "data/fcus/2504603.geojson",
+      "bytes": 7506,
+      "gzip_bytes": 1955,
+      "sha256": "d41e94c9b61ab67b5344edf7cb3309e9dc4b94ace6788dddab20c71ee048a9b8"
+    },
+    {
+      "path": "data/fcus/2504900.geojson",
+      "bytes": 3388,
+      "gzip_bytes": 912,
+      "sha256": "1745ce118c275c279b2825885c0130587cbb3104854ce0f219b73313a67414dd"
+    },
+    {
+      "path": "data/fcus/2507507.geojson",
+      "bytes": 130278,
+      "gzip_bytes": 30872,
+      "sha256": "cc28ebfc5727efcc4872a63b079beb510695558d65b5ac12713334e8a61068ee"
+    },
+    {
+      "path": "data/fcus/2507903.geojson",
+      "bytes": 529,
+      "gzip_bytes": 300,
+      "sha256": "c89efa694a645ad2087ce79174d905b4d0107a00962f3515e531eb51f7fd623e"
+    },
+    {
+      "path": "data/fcus/2508604.geojson",
+      "bytes": 3225,
+      "gzip_bytes": 933,
+      "sha256": "07cd6463c02b6ae11b7be6bf1af9d82d12ae379c4ed5cf89c0600e8bf4c057fa"
+    },
+    {
+      "path": "data/fcus/2510808.geojson",
+      "bytes": 4316,
+      "gzip_bytes": 1160,
+      "sha256": "66c2b6c672bcc3479b58dfaa3b81dc51b9bab6de5f9b3fcf5fa6d9eb298c6f77"
+    },
+    {
+      "path": "data/fcus/2513703.geojson",
+      "bytes": 8562,
+      "gzip_bytes": 2268,
+      "sha256": "16e65d9e33a407607e55633511223b4a6bcc9c9ca428cb91f43ca4efc32a29b6"
+    },
+    {
+      "path": "data/fcus/2516201.geojson",
+      "bytes": 5042,
+      "gzip_bytes": 1263,
+      "sha256": "af25a818ce83f1250722a7896c4c3615be3a156643ca3fcea186df41d352ac2f"
+    },
+    {
+      "path": "data/fcus/2600054.geojson",
+      "bytes": 17241,
+      "gzip_bytes": 4122,
+      "sha256": "13a8583d22297595c8ad86ef978b77f6527de8e554358debd8fa66a84b66ca0a"
+    },
+    {
+      "path": "data/fcus/2601052.geojson",
+      "bytes": 6349,
+      "gzip_bytes": 1644,
+      "sha256": "29378d713999b2e5def39d2ff5733f91948c3c4d0c7ce7b0d0428d0170b8e87b"
+    },
+    {
+      "path": "data/fcus/2601201.geojson",
+      "bytes": 3869,
+      "gzip_bytes": 1134,
+      "sha256": "a9f28fa08586ee53028d1c2a5ac8c38eff127709ff773994139b6e5983501c1c"
+    },
+    {
+      "path": "data/fcus/2601706.geojson",
+      "bytes": 5334,
+      "gzip_bytes": 1457,
+      "sha256": "81a6e6ccb1d4fe9d156ea4e8206ba53fb3028511c19d5b514b10c88ad2b91239"
+    },
+    {
+      "path": "data/fcus/2601904.geojson",
+      "bytes": 4906,
+      "gzip_bytes": 1407,
+      "sha256": "313a202a815b21d39fcb4f4be0e60832d0bcb3f7673d4bc1f99984b44185f129"
+    },
+    {
+      "path": "data/fcus/2602902.geojson",
+      "bytes": 72186,
+      "gzip_bytes": 17793,
+      "sha256": "6a6da9669bf20795e24fbd9a4ed8e638de7e23a485e06d7cbde3871f67ea815d"
+    },
+    {
+      "path": "data/fcus/2603454.geojson",
+      "bytes": 26333,
+      "gzip_bytes": 6297,
+      "sha256": "470da13c6972e6f6d1a180989287f595d3a75206d48db4564135d1780f2cd59e"
+    },
+    {
+      "path": "data/fcus/2603603.geojson",
+      "bytes": 1208,
+      "gzip_bytes": 474,
+      "sha256": "c73f37f50d599de906a176d95c07ab01139b3416da3307ddb359a36c66fa95f5"
+    },
+    {
+      "path": "data/fcus/2604007.geojson",
+      "bytes": 2441,
+      "gzip_bytes": 727,
+      "sha256": "7f034da427d35747cee9b529a76e3a3caee3437301e99a0e3f71d859314ee5cc"
+    },
+    {
+      "path": "data/fcus/2604106.geojson",
+      "bytes": 34553,
+      "gzip_bytes": 8730,
+      "sha256": "f02775eaf065b8ba0f9c47de65c4e467a425368d661d2b3fa4e944c53e4cce4d"
+    },
+    {
+      "path": "data/fcus/2605202.geojson",
+      "bytes": 11654,
+      "gzip_bytes": 2942,
+      "sha256": "f8057969b0637733ed1530df012c4b85ade82447c0deb2729ed495d1307f7a85"
+    },
+    {
+      "path": "data/fcus/2606002.geojson",
+      "bytes": 1388,
+      "gzip_bytes": 509,
+      "sha256": "e5933e0997d3277160e9002a9e7dedfb10c75112d04129ebb90a86a9463c922b"
+    },
+    {
+      "path": "data/fcus/2606200.geojson",
+      "bytes": 7724,
+      "gzip_bytes": 2090,
+      "sha256": "a8ba94b209cef8786a875c085bb6e0f835e34c76c564abd8ddbbf6918f6208eb"
+    },
+    {
+      "path": "data/fcus/2606408.geojson",
+      "bytes": 6643,
+      "gzip_bytes": 1731,
+      "sha256": "50ec99f5049e597aa274b1aeed2beb816f4c8d955642de98e978814e78137161"
+    },
+    {
+      "path": "data/fcus/2606804.geojson",
+      "bytes": 27822,
+      "gzip_bytes": 6879,
+      "sha256": "df2ff42688dcbbc3e5d0f7562085827ce2f590908beafd592754068c4482efef"
+    },
+    {
+      "path": "data/fcus/2607208.geojson",
+      "bytes": 14385,
+      "gzip_bytes": 3885,
+      "sha256": "276f2cdf2b8beea64cb38d6509af987ffaeba664749e3930a43298e6300ae229"
+    },
+    {
+      "path": "data/fcus/2607604.geojson",
+      "bytes": 12195,
+      "gzip_bytes": 3167,
+      "sha256": "047e016b36c78bff04dab99ae343daee9fd027f11e1e4025fe20d0b1ceda4896"
+    },
+    {
+      "path": "data/fcus/2607752.geojson",
+      "bytes": 3302,
+      "gzip_bytes": 996,
+      "sha256": "b537d3e4b81ee9b114c126e8b473c4d9067570183d5408ddc0d6d0f6acfe702f"
+    },
+    {
+      "path": "data/fcus/2607901.geojson",
+      "bytes": 188654,
+      "gzip_bytes": 47621,
+      "sha256": "43b50b36e4da1498dcd3fe4c09304504e2b1f48107bdda08bdf28ea6055a648a"
+    },
+    {
+      "path": "data/fcus/2608909.geojson",
+      "bytes": 7502,
+      "gzip_bytes": 1890,
+      "sha256": "bd92c915455a022fcbff87faf58dd700f169fb58c131822a88394745f312f12f"
+    },
+    {
+      "path": "data/fcus/2609402.geojson",
+      "bytes": 23634,
+      "gzip_bytes": 5608,
+      "sha256": "5a23e6aaed1bfa7287425378fdec3cff43b86a931b2e19a1d89fc27c20f2990e"
+    },
+    {
+      "path": "data/fcus/2609600.geojson",
+      "bytes": 77071,
+      "gzip_bytes": 18869,
+      "sha256": "4c03efd660456d0c71326e2b43ad59fa1740262f0bb27a5a82b6e0c03332fd57"
+    },
+    {
+      "path": "data/fcus/2610004.geojson",
+      "bytes": 4120,
+      "gzip_bytes": 1174,
+      "sha256": "5cd127c03e25310b5f513076fd27a16299dbdf0d0026e8d197fb835188c99c36"
+    },
+    {
+      "path": "data/fcus/2610608.geojson",
+      "bytes": 15692,
+      "gzip_bytes": 3779,
+      "sha256": "72b851808776f001badf0f83d9f0f91ab1f56879bf3f21d8a32fdf5f1018a64f"
+    },
+    {
+      "path": "data/fcus/2610707.geojson",
+      "bytes": 49868,
+      "gzip_bytes": 12681,
+      "sha256": "f4df0e99665484b6db0a6880d4756f2d5a15941fc23bafc799c6103065c65828"
+    },
+    {
+      "path": "data/fcus/2611101.geojson",
+      "bytes": 8524,
+      "gzip_bytes": 2158,
+      "sha256": "fd4451618c45dfe4bdd68a5c38a536097e5b17d7d46e7bfbfabf84a8e254f42f"
+    },
+    {
+      "path": "data/fcus/2611606.geojson",
+      "bytes": 294534,
+      "gzip_bytes": 72070,
+      "sha256": "a2df0133cbeb3eb003f5796329805aa0eaf14c6643a3a23159f70168a1529ae6"
+    },
+    {
+      "path": "data/fcus/2612505.geojson",
+      "bytes": 5700,
+      "gzip_bytes": 1461,
+      "sha256": "434a0377cdc7c2f4bc3c97e9dbc6896c0d5cc4efe3f33d9e1859ac719559886e"
+    },
+    {
+      "path": "data/fcus/2613701.geojson",
+      "bytes": 10823,
+      "gzip_bytes": 2640,
+      "sha256": "01e3ec05036ca2a1c63f43a0a8273f1af2a22003534bca6e9291f9232cf841ff"
+    },
+    {
+      "path": "data/fcus/2613800.geojson",
+      "bytes": 1106,
+      "gzip_bytes": 438,
+      "sha256": "0d02521f93785f86d33ffde11b6c216a1740cf8131e0632efdc5741d418779f3"
+    },
+    {
+      "path": "data/fcus/2615300.geojson",
+      "bytes": 4051,
+      "gzip_bytes": 1166,
+      "sha256": "02589cc3aed38720fb984e53303951d7c8a941f6d625c0f8d1da944bf1e801d0"
+    },
+    {
+      "path": "data/fcus/2615409.geojson",
+      "bytes": 3431,
+      "gzip_bytes": 963,
+      "sha256": "1113a73507a7eedfb8418c7e9b50e659a1d73df636150d47a58cafef5d6fa9f8"
+    },
+    {
+      "path": "data/fcus/2616407.geojson",
+      "bytes": 5538,
+      "gzip_bytes": 1519,
+      "sha256": "90c0ffdc1695991d9727513eb0c495aa4902f968539c2084b03f7bf54fec5aa9"
+    },
+    {
+      "path": "data/fcus/2700300.geojson",
+      "bytes": 7133,
+      "gzip_bytes": 1788,
+      "sha256": "53178771ec3dc481da2bd12b1d51073b4aa106b670e449841a07f1bb6b8fbf35"
+    },
+    {
+      "path": "data/fcus/2700508.geojson",
+      "bytes": 6005,
+      "gzip_bytes": 1548,
+      "sha256": "2112733dc38f14afdbac385532a92059f571a2687484c2e5cc3f6c128a9136f8"
+    },
+    {
+      "path": "data/fcus/2702306.geojson",
+      "bytes": 2087,
+      "gzip_bytes": 667,
+      "sha256": "f942314e3ab2f24a6713d6ecd2e3f18c03c0955592738215eb89cce2b17f3117"
+    },
+    {
+      "path": "data/fcus/2702405.geojson",
+      "bytes": 432,
+      "gzip_bytes": 264,
+      "sha256": "cf8541d04d4d811273cc5f9f139a01cbbb8c69c54b037c6bc2fcb9c49ee123ee"
+    },
+    {
+      "path": "data/fcus/2703601.geojson",
+      "bytes": 3331,
+      "gzip_bytes": 926,
+      "sha256": "798f5fff134544d812026d4d6691c4eed0a0728f71906c2b0ecafd048e3b4bf3"
+    },
+    {
+      "path": "data/fcus/2703908.geojson",
+      "bytes": 1491,
+      "gzip_bytes": 509,
+      "sha256": "959cdd544035d0809eeb42242362c4cc3e2768a47ef9e5163a44c0744aa4890d"
+    },
+    {
+      "path": "data/fcus/2704302.geojson",
+      "bytes": 230655,
+      "gzip_bytes": 55489,
+      "sha256": "429c6c98b75c57b403cb2baccb46b7988219dfbd7e5055c032dff83bd11cead6"
+    },
+    {
+      "path": "data/fcus/2704500.geojson",
+      "bytes": 6195,
+      "gzip_bytes": 1672,
+      "sha256": "6a9da2337eec17a8d199796ca3b143430c0c7c6aac6f1d0bad0fcaf5194e543d"
+    },
+    {
+      "path": "data/fcus/2704708.geojson",
+      "bytes": 7709,
+      "gzip_bytes": 1983,
+      "sha256": "3d3056e1255773a42d6f7f9645522831282d068283889b0c5f95355499378f00"
+    },
+    {
+      "path": "data/fcus/2705101.geojson",
+      "bytes": 2213,
+      "gzip_bytes": 724,
+      "sha256": "37779099993373a1354ad87a0100bca2a53fe7baf26bed37a888825ee78aaa98"
+    },
+    {
+      "path": "data/fcus/2706307.geojson",
+      "bytes": 1314,
+      "gzip_bytes": 480,
+      "sha256": "c2c522d2dd9e241785d3a7d293577da4323a26d18f6782273a6facfbb1b0b48d"
+    },
+    {
+      "path": "data/fcus/2706448.geojson",
+      "bytes": 2061,
+      "gzip_bytes": 667,
+      "sha256": "d9b40f8434ab45b920f5ae734faf1200865d939e10a753ec82b7fd153e5a6790"
+    },
+    {
+      "path": "data/fcus/2706703.geojson",
+      "bytes": 2101,
+      "gzip_bytes": 673,
+      "sha256": "658ecd2ebc7e7ebea8f8d1905986648684c1fc30d11c30f4aa65ce8351671cec"
+    },
+    {
+      "path": "data/fcus/2707305.geojson",
+      "bytes": 1296,
+      "gzip_bytes": 475,
+      "sha256": "fa897a2b03079c3dddad57cd08a680942f6dff6a2432122f634cc18d294482fe"
+    },
+    {
+      "path": "data/fcus/2707404.geojson",
+      "bytes": 4964,
+      "gzip_bytes": 1310,
+      "sha256": "7ef62592b64f030ac7819d62e01247a0d81f4e0722d6daaea5755639092dd0dd"
+    },
+    {
+      "path": "data/fcus/2707701.geojson",
+      "bytes": 9755,
+      "gzip_bytes": 2483,
+      "sha256": "63b1671f403a2c275b1f0a0823a4bce04ce4b7f7c601e9fa76b069657b74c32c"
+    },
+    {
+      "path": "data/fcus/2707909.geojson",
+      "bytes": 1134,
+      "gzip_bytes": 427,
+      "sha256": "d65d134c19ab4419b7df9f552c60168ce751d551e4bc86b297d2c675a8cde921"
+    },
+    {
+      "path": "data/fcus/2708501.geojson",
+      "bytes": 10663,
+      "gzip_bytes": 2609,
+      "sha256": "adb85d50bc97ee0fcb81e52eb3d95581ab97f4f00b66307c87cb07a6146a61bd"
+    },
+    {
+      "path": "data/fcus/2708709.geojson",
+      "bytes": 1395,
+      "gzip_bytes": 520,
+      "sha256": "b119aaee970478779b7d1150150b1e21512b9ae64711ca06f0066013cfd8f243"
+    },
+    {
+      "path": "data/fcus/2800308.geojson",
+      "bytes": 96575,
+      "gzip_bytes": 22109,
+      "sha256": "5d5165d9b880738c89f4c6d1e1ea2c0efa527b8bfc012c75302e82995f83c0e5"
+    },
+    {
+      "path": "data/fcus/2800605.geojson",
+      "bytes": 4130,
+      "gzip_bytes": 1050,
+      "sha256": "0026a1ff24a45c02faf7492f5fd60d6f244073034e09754f20a5b677ff1db1a6"
+    },
+    {
+      "path": "data/fcus/2801504.geojson",
+      "bytes": 971,
+      "gzip_bytes": 409,
+      "sha256": "fa8d8c5c5f54780e2e7ffacbc5444e6a6fdcb3c4b57dfc0ae0c1309f0f624140"
+    },
+    {
+      "path": "data/fcus/2802106.geojson",
+      "bytes": 5303,
+      "gzip_bytes": 1417,
+      "sha256": "e537fd0692d501bb2d77ef18bfd6c76e651f0e9d1c3aa840a424fb59d92171ea"
+    },
+    {
+      "path": "data/fcus/2803609.geojson",
+      "bytes": 5761,
+      "gzip_bytes": 1470,
+      "sha256": "bad9230b175731b26045e05e2530e0e66df0681080bfae91f64e84cd3ea2adf0"
+    },
+    {
+      "path": "data/fcus/2804003.geojson",
+      "bytes": 2141,
+      "gzip_bytes": 664,
+      "sha256": "30286d20fe7b6983e682dd07a99e6d87780f8e0dd945823ab4a64f8f618e20f6"
+    },
+    {
+      "path": "data/fcus/2804409.geojson",
+      "bytes": 699,
+      "gzip_bytes": 323,
+      "sha256": "2fb1aea729c85529921be040500029e6a4da1d1b62f4ab9e63437ddaac9bee90"
+    },
+    {
+      "path": "data/fcus/2804805.geojson",
+      "bytes": 64401,
+      "gzip_bytes": 15736,
+      "sha256": "27fe6dceaa5323125cf9c0f1eaeba8fced9fff7cebe2b163206664c81476dbca"
+    },
+    {
+      "path": "data/fcus/2805901.geojson",
+      "bytes": 2265,
+      "gzip_bytes": 657,
+      "sha256": "3f3f2d835b6cca56164cf8f469e3ab9b700fc685d99fa77e5b878529895601e8"
+    },
+    {
+      "path": "data/fcus/2806107.geojson",
+      "bytes": 2005,
+      "gzip_bytes": 601,
+      "sha256": "06fbf191d8487b21abf5325c8f50a14d8ea9fca3dffffa0242c1583dc9c9983a"
+    },
+    {
+      "path": "data/fcus/2806602.geojson",
+      "bytes": 817,
+      "gzip_bytes": 363,
+      "sha256": "7fb8c41fefb65b06a18b3e5a235b3b62d9decd326be242a531a4bccab67f7591"
+    },
+    {
+      "path": "data/fcus/2806701.geojson",
+      "bytes": 11773,
+      "gzip_bytes": 2862,
+      "sha256": "517ac352d2d2c8ec053be3889c9f0521e2bbb793dd9ea99a29454442672a3fed"
+    },
+    {
+      "path": "data/fcus/2902104.geojson",
+      "bytes": 2164,
+      "gzip_bytes": 649,
+      "sha256": "ec89884a7ace35c0f7dc528be0f0f12308ec35ed142cf67c7ae918df5c96e53a"
+    },
+    {
+      "path": "data/fcus/2903201.geojson",
+      "bytes": 7234,
+      "gzip_bytes": 1794,
+      "sha256": "345d05e09ef93d000268b962d3690e35b33c8236f0355944ebf09bbeb879e90e"
+    },
+    {
+      "path": "data/fcus/2905701.geojson",
+      "bytes": 61891,
+      "gzip_bytes": 15283,
+      "sha256": "90de38caada9667c9b2cd336768323e40866f5caabed2cfa4bebc601e9fe8a75"
+    },
+    {
+      "path": "data/fcus/2906006.geojson",
+      "bytes": 932,
+      "gzip_bytes": 390,
+      "sha256": "efefd6f0485e35b523ef7113867139976e776c7e811326493b28e9c4315d4b9a"
+    },
+    {
+      "path": "data/fcus/2906501.geojson",
+      "bytes": 16937,
+      "gzip_bytes": 4343,
+      "sha256": "1ec3fa599a847b2292c3dfac32942f06e3927a7dcca2335942429ff3535aaa83"
+    },
+    {
+      "path": "data/fcus/2907202.geojson",
+      "bytes": 1803,
+      "gzip_bytes": 618,
+      "sha256": "013015f21f0a233b7beae638d7dca06365145040c2d4b1c50feae25c533bac66"
+    },
+    {
+      "path": "data/fcus/2907509.geojson",
+      "bytes": 2134,
+      "gzip_bytes": 647,
+      "sha256": "dbba15cdb325ab8b203795244f4cb46ad35779c7f147764890703f77025684b9"
+    },
+    {
+      "path": "data/fcus/2910727.geojson",
+      "bytes": 26874,
+      "gzip_bytes": 6141,
+      "sha256": "6a8e1b6b721b4f346c962b0a5eefff49e5a513ecbe4ba8ca648ecf01ef8b99ee"
+    },
+    {
+      "path": "data/fcus/2910800.geojson",
+      "bytes": 49609,
+      "gzip_bytes": 11856,
+      "sha256": "5f3ba9aadf904a5f0c2456fc0751f7144338bc31d610e437571c1460f4b4a011"
+    },
+    {
+      "path": "data/fcus/2913606.geojson",
+      "bytes": 42894,
+      "gzip_bytes": 10126,
+      "sha256": "f56708ce61a98cf6fe5039df3ff5993349a7ff4c4628ddeb4e91a157d3ecce6d"
+    },
+    {
+      "path": "data/fcus/2914703.geojson",
+      "bytes": 5187,
+      "gzip_bytes": 1406,
+      "sha256": "938e34e6e1806071e8a49d7bf8390d0efe0841eb5d9741a57fbbf4e60b780cb0"
+    },
+    {
+      "path": "data/fcus/2914802.geojson",
+      "bytes": 39858,
+      "gzip_bytes": 9415,
+      "sha256": "1f96dfc2cfa09b0bfbe2b11dae635e18ebfb47563287ebb800810a9368f3fe2d"
+    },
+    {
+      "path": "data/fcus/2915601.geojson",
+      "bytes": 3597,
+      "gzip_bytes": 1054,
+      "sha256": "5fcc49fe3685b2d61733aa0b7f57626d8bd7d66131af6985b872cb186a239755"
+    },
+    {
+      "path": "data/fcus/2916104.geojson",
+      "bytes": 6832,
+      "gzip_bytes": 1891,
+      "sha256": "537bfb4f25a06970a4c4b24f1dde82bfccf176f360856993d61de82b6ea25427"
+    },
+    {
+      "path": "data/fcus/2917508.geojson",
+      "bytes": 6703,
+      "gzip_bytes": 1792,
+      "sha256": "c19effa4676452493a90784373d023eaab72dab17aaf48a3cbec5bcc9ae2856b"
+    },
+    {
+      "path": "data/fcus/2918001.geojson",
+      "bytes": 21219,
+      "gzip_bytes": 5350,
+      "sha256": "6ce3585d32e4362ee4b4ad100a1975364a1f3454c730b7151f0c6c9bc33e1aec"
+    },
+    {
+      "path": "data/fcus/2919207.geojson",
+      "bytes": 55090,
+      "gzip_bytes": 12674,
+      "sha256": "a2c2fc1283d86c73ff5ac3ffde33899afe56a4618b065fbb1639b76bdd292b66"
+    },
+    {
+      "path": "data/fcus/2919553.geojson",
+      "bytes": 585,
+      "gzip_bytes": 311,
+      "sha256": "3364854eab6d608990dee29a948fa09c9b7967a9a189bbd56881840f2eef27b0"
+    },
+    {
+      "path": "data/fcus/2919926.geojson",
+      "bytes": 4171,
+      "gzip_bytes": 1163,
+      "sha256": "862d77d379303ccdfc14a69a17f84118452cc678e793e3ab48eb838097c2f31d"
+    },
+    {
+      "path": "data/fcus/2925303.geojson",
+      "bytes": 894,
+      "gzip_bytes": 382,
+      "sha256": "31ddef65b0abdf5bd9b80f60e561b17dd409bba5d665eddabf2371a6aa637501"
+    },
+    {
+      "path": "data/fcus/2927408.geojson",
+      "bytes": 489697,
+      "gzip_bytes": 120451,
+      "sha256": "a5f4e4bf182fb04132efaaab7a7ac86ea149015ad2f0f6da182141cf71fd4cad"
+    },
+    {
+      "path": "data/fcus/2928604.geojson",
+      "bytes": 3806,
+      "gzip_bytes": 1031,
+      "sha256": "ecb34fe5f1948fbd640690b22d47f5bf48015a2e6a517970cf2a12211aaaa40a"
+    },
+    {
+      "path": "data/fcus/2928703.geojson",
+      "bytes": 10765,
+      "gzip_bytes": 2678,
+      "sha256": "31781134f33fb4954788506a85f1b79d44933ecbe09a1db74152569cbbae0801"
+    },
+    {
+      "path": "data/fcus/2929206.geojson",
+      "bytes": 20844,
+      "gzip_bytes": 4982,
+      "sha256": "551cd9f0ed73f67157fc5812364bb91620b636620b23a9c3045eab760c317e47"
+    },
+    {
+      "path": "data/fcus/2930709.geojson",
+      "bytes": 16393,
+      "gzip_bytes": 4199,
+      "sha256": "f7e8566556ba77bb4b0df2da0d790b11bb2a78f11050ec8b0302c2ce155cf944"
+    },
+    {
+      "path": "data/fcus/2931350.geojson",
+      "bytes": 2882,
+      "gzip_bytes": 863,
+      "sha256": "a7b17a15b727746fa24239a34835d128cd75817efb74b59bee7a4d65a52aebdd"
+    },
+    {
+      "path": "data/fcus/2931905.geojson",
+      "bytes": 774,
+      "gzip_bytes": 355,
+      "sha256": "79c7a45eb299e91cecd9487f15000cbaee9548418392866b1ec55a8e3a5d1991"
+    },
+    {
+      "path": "data/fcus/2932903.geojson",
+      "bytes": 7914,
+      "gzip_bytes": 2111,
+      "sha256": "050bbf123d679e2c38f93864ca164d988458dfef0c2cb1f55673d4222c474754"
+    },
+    {
+      "path": "data/fcus/2933208.geojson",
+      "bytes": 8648,
+      "gzip_bytes": 2245,
+      "sha256": "717675cd780ab4ebbf4d90114307801a5356a21450209efe1ab94d5391987b4a"
+    },
+    {
+      "path": "data/fcus/3101102.geojson",
+      "bytes": 2170,
+      "gzip_bytes": 653,
+      "sha256": "91f1d54427d358d6716b9635e976a37dce4c1bbc450371ed3f1c1a49a7fe7a3c"
+    },
+    {
+      "path": "data/fcus/3101508.geojson",
+      "bytes": 15316,
+      "gzip_bytes": 3875,
+      "sha256": "1f336bcf9f618fd68ab4f9a2e66e6d9eacf19ed25cc98ee0f4b464d52e260ef5"
+    },
+    {
+      "path": "data/fcus/3101706.geojson",
+      "bytes": 451,
+      "gzip_bytes": 265,
+      "sha256": "4be62a85db09d8fe8b991ce7839aac06afac60cad5e55403f6a560521c74fa25"
+    },
+    {
+      "path": "data/fcus/3104007.geojson",
+      "bytes": 3728,
+      "gzip_bytes": 1041,
+      "sha256": "b96a08e9f04c3718c475fbf68e1df3cfdde17c4afa52276eb20ed4d7183608f4"
+    },
+    {
+      "path": "data/fcus/3105202.geojson",
+      "bytes": 1022,
+      "gzip_bytes": 403,
+      "sha256": "d0f79268df47609a9754f01fd491006a5aa9695cb4c8b9b8cc0146b0df045abb"
+    },
+    {
+      "path": "data/fcus/3105608.geojson",
+      "bytes": 6298,
+      "gzip_bytes": 1742,
+      "sha256": "bd7cb0337cd2a4a178aa44ba796c400e77a22b107bfa08dc828affe8ccf131d4"
+    },
+    {
+      "path": "data/fcus/3106200.geojson",
+      "bytes": 263384,
+      "gzip_bytes": 63223,
+      "sha256": "63924ca87e38a1633a0461d0bb30f33d6dbf7e865faf5a48e776435b6261a8e4"
+    },
+    {
+      "path": "data/fcus/3106309.geojson",
+      "bytes": 1548,
+      "gzip_bytes": 567,
+      "sha256": "084fa611c210509cf8984775bbd71003faa5821db1c2794173177c18a2db4133"
+    },
+    {
+      "path": "data/fcus/3106705.geojson",
+      "bytes": 46346,
+      "gzip_bytes": 11466,
+      "sha256": "4bd5b438c768826447082f8962d82163ff3b3991f8d695808c918ea62e2554f6"
+    },
+    {
+      "path": "data/fcus/3107802.geojson",
+      "bytes": 1938,
+      "gzip_bytes": 644,
+      "sha256": "55280d547b13971c596b0c48239832d264c0fb1b7ea93cd7a5ce371438836938"
+    },
+    {
+      "path": "data/fcus/3117306.geojson",
+      "bytes": 1155,
+      "gzip_bytes": 429,
+      "sha256": "e6f4c8281c526b2c5a520064270b5861311597d2c2611e292326a025d1da729f"
+    },
+    {
+      "path": "data/fcus/3118304.geojson",
+      "bytes": 2137,
+      "gzip_bytes": 648,
+      "sha256": "75b44bdb1f0fc71e7a1528e5a93d6bc17fcd761737f79e27579c6ec38430abfc"
+    },
+    {
+      "path": "data/fcus/3118601.geojson",
+      "bytes": 58594,
+      "gzip_bytes": 14026,
+      "sha256": "db772554a9f2b7d4d24e1333ab0abd96361c5b57668955ff0ab64b0b545fd083"
+    },
+    {
+      "path": "data/fcus/3119401.geojson",
+      "bytes": 28388,
+      "gzip_bytes": 7060,
+      "sha256": "074c97992fe1b1f9ff74c0617a036cc5c8045af03d9bb895357b83517f374586"
+    },
+    {
+      "path": "data/fcus/3120904.geojson",
+      "bytes": 852,
+      "gzip_bytes": 374,
+      "sha256": "b0af9f733f28174f102c862fe6ee1f67dde7d85ef3d0ffcbe8a8f2e781b25bfc"
+    },
+    {
+      "path": "data/fcus/3121258.geojson",
+      "bytes": 1307,
+      "gzip_bytes": 477,
+      "sha256": "ded7a4148dd0db24b2d131f1bcef616ec350866f1a212ccca3f821a0a078c5ba"
+    },
+    {
+      "path": "data/fcus/3121605.geojson",
+      "bytes": 14462,
+      "gzip_bytes": 3657,
+      "sha256": "511e02d832920887c4f0248035364e4a2232cdfb0e79f279f7f3e7a6acf0897a"
+    },
+    {
+      "path": "data/fcus/3122306.geojson",
+      "bytes": 11143,
+      "gzip_bytes": 2928,
+      "sha256": "6267267bcc517a23ba1369ce6baabb27ab169bd364a6222a45be129106ebcffe"
+    },
+    {
+      "path": "data/fcus/3124104.geojson",
+      "bytes": 10651,
+      "gzip_bytes": 2759,
+      "sha256": "cb975b98757d0d02d24b2c76361baa955cb20e695f34a84b456d6d2cf3e2f283"
+    },
+    {
+      "path": "data/fcus/3124609.geojson",
+      "bytes": 1609,
+      "gzip_bytes": 578,
+      "sha256": "89dcf4042bb0ee672f001934878d0a94872e59aacc41427e8e92a88c09005e9c"
+    },
+    {
+      "path": "data/fcus/3127701.geojson",
+      "bytes": 11162,
+      "gzip_bytes": 2862,
+      "sha256": "06d41679f806ef2a1bad1e7a2b5f4f531cd39b68ed86f06ea7dadee248277301"
+    },
+    {
+      "path": "data/fcus/3129806.geojson",
+      "bytes": 32461,
+      "gzip_bytes": 7782,
+      "sha256": "534b4579475b4e47495be5d71068b69560e3ee3a0acb18cb8c8e68611cb1e083"
+    },
+    {
+      "path": "data/fcus/3130101.geojson",
+      "bytes": 5236,
+      "gzip_bytes": 1486,
+      "sha256": "8134180f125b4e5516d4a61805124d9fa794aa1c7fd691e02b7b0985463d558b"
+    },
+    {
+      "path": "data/fcus/3131307.geojson",
+      "bytes": 25940,
+      "gzip_bytes": 6503,
+      "sha256": "c260ef120c4d732b0ff6f398feb269370858acdead078f50863fed0d48d59bc2"
+    },
+    {
+      "path": "data/fcus/3131703.geojson",
+      "bytes": 4984,
+      "gzip_bytes": 1390,
+      "sha256": "ed1b9cb0680dc0326f2adcd9c3d5fe7c477773e28b6055e0f47a949c5bb39b09"
+    },
+    {
+      "path": "data/fcus/3131901.geojson",
+      "bytes": 9363,
+      "gzip_bytes": 2570,
+      "sha256": "c18848e58cf06517cc2d87ed64359d5427b4ecc237d7f7400ab853c948c0cbf2"
+    },
+    {
+      "path": "data/fcus/3132404.geojson",
+      "bytes": 2012,
+      "gzip_bytes": 652,
+      "sha256": "04adfb8de3ced618718056c937ab66f66da212f624f462577c69cd7defb63e8c"
+    },
+    {
+      "path": "data/fcus/3132701.geojson",
+      "bytes": 813,
+      "gzip_bytes": 352,
+      "sha256": "a6fdfa1b7873586859a1aa5bc8c901febf8475f46a00d0c0fbbe42fd63da8b4b"
+    },
+    {
+      "path": "data/fcus/3133709.geojson",
+      "bytes": 1024,
+      "gzip_bytes": 418,
+      "sha256": "d197e39eb649b7f9b3687abb4e7d9bfa085eecad8d7a2ab49ca684c044eae6c4"
+    },
+    {
+      "path": "data/fcus/3133808.geojson",
+      "bytes": 927,
+      "gzip_bytes": 380,
+      "sha256": "f7c89b7c60f9d54806a92bc5d4052634361693cd7e33b1f2d0acd1e00b94b2c0"
+    },
+    {
+      "path": "data/fcus/3134103.geojson",
+      "bytes": 747,
+      "gzip_bytes": 346,
+      "sha256": "a709b9a57e13757039b4f068e18cda4f4ca5fc07822de8e09f924b6d3961906e"
+    },
+    {
+      "path": "data/fcus/3135050.geojson",
+      "bytes": 579,
+      "gzip_bytes": 299,
+      "sha256": "cba82da8e57737c9f85e5784b284ad9482cd25d866b2c9f930edad042c041773"
+    },
+    {
+      "path": "data/fcus/3135209.geojson",
+      "bytes": 1806,
+      "gzip_bytes": 572,
+      "sha256": "0131c79315d123c0dfeaac2e57c1c95700c0dd694868255bb2511812f3219e64"
+    },
+    {
+      "path": "data/fcus/3136207.geojson",
+      "bytes": 528,
+      "gzip_bytes": 276,
+      "sha256": "2b85823ea478a3aae3171abcc8ff39f0cb61b0b0b33cbdd0348851b213bd04c4"
+    },
+    {
+      "path": "data/fcus/3136652.geojson",
+      "bytes": 1705,
+      "gzip_bytes": 603,
+      "sha256": "21f563f12b80d83071bdde45d3218fe700afad0abbfc12ef9de2ffabd0f4ed6a"
+    },
+    {
+      "path": "data/fcus/3136702.geojson",
+      "bytes": 46603,
+      "gzip_bytes": 11561,
+      "sha256": "909d119d1d5fa480b7cfd7bb09fb8002c62f19430cc3373529332b101f2a2679"
+    },
+    {
+      "path": "data/fcus/3140001.geojson",
+      "bytes": 6284,
+      "gzip_bytes": 1737,
+      "sha256": "3743c58ca2ad9bd1d36a6cb549fb920651c8e306582a87890fc1934cabd1484c"
+    },
+    {
+      "path": "data/fcus/3140803.geojson",
+      "bytes": 598,
+      "gzip_bytes": 299,
+      "sha256": "db4655297d5cb48570ef9405ec2a76a4408aab9190b2a0b9fddcae319a5f5f3b"
+    },
+    {
+      "path": "data/fcus/3141108.geojson",
+      "bytes": 2077,
+      "gzip_bytes": 675,
+      "sha256": "b934ef479908663770b229b483e4106d832263d8f7b056918e8319aa2f4cdae8"
+    },
+    {
+      "path": "data/fcus/3143302.geojson",
+      "bytes": 21206,
+      "gzip_bytes": 4982,
+      "sha256": "1caffd72f10ebbe78ce8b727fd317cb39894e36c00ad07fdaa519900491e8852"
+    },
+    {
+      "path": "data/fcus/3144805.geojson",
+      "bytes": 19717,
+      "gzip_bytes": 5043,
+      "sha256": "0af65aa529cc8dfd79ebf34ad9d29c243e99d26d0524b30e7cbada8125452154"
+    },
+    {
+      "path": "data/fcus/3147907.geojson",
+      "bytes": 1365,
+      "gzip_bytes": 504,
+      "sha256": "7e118646c7bf559f86c49bdeee15fb198f300daf5e791c85635beffe42f2e20b"
+    },
+    {
+      "path": "data/fcus/3148707.geojson",
+      "bytes": 1203,
+      "gzip_bytes": 454,
+      "sha256": "60d8934734b3401d280ce44195c3d8e359000ac0b8dee45d0adca3deded8d379"
+    },
+    {
+      "path": "data/fcus/3149309.geojson",
+      "bytes": 5152,
+      "gzip_bytes": 1414,
+      "sha256": "452649968f8cadb31666bc97e1501535543495e01139c88c30daa32772dc4ea6"
+    },
+    {
+      "path": "data/fcus/3151107.geojson",
+      "bytes": 928,
+      "gzip_bytes": 376,
+      "sha256": "4b195c4bc9da8d41864fddf268c47e5b447a48f21a07ce0871702f8c19647300"
+    },
+    {
+      "path": "data/fcus/3151909.geojson",
+      "bytes": 2767,
+      "gzip_bytes": 835,
+      "sha256": "71799c12465fe7d6fb739f45d94592b52f7b53ee7dd5a32ac5bd784aec1b904a"
+    },
+    {
+      "path": "data/fcus/3152204.geojson",
+      "bytes": 3073,
+      "gzip_bytes": 783,
+      "sha256": "730e08de50ca30444fa81383bb86b3105de9dca13a5eae3d09216024410ee6b5"
+    },
+    {
+      "path": "data/fcus/3152808.geojson",
+      "bytes": 529,
+      "gzip_bytes": 288,
+      "sha256": "28e87e24e14ac47272ba044061ebc5cc1245b874594194684c6777c5173265a0"
+    },
+    {
+      "path": "data/fcus/3153905.geojson",
+      "bytes": 650,
+      "gzip_bytes": 316,
+      "sha256": "613f0106e6da8887864a48b4e4c2e1b34df8854afd54d23da5d400a38222f976"
+    },
+    {
+      "path": "data/fcus/3154309.geojson",
+      "bytes": 567,
+      "gzip_bytes": 292,
+      "sha256": "f77f98ddd8bb53e61037fa3abfb043d800bce89ca5385d55b0b674d2d756a03e"
+    },
+    {
+      "path": "data/fcus/3154606.geojson",
+      "bytes": 46273,
+      "gzip_bytes": 11766,
+      "sha256": "8fe75f6d96f014f639ce20fa7914bc4a65b7b6a7fb3e1eed1cec6755cbd8c9c2"
+    },
+    {
+      "path": "data/fcus/3154804.geojson",
+      "bytes": 1965,
+      "gzip_bytes": 603,
+      "sha256": "cf1c921d481f279b9c510c2f755160655f13502da78b0a98889f0af69b4c3249"
+    },
+    {
+      "path": "data/fcus/3156700.geojson",
+      "bytes": 13874,
+      "gzip_bytes": 3607,
+      "sha256": "b4e81f0e93a5e0ec03c635cf493c663cc1198fd405d81fe987b7854c3b05f45f"
+    },
+    {
+      "path": "data/fcus/3157807.geojson",
+      "bytes": 22941,
+      "gzip_bytes": 5861,
+      "sha256": "4f72ab6fc5195df097de39fe79e9365c3b2c45d23f7cd063416789245acab667"
+    },
+    {
+      "path": "data/fcus/3158953.geojson",
+      "bytes": 629,
+      "gzip_bytes": 314,
+      "sha256": "fe9bc5aaab2296f1c0c6995bb63f295c160a1184d6acbe1d224d370ad55cb42b"
+    },
+    {
+      "path": "data/fcus/3159605.geojson",
+      "bytes": 736,
+      "gzip_bytes": 339,
+      "sha256": "98865c90f7204c5cae7727b05112f9d02d396595f474262e0178e0a120ccadf6"
+    },
+    {
+      "path": "data/fcus/3162922.geojson",
+      "bytes": 5520,
+      "gzip_bytes": 1602,
+      "sha256": "f0b223a5497e0e01ca61f1cc9b61b8ec3f71af0370d15fb2a49274a43bbb9654"
+    },
+    {
+      "path": "data/fcus/3162955.geojson",
+      "bytes": 622,
+      "gzip_bytes": 308,
+      "sha256": "e9ea5260ff2be1095a2facc41d00dde7c1531577f30fa35a7527eba4fe2be333"
+    },
+    {
+      "path": "data/fcus/3165537.geojson",
+      "bytes": 1185,
+      "gzip_bytes": 468,
+      "sha256": "bdeedb95cb534e59c0edb03d2a857fd54403eee5a3db5df10b050516aef7382f"
+    },
+    {
+      "path": "data/fcus/3167202.geojson",
+      "bytes": 1075,
+      "gzip_bytes": 405,
+      "sha256": "82fb72c4eb9827e30ce468a9c971e2720f8cc584463fdce7893388e8660ed033"
+    },
+    {
+      "path": "data/fcus/3168606.geojson",
+      "bytes": 10505,
+      "gzip_bytes": 2736,
+      "sha256": "6e40ab473d95320edfc8f2b2765c709be84e3c847e01b31ca867fd1247ef9d7a"
+    },
+    {
+      "path": "data/fcus/3168705.geojson",
+      "bytes": 8730,
+      "gzip_bytes": 2305,
+      "sha256": "e9846673950cf72391102aa555e7e6fd38a075e0da5d7c54fb4fad6a723c3849"
+    },
+    {
+      "path": "data/fcus/3170107.geojson",
+      "bytes": 8438,
+      "gzip_bytes": 2122,
+      "sha256": "4018aad9fb60e40ae45b2a809695835b9535adc1bff232c9b6c852899036f33e"
+    },
+    {
+      "path": "data/fcus/3170206.geojson",
+      "bytes": 17515,
+      "gzip_bytes": 4152,
+      "sha256": "b55d9512c26826ce3ba69611aca5cae4f398d83e64c3964ee10b79acd0419740"
+    },
+    {
+      "path": "data/fcus/3171204.geojson",
+      "bytes": 13541,
+      "gzip_bytes": 3456,
+      "sha256": "90ce32f27821127d1eed630730b4aab9f5fcec1c05fb1b848b1b40b3fe4e700a"
+    },
+    {
+      "path": "data/fcus/3171303.geojson",
+      "bytes": 1353,
+      "gzip_bytes": 504,
+      "sha256": "305e59c6059771f95e4b33bf7f210f01cff69001c8116c8638ee1fbba2ecc034"
+    },
+    {
+      "path": "data/fcus/3200102.geojson",
+      "bytes": 6123,
+      "gzip_bytes": 1577,
+      "sha256": "29b1c11898116ffa8b0c5b7a42ed286b976106c79fe342cb33065cb7550e2163"
+    },
+    {
+      "path": "data/fcus/3200169.geojson",
+      "bytes": 2526,
+      "gzip_bytes": 760,
+      "sha256": "51ccb3aaad4cee89d96bbc609fa98a761433ca748bce37d47d9dc2ede50ed32e"
+    },
+    {
+      "path": "data/fcus/3200201.geojson",
+      "bytes": 10919,
+      "gzip_bytes": 2630,
+      "sha256": "8a150751845013b725312958e35e7567a6c76844d05738a0676abcef4feebcc4"
+    },
+    {
+      "path": "data/fcus/3200300.geojson",
+      "bytes": 906,
+      "gzip_bytes": 379,
+      "sha256": "5b5adb637975345ab72cb4621a1780c8b91e51919361948002d0f8216b8fd99f"
+    },
+    {
+      "path": "data/fcus/3200359.geojson",
+      "bytes": 2917,
+      "gzip_bytes": 873,
+      "sha256": "08cd8383cb490ee2f3905f26faebc9c170a27594f61dd4e3b84af091b74341f5"
+    },
+    {
+      "path": "data/fcus/3200409.geojson",
+      "bytes": 4933,
+      "gzip_bytes": 1371,
+      "sha256": "17fbac861e7436b25940a4b48926ecfa634a22745c32f068f681ed88fe98b923"
+    },
+    {
+      "path": "data/fcus/3200607.geojson",
+      "bytes": 6925,
+      "gzip_bytes": 1794,
+      "sha256": "f9e37b851035a5ff17c024c4d37c16b79c56dd4955729f81e00fba1210bc4e89"
+    },
+    {
+      "path": "data/fcus/3200706.geojson",
+      "bytes": 2671,
+      "gzip_bytes": 766,
+      "sha256": "e2d07c4040516565ddff18bfdc3bf1df3da2b1148310e59a6b2921b3bc9c2a1a"
+    },
+    {
+      "path": "data/fcus/3200805.geojson",
+      "bytes": 5687,
+      "gzip_bytes": 1410,
+      "sha256": "dccdc3c1e3b9828f61ed54c4775274f5944c0ba123947f440e5313c68383263a"
+    },
+    {
+      "path": "data/fcus/3200904.geojson",
+      "bytes": 17968,
+      "gzip_bytes": 4235,
+      "sha256": "9ad8678fea81554302baa81638258d121a015e5be840998da0f53b7f015262b1"
+    },
+    {
+      "path": "data/fcus/3201100.geojson",
+      "bytes": 3784,
+      "gzip_bytes": 1025,
+      "sha256": "a7796bfc5300785491755003881eef1a6f1d30a116e453f5cded66ff6b1f373b"
+    },
+    {
+      "path": "data/fcus/3201209.geojson",
+      "bytes": 54627,
+      "gzip_bytes": 13115,
+      "sha256": "d558fef66a9eda6c3deb5c537af201db83bacb07ccbe539d191a1e8e458d6bd2"
+    },
+    {
+      "path": "data/fcus/3201308.geojson",
+      "bytes": 148788,
+      "gzip_bytes": 37046,
+      "sha256": "612ee33b917e4c50bd9ce93a9826a0ac648c612203ab0b7392a5dbd537f37aa6"
+    },
+    {
+      "path": "data/fcus/3201407.geojson",
+      "bytes": 1756,
+      "gzip_bytes": 583,
+      "sha256": "af91580a06399c062eef217ee64935574dd782860dbd1e1f81629b45639095b8"
+    },
+    {
+      "path": "data/fcus/3201506.geojson",
+      "bytes": 30725,
+      "gzip_bytes": 7222,
+      "sha256": "26a3c669e5affa06919e0c8824cb4b0096eeeb81a3b3b4ca7fee65d7499a1233"
+    },
+    {
+      "path": "data/fcus/3201605.geojson",
+      "bytes": 5369,
+      "gzip_bytes": 1336,
+      "sha256": "d2e4b118141dc5e481d2d501680854ee698942c8d9286dee06471fb004f54406"
+    },
+    {
+      "path": "data/fcus/3201704.geojson",
+      "bytes": 856,
+      "gzip_bytes": 364,
+      "sha256": "40ab24431724120853c78073b82c26c2e4dc3dedde0d78f0a4f9872041f62cd3"
+    },
+    {
+      "path": "data/fcus/3201803.geojson",
+      "bytes": 1143,
+      "gzip_bytes": 417,
+      "sha256": "c801ee75b016f9ae78715f165900b19e3a8881aa56df1eea39dab7f8a5cfce02"
+    },
+    {
+      "path": "data/fcus/3202009.geojson",
+      "bytes": 1287,
+      "gzip_bytes": 442,
+      "sha256": "32cc5f78c29e188cccb731e6f0a2bdcee59579495cd338fc942052d6e30746ce"
+    },
+    {
+      "path": "data/fcus/3202108.geojson",
+      "bytes": 6748,
+      "gzip_bytes": 1747,
+      "sha256": "f67beac53b86f550ed7d4af0cc66f259252d64be0806c41f593ae18e0fc7c230"
+    },
+    {
+      "path": "data/fcus/3202207.geojson",
+      "bytes": 8261,
+      "gzip_bytes": 2232,
+      "sha256": "b6561909d75d6b82bb5e8de3397776e2fd33287311f94506c69451b03ab1c835"
+    },
+    {
+      "path": "data/fcus/3202306.geojson",
+      "bytes": 5730,
+      "gzip_bytes": 1425,
+      "sha256": "5d0b0ea1e0311af9cdb3c89bb0e9c3bdb54383516ea88c5072bcb906ca48dae2"
+    },
+    {
+      "path": "data/fcus/3202405.geojson",
+      "bytes": 37219,
+      "gzip_bytes": 9299,
+      "sha256": "e99165518fbc0c175d0fa24d1d6df080b043513262fcba8baa9c6953461ce10d"
+    },
+    {
+      "path": "data/fcus/3202454.geojson",
+      "bytes": 2921,
+      "gzip_bytes": 866,
+      "sha256": "bc801cf1b8ebeacd74bc416e9d15f4286630cf0b634062cbf1278d040d128cac"
+    },
+    {
+      "path": "data/fcus/3202652.geojson",
+      "bytes": 719,
+      "gzip_bytes": 329,
+      "sha256": "b50693916632870292cd0803ca6e46169819acdc3202cf5128ce8b3e92a8c90d"
+    },
+    {
+      "path": "data/fcus/3202702.geojson",
+      "bytes": 4164,
+      "gzip_bytes": 1193,
+      "sha256": "b18f2b236c67cee38865da6a778fe96fd17f910297d412965cdbc631b7c226eb"
+    },
+    {
+      "path": "data/fcus/3202801.geojson",
+      "bytes": 4232,
+      "gzip_bytes": 1230,
+      "sha256": "4998fb3694684b9bca4a076a49bc3523b318e8e233cfcab6e7fe9d667a86dd83"
+    },
+    {
+      "path": "data/fcus/3203007.geojson",
+      "bytes": 1455,
+      "gzip_bytes": 520,
+      "sha256": "9727f79c546ad18eaa23be4449ec94f9c96bb279f5a6e2fa6be9dee18b948af5"
+    },
+    {
+      "path": "data/fcus/3203056.geojson",
+      "bytes": 2781,
+      "gzip_bytes": 811,
+      "sha256": "808e6eeaedba49a818972fc46d7f6e6341321e287990f59a057cb0bc620818ba"
+    },
+    {
+      "path": "data/fcus/3203130.geojson",
+      "bytes": 547,
+      "gzip_bytes": 279,
+      "sha256": "c616b2a9b356f89ae244b3380469def74db69c2367dde8dd04fffe96d17446aa"
+    },
+    {
+      "path": "data/fcus/3203205.geojson",
+      "bytes": 16672,
+      "gzip_bytes": 3950,
+      "sha256": "01bee675ff9a529af9f142cbe559fe4250f266a916117b2865b7ea5f154eb1a6"
+    },
+    {
+      "path": "data/fcus/3203320.geojson",
+      "bytes": 7745,
+      "gzip_bytes": 1958,
+      "sha256": "327fedc2d63249766e2d73bee891d8db83b126b2e761cedeb7546d7afadb8e7f"
+    },
+    {
+      "path": "data/fcus/3203346.geojson",
+      "bytes": 4743,
+      "gzip_bytes": 1321,
+      "sha256": "f6c0412cd50aebacba791b166b2247ca4392299d99673a87854c0176c74ce1ef"
+    },
+    {
+      "path": "data/fcus/3203502.geojson",
+      "bytes": 978,
+      "gzip_bytes": 390,
+      "sha256": "cea20c69fc36afaca2059bd86c730aee54e51d1941b813e81123425417dd8836"
+    },
+    {
+      "path": "data/fcus/3203700.geojson",
+      "bytes": 429,
+      "gzip_bytes": 257,
+      "sha256": "df955d507a2ce32ef0d03241fe5ffe179f35d0bbb68b9c5160b813ccd20f4f7f"
+    },
+    {
+      "path": "data/fcus/3203809.geojson",
+      "bytes": 2074,
+      "gzip_bytes": 641,
+      "sha256": "4fac51e2f2b345bb16351825d5d7e4f92eda837d6b1eb3bd060cd8ff481064d3"
+    },
+    {
+      "path": "data/fcus/3203908.geojson",
+      "bytes": 4616,
+      "gzip_bytes": 1254,
+      "sha256": "c3390077327ced0246cd50bb230c024985c1a9cd7648fee1c85edcc45af292f6"
+    },
+    {
+      "path": "data/fcus/3204005.geojson",
+      "bytes": 6167,
+      "gzip_bytes": 1564,
+      "sha256": "ab16aa4955c67082d38eac50c2f22e66e9e58a69cb7b59df522c1381fa24c1e1"
+    },
+    {
+      "path": "data/fcus/3204054.geojson",
+      "bytes": 355,
+      "gzip_bytes": 228,
+      "sha256": "0b752fad79ab2d6636f469f37863e5c2a68a377ac7f7f90a43a839de0d71ce70"
+    },
+    {
+      "path": "data/fcus/3204104.geojson",
+      "bytes": 1431,
+      "gzip_bytes": 498,
+      "sha256": "18ff82559bfa2f523ce5b04c3c84d03fb8f3fc56a710259c1b3d69b38b8b0dfa"
+    },
+    {
+      "path": "data/fcus/3204203.geojson",
+      "bytes": 6240,
+      "gzip_bytes": 1598,
+      "sha256": "623e3eacf0679c7014d1685e948a6c3cc5acd43906fca704de7fcb8f94d73cbb"
+    },
+    {
+      "path": "data/fcus/3204302.geojson",
+      "bytes": 439,
+      "gzip_bytes": 258,
+      "sha256": "a32c112938d58176391e7f0467265f0a2570c1f6599e4a435ce82558f535d91f"
+    },
+    {
+      "path": "data/fcus/3204401.geojson",
+      "bytes": 1752,
+      "gzip_bytes": 596,
+      "sha256": "504179478ccb22005553fe3e570b0e554b17c2234929480a209b6497c67adb10"
+    },
+    {
+      "path": "data/fcus/3204500.geojson",
+      "bytes": 2577,
+      "gzip_bytes": 753,
+      "sha256": "8561aeac74ef68144f10c215e5698963dcc5e2689d1065965bd00b47c09a1fb6"
+    },
+    {
+      "path": "data/fcus/3204559.geojson",
+      "bytes": 1291,
+      "gzip_bytes": 484,
+      "sha256": "d324c0d9b5cca080739eb46a5dbbc870b72265852d01e71385d916f12dd54ed2"
+    },
+    {
+      "path": "data/fcus/3204609.geojson",
+      "bytes": 3415,
+      "gzip_bytes": 959,
+      "sha256": "072e39416e0e59efa1d3b1f96a3a139c78270ebf5d284ece7a910e9ac4e07460"
+    },
+    {
+      "path": "data/fcus/3204658.geojson",
+      "bytes": 3181,
+      "gzip_bytes": 909,
+      "sha256": "258327adbf2297af2988b1207479c1403e918c6ee1cf4a73a4ed13dd591c392a"
+    },
+    {
+      "path": "data/fcus/3204708.geojson",
+      "bytes": 1094,
+      "gzip_bytes": 428,
+      "sha256": "b92afbd184179f345165c2ccbdfb89e29985dda7c4ae88a80a4d4077ee54ee64"
+    },
+    {
+      "path": "data/fcus/3204807.geojson",
+      "bytes": 2896,
+      "gzip_bytes": 769,
+      "sha256": "7e3d4a7e386978124a7c8f89435c94d5b2cc2ec257d23c8c1746a8c77f2c3565"
+    },
+    {
+      "path": "data/fcus/3204906.geojson",
+      "bytes": 29373,
+      "gzip_bytes": 6726,
+      "sha256": "ea27b80a39fc519aae89a1f2987d4cdc5b10f5228a849d7ffe7a41bb357d8b48"
+    },
+    {
+      "path": "data/fcus/3204955.geojson",
+      "bytes": 1830,
+      "gzip_bytes": 610,
+      "sha256": "5866b95dade218119de04ae8e0393d06dba938969b05d722ffdaf2b52146df46"
+    },
+    {
+      "path": "data/fcus/3205002.geojson",
+      "bytes": 126171,
+      "gzip_bytes": 31686,
+      "sha256": "96d331418b9fcb051b8603eb51feed1c1a933ac8ccfa20d819faa3c8c0d5929f"
+    },
+    {
+      "path": "data/fcus/3205101.geojson",
+      "bytes": 18207,
+      "gzip_bytes": 4651,
+      "sha256": "80768bbd2006b8de9166e3be49446294599b3709ae1bd85eb90542063a081229"
+    },
+    {
+      "path": "data/fcus/3205176.geojson",
+      "bytes": 590,
+      "gzip_bytes": 308,
+      "sha256": "9327f8c82dba025d571deff9e808b6392f6ad039bd6249d71cc9c0527305e336"
+    },
+    {
+      "path": "data/fcus/3205200.geojson",
+      "bytes": 74126,
+      "gzip_bytes": 17372,
+      "sha256": "1513fe58bd440d1fdce8797708d1c1c28779d58bcfa50313f768be364f0ed26e"
+    },
+    {
+      "path": "data/fcus/3205309.geojson",
+      "bytes": 92806,
+      "gzip_bytes": 21393,
+      "sha256": "c9a4bc829fceb189b3550a466f94995979481439320a925987c74a57cfc6223b"
+    },
+    {
+      "path": "data/fcus/3300100.geojson",
+      "bytes": 96531,
+      "gzip_bytes": 23715,
+      "sha256": "54f20b370bd23a64a4c6a37c199cd7574be8ba1c2ca4513da7cac77a859389d2"
+    },
+    {
+      "path": "data/fcus/3300209.geojson",
+      "bytes": 31372,
+      "gzip_bytes": 7181,
+      "sha256": "fa0288b3a6522076e9184cfd551ed1ec5f49202f2e62c1e1a0c67f8d6cb251e8"
+    },
+    {
+      "path": "data/fcus/3300233.geojson",
+      "bytes": 2050,
+      "gzip_bytes": 589,
+      "sha256": "e70c813b13c226c19d273f99e2ea5ac59d09a1952ece57591513315d4b1ac165"
+    },
+    {
+      "path": "data/fcus/3300258.geojson",
+      "bytes": 13192,
+      "gzip_bytes": 3211,
+      "sha256": "affed1b696c8509f2c3bb9cba79a7572eedd3d4552b46cb709a47d3494a75889"
+    },
+    {
+      "path": "data/fcus/3300308.geojson",
+      "bytes": 4935,
+      "gzip_bytes": 1408,
+      "sha256": "92c011bf844e4e41c3225469ab3a711cfaf2ce46b0fef174b1951659045d58cd"
+    },
+    {
+      "path": "data/fcus/3300407.geojson",
+      "bytes": 27522,
+      "gzip_bytes": 6389,
+      "sha256": "4592f36aaa0d9d22f80cec370203aaae5b4c6af863aa321b6698dc1e05eebc9f"
+    },
+    {
+      "path": "data/fcus/3300456.geojson",
+      "bytes": 48156,
+      "gzip_bytes": 11381,
+      "sha256": "3a5e09fda82cb9f44ef670090bc632017f02a9f69c7997a5db7b807dff1acaca"
+    },
+    {
+      "path": "data/fcus/3300704.geojson",
+      "bytes": 36867,
+      "gzip_bytes": 8540,
+      "sha256": "47f7b028e26a313e4cb335fabdef8a5debc58acb7ee589fdc9ea99f4860daae8"
+    },
+    {
+      "path": "data/fcus/3300803.geojson",
+      "bytes": 4858,
+      "gzip_bytes": 1395,
+      "sha256": "c5faa4878b2cbcb89fdc03e87d8498d0f524affe9099aa809ea355c30cf41e70"
+    },
+    {
+      "path": "data/fcus/3300936.geojson",
+      "bytes": 951,
+      "gzip_bytes": 361,
+      "sha256": "6cf442e727737b6c675967ba8cefecbc3cb597ea8f4d6b750782812d0c06833d"
+    },
+    {
+      "path": "data/fcus/3301009.geojson",
+      "bytes": 22123,
+      "gzip_bytes": 5245,
+      "sha256": "93f75644642c531fc38c1bffc70126a804ff8580e88558f5c6c89f2f8b865591"
+    },
+    {
+      "path": "data/fcus/3301157.geojson",
+      "bytes": 785,
+      "gzip_bytes": 356,
+      "sha256": "1c881d9c5aa0cf51b6556ecaba5e1d15eeecf14640aa91225796ba09c3a150cd"
+    },
+    {
+      "path": "data/fcus/3301306.geojson",
+      "bytes": 1902,
+      "gzip_bytes": 641,
+      "sha256": "0ad8d1bf3a8bde2e77f19500d1d4cedf9c28e4605965ad9728f59ddf8a0a33ca"
+    },
+    {
+      "path": "data/fcus/3301405.geojson",
+      "bytes": 1733,
+      "gzip_bytes": 553,
+      "sha256": "3990b79f4a8372b38a04d75bcdfc048a0c9cd037f90911dd694a8ea9527dd583"
+    },
+    {
+      "path": "data/fcus/3301702.geojson",
+      "bytes": 48421,
+      "gzip_bytes": 11302,
+      "sha256": "7ba1fb4d86fb1629bb0de7133a3322724ee54b644bfe3b4e5d3a6b59a5b7c426"
+    },
+    {
+      "path": "data/fcus/3301801.geojson",
+      "bytes": 1855,
+      "gzip_bytes": 609,
+      "sha256": "87ee53222973d1b50b70832f5271ed4d8473b72fb4296abb2e59fe2c4e8edcbf"
+    },
+    {
+      "path": "data/fcus/3301876.geojson",
+      "bytes": 746,
+      "gzip_bytes": 343,
+      "sha256": "5b24de6df86fd874c02998dd9621415cea4c2cf1db3cbaf062a2016867b6b182"
+    },
+    {
+      "path": "data/fcus/3301900.geojson",
+      "bytes": 13740,
+      "gzip_bytes": 3483,
+      "sha256": "b15f1ba07c80eab54f8c6bb0981d772a1860d5258c4ebc141216f3748c485e26"
+    },
+    {
+      "path": "data/fcus/3302007.geojson",
+      "bytes": 13686,
+      "gzip_bytes": 3277,
+      "sha256": "af2bf9753e03f2f8be84d1a8c5370d94f16f51564606def01831c2e26b41d6b6"
+    },
+    {
+      "path": "data/fcus/3302254.geojson",
+      "bytes": 9923,
+      "gzip_bytes": 2593,
+      "sha256": "4fc52e0ecdf32898d122acd4b2c578eee6b8b4864147cc6e9ce1322d0b3243c3"
+    },
+    {
+      "path": "data/fcus/3302270.geojson",
+      "bytes": 5401,
+      "gzip_bytes": 1425,
+      "sha256": "829dc898dd0feab4e965bf3c8f20c30bc7d81469e089cc3c7a9c78c233f35d38"
+    },
+    {
+      "path": "data/fcus/3302403.geojson",
+      "bytes": 24810,
+      "gzip_bytes": 5709,
+      "sha256": "30f3130a45aa1117e47a8d4d911e8cb7da18471c48374296383d08f4a17f8f30"
+    },
+    {
+      "path": "data/fcus/3302502.geojson",
+      "bytes": 29883,
+      "gzip_bytes": 7516,
+      "sha256": "2da4b6f9d574315692ed68e64b9f3164ac0ef8a685f403d8b4f5703d14d761a1"
+    },
+    {
+      "path": "data/fcus/3302601.geojson",
+      "bytes": 17402,
+      "gzip_bytes": 4421,
+      "sha256": "f708b24c9629d7bce3e8993d311f5adbc8782cb58769b9cb59ec55c7001b4d28"
+    },
+    {
+      "path": "data/fcus/3302700.geojson",
+      "bytes": 11638,
+      "gzip_bytes": 2912,
+      "sha256": "a88c3954c134ad51f65ae2d18620d041f70815d74ddd42d5dfd712f88814d991"
+    },
+    {
+      "path": "data/fcus/3302809.geojson",
+      "bytes": 3048,
+      "gzip_bytes": 934,
+      "sha256": "c0d3f0aa020bb334a79320fb187e9f2ff0fb1ec6822c405a94e06cadbc4fd2a4"
+    },
+    {
+      "path": "data/fcus/3302858.geojson",
+      "bytes": 4023,
+      "gzip_bytes": 1071,
+      "sha256": "ba3bc90b57391aa647a08db3265422e8a258dc2f99f46504ca8ae7cba72e9b0e"
+    },
+    {
+      "path": "data/fcus/3303203.geojson",
+      "bytes": 2447,
+      "gzip_bytes": 666,
+      "sha256": "4a8ea97ef3bf741573533e18f93e80cc5b746121a9fc06300e3b0f717641d4cc"
+    },
+    {
+      "path": "data/fcus/3303302.geojson",
+      "bytes": 125488,
+      "gzip_bytes": 30119,
+      "sha256": "60130550607974cf0e978f113d4a168476613ad17c0c4bf62600cd065c8c1c50"
+    },
+    {
+      "path": "data/fcus/3303401.geojson",
+      "bytes": 8228,
+      "gzip_bytes": 2141,
+      "sha256": "a2113793c6a903f18bf8046859e107494caf3edba160b454bbba693334a1a8e9"
+    },
+    {
+      "path": "data/fcus/3303500.geojson",
+      "bytes": 59793,
+      "gzip_bytes": 13852,
+      "sha256": "051b2390ec70e793f31ad8715f71e3e06f84c148db3d847cf4c329e009477ae4"
+    },
+    {
+      "path": "data/fcus/3303609.geojson",
+      "bytes": 11710,
+      "gzip_bytes": 3003,
+      "sha256": "decd88d32a08eb4c52566972594d6f15bff29c4cde056ba85eadb71ea9ef6844"
+    },
+    {
+      "path": "data/fcus/3303906.geojson",
+      "bytes": 52974,
+      "gzip_bytes": 13044,
+      "sha256": "cadba51e1b398451874b098a056657d1d9d3838dd9dd9831621d5122cbe6038a"
+    },
+    {
+      "path": "data/fcus/3303955.geojson",
+      "bytes": 1626,
+      "gzip_bytes": 585,
+      "sha256": "eff7410e618d9386a89dc939d926f633647aa7f028f7a09384cff7ae026910b3"
+    },
+    {
+      "path": "data/fcus/3304003.geojson",
+      "bytes": 4037,
+      "gzip_bytes": 1133,
+      "sha256": "f24b9a4fd0c23bc14af212130903e705f730b8199153ba921662f34b80903879"
+    },
+    {
+      "path": "data/fcus/3304144.geojson",
+      "bytes": 8276,
+      "gzip_bytes": 2185,
+      "sha256": "ea48cb63e12ab1ac78dfac73fdf62c39281a9d266437c45dc65d2e20b4bd643b"
+    },
+    {
+      "path": "data/fcus/3304201.geojson",
+      "bytes": 2524,
+      "gzip_bytes": 724,
+      "sha256": "d73d00714f90b3ee7a8491d4cb850d4eb31794446a5a3aafe2195d0ecb30a04e"
+    },
+    {
+      "path": "data/fcus/3304300.geojson",
+      "bytes": 3268,
+      "gzip_bytes": 897,
+      "sha256": "8b4d854599e99f5d8b1e187d86cae3b99879109a460f898b9697416bc9549563"
+    },
+    {
+      "path": "data/fcus/3304409.geojson",
+      "bytes": 9285,
+      "gzip_bytes": 2419,
+      "sha256": "4559bfeda8743bb389ee70386dde894a154ffc49be5966489e8ce25230bac8fe"
+    },
+    {
+      "path": "data/fcus/3304524.geojson",
+      "bytes": 8143,
+      "gzip_bytes": 2138,
+      "sha256": "8f68e35230412e13a610677cc126d5e0e147adac3042fdfbf4ee8c30305c5756"
+    },
+    {
+      "path": "data/fcus/3304557.geojson",
+      "bytes": 926640,
+      "gzip_bytes": 221918,
+      "sha256": "f56da29a9edc66df4175b1d40e3f265971a5721c5dc03c1f9afc4d52ecda9c10"
+    },
+    {
+      "path": "data/fcus/3304755.geojson",
+      "bytes": 7710,
+      "gzip_bytes": 2016,
+      "sha256": "6912a7d740883e8e333ffd68da30d8aeb792c22004f4bed1f20027e990cabd9c"
+    },
+    {
+      "path": "data/fcus/3304805.geojson",
+      "bytes": 795,
+      "gzip_bytes": 347,
+      "sha256": "21e4dadd1313629e4b630333b116b31b75778858cffeb1030c16c31f1a62d022"
+    },
+    {
+      "path": "data/fcus/3304904.geojson",
+      "bytes": 64653,
+      "gzip_bytes": 15649,
+      "sha256": "b5782e213ba507ddcc5bdfae24d17b1867ea9a86b5dc1fc445e989822c1451dd"
+    },
+    {
+      "path": "data/fcus/3305000.geojson",
+      "bytes": 1637,
+      "gzip_bytes": 594,
+      "sha256": "b68677c66ddad4b725a2e2322fc09f82bf36993b96dafde02e10af525673bfd4"
+    },
+    {
+      "path": "data/fcus/3305109.geojson",
+      "bytes": 29875,
+      "gzip_bytes": 6601,
+      "sha256": "49d83ef2260d4e463a9c4864d14226fe65f928ab9812c2fb8a63380a55f7a97b"
+    },
+    {
+      "path": "data/fcus/3305208.geojson",
+      "bytes": 7762,
+      "gzip_bytes": 1863,
+      "sha256": "5d9f6bb4c237ccbed229ecea64ac4e81dd1016b4888541fff457245b87a74e79"
+    },
+    {
+      "path": "data/fcus/3305505.geojson",
+      "bytes": 6484,
+      "gzip_bytes": 1671,
+      "sha256": "97b0bed92fee47a214e0016cacce8cff41356b4f57b69a5d473a5df760702aea"
+    },
+    {
+      "path": "data/fcus/3305554.geojson",
+      "bytes": 3218,
+      "gzip_bytes": 917,
+      "sha256": "b2de1c69e8a3bfe01b45c9b31020783455b3ef4ddae9e045453f1889ee27cef8"
+    },
+    {
+      "path": "data/fcus/3305604.geojson",
+      "bytes": 1679,
+      "gzip_bytes": 566,
+      "sha256": "4b3d95fca7932716f623eb3993ec3eb0e08c14244aae49cbf4fee286aa024012"
+    },
+    {
+      "path": "data/fcus/3305752.geojson",
+      "bytes": 1133,
+      "gzip_bytes": 437,
+      "sha256": "895c78a9fe5035f24f4a6f813e02d713daf394f55c388c029a3e44f02e52c1e4"
+    },
+    {
+      "path": "data/fcus/3305802.geojson",
+      "bytes": 58737,
+      "gzip_bytes": 14016,
+      "sha256": "0336c99bf44435ba07c12a7c1100d41c9a6bab7ebebdf2068c6041c2656726a7"
+    },
+    {
+      "path": "data/fcus/3306107.geojson",
+      "bytes": 11166,
+      "gzip_bytes": 2929,
+      "sha256": "dfe1033d99e1b60b57aeea08dc5bedae97404e5465310e64726bdeb5e98b49f2"
+    },
+    {
+      "path": "data/fcus/3306206.geojson",
+      "bytes": 2143,
+      "gzip_bytes": 678,
+      "sha256": "0b8befdc477e94373b202e60bb70de00a82b9ab954034716eaf135805eb89737"
+    },
+    {
+      "path": "data/fcus/3306305.geojson",
+      "bytes": 124625,
+      "gzip_bytes": 28066,
+      "sha256": "329b19df370f60aa3e9f74f63e2b48af772c7945d3995ffb95a7a93318e27da9"
+    },
+    {
+      "path": "data/fcus/3501608.geojson",
+      "bytes": 738,
+      "gzip_bytes": 338,
+      "sha256": "e96dac42a8121e4ae49df38eb518296dd3b35ce0990d32ff254a39ef43af01bf"
+    },
+    {
+      "path": "data/fcus/3501905.geojson",
+      "bytes": 1729,
+      "gzip_bytes": 591,
+      "sha256": "636dc529279c3037ac86f4cec3543977f6deb53b1909da097bae2b8c875a568a"
+    },
+    {
+      "path": "data/fcus/3503901.geojson",
+      "bytes": 5803,
+      "gzip_bytes": 1503,
+      "sha256": "85774ba1e58c4a99a3d7a1ddfce8e64498315517820b5adbc560632404168682"
+    },
+    {
+      "path": "data/fcus/3504107.geojson",
+      "bytes": 14048,
+      "gzip_bytes": 3581,
+      "sha256": "6559a1116a1624bfd71bf9126b02e277984ab4ef33321bff105ee97081727802"
+    },
+    {
+      "path": "data/fcus/3504503.geojson",
+      "bytes": 536,
+      "gzip_bytes": 292,
+      "sha256": "9b89ab3883a719dad37bee30e4bebcdc9fde5c6168e33ef0d1099d7b667d73a6"
+    },
+    {
+      "path": "data/fcus/3504909.geojson",
+      "bytes": 3149,
+      "gzip_bytes": 899,
+      "sha256": "ab6402b7db54938c12a490a59b30d579ba11558794e5238143ebcf0ca6f15c50"
+    },
+    {
+      "path": "data/fcus/3505708.geojson",
+      "bytes": 14264,
+      "gzip_bytes": 3366,
+      "sha256": "2f41b97273fbf5d74fd06dbd12fcef8787ff5be4dc12d2b5f6092b61b9fb0f45"
+    },
+    {
+      "path": "data/fcus/3506003.geojson",
+      "bytes": 16497,
+      "gzip_bytes": 4167,
+      "sha256": "dd4ca88e772e99a8d1649e4ff94fff1fca14b1ce0887f35e45adcc25b5f77d08"
+    },
+    {
+      "path": "data/fcus/3506359.geojson",
+      "bytes": 22857,
+      "gzip_bytes": 5459,
+      "sha256": "49f637eae08d68f29569b8c3fb4f2e5243f3a968e265b7309a5e13a29f724de4"
+    },
+    {
+      "path": "data/fcus/3506607.geojson",
+      "bytes": 3687,
+      "gzip_bytes": 984,
+      "sha256": "f440992e98b9caeb16887513ec38f296e0aeee68009df341089dad24842cc2e6"
+    },
+    {
+      "path": "data/fcus/3507506.geojson",
+      "bytes": 2076,
+      "gzip_bytes": 649,
+      "sha256": "a11975de54311e64d983f6047c61f1461d6c6914e98ea63edec2ce0393f03764"
+    },
+    {
+      "path": "data/fcus/3507605.geojson",
+      "bytes": 648,
+      "gzip_bytes": 317,
+      "sha256": "02241a8adef6508580f7ec5efefa73217b27182e8b6abd48bb219a6eb55e88a9"
+    },
+    {
+      "path": "data/fcus/3508405.geojson",
+      "bytes": 3230,
+      "gzip_bytes": 908,
+      "sha256": "fa4b300666332c447547025a0b57bf3901ab5aff73079a2d9206b8180f08680d"
+    },
+    {
+      "path": "data/fcus/3508504.geojson",
+      "bytes": 429,
+      "gzip_bytes": 253,
+      "sha256": "863570b8118a8070068c17f91be0f53396612638a887526af8536e9857600e91"
+    },
+    {
+      "path": "data/fcus/3509007.geojson",
+      "bytes": 9091,
+      "gzip_bytes": 2239,
+      "sha256": "c03a37b1564bb66a0b2198756fc0d0eccb8888c79143622cd90339877f511a5e"
+    },
+    {
+      "path": "data/fcus/3509205.geojson",
+      "bytes": 24491,
+      "gzip_bytes": 5953,
+      "sha256": "86c1e44d42b83166baa7c4751aac1ad54cf52765058e6c59d7c41bc94d76ccbe"
+    },
+    {
+      "path": "data/fcus/3509502.geojson",
+      "bytes": 127979,
+      "gzip_bytes": 30722,
+      "sha256": "fa06360a863451158f0a44965f401442d4e75a809f2883660ea66c59e08f03e7"
+    },
+    {
+      "path": "data/fcus/3509601.geojson",
+      "bytes": 7220,
+      "gzip_bytes": 1897,
+      "sha256": "18d5b2ad3c8e981553c3b5b55c756dab5cc202b28e5ec61ced8704c333a274aa"
+    },
+    {
+      "path": "data/fcus/3509700.geojson",
+      "bytes": 21801,
+      "gzip_bytes": 4873,
+      "sha256": "582109edc29d1cc4beb96babe2435544ff584307992e305f19fcfabb85b65fdb"
+    },
+    {
+      "path": "data/fcus/3509809.geojson",
+      "bytes": 391,
+      "gzip_bytes": 249,
+      "sha256": "4bf440950e7f8a51c77c2d6374154ac4034f34ce285ef6596841b323f1bd306a"
+    },
+    {
+      "path": "data/fcus/3510401.geojson",
+      "bytes": 3123,
+      "gzip_bytes": 907,
+      "sha256": "500efe6faa7b76d147942698dffc8af03350365d5e7c6afc4123185ca6b8baa2"
+    },
+    {
+      "path": "data/fcus/3510500.geojson",
+      "bytes": 9324,
+      "gzip_bytes": 2227,
+      "sha256": "9c6a0fb77305273531ff59f2b85284c8bd2981808ceed1183ba3332451a29944"
+    },
+    {
+      "path": "data/fcus/3510609.geojson",
+      "bytes": 60884,
+      "gzip_bytes": 13713,
+      "sha256": "fb842e1a61792f9b9cc6b66cccf492015855f6e086b91e39c41ccddaca287686"
+    },
+    {
+      "path": "data/fcus/3510807.geojson",
+      "bytes": 400,
+      "gzip_bytes": 266,
+      "sha256": "4cf68c77d57947e60aca726a22ef823a4c5c04a7cfb2cdac8299a421b12c7570"
+    },
+    {
+      "path": "data/fcus/3512407.geojson",
+      "bytes": 1306,
+      "gzip_bytes": 486,
+      "sha256": "851070ac07ea8b96ae34a58286db9cd40330575f379fbe69a5db3732856ecda2"
+    },
+    {
+      "path": "data/fcus/3512803.geojson",
+      "bytes": 4280,
+      "gzip_bytes": 1217,
+      "sha256": "9eb624ce61a1f21990b3f46b77b62a5a791daf9c91c14381664ab9f956d1ac6b"
+    },
+    {
+      "path": "data/fcus/3513009.geojson",
+      "bytes": 16514,
+      "gzip_bytes": 3989,
+      "sha256": "81bd69b2dbf6b706156c9bd31e9423842903ecab037c069818fd83a5b3b264fb"
+    },
+    {
+      "path": "data/fcus/3513405.geojson",
+      "bytes": 4207,
+      "gzip_bytes": 1149,
+      "sha256": "971f22f9dd8b2814541ff6daf0ef74056e414d60b9b453277b586441ff02d278"
+    },
+    {
+      "path": "data/fcus/3513504.geojson",
+      "bytes": 17320,
+      "gzip_bytes": 4411,
+      "sha256": "a29b548b6bdf258e2ab6a8e2b68239f77acf8f2b76e7d34c00b464b0e9f8257f"
+    },
+    {
+      "path": "data/fcus/3513801.geojson",
+      "bytes": 87536,
+      "gzip_bytes": 18823,
+      "sha256": "d19d0c8c80c002bde375fbf31aeee48f17d04ef815b201e47e41f1b54ffe130b"
+    },
+    {
+      "path": "data/fcus/3515004.geojson",
+      "bytes": 64294,
+      "gzip_bytes": 15119,
+      "sha256": "f68accb8b3437eeed23296a39ec266eafa73f1cc90b83cfcca502f4d1aa1077a"
+    },
+    {
+      "path": "data/fcus/3515103.geojson",
+      "bytes": 2980,
+      "gzip_bytes": 845,
+      "sha256": "750f22db26781066535df2f73d054060b76bba26008a29400e334b72cd2cbca0"
+    },
+    {
+      "path": "data/fcus/3515707.geojson",
+      "bytes": 50890,
+      "gzip_bytes": 11958,
+      "sha256": "034adfc51aa576eaae8e4dca13c9ffa78842f63dabe45555d612233266463b00"
+    },
+    {
+      "path": "data/fcus/3516309.geojson",
+      "bytes": 51015,
+      "gzip_bytes": 12335,
+      "sha256": "071ba964f935cd9d1849db32f7e9370ef1b79c921572f01a95e64922433cfbe2"
+    },
+    {
+      "path": "data/fcus/3516408.geojson",
+      "bytes": 32178,
+      "gzip_bytes": 7527,
+      "sha256": "249b13fcb94627f5d991840fc6cfcfffd099ab98a7ea25af075602db4291a70a"
+    },
+    {
+      "path": "data/fcus/3518404.geojson",
+      "bytes": 2104,
+      "gzip_bytes": 739,
+      "sha256": "a3d617fa633147825311df71cd6020c83326c39021f4ea2e4f43e8173bb748e6"
+    },
+    {
+      "path": "data/fcus/3518701.geojson",
+      "bytes": 59004,
+      "gzip_bytes": 13779,
+      "sha256": "1ea1998daaf48e32b9b813450d7cfbbb51ed5bf46af07083fe23576349115c12"
+    },
+    {
+      "path": "data/fcus/3518800.geojson",
+      "bytes": 169443,
+      "gzip_bytes": 40024,
+      "sha256": "9c2916cebe4ec151518b87bb8b70ead3b15307e0fc61cceb25942905f8d62f29"
+    },
+    {
+      "path": "data/fcus/3519071.geojson",
+      "bytes": 9281,
+      "gzip_bytes": 2335,
+      "sha256": "351df3848c7224acabfaa6e2071cd941e048010cb1942c7dd373ef076e42e63c"
+    },
+    {
+      "path": "data/fcus/3519501.geojson",
+      "bytes": 442,
+      "gzip_bytes": 271,
+      "sha256": "c22b0b6cd7db2da6b56dce17d1e847fda1c977d61af0584bddba7a7569a2729c"
+    },
+    {
+      "path": "data/fcus/3519709.geojson",
+      "bytes": 3505,
+      "gzip_bytes": 979,
+      "sha256": "589692a7f1528f4a6ea5b4e3c1157adba8597c11375f396117da0414828b9152"
+    },
+    {
+      "path": "data/fcus/3520400.geojson",
+      "bytes": 16672,
+      "gzip_bytes": 3671,
+      "sha256": "60890b1818757893fb1874861bbef303217d2b8fac6fbd24e94e7944a65df341"
+    },
+    {
+      "path": "data/fcus/3522109.geojson",
+      "bytes": 1442,
+      "gzip_bytes": 498,
+      "sha256": "91fb5b1a8d060ae7f4556c30489428dee7f98d5c2604e132d943595dbb57721c"
+    },
+    {
+      "path": "data/fcus/3522208.geojson",
+      "bytes": 19609,
+      "gzip_bytes": 4729,
+      "sha256": "b7dd4e7998ff5eefb33f6723342d04ece52c37705e14e4faa3700b066a42457b"
+    },
+    {
+      "path": "data/fcus/3522505.geojson",
+      "bytes": 18524,
+      "gzip_bytes": 4492,
+      "sha256": "f68c4aa48eb4fc95dd3ac113e68098795ca26ceb5e60b5c1ec5aaaa70aa63216"
+    },
+    {
+      "path": "data/fcus/3523107.geojson",
+      "bytes": 69011,
+      "gzip_bytes": 16174,
+      "sha256": "220d837d49d4dbbc4ee56550f7a053fc50ad65862061a83ecfc65ec1b554643a"
+    },
+    {
+      "path": "data/fcus/3523602.geojson",
+      "bytes": 1996,
+      "gzip_bytes": 660,
+      "sha256": "12b3e594847e605ba70a3899959b2f6dc036afe4e0ce11d409c70b31ed07bab5"
+    },
+    {
+      "path": "data/fcus/3523800.geojson",
+      "bytes": 527,
+      "gzip_bytes": 274,
+      "sha256": "1f8439734071ac0c4b91fb11f3ff905e176e9e03124dad3bde7baf3df4a684e0"
+    },
+    {
+      "path": "data/fcus/3523909.geojson",
+      "bytes": 4709,
+      "gzip_bytes": 1252,
+      "sha256": "d3ce512713f519ff93533e832a1bbe9d7a3873ea6b54c4669a1b207c007fce21"
+    },
+    {
+      "path": "data/fcus/3524402.geojson",
+      "bytes": 13368,
+      "gzip_bytes": 3442,
+      "sha256": "59bc4864725bcd8e142c29982ecd2247c51d74814ed3ad45832fd6902d2410e4"
+    },
+    {
+      "path": "data/fcus/3525003.geojson",
+      "bytes": 9333,
+      "gzip_bytes": 2396,
+      "sha256": "ddb2dd2ccf2bbd67eff5acf9262d41d55f5987b0e6112c1b46a923db81de5da7"
+    },
+    {
+      "path": "data/fcus/3525904.geojson",
+      "bytes": 12935,
+      "gzip_bytes": 3498,
+      "sha256": "ec8ea8b9d8e3ef09944b57d01b5ca81b5d6522f6e1ac6aefb08e4c95735782b4"
+    },
+    {
+      "path": "data/fcus/3527207.geojson",
+      "bytes": 482,
+      "gzip_bytes": 273,
+      "sha256": "027820fb8221a5d65d9d42e91ef94ab40e8d738ef7e18272f1fbd82040333156"
+    },
+    {
+      "path": "data/fcus/3527306.geojson",
+      "bytes": 433,
+      "gzip_bytes": 260,
+      "sha256": "e79d99c12f3991eac8a4616d56db799973ed75260edff4dfc0153c56a63504cb"
+    },
+    {
+      "path": "data/fcus/3528403.geojson",
+      "bytes": 3817,
+      "gzip_bytes": 1052,
+      "sha256": "0b5356fe6b34c96479f859f1c0a845a1133a78fc5c3f27b04da38db921bfc875"
+    },
+    {
+      "path": "data/fcus/3528502.geojson",
+      "bytes": 14571,
+      "gzip_bytes": 3536,
+      "sha256": "41991ddb90851c5fc361e44ae2b7ff594005a1d5fcafb22525b5aff6b3ee6d24"
+    },
+    {
+      "path": "data/fcus/3529005.geojson",
+      "bytes": 15049,
+      "gzip_bytes": 3646,
+      "sha256": "547ae234f27038ba40c151c9402d5a7f766a648251e9b8278c0f4e758697860f"
+    },
+    {
+      "path": "data/fcus/3529401.geojson",
+      "bytes": 82685,
+      "gzip_bytes": 19863,
+      "sha256": "f1ff158a3742dcfe0762de67a74dc59a6af7131b7559a467ed1f0fa58ab9969d"
+    },
+    {
+      "path": "data/fcus/3530607.geojson",
+      "bytes": 26782,
+      "gzip_bytes": 6722,
+      "sha256": "7173ea2da9fe052c478d4c83fd35c124e3a32786105f6a0493195f6fdc3c3bb6"
+    },
+    {
+      "path": "data/fcus/3534401.geojson",
+      "bytes": 88867,
+      "gzip_bytes": 20503,
+      "sha256": "e47f9824fe504b9da61c48b36e9c77e97ec20393dbd0cf1cc478dc1844b1f7d5"
+    },
+    {
+      "path": "data/fcus/3536703.geojson",
+      "bytes": 1413,
+      "gzip_bytes": 522,
+      "sha256": "fff689f9086cb40da1406e7e785f5ca05d16f6ecd5595d2899662469e16d2454"
+    },
+    {
+      "path": "data/fcus/3537602.geojson",
+      "bytes": 1062,
+      "gzip_bytes": 413,
+      "sha256": "da1b554f6a7b668abf0a71cd2793be3204be139721e6aeb48257ffabe30a04da"
+    },
+    {
+      "path": "data/fcus/3538006.geojson",
+      "bytes": 693,
+      "gzip_bytes": 318,
+      "sha256": "f9f2e8f5995456984c9cd439fba5d0cff394dcbca26468e41274e2e354bb6833"
+    },
+    {
+      "path": "data/fcus/3538709.geojson",
+      "bytes": 14914,
+      "gzip_bytes": 3531,
+      "sha256": "15045c693cbfe43998e20384bd2796b4d590541b3235437500b96b1b291f64b5"
+    },
+    {
+      "path": "data/fcus/3539103.geojson",
+      "bytes": 5075,
+      "gzip_bytes": 1380,
+      "sha256": "db57aa24feb4a788a7bfcf8cbc8544def801cc7248829c07c92b4d1448fa232b"
+    },
+    {
+      "path": "data/fcus/3539806.geojson",
+      "bytes": 3878,
+      "gzip_bytes": 1097,
+      "sha256": "3d466c9ee970134fbf9ad6a3137ee58df65c67df483735d3ab5c5cae18d56899"
+    },
+    {
+      "path": "data/fcus/3540705.geojson",
+      "bytes": 1226,
+      "gzip_bytes": 475,
+      "sha256": "1c39d8c0b1823c41a1096cf782d6e0ac32360bae3291c9c481df37f039d93ba0"
+    },
+    {
+      "path": "data/fcus/3540754.geojson",
+      "bytes": 463,
+      "gzip_bytes": 264,
+      "sha256": "b13695a7b8e48d777291df539b39cf5b2466eb34d3f40794fb72a78a8a5980ca"
+    },
+    {
+      "path": "data/fcus/3541000.geojson",
+      "bytes": 11711,
+      "gzip_bytes": 3016,
+      "sha256": "51540ba9231add186f64131e96db24964a1873f7c7909e3ee3d8bbdbca75b401"
+    },
+    {
+      "path": "data/fcus/3541307.geojson",
+      "bytes": 716,
+      "gzip_bytes": 329,
+      "sha256": "691639257f1e80671db5d211ec94b32c4d01b607fd5b2c611cb3c61c456ef1bb"
+    },
+    {
+      "path": "data/fcus/3543303.geojson",
+      "bytes": 9149,
+      "gzip_bytes": 2309,
+      "sha256": "3111c06cae4adfe473a170b0286734d275f24f6c21c2a90673436ae3602747e3"
+    },
+    {
+      "path": "data/fcus/3543402.geojson",
+      "bytes": 33462,
+      "gzip_bytes": 7481,
+      "sha256": "65c3d4215f199742da8e931443a371f41879a92c6ebbcfeea42df5c7b6b7e20e"
+    },
+    {
+      "path": "data/fcus/3543907.geojson",
+      "bytes": 4441,
+      "gzip_bytes": 1249,
+      "sha256": "61edea395f2c9c73d5c54815e80c29621767d4c3433712f24ecf8a2efae45e3a"
+    },
+    {
+      "path": "data/fcus/3544103.geojson",
+      "bytes": 11179,
+      "gzip_bytes": 2843,
+      "sha256": "e41473fcf0ffcb14f0a21adfd99f6d0a428e0bd2c43e3122a046192532940d39"
+    },
+    {
+      "path": "data/fcus/3545209.geojson",
+      "bytes": 1067,
+      "gzip_bytes": 429,
+      "sha256": "872ca70c1015d04f968acac7c786763f83f22d59fe3d2c67161ca80220bb012f"
+    },
+    {
+      "path": "data/fcus/3545407.geojson",
+      "bytes": 412,
+      "gzip_bytes": 252,
+      "sha256": "80d4d925d50d7c784622c7ba7f81d11a8d8684174915885a885a4a3225d4fb36"
+    },
+    {
+      "path": "data/fcus/3546405.geojson",
+      "bytes": 904,
+      "gzip_bytes": 385,
+      "sha256": "705d3a5b31c9e2b01d277c9a6bd55d1224e1ba866c98816135dec848108b93c6"
+    },
+    {
+      "path": "data/fcus/3547304.geojson",
+      "bytes": 6454,
+      "gzip_bytes": 1596,
+      "sha256": "d0181f77a882da3b3602e3355e86333881a44fa87ac1d88f2c70576750bceab9"
+    },
+    {
+      "path": "data/fcus/3547809.geojson",
+      "bytes": 70457,
+      "gzip_bytes": 16145,
+      "sha256": "02abdb69a789cc26c76e52b6a25cd3b8fc70e4613c24a409fb153f4064f499ab"
+    },
+    {
+      "path": "data/fcus/3548500.geojson",
+      "bytes": 64315,
+      "gzip_bytes": 14895,
+      "sha256": "780f13040bef04566cf9a561b64e08731ed08b7c8751d37924319bd0bbb8d72a"
+    },
+    {
+      "path": "data/fcus/3548708.geojson",
+      "bytes": 98219,
+      "gzip_bytes": 22742,
+      "sha256": "75e1ce2a406e9764aeee141ea48bf96cf8dfe58040ba15f0c6d70a57c716c07d"
+    },
+    {
+      "path": "data/fcus/3548906.geojson",
+      "bytes": 3748,
+      "gzip_bytes": 1041,
+      "sha256": "67b551017a256b8c70f224f4075b2683d8756eee2536271bd4d9a9d40bb34fdd"
+    },
+    {
+      "path": "data/fcus/3549904.geojson",
+      "bytes": 13099,
+      "gzip_bytes": 3185,
+      "sha256": "a9e0eaba12bdbd52a1b8001b3e9de5b4523b8eff616f044d9aa12801eed12305"
+    },
+    {
+      "path": "data/fcus/3550308.geojson",
+      "bytes": 1462648,
+      "gzip_bytes": 347403,
+      "sha256": "606e2f109892aedcfa26fb73a421e11186679b013b34c640bec74bf5dd9c3bf6"
+    },
+    {
+      "path": "data/fcus/3550407.geojson",
+      "bytes": 1013,
+      "gzip_bytes": 423,
+      "sha256": "6c825f3b74f10732dbc0b628c9f6c41b07cb168915fb1332ce6f6c429c2e09bb"
+    },
+    {
+      "path": "data/fcus/3550605.geojson",
+      "bytes": 7056,
+      "gzip_bytes": 1803,
+      "sha256": "3b2f1663889ae97468e501407acb78b0143fb8925ab23862445884610578db11"
+    },
+    {
+      "path": "data/fcus/3550704.geojson",
+      "bytes": 36377,
+      "gzip_bytes": 8805,
+      "sha256": "c45c0b2dda12730f957dafadfbe69242bdb10557c34b9b09e493dbb1f5ed523d"
+    },
+    {
+      "path": "data/fcus/3551009.geojson",
+      "bytes": 43931,
+      "gzip_bytes": 10363,
+      "sha256": "ed692723404be30d26386ed225e4f9722b52c66d7249a6c53edb7641cc2e9dc9"
+    },
+    {
+      "path": "data/fcus/3552205.geojson",
+      "bytes": 30519,
+      "gzip_bytes": 7275,
+      "sha256": "2d7936a695e8e57010bde150ffb2ae7578e4fd7ea1db1dc17c0fc11abb2c8114"
+    },
+    {
+      "path": "data/fcus/3552403.geojson",
+      "bytes": 14831,
+      "gzip_bytes": 3592,
+      "sha256": "3159d78e6ca44011d9f991bda4a66bbb2d3e7a7828343705cdf2cdf94dafa123"
+    },
+    {
+      "path": "data/fcus/3552502.geojson",
+      "bytes": 28283,
+      "gzip_bytes": 7002,
+      "sha256": "de5e69d948445356d1d958af99b0d7dfde6fd4b31f8c41aa07159689304cdece"
+    },
+    {
+      "path": "data/fcus/3552700.geojson",
+      "bytes": 509,
+      "gzip_bytes": 276,
+      "sha256": "d224b58c43ab0a0a7529d0e6373e497c36d3e6918280a8613b3bf081d5f402e0"
+    },
+    {
+      "path": "data/fcus/3552809.geojson",
+      "bytes": 32319,
+      "gzip_bytes": 7644,
+      "sha256": "a9e313d2d77ad83e689002c65ea4bec690758649ce979cdda4cc3cccba1c420c"
+    },
+    {
+      "path": "data/fcus/3554003.geojson",
+      "bytes": 1753,
+      "gzip_bytes": 538,
+      "sha256": "2596ac27e0362fe504e30b3e826f8be0fe3a37b70f385111c03ef4fd36ea3519"
+    },
+    {
+      "path": "data/fcus/3554805.geojson",
+      "bytes": 8865,
+      "gzip_bytes": 2318,
+      "sha256": "62fdf7a06edfdf8d750841be5ea6d861ea45e5799d69b44b248a8b0c2a42886c"
+    },
+    {
+      "path": "data/fcus/3555406.geojson",
+      "bytes": 31022,
+      "gzip_bytes": 8027,
+      "sha256": "24b7279efbb50e29503c71a6653f27819003c935ac3b101f3d6da690bbd47d22"
+    },
+    {
+      "path": "data/fcus/3556503.geojson",
+      "bytes": 5128,
+      "gzip_bytes": 1409,
+      "sha256": "5388b83cf671f9ead793c34640280614ada0dedd1cbe91f4e1278c80d87fecd0"
+    },
+    {
+      "path": "data/fcus/3557006.geojson",
+      "bytes": 10329,
+      "gzip_bytes": 2455,
+      "sha256": "7e89dd814ec02044a1ec8f1293c27066e283ca29c9b261ce80d1190dabe71b7d"
+    },
+    {
+      "path": "data/fcus/4100400.geojson",
+      "bytes": 45403,
+      "gzip_bytes": 10183,
+      "sha256": "26a94f53edf1b447bf10c1dff96472d2fce1eaa0fec682db471ee13116d26070"
+    },
+    {
+      "path": "data/fcus/4101408.geojson",
+      "bytes": 516,
+      "gzip_bytes": 285,
+      "sha256": "8f3622eca9a46711ff6190d820cf0baf6b0118272a921e3b7bf27f2b3093a07c"
+    },
+    {
+      "path": "data/fcus/4101804.geojson",
+      "bytes": 19936,
+      "gzip_bytes": 4497,
+      "sha256": "223ff927ca41005ba4ba586c12dec5c0191230ab9a4457afdcfb0b8a7d76c821"
+    },
+    {
+      "path": "data/fcus/4103107.geojson",
+      "bytes": 5111,
+      "gzip_bytes": 1296,
+      "sha256": "7e611ca5bebbe8c402463049f5014eadde88b83a8bd17b5476fc98af9041470a"
+    },
+    {
+      "path": "data/fcus/4103701.geojson",
+      "bytes": 431,
+      "gzip_bytes": 255,
+      "sha256": "366a7851b7894b5e7a70d4e9e5ea8c10608a942b510252505f08a646c87e0af1"
+    },
+    {
+      "path": "data/fcus/4104006.geojson",
+      "bytes": 14305,
+      "gzip_bytes": 3727,
+      "sha256": "3bc4198788a5f8f6692f14cd693a2b987d1863f024386b1e6be411757c0f5910"
+    },
+    {
+      "path": "data/fcus/4104204.geojson",
+      "bytes": 32461,
+      "gzip_bytes": 7554,
+      "sha256": "43abd6d97f0d4012baee17bdb2905840cee56a78b84c9d26311352df19b51c71"
+    },
+    {
+      "path": "data/fcus/4104253.geojson",
+      "bytes": 16187,
+      "gzip_bytes": 4029,
+      "sha256": "003860b3fa8fd0b5f3dd4edd3a1f88ad37b419731b161dc5b7f7aac456ae35d5"
+    },
+    {
+      "path": "data/fcus/4104303.geojson",
+      "bytes": 1141,
+      "gzip_bytes": 399,
+      "sha256": "237a52382bea855a477223f3db4273acaa0fc9dc11bd1321826b393541f5c6cf"
+    },
+    {
+      "path": "data/fcus/4104428.geojson",
+      "bytes": 1202,
+      "gzip_bytes": 451,
+      "sha256": "5831b27aac116d45879e5b65a55127ae9843f12dde934d464dbff16d47de17e3"
+    },
+    {
+      "path": "data/fcus/4104808.geojson",
+      "bytes": 10242,
+      "gzip_bytes": 2374,
+      "sha256": "708cefa67365a0af5f019479264e2a9c67f06b8bb2068823d25ef2fc949ac98f"
+    },
+    {
+      "path": "data/fcus/4104907.geojson",
+      "bytes": 9807,
+      "gzip_bytes": 2508,
+      "sha256": "1b648d4de8bb31b5e364d8c4c9a1c11d6f98b6a4a5461e6881d8d611638ba522"
+    },
+    {
+      "path": "data/fcus/4105805.geojson",
+      "bytes": 34404,
+      "gzip_bytes": 7950,
+      "sha256": "e4c31472816b72a631d0456bda15e856cae630da728e3727635f8225e9419327"
+    },
+    {
+      "path": "data/fcus/4106209.geojson",
+      "bytes": 6010,
+      "gzip_bytes": 1548,
+      "sha256": "feff201fd27d2d9ffa6f51eb06dee13903a86b3bb04450cf09a2d141bf5894da"
+    },
+    {
+      "path": "data/fcus/4106902.geojson",
+      "bytes": 190207,
+      "gzip_bytes": 43399,
+      "sha256": "98b5ce1cf89f73871d00bc6dcc1d36063e1a2656becc1e047f51427d0e36c48d"
+    },
+    {
+      "path": "data/fcus/4107652.geojson",
+      "bytes": 4730,
+      "gzip_bytes": 1268,
+      "sha256": "ac38e74a2f1bdecab6325452edca900e4af1c4714695ffb5eaac487b9412e817"
+    },
+    {
+      "path": "data/fcus/4108304.geojson",
+      "bytes": 23934,
+      "gzip_bytes": 5560,
+      "sha256": "42b3af8c297e9ff1b94845b41d20abead8f8bed4f5e8249cebcbf1e4c7f688a7"
+    },
+    {
+      "path": "data/fcus/4108403.geojson",
+      "bytes": 7191,
+      "gzip_bytes": 1822,
+      "sha256": "ec900328e5888999ed432ee82a5fe0d96a1639f120beca009b55abb5004b27aa"
+    },
+    {
+      "path": "data/fcus/4109401.geojson",
+      "bytes": 9061,
+      "gzip_bytes": 2301,
+      "sha256": "79134b43f1bd1a1bdc803c9b8725f842a3b569dab040914e17dcd033a33bcfaa"
+    },
+    {
+      "path": "data/fcus/4109807.geojson",
+      "bytes": 550,
+      "gzip_bytes": 286,
+      "sha256": "0c04fe666e13d5cf34ab1ed1702ec9af583adbeba5f48b5584b121abb0d23f4b"
+    },
+    {
+      "path": "data/fcus/4110201.geojson",
+      "bytes": 480,
+      "gzip_bytes": 273,
+      "sha256": "cf46a18019bad1b7712202c53de9dfa6afe776ab007c32129d805e6430ea423e"
+    },
+    {
+      "path": "data/fcus/4110706.geojson",
+      "bytes": 2495,
+      "gzip_bytes": 684,
+      "sha256": "66af209da1b45cdaa3232a3ad7353e4c778a73c4e0d51d2e04c90cbdba84c35d"
+    },
+    {
+      "path": "data/fcus/4111258.geojson",
+      "bytes": 10105,
+      "gzip_bytes": 2506,
+      "sha256": "fc98b9c6bf6335ae3bbc87fc4d2abd721f4fa29d4a54b0acda914b1d7e8cc4f4"
+    },
+    {
+      "path": "data/fcus/4112702.geojson",
+      "bytes": 1037,
+      "gzip_bytes": 392,
+      "sha256": "ddf5953d32b4d9af77b1ed28859c9b2424b9e7c3e48740f38a203d5dd666bad4"
+    },
+    {
+      "path": "data/fcus/4113700.geojson",
+      "bytes": 30246,
+      "gzip_bytes": 7372,
+      "sha256": "3b47387f9e2414de8f18fd2d6cf513c6f0af25b9e3971e6faf73220cb2e14392"
+    },
+    {
+      "path": "data/fcus/4114302.geojson",
+      "bytes": 4430,
+      "gzip_bytes": 1191,
+      "sha256": "450c3b9cd33698c04c20007d8cac3ca9924fad861892249cf892e7845264fce0"
+    },
+    {
+      "path": "data/fcus/4115705.geojson",
+      "bytes": 6146,
+      "gzip_bytes": 1540,
+      "sha256": "641c501aab48ce5d199ce881f313ac9807102fb7be506e1df5c62db81ff71ef2"
+    },
+    {
+      "path": "data/fcus/4118204.geojson",
+      "bytes": 36174,
+      "gzip_bytes": 8113,
+      "sha256": "77a22f9ba845836c9da5a3d97d3e2432592da750b8dd665fbc1b826343394500"
+    },
+    {
+      "path": "data/fcus/4118501.geojson",
+      "bytes": 480,
+      "gzip_bytes": 267,
+      "sha256": "2dde11587512b1c70768f42624890615f09827263bfb595e5780a939b877dab6"
+    },
+    {
+      "path": "data/fcus/4119152.geojson",
+      "bytes": 2888,
+      "gzip_bytes": 871,
+      "sha256": "714094a381a94bd2c779e1b291d7aa4f8504bbc3c4e9e8ae00e8de457dccf121"
+    },
+    {
+      "path": "data/fcus/4119301.geojson",
+      "bytes": 2089,
+      "gzip_bytes": 679,
+      "sha256": "28867bd71f1ed9429dda7f04259851d4ac25a89eed0dfa85af197f9a4099f87e"
+    },
+    {
+      "path": "data/fcus/4119509.geojson",
+      "bytes": 11335,
+      "gzip_bytes": 2753,
+      "sha256": "014be84c685d14fe4c863adae2335ad757944b9e5e2f1b4b8d462e046e9bb912"
+    },
+    {
+      "path": "data/fcus/4119905.geojson",
+      "bytes": 63717,
+      "gzip_bytes": 14984,
+      "sha256": "00611fd3379b083bb8f5a626dcf455eb1bf4fa604797b2d2ee41ba0af625a4bc"
+    },
+    {
+      "path": "data/fcus/4119954.geojson",
+      "bytes": 5741,
+      "gzip_bytes": 1478,
+      "sha256": "d658041c9a1a419c05cfcf81b9a6967317b9167fefddf5898b76f3a487f681de"
+    },
+    {
+      "path": "data/fcus/4120804.geojson",
+      "bytes": 4365,
+      "gzip_bytes": 1179,
+      "sha256": "14ed47610268fe126ad48f9e1e7b027c6caa8de0fe499b6b305bd615b5c3c879"
+    },
+    {
+      "path": "data/fcus/4122206.geojson",
+      "bytes": 17793,
+      "gzip_bytes": 4131,
+      "sha256": "b2c8665bd48eac07ec03c5ad78e366114fd66f953818b24cecf4f706c2b73c54"
+    },
+    {
+      "path": "data/fcus/4122404.geojson",
+      "bytes": 705,
+      "gzip_bytes": 327,
+      "sha256": "5c476f0899ffbc7c53b5af8649c764c9d2173243c6f3eef3f9141386890032e6"
+    },
+    {
+      "path": "data/fcus/4125506.geojson",
+      "bytes": 44273,
+      "gzip_bytes": 10340,
+      "sha256": "35e8011072e1e20ae0c1e5f23426d170f22da866ba43c955fefd0334ac74f99c"
+    },
+    {
+      "path": "data/fcus/4127106.geojson",
+      "bytes": 16706,
+      "gzip_bytes": 4016,
+      "sha256": "eeb6282f208d31aa3b04abc32c9a83bfe202bff41088d83c44e2bb4711275472"
+    },
+    {
+      "path": "data/fcus/4127965.geojson",
+      "bytes": 1999,
+      "gzip_bytes": 633,
+      "sha256": "a5708b7f6103b8708c131105b77e781776d24ee669ea5b754da2682c90206752"
+    },
+    {
+      "path": "data/fcus/4128104.geojson",
+      "bytes": 2187,
+      "gzip_bytes": 691,
+      "sha256": "f523a6b9a39ac4ffc5728a66b333b82323a7daaa3d4d81ad5780ce9c589505fc"
+    },
+    {
+      "path": "data/fcus/4128203.geojson",
+      "bytes": 2977,
+      "gzip_bytes": 869,
+      "sha256": "7199b5928dc307955174d8f98d914da45717876bab38f038b04caf8be000e7cd"
+    },
+    {
+      "path": "data/fcus/4128708.geojson",
+      "bytes": 453,
+      "gzip_bytes": 264,
+      "sha256": "b41f3e4c808500a32e17fac138f588293bf51caa1a1bbaab6d047b8c24587e17"
+    },
+    {
+      "path": "data/fcus/4201307.geojson",
+      "bytes": 462,
+      "gzip_bytes": 272,
+      "sha256": "9ca6a4a9f81420a136aef9dd5702a98f5e3efbe0a7833910d7efe8d0da82a7cd"
+    },
+    {
+      "path": "data/fcus/4202008.geojson",
+      "bytes": 2207,
+      "gzip_bytes": 696,
+      "sha256": "9336ce373cbb4cbab5d964311da49da8300ec28ad18ce193c0fcb769d601aa3d"
+    },
+    {
+      "path": "data/fcus/4202305.geojson",
+      "bytes": 5150,
+      "gzip_bytes": 1407,
+      "sha256": "6e0491dff313d6ca019fe996053b5f1a1a44ca70879a3ad2042c7857633fb0ee"
+    },
+    {
+      "path": "data/fcus/4202404.geojson",
+      "bytes": 70699,
+      "gzip_bytes": 16835,
+      "sha256": "4b1aec404592c5a7ca808439e2f88b3f7a08870346f0a966b903c89f0f22afbc"
+    },
+    {
+      "path": "data/fcus/4202800.geojson",
+      "bytes": 536,
+      "gzip_bytes": 292,
+      "sha256": "effbd40a8f12af966facfd4271451c5601761e772c1671108c05861d8e34ec12"
+    },
+    {
+      "path": "data/fcus/4203204.geojson",
+      "bytes": 504,
+      "gzip_bytes": 279,
+      "sha256": "31f40d5514f8ccefb25da09fc01b0f9d469354cfbed08448ac513a65ca5cc6a0"
+    },
+    {
+      "path": "data/fcus/4204202.geojson",
+      "bytes": 8992,
+      "gzip_bytes": 2296,
+      "sha256": "75d2baddfafa2b7d5ef70c0cbb651a8c656aa5360e78d38f692b7f10f899c02e"
+    },
+    {
+      "path": "data/fcus/4204400.geojson",
+      "bytes": 893,
+      "gzip_bytes": 362,
+      "sha256": "6e7321c9081f1bfffd19710d763ea539a1c7062a31f3355b94046c21c1f31c8c"
+    },
+    {
+      "path": "data/fcus/4205001.geojson",
+      "bytes": 3977,
+      "gzip_bytes": 1079,
+      "sha256": "40f6bd2df47936527d8ff9e25afeea8dcdccfcd761ee39ac5e92aa543f90f651"
+    },
+    {
+      "path": "data/fcus/4205407.geojson",
+      "bytes": 41727,
+      "gzip_bytes": 9703,
+      "sha256": "25522d8e2d2e2ad477c91a98278e2f10dcf7c086cc920534501f7fc0e5d9447f"
+    },
+    {
+      "path": "data/fcus/4205902.geojson",
+      "bytes": 2923,
+      "gzip_bytes": 874,
+      "sha256": "f7d87a25fd513303671da09471e692b065ac034af184b597225e18be129ba89a"
+    },
+    {
+      "path": "data/fcus/4206702.geojson",
+      "bytes": 1209,
+      "gzip_bytes": 480,
+      "sha256": "fbc2937c4117ce044a01f3a4227edad27c1e3bc89c3f5b8d0ea9d98f7594d65a"
+    },
+    {
+      "path": "data/fcus/4207106.geojson",
+      "bytes": 594,
+      "gzip_bytes": 297,
+      "sha256": "d287ffb85d8bac9cd450974f8e3dd459a9fd35c0bdb1c356de2bccb55a54abac"
+    },
+    {
+      "path": "data/fcus/4208203.geojson",
+      "bytes": 5134,
+      "gzip_bytes": 1364,
+      "sha256": "6e87e5a89ff1dee672a7436061d6e5b5a945f0ae406e895ff94e549c4f9712f1"
+    },
+    {
+      "path": "data/fcus/4209003.geojson",
+      "bytes": 408,
+      "gzip_bytes": 248,
+      "sha256": "a7d48d30b29f65c75a8ffad0684e7ec3471cbee832a2564b0790d6b78d73febf"
+    },
+    {
+      "path": "data/fcus/4209102.geojson",
+      "bytes": 7218,
+      "gzip_bytes": 1847,
+      "sha256": "abf9e3a858e7657dc7d3e4290ecb90cbfb69654f5cec95cd7aafc42dd648234e"
+    },
+    {
+      "path": "data/fcus/4209300.geojson",
+      "bytes": 10759,
+      "gzip_bytes": 2696,
+      "sha256": "e33c88def74e8258cc573a2605e4dd9c2770d66cde036db5f5b115647f49dc37"
+    },
+    {
+      "path": "data/fcus/4209409.geojson",
+      "bytes": 4966,
+      "gzip_bytes": 1297,
+      "sha256": "1b4d6a389877efac93336d6fa3928b5c5e032d074ba3287514a6d9c9dab84ba9"
+    },
+    {
+      "path": "data/fcus/4211306.geojson",
+      "bytes": 1419,
+      "gzip_bytes": 424,
+      "sha256": "c7e99ab4135ca8512c18ff6976a96a6fdd848c5b326114bca5fe60b2aa6d5c1b"
+    },
+    {
+      "path": "data/fcus/4211900.geojson",
+      "bytes": 2759,
+      "gzip_bytes": 836,
+      "sha256": "5483daaf2f94b536d3ba35ca1422e3ecea8a07cbc9856151051e281f5830b44e"
+    },
+    {
+      "path": "data/fcus/4212502.geojson",
+      "bytes": 1077,
+      "gzip_bytes": 406,
+      "sha256": "8aea95c2b36126b1ac2767f42e1f93db312bd028d7d945b0c20886d2b93dcfc8"
+    },
+    {
+      "path": "data/fcus/4212809.geojson",
+      "bytes": 412,
+      "gzip_bytes": 249,
+      "sha256": "74dcc4ab1bcfa58208920c5ef4e7612d196a4a0d95f6c755d2d16d2ca31671bc"
+    },
+    {
+      "path": "data/fcus/4216602.geojson",
+      "bytes": 9595,
+      "gzip_bytes": 2470,
+      "sha256": "898e3aca6ba03fbd7b4808c6052d3c46003bbb34396eb4a8e272eaa198100fb8"
+    },
+    {
+      "path": "data/fcus/4217204.geojson",
+      "bytes": 891,
+      "gzip_bytes": 377,
+      "sha256": "9d59420cf7352ff306f893ed5ebe24064d575b7dc1d9fa30515a0ac82218a6ff"
+    },
+    {
+      "path": "data/fcus/4218707.geojson",
+      "bytes": 4620,
+      "gzip_bytes": 1240,
+      "sha256": "b61442040124d61b2207ed126210a0b5d522804e62166915ba77f0dc09bf1d0d"
+    },
+    {
+      "path": "data/fcus/4218806.geojson",
+      "bytes": 582,
+      "gzip_bytes": 291,
+      "sha256": "5943f60c039de0582637c5834854ff5c6caca5c0c37eee4b74a0e1ef2d952e66"
+    },
+    {
+      "path": "data/fcus/4219101.geojson",
+      "bytes": 410,
+      "gzip_bytes": 254,
+      "sha256": "68a7e8aa503e5f32d6a9ef6ccd57c3d29e7f4583e96f513d8f00fb2eef687511"
+    },
+    {
+      "path": "data/fcus/4219705.geojson",
+      "bytes": 1318,
+      "gzip_bytes": 440,
+      "sha256": "26be9c08a301ada9baa2461292a6ea822da18ed2caa2b7360026694a27f527f2"
+    },
+    {
+      "path": "data/fcus/4300406.geojson",
+      "bytes": 2221,
+      "gzip_bytes": 689,
+      "sha256": "c5e25fe6062c63c9d225464850c7755c06bbc16c80385365c1ed061e2b57e5ad"
+    },
+    {
+      "path": "data/fcus/4300604.geojson",
+      "bytes": 17767,
+      "gzip_bytes": 4377,
+      "sha256": "defe5ee5c7081788facb6731a63a78443b073e77f21b61ed8721ce9895fffdc1"
+    },
+    {
+      "path": "data/fcus/4301057.geojson",
+      "bytes": 1017,
+      "gzip_bytes": 399,
+      "sha256": "127de1b2842f42d63b934f9628fc928461e33424c525d46a01205367f8768a08"
+    },
+    {
+      "path": "data/fcus/4301602.geojson",
+      "bytes": 3712,
+      "gzip_bytes": 976,
+      "sha256": "3051fdb724d41f39c0e2a46f949222286ec9b36a27ab8966090ab83036a3d059"
+    },
+    {
+      "path": "data/fcus/4302105.geojson",
+      "bytes": 9783,
+      "gzip_bytes": 2247,
+      "sha256": "c1e274a3f06a7f251decfc731f94b2c25ee712613f9b9a674f29d8c1eefb23fd"
+    },
+    {
+      "path": "data/fcus/4302402.geojson",
+      "bytes": 1861,
+      "gzip_bytes": 591,
+      "sha256": "34574a14330e43eb731e10c5274d383424a828b35867d9b47e8e8387401cff3a"
+    },
+    {
+      "path": "data/fcus/4303004.geojson",
+      "bytes": 2379,
+      "gzip_bytes": 715,
+      "sha256": "c6f617d00c96ba229fa29dd6651e5ea18506566fb1643116f076a14ff7b8de3c"
+    },
+    {
+      "path": "data/fcus/4303103.geojson",
+      "bytes": 7036,
+      "gzip_bytes": 1952,
+      "sha256": "d9e46e38f1abc09073f3be81539619f8b24342a21d1edd3e5a5fb77bf2a0b9ec"
+    },
+    {
+      "path": "data/fcus/4303509.geojson",
+      "bytes": 2204,
+      "gzip_bytes": 739,
+      "sha256": "565377352c28337fff94bed736b941d01f35114d1e7e9d353c945a022fc1c724"
+    },
+    {
+      "path": "data/fcus/4303905.geojson",
+      "bytes": 3677,
+      "gzip_bytes": 983,
+      "sha256": "40790e431e22f958321ef6be3aeecd432b792884ed53fdaca7112505915bea17"
+    },
+    {
+      "path": "data/fcus/4304358.geojson",
+      "bytes": 3571,
+      "gzip_bytes": 918,
+      "sha256": "8f2e6b03e2cd93cd06fbf33a9b3657aea68d7775245071f03cfe443215909843"
+    },
+    {
+      "path": "data/fcus/4304408.geojson",
+      "bytes": 2383,
+      "gzip_bytes": 730,
+      "sha256": "16c7296bf83b66bbdebcabeab08973e62447b422b078238352d8912992d183d8"
+    },
+    {
+      "path": "data/fcus/4304507.geojson",
+      "bytes": 1915,
+      "gzip_bytes": 614,
+      "sha256": "58b735aa8930668d659b3bf186d8c41c22a6a5d28d6acb566217395530b9bcaa"
+    },
+    {
+      "path": "data/fcus/4304606.geojson",
+      "bytes": 12212,
+      "gzip_bytes": 2809,
+      "sha256": "007a1df3abb62365ce26cf051ff48595725b9d6a2d3f95b932fe63f2b8437445"
+    },
+    {
+      "path": "data/fcus/4304630.geojson",
+      "bytes": 3041,
+      "gzip_bytes": 871,
+      "sha256": "aac3e0a21f42cb20f4709c7d39f1126ddc242a05cbf5e1ba46c08679950447a4"
+    },
+    {
+      "path": "data/fcus/4304663.geojson",
+      "bytes": 2067,
+      "gzip_bytes": 634,
+      "sha256": "ae1d0036ee1c37270e010859c680cacffb7b26d0b9cd04c758d62799ae6142e7"
+    },
+    {
+      "path": "data/fcus/4304705.geojson",
+      "bytes": 4987,
+      "gzip_bytes": 1306,
+      "sha256": "7c8238825c8feeb8784fc3f374523451f756b149599642f0f04c37cdf427683d"
+    },
+    {
+      "path": "data/fcus/4305108.geojson",
+      "bytes": 27867,
+      "gzip_bytes": 6606,
+      "sha256": "69d5d0e1dc020eed704469e654b5f69dac5ecf27326a28dcbb7171cfb5022972"
+    },
+    {
+      "path": "data/fcus/4306056.geojson",
+      "bytes": 549,
+      "gzip_bytes": 300,
+      "sha256": "27bee749520f435409a3db7f44ecceb9cb4a9a3f7dbf06426759e37eb27b6f33"
+    },
+    {
+      "path": "data/fcus/4306767.geojson",
+      "bytes": 5582,
+      "gzip_bytes": 1314,
+      "sha256": "6c6b500c8c4c8570bffdc3fa23142284c918f022d5ee0a93953bf08322d94725"
+    },
+    {
+      "path": "data/fcus/4307005.geojson",
+      "bytes": 4205,
+      "gzip_bytes": 1156,
+      "sha256": "20fd2a70c25863a0cd52dab1233a8415f564537450334b652649979e89a1b19b"
+    },
+    {
+      "path": "data/fcus/4307609.geojson",
+      "bytes": 1957,
+      "gzip_bytes": 572,
+      "sha256": "001b0d71fa023a5cb3160270406dfafde38ce90c6125588c2ff055f371b7e643"
+    },
+    {
+      "path": "data/fcus/4307708.geojson",
+      "bytes": 3044,
+      "gzip_bytes": 881,
+      "sha256": "07ea287a98665d73e7cacfccfeae6983eac94c30366bbbc1ac52162da06a7c8d"
+    },
+    {
+      "path": "data/fcus/4307906.geojson",
+      "bytes": 5177,
+      "gzip_bytes": 1390,
+      "sha256": "db20034a4ba72a877da0bcba126dcec7bcd77a7a80a819bfebe72d562bd79275"
+    },
+    {
+      "path": "data/fcus/4309100.geojson",
+      "bytes": 925,
+      "gzip_bytes": 381,
+      "sha256": "9b96ca649273ec4fd7f79dbb5044ae10378a88fbee149f7e8cd806a82add5232"
+    },
+    {
+      "path": "data/fcus/4309209.geojson",
+      "bytes": 11665,
+      "gzip_bytes": 2745,
+      "sha256": "099bceda6fbd03e88419886f464e75fb51d10f522d69859c6cabce386d1412d3"
+    },
+    {
+      "path": "data/fcus/4309308.geojson",
+      "bytes": 14187,
+      "gzip_bytes": 3168,
+      "sha256": "cd668ad3e40e42ead18c7f4aa8d9f22762e3442a4e9845d1e6d893f20fdca6d8"
+    },
+    {
+      "path": "data/fcus/4310108.geojson",
+      "bytes": 4177,
+      "gzip_bytes": 1073,
+      "sha256": "c04bd35433b9e6d2ea4e01067e2eb611fed2bab1f37dafce8a5efd19eb0dd129"
+    },
+    {
+      "path": "data/fcus/4310330.geojson",
+      "bytes": 502,
+      "gzip_bytes": 279,
+      "sha256": "af495f7005e6fdb2c5ddeffad7251b3194f03550890e6e3b7ee9de950f300126"
+    },
+    {
+      "path": "data/fcus/4312401.geojson",
+      "bytes": 5649,
+      "gzip_bytes": 1617,
+      "sha256": "2b25de470428755650ef652c693bd9e850aca5dbd6e4d99952c59658de64f272"
+    },
+    {
+      "path": "data/fcus/4313060.geojson",
+      "bytes": 2757,
+      "gzip_bytes": 751,
+      "sha256": "a138d5dd6a18a7d8031560b3b98194286666e53fd4fde030f610fe9ca68fd7a0"
+    },
+    {
+      "path": "data/fcus/4313375.geojson",
+      "bytes": 699,
+      "gzip_bytes": 341,
+      "sha256": "1f46345dabf9c8f6cbe2cb807be2c4793734e0628d4c6729064135570dcc5405"
+    },
+    {
+      "path": "data/fcus/4313409.geojson",
+      "bytes": 37941,
+      "gzip_bytes": 8419,
+      "sha256": "ed24b5848498ca9b5cebd0ae4eadb41122c69489e3fa0608c8fdf5b669c7d097"
+    },
+    {
+      "path": "data/fcus/4313508.geojson",
+      "bytes": 648,
+      "gzip_bytes": 316,
+      "sha256": "926d8ea544f577195c43e97e094d7e8f8fe83750c4d816edb00341614b4552ff"
+    },
+    {
+      "path": "data/fcus/4313656.geojson",
+      "bytes": 985,
+      "gzip_bytes": 386,
+      "sha256": "f37c9a55593136b7188ebccc14502dd86311adf8ae3100ad0cdedf00723c7d19"
+    },
+    {
+      "path": "data/fcus/4314050.geojson",
+      "bytes": 4723,
+      "gzip_bytes": 1293,
+      "sha256": "baa2447a629779db4bdb3ed33afc5917be3247465a6b193b2e3bbc2886649e03"
+    },
+    {
+      "path": "data/fcus/4314100.geojson",
+      "bytes": 8587,
+      "gzip_bytes": 2125,
+      "sha256": "7808fad604735dc539f44e3ce3a6b4a1132ddd7f495c7f9c29138b66d307f191"
+    },
+    {
+      "path": "data/fcus/4314407.geojson",
+      "bytes": 25800,
+      "gzip_bytes": 6138,
+      "sha256": "8bc59581cfc7176e07a7f8cccfcf3668ee497074ca94490e911fc2198791f053"
+    },
+    {
+      "path": "data/fcus/4314803.geojson",
+      "bytes": 5076,
+      "gzip_bytes": 1396,
+      "sha256": "c3fb1bbcd2e006266e1300953565986eb398791a73d472c24f3cde8bdfb87bd8"
+    },
+    {
+      "path": "data/fcus/4314902.geojson",
+      "bytes": 137128,
+      "gzip_bytes": 33021,
+      "sha256": "62a8fcd410e2ced9251b3f5769ffdefcc8b8b98a8674a4156593b3aae518f099"
+    },
+    {
+      "path": "data/fcus/4315602.geojson",
+      "bytes": 7898,
+      "gzip_bytes": 2032,
+      "sha256": "28f3a807bff6c01c91a82373e68b39b9130714a1a6d28626e23c07bfba8e46cd"
+    },
+    {
+      "path": "data/fcus/4316808.geojson",
+      "bytes": 1266,
+      "gzip_bytes": 450,
+      "sha256": "aaf3f3cf838bdaa161538452a9ab556b26436a1d741dbf7736cdba1f662cfeb8"
+    },
+    {
+      "path": "data/fcus/4316907.geojson",
+      "bytes": 8713,
+      "gzip_bytes": 2175,
+      "sha256": "a771bdade074cb26cb5873fa33f936529dc9cc109e6845e2454a4d863e681c5d"
+    },
+    {
+      "path": "data/fcus/4317202.geojson",
+      "bytes": 368,
+      "gzip_bytes": 241,
+      "sha256": "757b1166b88469a2863377f723c3f5e4a053a015ad39df48f48010b541434fe6"
+    },
+    {
+      "path": "data/fcus/4317608.geojson",
+      "bytes": 2602,
+      "gzip_bytes": 699,
+      "sha256": "7c9c5c657b5ae60b0f4aa1f24b3d4d893a45435da235467cc6977b9865484e76"
+    },
+    {
+      "path": "data/fcus/4318002.geojson",
+      "bytes": 3620,
+      "gzip_bytes": 1080,
+      "sha256": "6bc2249d8a8af456b7b484f316e8b4d1177f2a2a1a9a44761a033296bf44c972"
+    },
+    {
+      "path": "data/fcus/4318705.geojson",
+      "bytes": 16259,
+      "gzip_bytes": 3804,
+      "sha256": "f791d3a0f41e0deb6432af0de707059948270d5c1c927718af88adabf6219381"
+    },
+    {
+      "path": "data/fcus/4319901.geojson",
+      "bytes": 4626,
+      "gzip_bytes": 1089,
+      "sha256": "af12ee5f0bf16433a86cacb1cf6e1b2e5f8284ff0d4b05c3c4d110eca41f9fa7"
+    },
+    {
+      "path": "data/fcus/4320008.geojson",
+      "bytes": 8066,
+      "gzip_bytes": 2035,
+      "sha256": "f84972000e766b3bf0042e56f46da8f65506bebef0e2387cd29d80a7bd1a0032"
+    },
+    {
+      "path": "data/fcus/4321105.geojson",
+      "bytes": 1278,
+      "gzip_bytes": 473,
+      "sha256": "7f1a2660c9b7cbc8c163162c24eeff08e2a1988966331b829244f63021c0f17b"
+    },
+    {
+      "path": "data/fcus/4321204.geojson",
+      "bytes": 3258,
+      "gzip_bytes": 851,
+      "sha256": "c5e458784925924c13ccd4433ea54a1efa577eb38b3ee54ffc77a92af7f7ba9c"
+    },
+    {
+      "path": "data/fcus/4321501.geojson",
+      "bytes": 1233,
+      "gzip_bytes": 419,
+      "sha256": "60f6c9bec482561c4c790996b6d21d9cd2805934634936df840cf41f8502108d"
+    },
+    {
+      "path": "data/fcus/4321600.geojson",
+      "bytes": 2001,
+      "gzip_bytes": 643,
+      "sha256": "22fa3aa021aee4ccd1e994ed1eda800bc844aa866fb58f38d66a36a800d95d52"
+    },
+    {
+      "path": "data/fcus/4321709.geojson",
+      "bytes": 1134,
+      "gzip_bytes": 431,
+      "sha256": "9086970d1b9351bd91e1e8fea6feb30d0cb4bd58fdc9a4b6d1e547d14cb30267"
+    },
+    {
+      "path": "data/fcus/4322400.geojson",
+      "bytes": 14585,
+      "gzip_bytes": 3312,
+      "sha256": "bdfc61a53b7ac8f1ec267ce5b646605fbec7f6f22aa4ef1718009fd01441bf28"
+    },
+    {
+      "path": "data/fcus/4322509.geojson",
+      "bytes": 1809,
+      "gzip_bytes": 564,
+      "sha256": "d3edffed6be194203ec1dd9cbdf202f0ca4491dcbbc62c17fe07298ab62ac6ea"
+    },
+    {
+      "path": "data/fcus/4323002.geojson",
+      "bytes": 29900,
+      "gzip_bytes": 7092,
+      "sha256": "18727216623f62e4fcbbc9dd56a116420e4fe5a0fc173cf7aced3f5884dd6e42"
+    },
+    {
+      "path": "data/fcus/4323804.geojson",
+      "bytes": 550,
+      "gzip_bytes": 285,
+      "sha256": "54675b8140b17007697960132a77ff013cf8eb67d3000388684426262b162daa"
+    },
+    {
+      "path": "data/fcus/5001102.geojson",
+      "bytes": 2181,
+      "gzip_bytes": 715,
+      "sha256": "2995484479aef8717ea63e18a9d6da376144f405e2a93f593b2aa4005df7b689"
+    },
+    {
+      "path": "data/fcus/5002704.geojson",
+      "bytes": 15193,
+      "gzip_bytes": 3453,
+      "sha256": "4ff717040d5e10563c0c43f87c30f9cd3adf62fa49637952f727c35cf5434738"
+    },
+    {
+      "path": "data/fcus/5003207.geojson",
+      "bytes": 4106,
+      "gzip_bytes": 1103,
+      "sha256": "b19fdf3e4af0e883fe1f4c293e74e6478e706cf6919f12d600f2aff988f1c1e3"
+    },
+    {
+      "path": "data/fcus/5003702.geojson",
+      "bytes": 2318,
+      "gzip_bytes": 656,
+      "sha256": "7d92bc598566643d6bed1ae45e53bd08e35b36617ef822378503ea670173647f"
+    },
+    {
+      "path": "data/fcus/5006259.geojson",
+      "bytes": 361,
+      "gzip_bytes": 237,
+      "sha256": "d5f469230667fb90f8612c550342bbe0de92575c1eeac1bccd4b7efea684533c"
+    },
+    {
+      "path": "data/fcus/5006606.geojson",
+      "bytes": 738,
+      "gzip_bytes": 339,
+      "sha256": "0fb9b8ad1d9aaac7914db0dfd56a7edb384444f3a0fd44c23a995b99f0836442"
+    },
+    {
+      "path": "data/fcus/5007901.geojson",
+      "bytes": 512,
+      "gzip_bytes": 288,
+      "sha256": "bc8f07451f8657b0f119f15ad7f69b193e14f8c59268757314d65b86d4bf8030"
+    },
+    {
+      "path": "data/fcus/5008305.geojson",
+      "bytes": 1147,
+      "gzip_bytes": 427,
+      "sha256": "cda200aac4677e38e041f52f5741f92fdd7bfb883c6a7a990a7ffc765dbe940d"
+    },
+    {
+      "path": "data/fcus/5102504.geojson",
+      "bytes": 553,
+      "gzip_bytes": 289,
+      "sha256": "ec58f1ca7d63126fe6de0eb1454c7f0bb3b2c4212a37b5f983ee3271e7408af5"
+    },
+    {
+      "path": "data/fcus/5103403.geojson",
+      "bytes": 72749,
+      "gzip_bytes": 18056,
+      "sha256": "f9d5668a2262db3b1c2622c6521930125097b65084cf30add127b2d9881dd687"
+    },
+    {
+      "path": "data/fcus/5107602.geojson",
+      "bytes": 2102,
+      "gzip_bytes": 633,
+      "sha256": "3ea3483c5fa41b598fce4b37fa044d2aae85897aba934b957896fbb8e2f0e036"
+    },
+    {
+      "path": "data/fcus/5107909.geojson",
+      "bytes": 1094,
+      "gzip_bytes": 388,
+      "sha256": "85605d30edd75df225a9309beb3647cf63b0c5deeebf871888622f2893756bf4"
+    },
+    {
+      "path": "data/fcus/5108402.geojson",
+      "bytes": 7416,
+      "gzip_bytes": 2017,
+      "sha256": "fad2b0c045e7dae9867fc6b84a2615367f566145386d008654e31d02c1757237"
+    },
+    {
+      "path": "data/fcus/5200050.geojson",
+      "bytes": 698,
+      "gzip_bytes": 341,
+      "sha256": "d8a41e2233659c9fffa19b9f0c91daf1d4a84b63249ef7ffd21a060c1f3c079b"
+    },
+    {
+      "path": "data/fcus/5200258.geojson",
+      "bytes": 13002,
+      "gzip_bytes": 3384,
+      "sha256": "b6744c6d164ffa5c46c9a8a0500dd5fc215531c7ff8e44c1a97acb22cd3b4f2c"
+    },
+    {
+      "path": "data/fcus/5201108.geojson",
+      "bytes": 7375,
+      "gzip_bytes": 1893,
+      "sha256": "3a17ec490b91a1d6070fa05c2beeb8f6bb8313362a3783fba2def148f288823e"
+    },
+    {
+      "path": "data/fcus/5201405.geojson",
+      "bytes": 9517,
+      "gzip_bytes": 2391,
+      "sha256": "b9821b551a638d33a3b90b5101e77b029bf7e235dcafa6f310a2fa5db1b7f359"
+    },
+    {
+      "path": "data/fcus/5201702.geojson",
+      "bytes": 2029,
+      "gzip_bytes": 651,
+      "sha256": "2c88a03bbd64288ff7b0334abd8c0b0ae96005b772bbc7c8781cdd9f7e854b5a"
+    },
+    {
+      "path": "data/fcus/5204508.geojson",
+      "bytes": 8356,
+      "gzip_bytes": 2265,
+      "sha256": "4b011c8ce639877fa827edda6151e4952aad20cc549ce97c8541ccb69ecc263a"
+    },
+    {
+      "path": "data/fcus/5205513.geojson",
+      "bytes": 1700,
+      "gzip_bytes": 543,
+      "sha256": "4073eacd4839acaeae3c358a7d414c457b664910b439c79ff4bfab2fbd56d8c5"
+    },
+    {
+      "path": "data/fcus/5206206.geojson",
+      "bytes": 2183,
+      "gzip_bytes": 695,
+      "sha256": "fa8c2b8ddb6b42a8e832f27ea10140b4b30a6dbfa6b1fa5c27b3ed2d79ce0162"
+    },
+    {
+      "path": "data/fcus/5208004.geojson",
+      "bytes": 1727,
+      "gzip_bytes": 539,
+      "sha256": "be4e267b1160feb0a207cc0edfdef51757fde47de369335813ee54a4091b9beb"
+    },
+    {
+      "path": "data/fcus/5208707.geojson",
+      "bytes": 62082,
+      "gzip_bytes": 14582,
+      "sha256": "5008ccd8ca604d72b5547854f1a9b240b35c5c843cd2dfcc8e5eaedef7ed2008"
+    },
+    {
+      "path": "data/fcus/5209200.geojson",
+      "bytes": 436,
+      "gzip_bytes": 259,
+      "sha256": "24ee25b8a23aaee4ae66fcd1e5e6f69fea0eb77f95e3788e99e82f7109cb0090"
+    },
+    {
+      "path": "data/fcus/5210406.geojson",
+      "bytes": 1980,
+      "gzip_bytes": 633,
+      "sha256": "70eee8830bbce6205e9bebc3cbc285e4aa9c5f4303bafec92b5badf02d41f1e3"
+    },
+    {
+      "path": "data/fcus/5211503.geojson",
+      "bytes": 861,
+      "gzip_bytes": 393,
+      "sha256": "e9abeb3f3e647108e444dc7f5e56d05ee7ed89bd7edd40ed5cfb70f239bb16ca"
+    },
+    {
+      "path": "data/fcus/5211909.geojson",
+      "bytes": 1482,
+      "gzip_bytes": 537,
+      "sha256": "4934eb3b90a7259eca80a1b5713378d7917ef7216d3ed946fd15948b63e9a25d"
+    },
+    {
+      "path": "data/fcus/5212501.geojson",
+      "bytes": 7448,
+      "gzip_bytes": 1981,
+      "sha256": "377e660bc0a6e509143184cc20aab42ad374ce3fef3562b0da96a2547ce178d7"
+    },
+    {
+      "path": "data/fcus/5213053.geojson",
+      "bytes": 1550,
+      "gzip_bytes": 543,
+      "sha256": "63ea64fcd6eddaa08275c2420cd32ad3c4535b8bec866a5fa7d8dba414e8f175"
+    },
+    {
+      "path": "data/fcus/5213103.geojson",
+      "bytes": 3149,
+      "gzip_bytes": 982,
+      "sha256": "cff60bb7feb30bb49c62991a9eae1e768d894e5b04565d1865715ef2834cf6e1"
+    },
+    {
+      "path": "data/fcus/5215231.geojson",
+      "bytes": 13231,
+      "gzip_bytes": 3300,
+      "sha256": "9e4d28b11716b3df9626e2d54273d3413b84058610e82a36c40ff10367fa3bba"
+    },
+    {
+      "path": "data/fcus/5215603.geojson",
+      "bytes": 1084,
+      "gzip_bytes": 444,
+      "sha256": "653821e3cdcf18552bb2e3000bcc98666f36ff8e80456bdeb64ca2021cda846e"
+    },
+    {
+      "path": "data/fcus/5217609.geojson",
+      "bytes": 6310,
+      "gzip_bytes": 1630,
+      "sha256": "52eb0457def5fdd9ff0aa12f4c644342a4e4fdb7f4e3d9bfe28b1ef57effa067"
+    },
+    {
+      "path": "data/fcus/5218805.geojson",
+      "bytes": 4304,
+      "gzip_bytes": 1162,
+      "sha256": "3daaf65d9865dd1f51bb6b2ce80bb845cc7fbe4c011ea3198d546267bc7d65cd"
+    },
+    {
+      "path": "data/fcus/5219753.geojson",
+      "bytes": 11168,
+      "gzip_bytes": 2972,
+      "sha256": "4180713a04b4811c86272419020762778971a1b9c63ff146497124cb3c95ad55"
+    },
+    {
+      "path": "data/fcus/5220454.geojson",
+      "bytes": 2794,
+      "gzip_bytes": 852,
+      "sha256": "42059a4cbbb21aff5a4ed02dc02fb8a082218216d3405dee9f4a646b1838da1b"
+    },
+    {
+      "path": "data/fcus/5220603.geojson",
+      "bytes": 1435,
+      "gzip_bytes": 525,
+      "sha256": "00896648686306777e27d48c4a09bfe39bd45b003b89fd159e6b41fa40f64c5e"
+    },
+    {
+      "path": "data/fcus/5221601.geojson",
+      "bytes": 604,
+      "gzip_bytes": 307,
+      "sha256": "f1f2bd4841b35a9bd15167e3d364e2e891f4f33768d38f068bc3cdab9091e896"
+    },
+    {
+      "path": "data/fcus/5221858.geojson",
+      "bytes": 4689,
+      "gzip_bytes": 1320,
+      "sha256": "2b9676f81cdebf987ee2da4416a1d32b6116463c3907acc19083576f74b3eb8b"
+    },
+    {
+      "path": "data/fcus/5222302.geojson",
+      "bytes": 699,
+      "gzip_bytes": 333,
+      "sha256": "4b003d913cc9344e0eeaa6ad57d665a35150e1b5b961f91cda732ca17f2b59cc"
+    },
+    {
+      "path": "data/fcus/5300108.geojson",
+      "bytes": 99342,
+      "gzip_bytes": 25561,
+      "sha256": "1c067fbe88c3b5b8644022d4405f88cb58b50d98ccd0b8a41d62e819952030e0"
+    }
+  ]
+}

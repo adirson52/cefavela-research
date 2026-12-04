@@ -1,0 +1,121 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import path from 'node:path';
+import {fileURLToPath} from 'node:url';
+
+const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
+const read=p=>JSON.parse(fs.readFileSync(path.join(root,p),'utf8').replace(/^\uFEFF/,''));
+const studies=read('studies.json');
+const norm=s=>String(s??'').normalize('NFD').replace(/\p{Diacritic}/gu,'').toLowerCase().replace(/[^\p{L}\p{N}]+/gu,' ').trim();
+const safeURL=s=>{try{const u=new URL(s);return ['https:','http:'].includes(u.protocol)&&!u.username&&!u.password;}catch{return false;}};
+const unique=(xs,label)=>assert.equal(new Set(xs).size,xs.length,`${label}: valores duplicados`);
+
+test('o acervo público contém pelo menos 100 estudos conferidos, sem candidatos pendentes',()=>{
+  assert.ok(Array.isArray(studies));
+  const checked=studies.filter(s=>s.bibliographic_status==='Conferido na fonte');
+  assert.ok(checked.length>=100,`Apenas ${checked.length} estudos conferidos`);
+  assert.equal(checked.length,studies.length,'Candidatos não validados não podem ser apresentados como acervo conferido');
+});
+
+test('identificadores, DOIs e títulos normalizados não se repetem',()=>{
+  unique(studies.map(s=>s.id),'id');
+  unique(studies.filter(s=>s.doi).map(s=>s.doi.trim().toLowerCase().replace(/^https?:\/\/(dx\.)?doi\.org\//,'')),'DOI');
+  unique(studies.map(s=>norm(s.title)),'título normalizado');
+});
+
+test('cada estudo tem autoria completa da fonte, síntese, tipo, classificação e validação rastreável',()=>{
+  for(const s of studies){
+    const check=(v,k)=>assert.ok(v,`${s.id}: ${k}`);
+    for(const key of ['id','title','authors','theme','subtheme','publication_type','summary','bibliographic_source','territory_status'])check(typeof s[key]==='string'&&s[key].trim(),key);
+    check(!/\bet\s+al\b/i.test(s.authors),'autoria truncada');
+    check(Array.isArray(s.authors_full)&&s.authors_full.length>0&&s.authors_full.every(a=>typeof a==='string'&&a.trim()),'authors_full');
+    check(Number.isInteger(s.year)&&s.year>=1800&&s.year<=2026,'ano');
+    check(s.summary.length>=50,'síntese insuficiente');
+    check(safeURL(s.url),'url original');
+    check(safeURL(s.validation?.source_url),'fonte da validação');
+    check(s.validation?.method&&s.validation?.checked_at,'método/data da validação');
+    check(Array.isArray(s.territories)&&s.territories.length>0,'relações territoriais explícitas');
+    check(Array.isArray(s.related_versions),'versões relacionadas');
+    if(s.doi)check(/^10\.\d{4,9}\/\S+$/i.test(s.doi),'formato DOI');
+  }
+  assert.ok(!JSON.stringify(studies).includes('\uFFFD'),'Há caracteres corrompidos no acervo');
+});
+
+test('a abrangência usa níveis explícitos e cada vínculo tem evidência documental',()=>{
+  const scopes=new Set(['Nacional','Regional','Estadual','Metropolitana','Municipal','FCU específica','Múltiplas FCUs','Abrangência indeterminada']);
+  const levels=new Set(['national','regional','state','metropolitan','municipality','fcu','undetermined']);
+  for(const s of studies){
+    assert.ok(scopes.has(s.scope),`${s.id}: abrangência ${s.scope}`);
+    for(const t of s.territories??[]){
+      assert.ok(levels.has(t.level),`${s.id}: nível territorial`);
+      if(t.level==='undetermined')continue;
+      assert.ok(safeURL(t.evidence_url),`${s.id}: evidência URL`);
+      assert.ok(typeof t.evidence_excerpt==='string'&&t.evidence_excerpt.trim().length>=15,`${s.id}: evidência textual`);
+      assert.ok(['title','abstract','full_text','methods','repository_record'].includes(t.evidence_kind),`${s.id}: evidência não pode vir da afiliação`);
+    }
+  }
+});
+
+test('o catálogo nacional contém todas as UFs e códigos oficiais únicos',()=>{
+  const t=read('data/territories.json');
+  assert.equal(t.states.length,27);
+  assert.ok(t.municipalities.length>=5570,'catálogo municipal nacional incompleto');
+  assert.ok(t.fcus.length>=10000,'catálogo nacional de FCUs incompleto');
+  for(const [name,rows] of Object.entries({states:t.states,municipalities:t.municipalities,fcus:t.fcus})){
+    unique(rows.map(r=>r.id),name);
+    for(const row of rows){
+      assert.equal(typeof row.id,'string');
+      assert.ok(row.name&&row.uf,`${name} ${row.id}: nome/UF`);
+      assert.ok(row.bbox?.length===4&&row.bbox.every(Number.isFinite),`${name} ${row.id}: bbox`);
+      const [w,s,e,n]=row.bbox;assert.ok(w<=e&&s<=n,`${name} ${row.id}: bbox invertida`);
+    }
+  }
+});
+
+test('as associações municipais e de FCU referenciam o catálogo oficial e municípios consistentes',()=>{
+  const t=read('data/territories.json');
+  const cities=new Map(t.municipalities.map(r=>[r.id,r]));
+  const fcus=new Map(t.fcus.map(r=>[r.id,r]));
+  for(const f of t.fcus){assert.ok(cities.has(f.municipality_id),`FCU ${f.id}: município órfão`);assert.equal(cities.get(f.municipality_id).uf,f.uf);}
+  for(const s of studies){
+    unique(s.municipality_ids,`${s.id}: municípios`);unique(s.fcu_ids,`${s.id}: FCUs`);
+    for(const id of s.municipality_ids)assert.ok(cities.has(id),`${s.id}: município desconhecido ${id}`);
+    for(const id of s.fcu_ids){
+      const f=fcus.get(id);assert.ok(f,`${s.id}: FCU desconhecida ${id}`);
+      assert.ok(s.municipality_ids.includes(f.municipality_id),`${s.id}: FCU fora dos municípios associados`);
+      assert.ok(s.territories.some(r=>r.fcu_id===id&&r.municipality_id===f.municipality_id&&r.level==='fcu'),`${s.id}: FCU sem evidência própria`);
+    }
+    for(const r of s.territories??[]){
+      if(r.municipality_id){assert.ok(cities.has(r.municipality_id));if(r.uf)assert.equal(cities.get(r.municipality_id).uf,r.uf);}
+      if(r.fcu_id){assert.ok(fcus.has(r.fcu_id));assert.equal(fcus.get(r.fcu_id).municipality_id,r.municipality_id);}
+    }
+  }
+});
+
+test('Rocinha tem vínculo documental e complexos não são convertidos em uma FCU por semelhança de nome',()=>{
+  const study=studies.find(s=>s.doi==='10.1590/0101-6628.035');
+  assert.ok(study,'Estudo participativo do PAC não integrado');
+  assert.ok(study.fcu_ids.includes('33045570053'),'Rocinha pesquisada e comprovada deve ser vinculada');
+  assert.ok(!study.fcu_ids.includes('33045570252'),'Complexo do Alemão não equivale automaticamente ao Morro do Alemão');
+  assert.ok(!study.fcu_ids.includes('33045571089'),'Manguinhos não equivale automaticamente a Vitória de Manguinhos');
+  const crossCity=studies.find(s=>s.doi==='10.3390/geographies6020058');
+  if(crossCity){assert.ok(crossCity.fcu_ids.includes('33045570722'));assert.ok(!crossCity.fcu_ids.includes('33041440011'),'Santa Luzia de outra cidade não pode ser associada');}
+});
+
+test('cada geometria catalogada é um polígono local e os arquivos estão íntegros',()=>{
+  const t=read('data/territories.json');
+  const paths=new Set(['data/brazil-states.geojson',...t.municipalities.flatMap(m=>[m.geometry_path,m.fcu_path]).filter(Boolean)]);
+  const ids={state:new Set(),municipality:new Set(),fcu:new Set()};
+  for(const p of paths){
+    assert.ok(!p.includes('..')&&!/^(https?:|\/|[A-Z]:)/i.test(p),`path não local ${p}`);
+    const collection=read(p);assert.equal(collection.type,'FeatureCollection');
+    const kind=p.includes('/fcus/')?'fcu':p.includes('/municipalities/')?'municipality':'state';
+    for(const f of collection.features){
+      assert.equal(f.type,'Feature');assert.ok(['Polygon','MultiPolygon'].includes(f.geometry?.type),`${p}: geometria incorreta`);
+      assert.equal(typeof f.properties.id,'string');assert.ok(!ids[kind].has(f.properties.id),`${p}: polígono duplicado`);ids[kind].add(f.properties.id);
+      assert.ok(f.geometry.coordinates.length>0,`${p}: vazio`);
+    }
+  }
+  assert.equal(ids.state.size,t.states.length);assert.equal(ids.municipality.size,t.municipalities.length);assert.equal(ids.fcu.size,t.fcus.length);
+});

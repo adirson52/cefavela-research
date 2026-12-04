@@ -1,0 +1,4 @@
+* text=auto eol=lf
+*.json -text whitespace=cr-at-eol
+*.geojson -text whitespace=cr-at-eol
+*.png -text
