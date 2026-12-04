@@ -33,4 +33,12 @@ No ambiente local, a última rodada mediu 286 ms até o mapa/acervo prontos, 35 
 
 ## Publicação
 
-A verificação em GitHub Pages será registrada após a implantação. Esta seção não constitui prova antecipada de disponibilidade pública.
+O site [adirson52.github.io/cefavela-research](https://adirson52.github.io/cefavela-research/) retornou **HTTP 200**. A fonte foi configurada em `main`, raiz `/`, com HTTPS. O [workflow oficial de publicação](https://github.com/adirson52/cefavela-research/actions/runs/47375233740) concluiu build e deploy com sucesso; os logs foram conferidos. A primeira execução foi substituída por nova solicitação de build, sem perda de conteúdo.
+
+Os **12 cenários Playwright passaram também na URL pública**, com 110 estudos e geometrias reais, todas as opções dos filtros, exportações, desktop/mobile, erro/nova tentativa e troca rápida de território. Zero erros no console, exceções JavaScript ou falhas de recursos próprios nos fluxos normais. O cabeçalho publicado identifica o MVP experimental, sem logotipos.
+
+Foram baixados os **764 arquivos públicos não ocultos do commit `1c6c52e8c4e1d9b4ee95c262b2157056e1ac18c7`**, incluindo todas as camadas cartográficas, dados e componentes: todos retornaram HTTP 200 e SHA-256 idêntico ao conteúdo versionado. A prova não se limita à abertura da página inicial. Arquivos de documentação adicionados posteriormente são conferidos separadamente.
+
+Na rodada pública, mapa e acervo ficaram prontos em **1.373 ms**; a seleção do RJ levou **230 ms** e a carga das FCUs do Rio **271 ms**. O catálogo foi transferido comprimido, cerca de 664 KB, para 3,23 MB descomprimidos. Não houve dependência dos tiles externos para navegação territorial. Esses tempos descrevem o equipamento/rede desta rodada.
+
+[Resumo verificável dos testes e da implantação](../data/verification.json). Relatórios completos, screenshots, hashes e logs permanecem nos arquivos locais do projeto.

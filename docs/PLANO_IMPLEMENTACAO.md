@@ -26,11 +26,13 @@
 - [x] Cartografia: localizar dados originais autorizados, preservar códigos, gerar catálogo e geometrias web nacionais, documentar licença/proveniência e validar integridade.
 - [x] Interface: MVP sem logotipos por orientação posterior do usuário; implementar navegação territorial, consultas/filtros, contagens, detalhes, metodologia, exports e acessibilidade/responsividade.
 - [x] Integração e testes: afirmar invariantes dos dados antes da carga final; testar filtros, territórios, exports, erros, mapa e resoluções desktop/mobile; corrigir falhas observadas.
-- [ ] Publicação: revisar arquivos públicos, commit e push main autorizados, configurar Pages via gh autenticado adirson52, acompanhar implantação e logs.
-- [ ] Validação pública: repetir testes de recursos e fluxos em https://adirson52.github.io/cefavela-research/ e registrar HTTP 200/hash/métricas.
+- [x] Publicação: revisar arquivos públicos, commit e push main autorizados, configurar Pages via gh autenticado adirson52, acompanhar implantação e logs.
+- [x] Validação pública: repetir testes de recursos e fluxos em https://adirson52.github.io/cefavela-research/ e registrar HTTP 200/hash/métricas.
 - [ ] Encerramento: documentação, memória, GTD e entrega com contagens e limitações reais.
 
 ## Registro de decisões
 04/12/2026: execução autônoma explicitamente solicitada dispensa rodadas adicionais de aprovação de design/publicação. Clone isolado do repositório existente em pasta própria, branch de implementação; integração final em main. Não modificar os originais nem publicar o acervo preliminar como validado.
 
 04/12/2026: usuário pediu retirar o logo do CEFAVELA e identificar a entrega como MVP funcional. Marcas removidas da aplicação e excluídas do conjunto público. Curadoria final: 110 estudos, 14 municípios, 12 FCUs; testes locais e revisão independente concluídos.
+
+04/12/2026: aplicação publicada em main/raiz, commit1c6c52e; workflow oficial47375233740 concluído com sucesso. HTTP200,12 cenários públicos aprovados e764 arquivos públicos comparados por SHA256, todos idênticos ao Git.
