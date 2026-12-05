@@ -32,6 +32,7 @@ test('interface v2: busca, mapa da publicação, retorno ao recorte, falhas e mo
     { ...common, id: 'qa-multi', doi: '10.1000/qa-multi', title: 'Pesquisa comparada em duas comunidades', fcu_ids: [sp.id, rj.id], municipality_ids: [sp.municipality_id, rj.municipality_id], communities: [sp.name, rj.name], scope: 'Múltiplas FCUs', collection: { cefavela: { status: 'confirmed', note: 'Fonte sintética exclusiva do teste.', evidence_url: 'https://example.org/colecao' } } },
     { ...common, id: 'qa-nominal', doi: '10.1000/qa-nominal', title: 'Três comunidades e seu território', fcu_ids: [sp.id], municipality_ids: [sp.municipality_id], communities: [sp.name, 'Comunidade nominal A', 'Comunidade nominal B'], scope: 'Múltiplas FCUs' },
     { ...common, id: 'qa-national', doi: '10.1000/qa-national', title: 'Estudo nacional', scope: 'Nacional', territories: [{level:'national',name:'Brasil'}] },
+    { ...common, id: 'qa-mapping-partial', doi: '10.1000/qa-mapping-partial', title: 'Territórios ainda em conferência', scope: 'Municipal', fcu_ids: [rj.id], municipality_ids: [rj.municipality_id], communities: [rj.name], territorial_review: { mapping_complete: false } },
     { ...common, id: 'qa-unknown', doi: '10.1000/qa-unknown', title: 'Território ainda indeterminado', scope: 'Indeterminada', research_approach: 'Não identificada', collection: { cefavela: { status: 'candidate' } } },
     { ...common, id: 'qa-historical', doi: '10.1000/qa-history', title: 'Estudo histórico municipal', scope: 'Municipal', year: year - 15, in_review_window: true, municipality_ids: ['3147303'] }
   ];
@@ -115,6 +116,11 @@ test('interface v2: busca, mapa da publicação, retorno ao recorte, falhas e mo
     assert.equal((await current(page)).geometry.partial,true);
     assert.equal((await current(page)).geometry.mappedCount,1);
     assert.match(await page.locator('#study-map-note').innerText(),/Comunidade nominal A/);
+    await close(page);
+    await openByQuery(page, 'qa-mapping-partial', 'Territórios ainda em conferência');
+    assert.equal((await current(page)).geometry.partial,true);
+    assert.equal((await current(page)).geometry.mappedCount,1);
+    assert.match(await page.locator('#study-map-note').innerText(),/Cobertura cartográfica parcial/);
     await close(page);
     await openByQuery(page, 'qa-national', 'Estudo nacional');
     assert.equal((await current(page)).geometry.mappedCount,0);

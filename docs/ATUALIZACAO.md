@@ -31,3 +31,9 @@ O único destino desta aplicação é `adirson52/cefavela-research`, branch `mai
 A v2 usa `build_type: workflow` e o workflow oficial `publicar.yml`, executado em pushes para `main` ou por disparo explícito. Isso permite publicar alterações incorporadas pelo bot de curadoria e controlar quais arquivos entram no artefato. A configuração inicial `main`/raiz foi substituída, preservando o mesmo endereço público. Consulte [workflows de Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages) e a [API de GitHub Pages](https://docs.github.com/en/rest/pages/pages). Mantenha a conta e o repositório explicitamente identificados nos comandos.
 
 Após a implantação, verifique `https://adirson52.github.io/cefavela-research/`, HTTP 200 e o conteúdo efetivamente publicado. Repita os testes de navegador na URL pública e compare os arquivos essenciais com a versão local. Se necessário, uma correção pode ser revertida pelo histórico Git, sem alterar os sistemas originais de pesquisa.
+
+## Revisões territoriais posteriores
+
+Preserve a bibliografia ao rever somente a localização. Registre a nova fonte e a decisão individual; não sobrescreva uma prova por um nome inferido. Atualize `territorial_review.mapping_complete` quando houver nova conferência, preservando o histórico da rodada. O CSV e o JSON exportam as evidências completas. Recalcule `data/coverage.json` com `scripts/rebuild_coverage.py`.
+
+Os scripts locais `atlas_integrar.py`, `expansao1000_integrate.py` e `territorios20261205_integrate.py` reproduzem edições congeladas e não servem para atualização cumulativa. Não os reaplique sobre uma base com inclusões ou revisões posteriores. Consulte a [revisão de dezembro de 2026](REVISAO_TERRITORIAL.md) para critérios e limites.

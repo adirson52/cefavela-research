@@ -127,3 +127,15 @@ test('mapa do trabalho preserva todos os códigos e escala sem inventar geometri
  const named=studyMapTargets(v2Studies[3],v2Catalog);
  assert.equal(named.targets.length,1);assert.deepEqual(named.nominalNames,['Lugar sem vínculo','Outro lugar']);
 });
+
+test('mapa explicita correspondência parcial sem inventar nomes e respeita revisão mais recente',()=>{
+ const partial={...v2Studies[0],territorial_review:{mapping_complete:false}};
+ const plan=studyMapTargets(partial,v2Catalog);
+ assert.equal(plan.mappingIncomplete,true);
+ assert.equal(plan.targets.length,2);
+ assert.deepEqual(plan.nominalNames,[]);
+ assert.equal(studyMapTargets({...partial,territorial_review:{mapping_complete:true},territory_mapping:{fcu_complete:false}},v2Catalog).mappingIncomplete,false);
+ assert.equal(studyMapTargets({...v2Studies[0],territory_mapping:{fcu_complete:false}},v2Catalog).mappingIncomplete,true);
+ assert.equal(studyMapTargets({...v2Studies[1],territorial_review:{mapping_complete:false}},v2Catalog).mappingIncomplete,true);
+ assert.equal(studyMapTargets({...v2Studies[2],territorial_review:{mapping_complete:false}},v2Catalog).mappingIncomplete,false);
+});

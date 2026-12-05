@@ -4,7 +4,7 @@
 
 `index.html` define a interface e os painéis. `assets/app.css` controla o layout responsivo; `assets/app.js` coordena carregamento, filtros, resultados e mapa; `assets/core.js` reúne funções de busca, associação territorial e exportação; `assets/search.js` constrói sugestões locais de territórios, temas e publicações. Leaflet 1.9.4 fica em `assets/vendor/leaflet`, com licença e imagens locais. A consulta é estática, sem chave no navegador. `contribuir.html` prepara indicações para uma fila de curadoria em GitHub Issues, separada do acervo publicado.
 
-Ao iniciar, a aplicação busca `studies.json`, `data/territories.json` e `data/brazil-states.geojson`. A seleção de UF carrega somente `data/municipalities/<UF>.geojson`; a seleção municipal carrega `data/fcus/<codigo>.geojson` quando o catálogo informa FCUs. Os limites municipais enquadram a área e os polígonos das FCUs permitem seleção individual. IDs oficiais e caminhos relativos preservam compatibilidade com o subdiretório do GitHub Pages.
+Ao iniciar, a aplicação busca `studies.json`, `data/territories.json` e `data/brazil-states.geojson`. A seleção de UF carrega somente `data/municipalities/<UF>.geojson`; a seleção municipal carrega `data/fcus/<codigo>.geojson` quando o catálogo informa FCUs. Na seleção municipal, o mapa enquadra o conjunto das FCUs carregadas, inclusive as sem estudos; quando não há FCUs, usa o limite municipal. Os polígonos permitem seleção individual, com contornos de maior contraste. IDs oficiais e caminhos relativos preservam compatibilidade com o subdiretório do GitHub Pages.
 
 Pedidos obsoletos são cancelados e uma sequência de carregamento impede que respostas atrasadas substituam a seleção atual. Falhas removem a camada obsoleta e oferecem nova tentativa; o acervo continua consultável quando apenas a geometria falha. O mapa de ruas OpenStreetMap é opcional, inicia desligado e não é necessário para os polígonos.
 
@@ -18,11 +18,13 @@ Cada objeto de `studies.json` tem ID estável, título original, lista integral 
 
 `validation` separa a conferência bibliográfica da leitura do resumo/texto necessário à síntese. O DOI possui verificação de correspondência do depósito; `metadata_api_url` fornece uma alternativa verificável quando a página da editora bloqueia automação. Caminhos dos caches locais de auditoria são retirados da publicação.
 
+`territorial_review` registra a decisão, fonte/hash, nível de leitura, justificativa, fontes complementares e `mapping_complete`. Esse último campo controla o aviso de cobertura parcial no mapa; não se infere completude pela simples presença de um código. `data/territorial-review.json` conserva a auditoria da rodada. Fontes locais brutas não são publicadas.
+
 ## Consulta, contagens e exportações
 
 Os filtros combinam busca textual normalizada, campos científicos e códigos territoriais exatos. Cada estudo aparece uma vez no resultado, mesmo com várias relações; uma mesma obra pode compor as contagens de vários territórios. A paginação limita apenas a renderização dos cartões, não as contagens ou os downloads.
 
-A busca unificada oferece homônimos com município e UF para desambiguação. Os filtros avançados ficam recolhidos; chips mostram o recorte ativo. A seleção de uma publicação é independente dos filtros: seu painel permanece junto do mapa, que carrega todos os territórios comprovados. Níveis nacionais/regionais não recebem pontos artificiais. Falha parcial de geometrias deve permanecer explícita, com tentativa de recuperação.
+A busca unificada oferece homônimos com município e UF para desambiguação. Os filtros avançados ficam recolhidos; chips mostram o recorte ativo. Tags de tema nos cartões e detalhes aplicam o mesmo filtro; remover o chip de tema preserva os demais filtros. A seleção de uma publicação é independente dos filtros: seu painel permanece junto do mapa, que carrega todos os territórios comprovados. Níveis nacionais/regionais não recebem pontos artificiais. Falha parcial de geometrias deve permanecer explícita, com tentativa de recuperação.
 
 ## Automação e publicação
 

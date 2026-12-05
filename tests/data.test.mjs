@@ -138,3 +138,26 @@ test('cada geometria catalogada é um polígono local e os arquivos estão ínte
   }
   assert.equal(ids.state.size,t.states.length);assert.equal(ids.municipality.size,t.municipalities.length);assert.equal(ids.fcu.size,t.fcus.length);
 });
+
+test('revisão territorial conserva decisões rastreáveis e distingue múltiplas FCUs de complexos inteiros',()=>{
+  const review=read('data/territorial-review.json');
+  assert.equal(review.summary.total,review.decisions.length);
+  unique(review.decisions.map(d=>d.id),'decisão territorial');
+  assert.equal(review.summary.errors,0);
+  assert.equal(review.summary.missing_decisions,0);
+  for(const s of studies.filter(s=>s.territorial_review)){
+    const r=s.territorial_review;
+    assert.equal(typeof r.mapping_complete,'boolean',`${s.id}: completude explícita`);
+    assert.ok(safeURL(r.source_url)&&r.source_url.startsWith('https://'),`${s.id}: fonte da revisão`);
+    assert.match(r.source_sha256,/^[a-f0-9]{64}$/);
+    assert.ok(r.note?.length>=20,`${s.id}: decisão individual`);
+    for(const source of r.supporting_sources||[]){assert.ok(safeURL(source.url));assert.match(source.sha256,/^[a-f0-9]{64}$/);}
+  }
+  const food=studies.find(s=>s.doi==='10.1371/journal.pgph.0005406');
+  assert.equal(food.fcu_ids.length,8,'Figura 2 tem oito correspondências seguras, não todas as comunidades do complexo');
+  assert.equal(food.territorial_review.mapping_complete,false);
+  assert.ok(food.territorial_review.supporting_sources.some(s=>s.url.includes('.g002')),'Figura examinada precisa permanecer citável');
+  const journalism=studies.find(s=>s.doi==='10.5007/1984-6924.2026.e109073');
+  assert.ok(journalism.fcu_ids.includes('33045570109'),'Parque União foi pesquisado');
+  assert.ok(!journalism.fcu_ids.includes('33045570077'),'Residência do jornalista no Vidigal não comprova território pesquisado');
+});

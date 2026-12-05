@@ -32,6 +32,11 @@ body{background:#f7f6f3}
 #map{background:radial-gradient(ellipse at 48% 45%,#fafbf9,#eaf0f3)}
 .filter-panel .panel-heading,.results-heading{background:#fafbfc;border-radius:16px 16px 0 0}
 .study-meta .theme-tag{background:#edf3f7;color:var(--navy)}
+.study-meta .theme-filter{border:0;cursor:pointer;text-align:left;font:inherit;font-weight:600;line-height:1.5}
+.study-meta .theme-filter:hover,.study-meta .theme-filter[aria-pressed="true"]{background:#dbe8f2;color:#183c5c}
+.study-meta .theme-filter:focus-visible{outline:2px solid #215d85;outline-offset:3px}
+.legend-swatch.fcu-no-data{background:#cbd6e0;border-color:#667d94}
+.legend-swatch.fcu-with-data{background:#705588;border-color:#59346f}
 @media(max-width:1050px){.overview{gap:14px;padding:13px 16px}.overview>div+div{padding-left:14px}}
 @media(max-width:720px){.site-header{min-height:78px}.overview{padding:14px 16px;margin-top:20px}.intro{padding-top:0}}
 @media(max-width:430px){.research-word{font-size:1.17rem}.overview{padding:13px 12px;gap:8px}.overview>div+div{padding-left:10px}}

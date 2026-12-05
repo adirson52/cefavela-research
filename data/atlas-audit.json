@@ -38,5 +38,33 @@
   },
   "note": "Contagens da rodada e histórico separados; candidatos e versões não são somados ao acervo publicado.",
   "detail": "expansion-audit.json",
-  "decisions": "expansion-decisions.json"
+  "decisions": "expansion-decisions.json",
+  "territorial_review": {
+    "edition": "territorios-20261205",
+    "checked_at": "2026-12-05",
+    "detail": "territorial-review.json",
+    "reviewed": 1034,
+    "before": {
+      "studies": 1034,
+      "municipalities": 62,
+      "fcus": 52,
+      "studies_with_fcu": 181,
+      "multiple_fcu_studies": 15,
+      "study_fcu_links": 203
+    },
+    "after": {
+      "studies": 1034,
+      "municipalities": 73,
+      "fcus": 235,
+      "studies_with_fcu": 396,
+      "multiple_fcu_studies": 96,
+      "study_fcu_links": 697
+    },
+    "reading_levels": {
+      "full_text_section": 320,
+      "title_abstract": 712,
+      "indexed_primary_section": 2
+    },
+    "formal_review_complete": false
+  }
 }

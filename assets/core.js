@@ -77,7 +77,8 @@ export function studyMapTargets(study, catalog = {}) {
   }
   const linkedNames = new Set([...targets.filter(item => item.level === 'fcu').map(item => normalize(item.name)), ...list(study.territories).filter(item => item.fcu_id && index.fcus.has(String(item.fcu_id))).map(item => normalize(item.name))]);
   const nominalNames = [...new Set([...list(study.communities), ...list(study.territories).filter(item => item.level === 'fcu' && !item.fcu_id).map(item => item.name)].filter(Boolean))].filter(name => !linkedNames.has(normalize(name)));
-  return { targets, nominalNames, unknownIds: [...fcuIds].filter(id => !index.fcus.has(id)), national: normalize(study.scope) === 'nacional' || list(study.territories).some(item => item.level === 'national') };
+  const mappingIncomplete = (fcuIds.size > 0 || cityIds.size > 0) && (typeof study.territorial_review?.mapping_complete === 'boolean' ? !study.territorial_review.mapping_complete : study.territory_mapping?.fcu_complete === false);
+  return { targets, nominalNames, mappingIncomplete, unknownIds: [...fcuIds].filter(id => !index.fcus.has(id)), national: normalize(study.scope) === 'nacional' || list(study.territories).some(item => item.level === 'national') };
 }
 
 export function deduplicateStudies(studies) {
