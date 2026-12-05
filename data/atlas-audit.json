@@ -66,5 +66,33 @@
       "indexed_primary_section": 2
     },
     "formal_review_complete": false
+  },
+  "municipal_followup": {
+    "edition": "municipais462-20261205",
+    "checked_at": "2026-12-05",
+    "detail": "municipal-followup.json",
+    "reviewed": 462,
+    "before": {
+      "studies": 1034,
+      "municipalities": 73,
+      "fcus": 235,
+      "studies_with_fcu": 396,
+      "multiple_fcu_studies": 96,
+      "study_fcu_links": 697
+    },
+    "after": {
+      "studies": 1034,
+      "municipalities": 74,
+      "fcus": 306,
+      "studies_with_fcu": 448,
+      "multiple_fcu_studies": 117,
+      "study_fcu_links": 850
+    },
+    "formal_review_complete": false
+  },
+  "discovery_status": {
+    "detail": "discovery-status.json",
+    "individually_screened_unique": 1489,
+    "not_individually_screened": 14250
   }
 }

@@ -6,7 +6,15 @@ CEFAVELA Research é um acervo exploratório de estudos sobre favelas e comunida
 
 A edição ampliada reúne 1.034 trabalhos, com 837 novas inclusões e 197 referências preservadas. A rodada registrou 1.287 decisões individuais sobre títulos e resumos, com confirmação separada dos metadados e revisão de duplicatas e versões. A [auditoria da expansão](EXPANSAO_1000.md) distingue trabalhos publicados, exclusões, fontes pendentes e fichas retidas. Trata-se de curadoria assistida por IA; não houve triagem humana independente nem leitura integral de todas as publicações.
 
-Em 05/12/2026, a [revisão territorial dos 1.034 registros](REVISAO_TERRITORIAL.md) ampliou as associações para 235 FCUs e 73 municípios, sem novas inclusões bibliográficas. O nível de leitura e a completude cartográfica são explícitos em cada decisão. Fontes complementares podem comprovar a identidade territorial; autoria em comum não basta. As relações também distinguem pesquisa de campo de análises documentais e históricas.
+## Quanto da busca já foi examinado?
+
+Na reconciliação de 05/12/2026, a busca contém **15.739 candidatos únicos**, dos quais **1.489 (9,46%) têm decisão individual de triagem**. As 205 decisões iniciais e as 1.287 da expansão possuem três registros em comum; essas sobreposições foram retiradas da soma. Permanecem **14.250 candidatos sem triagem individual**. A revisão territorial dos trabalhos publicados é uma etapa diferente e não aumenta o total de candidatos examinados.
+
+Dos 1.489 candidatos com decisão, 1.034 foram incluídos, 177 excluídos, 93 aguardam fonte ou identificador e 185 foram retidos por validação de metadados, versões ou outras dúvidas. As últimas duas categorias continuam pendentes mesmo tendo recebido decisão. Os 15.739 candidatos não são 15.739 trabalhos elegíveis confirmados; podem incluir versões, material fora do escopo e registros incompletos. [Contagens reconciliadas e origem dos arquivos](../data/discovery-status.json).
+
+## Associação territorial
+
+Em 05/12/2026, a [revisão territorial dos 1.034 registros](REVISAO_TERRITORIAL.md) foi seguida do [aprofundamento dos 462 trabalhos apenas municipais](APROFUNDAMENTO_MUNICIPAL.md). A edição atual tem 306 FCUs e 74 municípios associados, sem novas inclusões bibliográficas nesta rodada. O nível de leitura, o histórico e a completude cartográfica são explícitos em cada decisão. Fontes complementares podem comprovar a identidade territorial; autoria em comum não basta. As relações também distinguem pesquisa de campo de análises documentais e históricas.
 
 A busca inicial da v2 cobre 2017 a 4 de dezembro de 2026, com 2026 parcial. A interface abre nos dez anos civis mais recentes; o filtro de período permite consultar também as referências históricas preservadas. O ano corrente e a janela da interface avançam com o calendário. A data da última atualização efetiva deve ser consultada nos indicadores, pois o calendário não garante que a base já tenha sido atualizada.
 

@@ -161,3 +161,62 @@ test('revisão territorial conserva decisões rastreáveis e distingue múltipla
   assert.ok(journalism.fcu_ids.includes('33045570109'),'Parque União foi pesquisado');
   assert.ok(!journalism.fcu_ids.includes('33045570077'),'Residência do jornalista no Vidigal não comprova território pesquisado');
 });
+
+test('seguimento municipal preserva a revisão anterior e publica somente vínculos conferidos',()=>{
+  const followup=read('data/municipal-followup.json');
+  const prior=read('data/territorial-review.json');
+  const summary=followup.summary;
+  assert.equal(summary.target_count,462);
+  assert.equal(summary.valid_decisions,462);
+  assert.equal(summary.decisions,462);
+  assert.equal(summary.missing_decisions,0);
+  assert.deepEqual(summary.extra_decisions,[]);
+  assert.equal(summary.errors,0);
+  assert.equal(summary.links_pending_second_ai_check,0);
+  assert.equal(summary.applied,true);
+  unique(followup.decisions.map(d=>d.id),'seguimento municipal');
+  const old=new Map(prior.decisions.map(d=>[d.id,d]));
+  const current=new Map(studies.map(s=>[s.id,s]));
+  for(const decision of followup.decisions){
+    const s=current.get(decision.id);
+    assert.ok(s,`${decision.id}: estudo preservado`);
+    assert.equal(s.territorial_review.round,followup.edition);
+    assert.equal(s.territorial_review.mapping_complete,decision.mapping_complete);
+    const history=s.territorial_review_history.at(-1);
+    assert.equal(history.round,prior.edition);
+    assert.equal(history.source_sha256,old.get(s.id).source_sha256);
+    assert.equal(history.note,old.get(s.id).note);
+    assert.ok(decision.followup_action.length>=15);
+    assert.equal(typeof decision.new_source_consulted,'boolean');
+    if(decision.reading_level==='previous_evidence_only'){
+      assert.equal(decision.new_source_consulted,false);
+      assert.equal(decision.added_fcu_ids.length,0);
+    }
+    for(const id of decision.added_fcu_ids)assert.ok(s.fcu_ids.includes(id));
+  }
+  for(const d of prior.decisions){
+    for(const id of d.added_fcu_ids)assert.ok(current.get(d.id).fcu_ids.includes(id),'vínculo anterior preservado');
+  }
+  assert.equal(summary.after.study_fcu_links,studies.reduce((n,s)=>n+s.fcu_ids.length,0));
+  assert.equal(summary.after.studies_with_fcu,studies.filter(s=>s.fcu_ids.length).length);
+  assert.equal(summary.after.multiple_fcu_studies,studies.filter(s=>s.fcu_ids.length>1).length);
+  assert.equal(summary.after.fcus,new Set(studies.flatMap(s=>s.fcu_ids)).size);
+  assert.equal(summary.municipality_without_fcu_after,studies.filter(s=>s.municipality_ids.length&&!s.fcu_ids.length).length);
+  const metropolitan=studies.find(s=>s.doi==='10.20336/rbs.477');
+  assert.equal(metropolitan.scope,'Metropolitana');
+  assert.deepEqual(metropolitan.municipality_ids,[],'região metropolitana não comprova o município capital');
+  assert.deepEqual(metropolitan.fcu_ids,[]);
+  assert.equal(metropolitan.territories[0].level,'metropolitan');
+  assert.equal(metropolitan.territorial_review.outcome,'correction');
+});
+
+test('busca e triagem distinguem candidatos únicos, decisões sobrepostas e acervo publicado',()=>{
+  const d=read('data/discovery-status.json');
+  assert.equal(d.operational_candidates,15739);
+  assert.equal(d.individually_screened_unique,d.prior_screening_unique+d.expansion_decisions-d.overlapping_decisions);
+  assert.equal(d.not_individually_screened+d.individually_screened_unique,d.operational_candidates);
+  assert.equal(Object.values(d.latest_outcomes).reduce((a,b)=>a+b,0),d.individually_screened_unique);
+  assert.equal(d.latest_outcomes.included,studies.length);
+  assert.equal(d.published_studies,studies.length);
+  assert.equal(d.formal_review_complete,false);
+});

@@ -1,5 +1,7 @@
 # Revisão territorial — 5 de dezembro de 2026
 
+> Registro da primeira rodada territorial, preservado como histórico. A continuação e as contagens mais recentes estão em [Aprofundamento dos 462 registros municipais](APROFUNDAMENTO_MUNICIPAL.md).
+
 Esta rodada revisou individualmente os **1.034 trabalhos existentes**. Não acrescentou referências bibliográficas nem alterou títulos, autores, DOI, sínteses ou classificações científicas. As novas associações têm fontes, trechos curtos e códigos do mesmo catálogo oficial. As [decisões por trabalho](../data/territorial-review.json) e as [contagens atuais](../data/coverage.json) são públicas.
 
 ## Por que havia 52 FCUs para 1.034 trabalhos?
