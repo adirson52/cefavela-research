@@ -4,7 +4,7 @@
   "candidates_examined": 4,
   "new_inclusions": 4,
   "remaining_in_batch": 0,
-  "revisited_expansion_decisions": 3,
+  "revisited_expansion_decisions": 0,
   "bibliographic_corrections_existing": [],
   "new_study_fcu_links": 4,
   "new_fcu_ids": [],
@@ -67,7 +67,7 @@
       "fcus": 14511,
       "reference_year": 2022
     },
-    "studies_sha256": "d245aeb01c47007d98428eb114847670d3199e99aec65e33d0795a7df0769789",
+    "studies_sha256": "c282b8223e20cd6eece08ed1547e9a5a7f0c939a8cceaf123a911e191e296add",
     "limitations": [
       "Acervo exploratório, sem pretensão de revisão sistemática exaustiva.",
       "Associações nominais sem correspondência oficial inequívoca ficam no nível territorial comprovado.",
@@ -126,7 +126,7 @@
       },
       {
         "path": "dashboard/data/expansion-decisions.json",
-        "sha256": "494bdc9615d056639dbcce5c627054fd4bd885e252a18403fb6744d1061a5086"
+        "sha256": "3cc7869be9e16a34b8ad6d0b698a1c16724f0595c7c9aaa6a0b0769895041d86"
       }
     ]
   },
@@ -213,6 +213,7 @@
       "metadata_source": "https://api.crossref.org/works/10.17771%2Fpucrio.acad.57293",
       "curation_round": "curadoria-marco1500-20261205",
       "checked_at": "2026-12-05",
+      "review_history": [],
       "title": "MELHORIA DA SEGURANÇA PÚBLICA POR MEIO DE INTERVENÇÕES NO ESPAÇO URBANO: ESTRATÉGIAS PARA ATUAÇÃO EM FAVELAS",
       "fcu_ids": [],
       "reading_scope": "PDF pp.1,3,7–10,13,15,31,75–78. Leitura de seções selecionadas assistida por IA; sem declaração de leitura integral ou segundo revisor humano."

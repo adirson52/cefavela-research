@@ -197,7 +197,7 @@ function studyCard(study) {
   card.append(place);
   const actions = element('div', null, 'study-actions');
   const details = button('Ver estudo e fontes', event => openStudy(study, event.currentTarget)); details.dataset.studyId = study.id; actions.append(details);
-  const link = externalLink('Ver publicação original', study.original_url || study.url || (study.doi ? `https://doi.org/${study.doi}` : null)); if (link) actions.append(link);
+  const link = externalLink(study.access_label || 'Ver publicação original', study.access_url || study.original_url || study.url || (study.doi ? `https://doi.org/${study.doi}` : null)); if (link) actions.append(link);
   card.append(actions); return card;
 }
 function renderResults() {
@@ -517,8 +517,9 @@ function openStudy(study, trigger) {
   if (!inReviewWindow(study)) meta.append(element('span', 'Acervo histórico', 'historical-tag'));
   const title = element('h2', study.title); title.id = 'study-title'; title.tabIndex = -1;
   body.append(meta, title, element('p', authorText(study), 'full-authors'));
-  const original = externalLink('Ver publicação original', study.original_url || study.url || (study.doi ? `https://doi.org/${study.doi}` : null), 'button primary');
+  const original = externalLink(study.access_label || 'Ver publicação original', study.access_url || study.original_url || study.url || (study.doi ? `https://doi.org/${study.doi}` : null), 'button primary');
   if (original) body.append(original);
+  if (study.publication_access?.note) body.append(element('p', study.publication_access.note, 'review-note'));
   const mapActions = element('section', null, 'study-map-actions');
   const all = button('Ver todos os territórios deste trabalho', () => { state.studyFocus = null; updateStudyMapContext(); if (state.layer) state.layer.eachLayer(layer => layer.setStyle?.(featureStyle(layer.feature))); fitSelection(); mobileNavigation?.showMap(); }, 'button');
   all.id = 'view-study-territories'; mapActions.append(all);
@@ -576,7 +577,8 @@ function openStudy(study, trigger) {
   if (asList(study.communities).length) body.append(element('p', `Comunidades citadas: ${study.communities.join('; ')}.`));
   body.append(element('h3', 'Fontes da publicação'));
   const sources = element('div', null, 'source-links');
-  addSource(sources, 'Ver publicação original', study.original_url || study.url || (study.doi ? `https://doi.org/${study.doi}` : null));
+  addSource(sources, study.publication_access?.status === 'publisher_maintenance' ? 'Fonte editorial · em manutenção' : 'Ver publicação original', study.original_url || study.url || (study.doi ? `https://doi.org/${study.doi}` : null));
+  for (const link of asList(study.alternative_links)) addSource(sources, link.label || 'Acesso alternativo', link.url);
   if (study.doi) addSource(sources, 'Resolver DOI', `https://doi.org/${study.doi}`);
   addSource(sources, 'Fonte de validação bibliográfica', study.validation?.source_url || study.source_url);
   addSource(sources, 'Metadados na fonte bibliográfica', study.validation?.metadata_api_url);
