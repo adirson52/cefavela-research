@@ -1,0 +1,33 @@
+{
+  "edition": "expansao-1000",
+  "checked_at": "2026-12-04",
+  "baseline_studies": 197,
+  "new_studies": 837,
+  "included_studies": 1034,
+  "prioritized_candidates": 4305,
+  "assigned_candidates": 2100,
+  "individual_decisions": 1287,
+  "outcomes": {
+    "ready": 837,
+    "exclude": 176,
+    "pending": 89,
+    "held": 185
+  },
+  "registrar_checks": {
+    "processed": 2100,
+    "requested": 2100,
+    "counts": {
+      "confirmed": 1673,
+      "needs_review": 427
+    },
+    "finished": true
+  },
+  "municipalities_linked": 62,
+  "fcus_linked": 52,
+  "study_fcu_links": 203,
+  "reading": "Leitura individual de títulos e resumos; curadoria assistida por IA, sem revisão humana independente.",
+  "deduplication": "DOI, título normalizado, autoria/ano, resumos idênticos, traduções e relações de versões documentadas. Casos ambíguos permanecem pendentes.",
+  "remaining_candidates": "Candidatos não lidos e fichas retidas permanecem na fila local. A busca e a triagem não são exaustivas.",
+  "formal_review_complete": false,
+  "studies_sha256": "cdec05e9968b8b4faa25a4e9139ffe72e22b83269e0dd9fa8b3b559ce74c4e61"
+}

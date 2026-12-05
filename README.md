@@ -6,7 +6,7 @@ Acervo de pesquisas para consultar estudos sobre favelas brasileiras por tema e 
 
 ## Acervo e cartografia
 
-A edição v2 amplia a auditoria dos 138 candidatos preliminares e o acervo anterior de 110 referências. Toda ficha pública possui DOI conferido, link original, autoria, síntese própria e evidência do recorte territorial. A consulta abre nos dez anos civis mais recentes; **Todo o acervo** inclui o histórico. As [contagens e a data de atualização](data/coverage.json) são recalculadas a cada inclusão. Iniciais de autores não são expandidas por suposição.
+A edição atual reúne **1.034 trabalhos**, com associações documentadas a **62 municípios e 52 FCUs**. A expansão acrescentou 837 referências às 197 preservadas, após leitura individual de títulos/resumos, conferência bibliográfica e deduplicação. Toda ficha pública possui DOI conferido, link original, autoria, síntese própria e evidência do recorte territorial. A consulta abre nos dez anos civis mais recentes; **Todo o acervo** inclui o histórico. As [contagens e a data de atualização](data/coverage.json) são recalculadas a cada inclusão. Iniciais de autores não são expandidas por suposição. Consulte a [auditoria da expansão](docs/EXPANSAO_1000.md), com exclusões e pendências explícitas.
 
 O catálogo cartográfico contém **27 UFs, 5.570 unidades municipais de referência 2022 e 14.511 FCUs** do IBGE. Ter um polígono no mapa não significa ter estudos associados. Complexos e comunidades sem correspondência oficial inequívoca permanecem no nível comprovado. A quantidade de municípios/FCUs com estudos e de relações documentadas está nos indicadores.
 
@@ -44,6 +44,7 @@ python -m unittest discover -s tests -p 'test_*.py'
 ## Documentação
 
 - [Metodologia, fontes e limites científicos](docs/METODOLOGIA.md)
+- [Expansão para mais de mil trabalhos e decisões de curadoria](docs/EXPANSAO_1000.md)
 - [Arquitetura e contrato de dados](docs/ARQUITETURA.md)
 - [Cartografia, licenças e divergências oficiais](docs/FONTES_CARTOGRAFICAS.md)
 - [Atualização do acervo e publicação](docs/ATUALIZACAO.md)

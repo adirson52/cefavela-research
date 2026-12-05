@@ -115,7 +115,9 @@ try {
   assert.match(await live.locator('#metadata-title').innerText(), /Between alleys/);
   await live.locator('#duplicate-notice').waitFor({state: 'visible'}); assert.equal((await record(live)).mode, 'correction');
   mark('Crossref real responde e o DOI publicado é marcado como correção');
-  await live.goto(base); await live.waitForFunction(() => window.CefavelaResearch?.getState().totalCount === 197);
+  const publishedStudies = await (await actual.request.get(base + 'studies.json')).json();
+  assert.ok(publishedStudies.length >= 1000, 'O acervo publicado deve atender à expansão para 1.000 trabalhos');
+  await live.goto(base); await live.waitForFunction(count => window.CefavelaResearch?.getState().totalCount === count, publishedStudies.length);
   assert.ok(!/atlas bibliográfico/i.test(await live.locator('body').innerText()));
   await live.screenshot({path: path.join(out, 'pagina-sem-rotulo.png'), fullPage: true});
   mark('Página principal mantém o acervo e não exibe o rótulo removido');

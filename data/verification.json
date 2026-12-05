@@ -1,82 +1,85 @@
 {
-  "edition": "atlas-v2",
-  "checked_at": "2026-12-05T00:36:16.652Z",
+  "edition": "expansao-1000",
+  "checked_at": "2026-12-04T23:20:42.282950-03:00",
+  "scope": "Provas locais da edição preparada para publicação. A checagem em produção é posterior ao deploy e consta dos registros da entrega.",
+  "studies": 1034,
+  "studies_sha256": "cdec05e9968b8b4faa25a4e9139ffe72e22b83269e0dd9fa8b3b559ce74c4e61",
+  "preserved_baseline_studies": 197,
   "node_tests": {
     "passed": 26,
-    "failed": 0
+    "failed": 0,
+    "skipped": 0
   },
   "python_tests": {
-    "passed": 23,
+    "passed": 24,
     "failed": 0
   },
   "browser_local": {
+    "checked_at": "2026-12-05T02:18:43.718Z",
     "passed": 15,
     "ok": true,
+    "resolutions": [
+      1920,
+      1440,
+      1024,
+      768,
+      390,
+      360
+    ],
     "metrics": {
-      "initialReadyMs": 592,
-      "ufReadyMs": 29,
-      "municipalityReadyMs": 56
-    }
+      "initialReadyMs": 880,
+      "ufReadyMs": 32,
+      "municipalityReadyMs": 66
+    },
+    "scenarios": [
+      "HTTP 200, acervo real, catálogo nacional e 27 polígonos estaduais carregados",
+      "Coleção CEFAVELA usa somente vínculos confirmados",
+      "Todas as opções dos filtros científicos e busca pelo título",
+      "Exportações JSON e CSV preservam resultados filtrados, autores e evidências",
+      "Detalhe do estudo abre, mostra metadados/fontes e fecha",
+      "Estado sem resultados, limpeza, paginação e exportação completa além da página visível",
+      "Publicação destaca todas as FCUs comprovadas, permite foco individual e mantém o mapa acessível",
+      "Busca única distingue Paraisópolis FCU em São Paulo do município homônimo em Minas Gerais",
+      "Hierarquia RJ → Rio de Janeiro → Rocinha, código oficial, zoom e seleção real do polígono",
+      "Busca territorial por nome seleciona a FCU oficial no mapa",
+      "Resoluções 1920, 1440, 1024, 768, 390 e 360 sem transbordamento horizontal",
+      "Console de execução sem exceções JavaScript e todos os recursos próprios com sucesso HTTP",
+      "Consulta e polígonos continuam disponíveis sem tiles externos em contexto móvel com toque",
+      "Falha de carregamento mostra estado de erro e nova tentativa recupera o acervo",
+      "Troca rápida RJ → SP mantém a última seleção e a geometria correspondente"
+    ]
   },
   "manual_entry_browser": {
-    "passed": 10,
-    "ok": true
+    "checked_at": "2026-12-05T02:18:43.718Z",
+    "passed": 13,
+    "ok": true,
+    "form": "DOI ou link; observação opcional"
+  },
+  "bibliographic_links": {
+    "report": "link-validation.json",
+    "checked_at": "2026-12-04T23:18:33.345901-03:00",
+    "unique_urls": 2649,
+    "counts": {
+      "blocked": 375,
+      "ok": 2195,
+      "failed": 79
+    },
+    "studies_with_accessible_source": 1034,
+    "reused_with_original_timestamps": 2622,
+    "limitation": "Há bloqueios e falhas em URLs editoriais e redirecionamentos DOI. Todas as fichas têm pelo menos uma fonte bibliográfica acessível; isso não significa acesso ao texto integral."
   },
   "publication": {
-    "status": "validated",
     "url": "https://adirson52.github.io/cefavela-research/",
-    "implementation_commit": "99f8316c89988905e406d97cb2514e040032bfad",
-    "workflow_run": 47455474938,
-    "http_status": 200,
-    "browser": {
-      "passed": 15,
-      "ok": true,
-      "console_errors": 0,
-      "page_errors": 0,
-      "failed_own_resources": 0,
-      "metrics": {
-        "initialReadyMs": 1478,
-        "ufReadyMs": 200,
-        "municipalityReadyMs": 58
-      }
-    },
-    "manual_entry": {
-      "passed": 10,
-      "ok": true
-    },
-    "artifact_boundary": "Only allowlisted site files; scripts, tests and queue returned HTTP404; legacy .nojekyll control marker excluded from artifact."
+    "workflow": "https://github.com/adirson52/cefavela-research/actions/workflows/publicar.yml",
+    "branch": "main"
   },
-  "historical_mvp": "verification-mvp.json",
   "monthly_collection": {
-    "month": "2026-11",
-    "workflow_run": 47455473922,
-    "status": "complete",
-    "queries": 21,
-    "retrieved_occurrences": 38589,
-    "persisted_unique_candidates": 10570,
-    "newly_published_studies": 0,
     "collection_schedule": null,
     "curation_schedule": null,
     "schedule_status": "deferred_by_user_2026-12-04",
-    "codex_automation_status": "PAUSED",
-    "github_collector_trigger": "workflow_dispatch_only"
+    "github_collector_trigger": "workflow_dispatch_only",
+    "codex_automation_status": "PAUSED"
   },
-  "bibliographic_links": {
-    "unique_urls": 701,
-    "counts": {
-      "ok": 499,
-      "blocked": 175,
-      "failed": 27
-    },
-    "studies_with_accessible_source": 197,
-    "reused_with_original_timestamps": 287,
-    "http404": 0
-  },
-  "manual_entry_current": {
-    "form": "DOI or publication URL; optional note",
-    "curation_required": true,
-    "checked_at": "2026-12-04",
-    "local_browser_checks": 13,
-    "public_verification": "see subsequent deployment and project evidence"
-  }
+  "formal_review_complete": false,
+  "historical_mvp": "verification-mvp.json"
 }

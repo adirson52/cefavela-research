@@ -11,10 +11,10 @@ const norm=s=>String(s??'').normalize('NFD').replace(/\p{Diacritic}/gu,'').toLow
 const safeURL=s=>{try{const u=new URL(s);return ['https:','http:'].includes(u.protocol)&&!u.username&&!u.password;}catch{return false;}};
 const unique=(xs,label)=>assert.equal(new Set(xs).size,xs.length,`${label}: valores duplicados`);
 
-test('o acervo público contém pelo menos 100 estudos conferidos, sem candidatos pendentes',()=>{
+test('o acervo público contém pelo menos 1.000 estudos conferidos, sem candidatos pendentes',()=>{
   assert.ok(Array.isArray(studies));
   const checked=studies.filter(s=>s.bibliographic_status==='Conferido na fonte');
-  assert.ok(checked.length>=100,`Apenas ${checked.length} estudos conferidos`);
+  assert.ok(checked.length>=1000,`Apenas ${checked.length} estudos conferidos`);
   assert.equal(checked.length,studies.length,'Candidatos não validados não podem ser apresentados como acervo conferido');
 });
 

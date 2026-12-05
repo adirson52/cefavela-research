@@ -2,7 +2,9 @@
 
 CEFAVELA Research é um acervo exploratório de estudos sobre favelas e comunidades urbanas brasileiras, organizado para consulta territorial. Não é uma revisão sistemática exaustiva nem um ranking de territórios. Ausência de resultados significa ausência no acervo atual, não ausência de produção científica ou de favelas.
 
-## Edição v2 e recorte de pesquisa
+## Recorte e edição atual
+
+A edição ampliada reúne 1.034 trabalhos, com 837 novas inclusões e 197 referências preservadas. A rodada registrou 1.287 decisões individuais sobre títulos e resumos, com confirmação separada dos metadados e revisão de duplicatas e versões. A [auditoria da expansão](EXPANSAO_1000.md) distingue trabalhos publicados, exclusões, fontes pendentes e fichas retidas. Trata-se de curadoria assistida por IA; não houve triagem humana independente nem leitura integral de todas as publicações.
 
 A busca inicial da v2 cobre 2017 a 4 de dezembro de 2026, com 2026 parcial. A interface abre nos dez anos civis mais recentes; o filtro de período permite consultar também as referências históricas preservadas. O ano corrente e a janela da interface avançam com o calendário. A data da última atualização efetiva deve ser consultada nos indicadores, pois o calendário não garante que a base já tenha sido atualizada.
 
