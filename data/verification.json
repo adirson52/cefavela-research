@@ -1,71 +1,29 @@
 {
-  "checked_at": "2026-12-04T16:24:08.563647+00:00",
-  "application_commit": "1c6c52e8c4e1d9b4ee95c262b2157056e1ac18c7",
-  "public_url": "https://adirson52.github.io/cefavela-research/",
-  "deployment_run": "https://github.com/adirson52/cefavela-research/actions/runs/47375233740",
-  "deployment_status": "success",
-  "http_file_check": {
-    "files": 764,
-    "bytes": 54041181,
-    "all_status_200": true,
-    "all_sha256_match": true
+  "edition": "atlas-v2",
+  "checked_at": "2026-12-05T00:26:13.823Z",
+  "node_tests": {
+    "passed": 26,
+    "failed": 0
   },
-  "studies_sha256": "52a49d94d8a04aca0d3b430ee5a04f398bed449d300aab278c394389eaa0c028",
-  "bibliographic_checks_passed": 18,
-  "node_tests_passed": 16,
-  "public_browser": {
-    "browser": "158.0.4370.45",
-    "checks": [
-      {
-        "name": "HTTP 200, acervo real, catálogo nacional e 27 polígonos estaduais carregados",
-        "studies": 110,
-        "initialReadyMs": 1373
-      },
-      {
-        "name": "Todas as opções dos filtros científicos e busca pelo título",
-        "filterCases": 51
-      },
-      {
-        "name": "Exportações JSON e CSV preservam resultados filtrados, autores e evidências"
-      },
-      {
-        "name": "Detalhe do estudo abre, mostra metadados/fontes e fecha"
-      },
-      {
-        "name": "Estado sem resultados, limpeza, paginação e exportação completa além da página visível"
-      },
-      {
-        "name": "Hierarquia RJ → Rio de Janeiro → Rocinha, código oficial, zoom e seleção real do polígono",
-        "fcuId": "33045570053",
-        "features": 887
-      },
-      {
-        "name": "Busca territorial por nome seleciona a FCU oficial no mapa"
-      },
-      {
-        "name": "Resoluções 1920, 1440, 1024, 768, 390 e 360 sem transbordamento horizontal"
-      },
-      {
-        "name": "Console de execução sem exceções JavaScript e todos os recursos próprios com sucesso HTTP"
-      },
-      {
-        "name": "Consulta e polígonos continuam disponíveis sem tiles externos em contexto móvel com toque"
-      },
-      {
-        "name": "Falha de carregamento mostra estado de erro e nova tentativa recupera o acervo"
-      },
-      {
-        "name": "Troca rápida RJ → SP mantém a última seleção e a geometria correspondente"
-      }
-    ],
-    "console_errors": [],
-    "page_errors": [],
-    "failed_resources": [],
+  "python_tests": {
+    "passed": 23,
+    "failed": 0
+  },
+  "browser_local": {
+    "passed": 15,
+    "ok": true,
     "metrics": {
-      "initialReadyMs": 1373,
-      "ufReadyMs": 230,
-      "municipalityReadyMs": 271
+      "initialReadyMs": 592,
+      "ufReadyMs": 29,
+      "municipalityReadyMs": 56
     }
   },
-  "note": "Prova do commit da aplicação; commits posteriores podem acrescentar somente documentação/evidências. Resultados de uma rodada, sem garantia de desempenho em toda rede/aparelho."
+  "manual_entry_browser": {
+    "passed": 10,
+    "ok": true
+  },
+  "publication": {
+    "status": "awaiting_deployment"
+  },
+  "historical_mvp": "verification-mvp.json"
 }

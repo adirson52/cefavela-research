@@ -1,4 +1,6 @@
-# Validação da edição de 04/12/2026
+# Validação histórica do MVP inicial, 04/12/2026
+
+Este documento conserva as provas da primeira edição de 110 referências. A edição ampliada tem validação própria em [VALIDACAO_V2.md](VALIDACAO_V2.md); as contagens atuais estão em [coverage.json](../data/coverage.json).
 
 ## Acervo
 

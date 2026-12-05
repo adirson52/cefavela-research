@@ -58,7 +58,13 @@ try{
   report.metrics.initialReadyMs=Math.round(performance.now()-start);
   const studies=await (await context.request.get(base+'studies.json')).json();
   const catalog=await (await context.request.get(base+'data/territories.json')).json();
-  assert.equal((await state()).totalCount,studies.length);assert.equal((await state()).filteredCount,studies.length);
+  const currentYear=new Date().getFullYear();
+  const recent=studies.filter(s=>s.year>=currentYear-9&&s.year<=currentYear);
+  assert.equal((await state()).totalCount,studies.length);assert.equal((await state()).filteredCount,recent.length);
+  assert.equal(await page.locator('#advanced-filters').evaluate(n=>n.open),false);
+  await page.screenshot({path:path.join(out,'desktop-simple.png'),fullPage:true});
+  await page.locator('#advanced-filters summary').click();
+  await page.locator('#period').selectOption('all');await waitIds(studies.map(s=>s.id));
   await waitGeometry('brazil-states.geojson');
   assert.equal((await state()).geometry.featureCount,27);
   assert.equal(await page.locator('#uf option').count(),28);
@@ -69,34 +75,61 @@ try{
   await page.screenshot({path:path.join(out,'desktop-1440.png'),fullPage:true});
 
   let filterCases=0;
-  for(const [control,field] of [['theme','theme'],['year','year'],['type','publication_type'],['scope','scope']]){
+  for(const [control,field] of [['theme','theme'],['year','year'],['type','publication_type'],['scope','scope'],['approach','research_approach']]){
     const values=await page.locator('#'+control+' option').evaluateAll(options=>options.map(o=>o.value).filter(Boolean));
     assert.ok(values.length>0,control+' sem opções');
     for(const value of values){
       await page.locator('#'+control).selectOption(value);
-      const expected=studies.filter(s=>String(s[field])===value).map(s=>s.id);
+      const expected=studies.filter(s=>control==='theme'?[s.theme,...(s.themes||[])].includes(value):String(s[field]||(control==='approach'?'Não identificada':''))===value).map(s=>s.id);
       await waitIds(expected);filterCases++;
     }
     await page.locator('#'+control).selectOption('');await waitIds(studies.map(s=>s.id));
   }
-  const sample=studies.find(s=>s.title.length>30&&s.authors_full?.length)||studies[0];
+  await page.locator('#cefavela-only').check();await waitIds(studies.filter(s=>s.collection?.cefavela?.status==='confirmed').map(s=>s.id));
+  await page.locator('#cefavela-only').uncheck();await waitIds(studies.map(s=>s.id));
+  check('Coleção CEFAVELA usa somente vínculos confirmados');
+  const sample=recent.find(s=>s.title.length>30&&s.authors_full?.length)||studies[0];
   await page.locator('#q').fill(sample.title);await waitIds(studies.filter(s=>s.title===sample.title).map(s=>s.id));
   check('Todas as opções dos filtros científicos e busca pelo título',{filterCases});
   const filteredJSON=JSON.parse(await download('#export-json','filtered.json'));
   assert.deepEqual(filteredJSON.map(s=>s.id),[sample.id]);assert.deepEqual(filteredJSON[0].territories,sample.territories);
   const csv=await download('#export-csv','filtered.csv');assert.ok(csv.charCodeAt(0)===0xfeff);assert.ok(csv.includes('territories'));assert.ok(csv.includes(sample.id));
   check('Exportações JSON e CSV preservam resultados filtrados, autores e evidências');
-  await page.locator('button[data-study-id]').first().click();
+  await page.locator('#results button[data-study-id]').first().click();
   assert.ok(await page.locator('#study-dialog').isVisible());assert.equal(await page.locator('#study-title').textContent(),sample.title);
   const detail=await page.locator('#study-content').innerText();assert.ok(detail.includes(sample.authors_full[0]));assert.ok(detail.includes(String(sample.year)));
   assert.ok(await page.locator('#study-content a[href^="https://"]').count()>0);
-  await page.locator('#study-dialog [data-close-dialog]').click();assert.ok(!await page.locator('#study-dialog').isVisible());
+  await page.locator('#study-dialog [data-close-study]').click();assert.ok(!await page.locator('#study-dialog').isVisible());
   check('Detalhe do estudo abre, mostra metadados/fontes e fecha');
   await page.locator('#q').fill('zzzz-inexistente-73452');await waitIds([]);assert.match(await page.locator('#results').innerText(),/nenhum|não encontramos|sem resultados/i);
-  await page.locator('#clear-all').click();await waitIds(studies.map(s=>s.id));
+  await page.locator('#clear-all').click();await waitIds(recent.map(s=>s.id));
+  await page.locator('#period').selectOption('all');await waitIds(studies.map(s=>s.id));
   const allJSON=JSON.parse(await download('#export-json','all.json'));assert.equal(allJSON.length,studies.length);
-  if(studies.length>12){assert.ok(await page.locator('#next-page').isEnabled());const first=await page.locator('button[data-study-id]').first().getAttribute('data-study-id');await page.locator('#next-page').click();assert.notEqual(await page.locator('button[data-study-id]').first().getAttribute('data-study-id'),first);}
+  if(studies.length>12){assert.ok(await page.locator('#next-page').isEnabled());const first=await page.locator('#results button[data-study-id]').first().getAttribute('data-study-id');await page.locator('#next-page').click();assert.notEqual(await page.locator('#results button[data-study-id]').first().getAttribute('data-study-id'),first);}
   check('Estado sem resultados, limpeza, paginação e exportação completa além da página visível');
+
+  const multiple=studies.find(s=>s.fcu_ids.length>1);assert.ok(multiple,'O acervo deve conter exemplo de várias FCUs');
+  await page.locator('#q').fill(multiple.title);await waitIds([multiple.id]);
+  await page.locator('#results button[data-study-id]').first().click();
+  await page.waitForFunction(()=>CefavelaResearch.getState().geometry.status==='ready'&&CefavelaResearch.getState().geometry.level==='study');
+  assert.deepEqual(new Set((await state()).selectedStudy.fcuIds),new Set(multiple.fcu_ids));
+  for(const id of multiple.fcu_ids)assert.ok(await page.locator(`#map path[data-territory-id="${id}"][data-study-territory="true"]`).count()>0,id);
+  assert.ok(await page.locator('#map').isVisible());
+  assert.equal((await state()).selected.fcu,'');
+  await page.locator('[data-study-focus]').first().click();assert.ok((await state()).selectedStudy.focus);
+  await page.locator('#view-study-territories').click();assert.equal((await state()).selectedStudy.focus,null);
+  await page.screenshot({path:path.join(out,'publication-multiple-territories.png'),fullPage:true});
+  await page.locator('[data-close-study]').click();await page.locator('#q').fill('');await waitIds(studies.map(s=>s.id));
+  check('Publicação destaca todas as FCUs comprovadas, permite foco individual e mantém o mapa acessível');
+
+  await page.locator('#q').fill('Paraisópolis');
+  const sp=page.locator('#search-suggestions button[data-place-level="fcu"][data-place-id="35503080492"]');
+  const mg=page.locator('#search-suggestions button[data-place-level="municipality"][data-place-id="3147303"]');
+  assert.ok(await sp.isVisible());assert.ok(await mg.isVisible());
+  await sp.click();await waitIds(studies.filter(s=>s.fcu_ids.includes('35503080492')).map(s=>s.id));
+  await page.waitForFunction(()=>CefavelaResearch.getState().selected.fcu==='35503080492'&&CefavelaResearch.getState().geometry.status==='ready');
+  check('Busca única distingue Paraisópolis FCU em São Paulo do município homônimo em Minas Gerais');
+  await page.locator('#clear-all').click();await page.locator('#period').selectOption('all');await waitIds(studies.map(s=>s.id));
 
   const city=catalog.municipalities.find(m=>m.id==='3304557');
   const fcu=catalog.fcus.find(f=>f.municipality_id===city.id&&/rocinha/i.test(f.name));assert.ok(fcu,'Rocinha ausente no catálogo oficial');
@@ -114,6 +147,7 @@ try{
   const feature=features.features.find(f=>f.properties.id===fcu.id);assert.ok(feature);
   const point=interiorPoint(feature);
   await page.locator('#fcu').selectOption('');
+  await page.locator('#map').scrollIntoViewIfNeeded();
   await page.evaluate(p=>window.CefavelaResearch.map.setView([p[1],p[0]],15,{animate:false}),point);
   const pixel=await page.evaluate(p=>{const m=window.CefavelaResearch.map,c=m.latLngToContainerPoint([p[1],p[0]]),r=m.getContainer().getBoundingClientRect();return {x:r.x+c.x,y:r.y+c.y};},point);
   await page.mouse.click(pixel.x,pixel.y);await page.waitForFunction(id=>window.CefavelaResearch.getState().selected.fcu===id,fcu.id);
@@ -157,6 +191,7 @@ try{
   const racing=await browser.newContext();
   await racing.route('**/data/municipalities/RJ.geojson',async route=>{await new Promise(resolve=>setTimeout(resolve,600));await route.continue().catch(()=>{});});
   const rp=await racing.newPage();await rp.goto(base,{waitUntil:'domcontentloaded'});await rp.waitForFunction(()=>document.body.dataset.state==='ready');
+  await rp.locator('#advanced-filters summary').click();
   await rp.locator('#uf').selectOption('RJ');await rp.locator('#uf').selectOption('SP');
   await rp.waitForFunction(()=>{const s=CefavelaResearch.getState();return s.selected.uf==='SP'&&s.geometry.status==='ready'&&s.geometry.path.endsWith('municipalities/SP.geojson');});
   await rp.waitForFunction(()=>performance.getEntriesByType('resource').some(r=>r.name.endsWith('municipalities/SP.geojson')));

@@ -8,7 +8,7 @@
 4. Relacione territórios com evidência textual específica. Compare códigos e nomes com `data/territories.json`. Não altere os identificadores oficiais para acomodar um nome encontrado no artigo.
 5. Gere `studies.json` com apenas os registros validados e preserve o relatório de decisões dos candidatos fora da aplicação pública.
 
-O contrato dos campos está em [ESPECIFICACAO.md](ESPECIFICACAO.md). O portal aceita várias relações territoriais por estudo. Os arrays `municipality_ids` e `fcu_ids` devem coincidir com os vínculos documentados em `territories`.
+O contrato atual complementa a [especificação inicial](ESPECIFICACAO.md) com os campos da [edição v2](ATLAS_V2.md). DOI e link original HTTPS são obrigatórios. O portal aceita várias relações territoriais por estudo. Os arrays `municipality_ids` e `fcu_ids` devem coincidir com os vínculos documentados em `territories`. Para submissões e lotes curados, siga [CADASTRO_MANUAL.md](CADASTRO_MANUAL.md); para descoberta recorrente, [ATUALIZACAO_MENSAL.md](ATUALIZACAO_MENSAL.md).
 
 ## Atualizar a cartografia
 
@@ -28,6 +28,6 @@ Confira os links originais e as fontes de evidência. Registre separadamente suc
 
 O único destino desta aplicação é `adirson52/cefavela-research`, branch `main`, raiz `/`. O site usa `.nojekyll` e arquivos estáticos. Antes de enviar alterações, revise o conjunto de arquivos: nenhum segredo, `.env`, cache de sessão, material privado ou texto com restrição de redistribuição deve ser incluído.
 
-O GitHub Pages permite usar a raiz da branch como fonte; consulte a [configuração oficial da fonte de publicação](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site) e a [API de GitHub Pages](https://docs.github.com/en/rest/pages/pages) para verificar o estado e acompanhar a construção. Mantenha a conta e o repositório de destino explicitamente identificados nos comandos.
+A v2 usa `build_type: workflow` e o workflow oficial `publicar.yml`, executado em pushes para `main` ou por disparo explícito. Isso permite publicar alterações incorporadas pelo bot de curadoria e controlar quais arquivos entram no artefato. A configuração inicial `main`/raiz foi substituída, preservando o mesmo endereço público. Consulte [workflows de Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages) e a [API de GitHub Pages](https://docs.github.com/en/rest/pages/pages). Mantenha a conta e o repositório explicitamente identificados nos comandos.
 
 Após a implantação, verifique `https://adirson52.github.io/cefavela-research/`, HTTP 200 e o conteúdo efetivamente publicado. Repita os testes de navegador na URL pública e compare os arquivos essenciais com a versão local. Se necessário, uma correção pode ser revertida pelo histórico Git, sem alterar os sistemas originais de pesquisa.

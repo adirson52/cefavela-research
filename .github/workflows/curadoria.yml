@@ -1,0 +1,42 @@
+name: Importar indicação aprovada
+
+on:
+  issues:
+    types: [labeled]
+  workflow_dispatch:
+    inputs:
+      issue_number:
+        description: Número da issue aberta com curadoria-aprovada
+        required: true
+        type: string
+
+permissions:
+  contents: write
+  issues: write
+  actions: write
+
+# Different issues can run concurrently. The importer reloads main and retries
+# optimistic pushes; a global concurrency slot could silently drop pending issues.
+concurrency:
+  group: curator-${{ github.event.issue.number || github.event.inputs.issue_number }}
+  cancel-in-progress: false
+
+jobs:
+  importar:
+    if: github.repository == 'adirson52/cefavela-research' && (github.event_name == 'workflow_dispatch' || github.event.label.name == 'curadoria-aprovada')
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.13'
+      - name: Conferir validação e falhas de importação
+        run: python -m unittest discover -s tests -p test_ingestion.py
+      - name: Validar aprovação, importar e solicitar publicação
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/curate_issue.py

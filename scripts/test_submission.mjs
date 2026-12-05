@@ -1,0 +1,54 @@
+/** Browser tests of the manual queue flow. No public issue is submitted. */
+import assert from 'node:assert/strict';
+import fs from 'node:fs/promises';
+import path from 'node:path';
+import {pathToFileURL} from 'node:url';
+const {chromium}=await import(process.env.CEFAVELA_PLAYWRIGHT?pathToFileURL(process.env.CEFAVELA_PLAYWRIGHT).href:'playwright');
+const base=(process.env.CEFAVELA_BASE_URL||'http://127.0.0.1:8798/').replace(/\/?$/,'/');
+const out=path.resolve(process.env.CEFAVELA_QA_OUTPUT||'test-results/submission');
+await fs.mkdir(out,{recursive:true});
+const browser=await chromium.launch({headless:true,...(process.platform==='win32'?{channel:'msedge'}:{})});
+const report={base,checkedAt:new Date().toISOString(),checks:[],pageErrors:[],ok:false};
+const mark=name=>{report.checks.push(name);console.log('PASS '+name);};
+const doi='10.1590/2236-9996.2026-6672159-en';
+const meta={status:'ok',message:{DOI:doi,title:['Between alleys and stairways: mobility, territory, and aging in Brazilian favelas'],author:[{given:'Fernando Henrique Ferreira de',family:'OLIVEIRA'},{given:'César Augusto Marques da',family:'SILVA'}],published:{'date-parts':[[2026]]},type:'journal-article'}};
+try{
+  const context=await browser.newContext({viewport:{width:1280,height:900}});const page=await context.newPage();page.on('pageerror',error=>report.pageErrors.push(error.message));
+  await page.route('**/api.crossref.org/works/**',route=>route.fulfill({json:meta}));
+  await page.route('**/studies.json',route=>route.fulfill({json:[]}));
+  await page.goto(base+'contribuir.html');await page.waitForFunction(()=>document.getElementById('page-status').textContent==='');
+  await page.locator('#doi').fill('not-a-doi');await page.locator('#lookup').click();await assert.rejects(()=>page.locator('#metadata').waitFor({state:'visible',timeout:500}));assert.match(await page.locator('#lookup-status').innerText(),/DOI válido/);mark('DOI inválido retorna erro legível');
+  await page.locator('#doi').fill('https://doi.org/'+doi);await page.locator('#lookup').click();await page.locator('#metadata').waitFor({state:'visible'});assert.match(await page.locator('#metadata-authors').innerText(),/OLIVEIRA; César/);mark('Consulta preenche título, autores e ano');
+  await page.locator('#metadata-confirmed').check();await page.locator('#territory-level').selectOption('fcu');await page.locator('#territory-name').fill('Paraisópolis');
+  const candidates=await page.locator('#territory-options option').evaluateAll(rows=>rows.map(row=>row.value));assert.ok(candidates.some(text=>text.includes('São Paulo / SP')));assert.ok(candidates.every(text=>!text.includes('Minas Gerais')));mark('Catálogo distingue a FCU e mostra município/UF');
+  await page.locator('#territory-name').fill('Morro da Providência');const exact=await page.locator('#territory-options option').evaluateAll(rows=>rows.map(row=>row.value).find(value=>value.endsWith('33045570056')));assert.ok(exact);await page.locator('#territory-name').fill(exact);
+  await page.locator('#evidence-excerpt').fill('Morro da Providência and Jacarezinho (city of Rio de Janeiro)');await page.locator('#add-territory').click();assert.equal(await page.locator('#territory-list li').count(),1);
+  await page.locator('#territory-name').fill('Jacarezinho');const second=await page.locator('#territory-options option').evaluateAll(rows=>rows.map(row=>row.value).find(value=>value.endsWith('33045570382')));assert.ok(second);await page.locator('#territory-name').fill(second);await page.locator('#add-territory').click();assert.equal(await page.locator('#territory-list li').count(),2);mark('Adiciona vários vínculos territoriais documentados');
+  await page.locator('#eligibility-confirmed').check();await page.locator('#theme').fill('Mobilidade e acessibilidade');await page.locator('#summary').fill('O estudo examina mobilidade e envelhecimento em favelas do Rio de Janeiro e discute trajetos cotidianos de pessoas idosas.');
+  await page.locator('#preview-button').click();await page.locator('#preview').waitFor({state:'visible'});const url=new URL(await page.locator('#send-link').getAttribute('href'));assert.equal(url.origin,'https://github.com');assert.equal(url.pathname,'/adirson52/cefavela-research/issues/new');const record=JSON.parse(url.searchParams.get('body').match(/```json\n([\s\S]*?)\n```/)[1]);assert.equal(record.mode,'inclusion');assert.equal(record.doi,doi);assert.equal(record.territories.length,2);assert.ok(!url.searchParams.has('token'));mark('Envio abre issue persistente com JSON completo, sem credenciais');
+  await page.screenshot({path:path.join(out,'cadastro-desktop.png'),fullPage:true});
+  await page.locator('#summary').fill('O texto mudou.');assert.ok(await page.locator('#preview').isHidden());mark('Edição invalida a prévia antiga');
+  await page.setViewportSize({width:390,height:844});await page.screenshot({path:path.join(out,'cadastro-mobile.png'),fullPage:true});assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));mark('Layout de 390 px sem rolagem horizontal');
+  await context.close();
+  const actual=await browser.newContext({viewport:{width:1280,height:900}});const live=await actual.newPage();live.on('pageerror',error=>report.pageErrors.push(error.message));await live.goto(base+'contribuir.html');await live.waitForFunction(()=>document.getElementById('page-status').textContent==='');
+  await live.locator('#doi').fill(doi);await live.locator('#lookup').click();
+  await live.locator('#metadata').waitFor({state:'visible',timeout:45000});assert.match(await live.locator('#metadata-title').innerText(),/Between alleys/);assert.ok(await live.locator('#duplicate-notice').isVisible());mark('Crossref real responde no navegador e DOI existente é marcado como correção');
+  await live.screenshot({path:path.join(out,'cadastro-crossref-real.png'),fullPage:true});await actual.close();
+  const delayed=await browser.newContext();let releaseStudies;
+  await delayed.route('**/studies.json',async route=>{await new Promise(resolve=>releaseStudies=resolve);await route.fulfill({json:[{doi}]});});
+  await delayed.route('https://api.crossref.org/**',route=>route.fulfill({json:meta}));
+  const race=await delayed.newPage();race.on('pageerror',error=>report.pageErrors.push(error.message));
+  await race.goto(base+'contribuir.html',{waitUntil:'domcontentloaded'});
+  await race.locator('#doi').fill(doi);await race.locator('#lookup').click();await race.locator('#metadata').waitFor({state:'visible'});
+  releaseStudies();await race.waitForFunction(()=>document.getElementById('page-status').textContent==='');
+  assert.ok(await race.locator('#duplicate-notice').isVisible());
+  mark('Catálogo atrasado recalcula duplicata após a resposta do DOI');
+  await race.evaluate(()=>{for(const id of ['design','method-url','method-excerpt','cefavela-note'])document.getElementById(id).value='Evidência da referência anterior';document.getElementById('approach').value='Qualitativa';document.getElementById('cefavela-candidate').checked=true;});
+  await race.locator('#doi').fill('10.1234/another-reference');
+  for(const id of ['design','method-url','method-excerpt','cefavela-note'])assert.equal(await race.locator('#'+id).inputValue(),'');
+  assert.equal(await race.locator('#approach').inputValue(),'Não identificada');assert.equal(await race.locator('#cefavela-candidate').isChecked(),false);
+  mark('Trocar DOI limpa abordagem, desenho e evidências da referência anterior');
+  await delayed.close();
+  assert.equal(report.pageErrors.length,0);report.ok=true;
+}catch(error){report.error=error.stack;throw error;}
+finally{await fs.writeFile(path.join(out,'browser-report.json'),JSON.stringify(report,null,2));await browser.close();}

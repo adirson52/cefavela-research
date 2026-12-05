@@ -30,16 +30,35 @@ test('cada estudo tem autoria completa da fonte, síntese, tipo, classificação
     for(const key of ['id','title','authors','theme','subtheme','publication_type','summary','bibliographic_source','territory_status'])check(typeof s[key]==='string'&&s[key].trim(),key);
     check(!/\bet\s+al\b/i.test(s.authors),'autoria truncada');
     check(Array.isArray(s.authors_full)&&s.authors_full.length>0&&s.authors_full.every(a=>typeof a==='string'&&a.trim()),'authors_full');
-    check(Number.isInteger(s.year)&&s.year>=1800&&s.year<=2026,'ano');
+    check(Number.isInteger(s.year)&&s.year>=1800&&s.year<=new Date().getFullYear(),'ano');
     check(s.summary.length>=50,'síntese insuficiente');
     check(safeURL(s.url),'url original');
     check(safeURL(s.validation?.source_url),'fonte da validação');
     check(s.validation?.method&&s.validation?.checked_at,'método/data da validação');
     check(Array.isArray(s.territories)&&s.territories.length>0,'relações territoriais explícitas');
     check(Array.isArray(s.related_versions),'versões relacionadas');
-    if(s.doi)check(/^10\.\d{4,9}\/\S+$/i.test(s.doi),'formato DOI');
+    check(typeof s.doi==='string'&&/^10\.\d{4,9}\/\S+$/i.test(s.doi),'DOI obrigatório na edição v2');
+    check(safeURL(s.original_url)&&s.original_url.startsWith('https://'),'link original HTTPS obrigatório');
   }
   assert.ok(!JSON.stringify(studies).includes('\uFFFD'),'Há caracteres corrompidos no acervo');
+});
+
+test('abordagens e coleção institucional têm evidências separadas, sem confundir validação com revisão formal',()=>{
+  const approaches=new Set(['Quantitativa','Qualitativa','Métodos mistos','Não identificada','Não se aplica']);
+  for(const s of studies){
+    assert.ok(approaches.has(s.research_approach),`${s.id}: abordagem inválida`);
+    assert.ok(Array.isArray(s.research_design),`${s.id}: desenho`);
+    assert.ok(Array.isArray(s.themes)&&s.themes.includes(s.theme),`${s.id}: tema principal`);
+    assert.ok(s.atlas_status&&s.review_status,`${s.id}: estados científicos separados`);
+    assert.ok(s.method_evidence&&typeof s.method_evidence==='object',`${s.id}: evidência de método`);
+    if(!['Não identificada','Não se aplica'].includes(s.research_approach)){
+      assert.ok(safeURL(s.method_evidence.source_url),`${s.id}: fonte do método`);
+      assert.ok(s.method_evidence.excerpt?.trim().length>=10,`${s.id}: trecho do método`);
+    }
+    const c=s.collection?.cefavela;
+    assert.ok(c&&['confirmed','candidate','not_assessed'].includes(c.status),`${s.id}: vínculo institucional`);
+    if(c.status==='confirmed')assert.ok(safeURL(c.evidence_url)&&c.note?.length>=20,`${s.id}: vínculo sem evidência`);
+  }
 });
 
 test('a abrangência usa níveis explícitos e cada vínculo tem evidência documental',()=>{

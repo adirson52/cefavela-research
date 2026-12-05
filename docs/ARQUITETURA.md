@@ -2,7 +2,7 @@
 
 ## Aplicação estática
 
-`index.html` define a interface e os diálogos. `assets/app.css` controla o layout responsivo; `assets/app.js` coordena carregamento, filtros, resultados e mapa; `assets/core.js` reúne funções de busca, associação territorial e exportação. Leaflet 1.9.4 fica em `assets/vendor/leaflet`, com licença e imagens locais. Não há API própria, banco de dados remoto, cadastro ou chave de serviço.
+`index.html` define a interface e os painéis. `assets/app.css` controla o layout responsivo; `assets/app.js` coordena carregamento, filtros, resultados e mapa; `assets/core.js` reúne funções de busca, associação territorial e exportação; `assets/search.js` constrói sugestões locais de territórios, temas e publicações. Leaflet 1.9.4 fica em `assets/vendor/leaflet`, com licença e imagens locais. A consulta é estática, sem chave no navegador. `contribuir.html` prepara indicações para uma fila de curadoria em GitHub Issues, separada do acervo publicado.
 
 Ao iniciar, a aplicação busca `studies.json`, `data/territories.json` e `data/brazil-states.geojson`. A seleção de UF carrega somente `data/municipalities/<UF>.geojson`; a seleção municipal carrega `data/fcus/<codigo>.geojson` quando o catálogo informa FCUs. Os limites municipais enquadram a área e os polígonos das FCUs permitem seleção individual. IDs oficiais e caminhos relativos preservam compatibilidade com o subdiretório do GitHub Pages.
 
@@ -10,7 +10,7 @@ Pedidos obsoletos são cancelados e uma sequência de carregamento impede que re
 
 ## Modelo científico
 
-Cada objeto de `studies.json` tem ID estável, título original, lista integral de autores conforme a fonte, ano, tema, subtema, tipo, síntese, DOI quando existente, fonte, URLs e validação datada. `alternative_titles` conserva traduções relevantes; `related_versions` relaciona versões quando a correspondência foi comprovada.
+Cada objeto de `studies.json` tem ID estável, título original, lista integral de autores conforme a fonte, ano, tema, subtema, tipo, síntese, DOI obrigatório, fonte, URLs e validação datada. `alternative_titles` conserva traduções relevantes; `related_versions` relaciona versões quando a correspondência foi comprovada. A v2 acrescenta abordagem e desenho com evidência própria, múltiplos temas, estado operacional e de revisão formal separados, vínculo curatorial CEFAVELA e `original_url`.
 
 `territories` contém as relações documentadas, com nível, nome, UF/código municipal/ID FCU quando aplicáveis, URL, tipo e trecho curto de evidência. `municipality_ids` e `fcu_ids` são índices derivados dessas relações. A associação a FCU acrescenta método de correspondência, edição cartográfica e ressalva sobre a diferença entre território identificado e amostra efetiva do estudo.
 
@@ -21,6 +21,14 @@ Cada objeto de `studies.json` tem ID estável, título original, lista integral 
 ## Consulta, contagens e exportações
 
 Os filtros combinam busca textual normalizada, campos científicos e códigos territoriais exatos. Cada estudo aparece uma vez no resultado, mesmo com várias relações; uma mesma obra pode compor as contagens de vários territórios. A paginação limita apenas a renderização dos cartões, não as contagens ou os downloads.
+
+A busca unificada oferece homônimos com município e UF para desambiguação. Os filtros avançados ficam recolhidos; chips mostram o recorte ativo. A seleção de uma publicação é independente dos filtros: seu painel permanece junto do mapa, que carrega todos os territórios comprovados. Níveis nacionais/regionais não recebem pontos artificiais. Falha parcial de geometrias deve permanecer explícita, com tentativa de recuperação.
+
+## Automação e publicação
+
+Os workflows de coleta e curadoria executam scripts Python da biblioteca padrão. A coleta prepara metadados na fila `queue`; a aprovação de uma issue exige permissão de escrita na equipe e valida novamente DOI, campos e códigos. Conteúdo submetido é tratado como dados. O site não recebe tokens. A rotina usa o token efêmero do GitHub Actions e solicita `workflow_dispatch` para publicar após incorporar um trabalho aprovado.
+
+`publicar.yml` testa a integridade e constrói um artefato por lista permitida com `scripts/build_site.py`; publica a partir de `main` usando as ações oficiais do GitHub Pages. O artefato contém os HTMLs, assets, dados e documentação pública. Filas, scripts, testes, arquivos ocultos e logotipos ficam fora do site. `public-manifest.json` relaciona tamanho e SHA-256 dos arquivos publicados para auditoria. A fila bibliográfica permanece no repositório público, portanto não pode conter informação privada.
 
 CSV usa UTF-8 com BOM, delimitador ponto e vírgula, escape de aspas/quebras de linha e proteção contra fórmulas. Arrays e objetos são serializados como JSON para conservar autoria e evidências. JSON preserva os registros completos filtrados. Conteúdo das fontes é apresentado como texto; links aceitam somente HTTP(S).
 

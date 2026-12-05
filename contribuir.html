@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Indique uma publicação com DOI para a curadoria do atlas CEFAVELA Research.">
+  <title>Indicar trabalho · CEFAVELA Research</title>
+  <link rel="stylesheet" href="assets/contribuir.css">
+  <script type="module" src="assets/contribuir.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Ir para o formulário</a>
+  <header><a class="wordmark" href="./">CEFAVELA <span>Research</span></a><a href="./">Voltar ao atlas</a></header>
+  <main id="main">
+    <p class="eyebrow">Contribua com o acervo</p>
+    <h1>Indicar trabalho</h1>
+    <p class="intro">Informe o DOI, confira a referência e indique onde o estudo foi realizado. A indicação fica em uma fila pública até a curadoria conferir as fontes.</p>
+    <ol class="steps" aria-label="Etapas"><li>1. Referência</li><li>2. Território</li><li>3. Envio para curadoria</li></ol>
+    <div id="page-status" role="status" aria-live="polite">Carregando catálogo territorial…</div>
+    <noscript><p>O formulário precisa de JavaScript. Você também pode <a href="https://github.com/adirson52/cefavela-research/issues/new?template=indicar.yml">indicar diretamente no GitHub</a>.</p></noscript>
+    <form id="submission-form">
+      <section class="panel" aria-labelledby="reference-heading">
+        <h2 id="reference-heading"><span>01</span> Referência</h2>
+        <label for="doi">DOI <span class="required">obrigatório</span></label>
+        <div class="input-action"><input id="doi" name="doi" placeholder="10.xxxx/identificador ou https://doi.org/…" autocomplete="off" maxlength="255" required aria-describedby="doi-help"><button type="button" id="lookup">Consultar DOI</button></div>
+        <p class="hint" id="doi-help">Buscamos título, autoria e ano na Crossref. Nenhum artigo ou PDF é enviado ao site.</p>
+        <div id="lookup-status" role="status" aria-live="polite"></div>
+        <div id="metadata" hidden>
+          <h3 id="metadata-title"></h3><p id="metadata-authors"></p><p id="metadata-year"></p>
+          <p id="duplicate-notice" class="notice" hidden></p>
+          <label for="original-url">Link original HTTPS <span class="required">obrigatório</span></label>
+          <input id="original-url" type="url" maxlength="2000" placeholder="https://doi.org/…">
+          <p class="hint">Confira a página da publicação. O link DOI pode ser mantido como origem.</p>
+          <label class="check"><input id="metadata-confirmed" type="checkbox">Conferi o título, a autoria e o ano na fonte original.</label>
+        </div>
+      </section>
+      <section class="panel" aria-labelledby="territory-heading">
+        <h2 id="territory-heading"><span>02</span> Onde o estudo foi realizado</h2>
+        <p>Associe o local pesquisado com um trecho curto da fonte. A afiliação dos autores não comprova o território do estudo.</p>
+        <div class="columns">
+          <div><label for="territory-level">Abrangência do vínculo</label><select id="territory-level"><option value="municipality">Município</option><option value="fcu">Favela ou comunidade oficial</option><option value="national">Brasil</option><option value="state">Estado</option><option value="regional">Região</option><option value="metropolitan">Região metropolitana</option><option value="undetermined">Local sem correspondência no catálogo</option></select></div>
+          <div><label for="territory-name">Território</label><input id="territory-name" list="territory-options" autocomplete="off" maxlength="220" placeholder="Digite o nome e escolha na lista"><datalist id="territory-options"></datalist></div>
+        </div>
+        <p class="hint" id="territory-help">Confira também o município e a UF. Nomes iguais não identificam o mesmo território.</p>
+        <label for="evidence-url">Fonte do vínculo territorial</label><input id="evidence-url" type="url" placeholder="https://…" maxlength="2000">
+        <div class="columns evidence-columns"><div><label for="evidence-kind">Onde consta</label><select id="evidence-kind"><option value="abstract">Resumo</option><option value="title">Título</option><option value="full_text">Texto integral</option><option value="methods">Métodos</option><option value="repository_record">Registro do repositório</option></select></div>
+        <div><label for="evidence-excerpt">Trecho curto que identifica o território</label><textarea id="evidence-excerpt" maxlength="500" rows="3" placeholder="Indique apenas o trecho necessário, sem copiar o resumo completo."></textarea></div></div>
+        <button type="button" id="add-territory" class="secondary">Adicionar vínculo territorial</button>
+        <p id="territory-status" role="status" aria-live="polite"></p>
+        <ul id="territory-list" aria-label="Vínculos adicionados"></ul>
+        <label class="check"><input id="eligibility-confirmed" type="checkbox" required>O trabalho estuda favelas ou comunidades urbanas brasileiras, ou as inclui explicitamente em uma comparação.</label>
+      </section>
+      <section class="panel" aria-labelledby="editorial-heading">
+        <h2 id="editorial-heading"><span>03</span> Informações para a curadoria</h2>
+        <p>Se puder, acrescente o tema e uma síntese própria. Esses campos podem ser completados pela curadoria antes da aprovação.</p>
+        <div class="columns"><div><label for="theme">Tema</label><input id="theme" list="theme-options" maxlength="100" placeholder="Escolha ou indique um tema"><datalist id="theme-options"></datalist></div>
+        <div><label for="reading-level">Nível de leitura realizado</label><select id="reading-level"><option value="abstract">Resumo</option><option value="title">Título</option><option value="full_text">Texto integral</option><option value="methods">Métodos</option><option value="repository_record">Registro do repositório</option></select></div></div>
+        <label for="summary">Síntese em suas palavras <span class="optional">opcional na indicação</span></label><textarea id="summary" maxlength="1800" rows="4" placeholder="Objeto, recorte e contribuição do trabalho, sem inferir conclusões não lidas."></textarea>
+        <details><summary>Acrescentar abordagem, desenho ou vínculo CEFAVELA</summary>
+          <label for="approach">Abordagem</label><select id="approach"><option>Não identificada</option><option>Quantitativa</option><option>Qualitativa</option><option>Métodos mistos</option><option>Não se aplica</option></select>
+          <label for="design">Desenho de pesquisa <span class="optional">opcional</span></label><input id="design" maxlength="120" placeholder="Somente quando identificado na fonte">
+          <label for="method-url">Fonte da classificação metodológica</label><input id="method-url" type="url" maxlength="2000" placeholder="https://…">
+          <label for="method-excerpt">Trecho que comprova a classificação</label><textarea id="method-excerpt" maxlength="500" rows="3"></textarea>
+          <label class="check"><input id="cefavela-candidate" type="checkbox">Sugerir conferência de vínculo com a coleção experimental CEFAVELA.</label>
+          <label for="cefavela-note">Motivo e fonte do possível vínculo</label><textarea id="cefavela-note" maxlength="600" rows="2" placeholder="Autoria, projeto ou vínculo institucional a conferir; um nome semelhante não confirma a relação."></textarea>
+        </details>
+      </section>
+      <section class="panel send-panel" aria-labelledby="send-heading">
+        <h2 id="send-heading">Conferir e enviar</h2>
+        <p>A fila é pública. Inclua somente referências e evidências curtas. Seu nome de usuário do GitHub será visível como autor da indicação; não acrescente telefone, e-mail ou dados pessoais no texto.</p>
+        <p id="submit-status" role="status" aria-live="polite"></p>
+        <button type="submit" id="preview-button">Revisar indicação</button>
+        <div id="preview" hidden><h3>Ficha da indicação</h3><p id="preview-description"></p><pre id="preview-json" tabindex="0"></pre>
+          <a id="send-link" class="button" target="_blank" rel="noopener noreferrer">Abrir indicação no GitHub</a>
+          <p class="hint">No GitHub, entre na sua conta e confirme em “Create”. A indicação só é salva depois dessa confirmação. Você poderá acompanhar a curadoria pela própria issue.</p>
+        </div>
+      </section>
+    </form>
+    <footer><a href="https://github.com/adirson52/cefavela-research/issues/new?template=indicar.yml">Abrir formulário direto no GitHub</a><a href="https://github.com/adirson52/cefavela-research/issues">Acompanhar indicações</a><a href="docs/CADASTRO_MANUAL.md">Como funciona a curadoria</a></footer>
+  </main>
+</body>
+</html>

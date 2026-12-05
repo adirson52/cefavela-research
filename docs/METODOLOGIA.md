@@ -2,6 +2,32 @@
 
 CEFAVELA Research é um acervo exploratório de estudos sobre favelas e comunidades urbanas brasileiras, organizado para consulta territorial. Não é uma revisão sistemática exaustiva nem um ranking de territórios. Ausência de resultados significa ausência no acervo atual, não ausência de produção científica ou de favelas.
 
+## Edição v2 e recorte de pesquisa
+
+A busca inicial da v2 cobre 2017 a 4 de dezembro de 2026, com 2026 parcial. A interface abre nos dez anos civis mais recentes; o filtro de período permite consultar também as referências históricas preservadas. O ano corrente e a janela da interface avançam com o calendário. A data da última atualização efetiva deve ser consultada nos indicadores, pois o calendário não garante que a base já tenha sido atualizada.
+
+O objeto inclui pesquisas nas quais favelas brasileiras são recorte central, subtema ou grupo de comparação. O território precisa ser objeto de análise demonstrado no título, palavras-chave, resumo, métodos ou texto disponível. Menções incidentais e endereços institucionais não qualificam o trabalho. Estudos nacionais e teóricos elegíveis podem permanecer sem uma FCU específica. Somente referências com DOI conferido e link da fonte original entram na edição pública atual; trabalhos sem DOI continuam registrados na auditoria. Essa decisão de produto produz viés contra teses, anais e periódicos sem DOI.
+
+As consultas combinam favela/favelas, slum, informal settlement, comunidades urbanas e nomes territoriais com Brasil/Brazil ou localidades brasileiras. A coleta registra consultas, páginas e resultados por fonte. Repetições entre bases e consultas são esperadas; o total bruto recuperado não representa o número de estudos. Falhas de fonte, registros sem resumo e trabalhos ainda não avaliados permanecem identificados, sem serem contabilizados como exclusões científicas.
+
+O atlas utiliza a estrutura de relato do [PRISMA-ScR](https://www.prisma-statement.org/scoping) e a rastreabilidade das buscas do [PRISMA-S](https://doi.org/10.1186/s13643-020-01542-z). Esses instrumentos orientam o relato; não são algoritmos de seleção ou deduplicação. A preparação para uma revisão formal segue a separação entre busca, triagem, elegibilidade e extração descrita no [manual JBI](https://jbi-global-wiki.refined.site/space/MANUAL). A edição operacional não representa uma revisão de escopo formal concluída: faltam seleção independente por revisores humanos, resolução de divergências e conferência integral conforme o protocolo final. `atlas_status` e `review_status` conservam essa distinção em cada ficha.
+
+## Abordagens e temas
+
+O tipo de documento (artigo, nota de pesquisa, tese, preprint etc.) não determina o método. `research_approach` distingue quantitativa, qualitativa, métodos mistos, não identificada e não se aplica. `research_design` registra desenhos comprovados; `method_evidence` conserva fonte, trecho e nível de leitura. Entrevistas, números ou mapas isolados não bastam para inferir uma abordagem. Quando o material consultado não permite classificar, a ficha informa isso.
+
+Um trabalho pode ter mais de um tema, incluindo saúde, habitação, políticas públicas, cultura, infraestrutura e cartografia. Os temas apoiam a descoberta; não constituem uma avaliação da qualidade ou uma taxonomia definitiva da literatura.
+
+## Coleção CEFAVELA: piloto
+
+O filtro inclui somente obras marcadas `collection.cefavela.status = confirmed`, com fonte que demonstre seu vínculo ao centro ou a um projeto dele. As Notas de Pesquisa institucionais fornecem os primeiros casos do piloto. Autoria coincidente com uma lista de pesquisadores pode gerar um candidato à curadoria, mas não atribui automaticamente trabalhos anteriores ou externos ao CEFAVELA. Falta de marcação significa vínculo ainda não avaliado, não ausência de vínculo. O filtro é experimental e não pretende representar toda a produção institucional.
+
+## Entrada e atualização contínua
+
+O [formulário de indicação](../contribuir.html) consulta um DOI e prepara uma solicitação de curadoria no GitHub. O envio só é persistido depois que o usuário confirma a criação da issue; indicações não entram diretamente no atlas. Não são recebidos PDFs ou dados de participantes. A equipe confere elegibilidade, síntese e vínculos antes de aprovar.
+
+A rotina mensal coleta o mês anterior e uma janela de recuperação para indexação tardia, deduplica contra o acervo e gera uma fila auditável. A curadoria distingue candidatos de registros efetivamente publicados. Falhas não apagam a base anterior e uma repetição não deve duplicar referências. Procedimentos: [cadastro manual](CADASTRO_MANUAL.md) e [atualização mensal](ATUALIZACAO_MENSAL.md).
+
 ## Curadoria científica
 
 A primeira versão continha 138 candidatos bibliográficos, dos quais 11 estavam marcados como conferidos. A auditoria preserva essa entrada e registra a decisão de cada candidato. O acervo publicado inclui apenas estudos cuja existência, título, autoria, ano e natureza da publicação foram conferidos em fontes bibliográficas ou no documento original. Erros da versão preliminar, inclusive caracteres corrompidos, são corrigidos com base nas fontes, sem reconstrução por adivinhação.
