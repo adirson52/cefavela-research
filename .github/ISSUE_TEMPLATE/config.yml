@@ -1,5 +1,5 @@
 blank_issues_enabled: true
 contact_links:
-  - name: Preencher pelo atlas
+  - name: Indicar pelo site
     url: https://adirson52.github.io/cefavela-research/contribuir.html
-    about: Consulta DOI e ajuda a indicar os vínculos territoriais
+    about: Envie o DOI ou o link; nós conferimos os dados

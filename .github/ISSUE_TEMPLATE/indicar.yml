@@ -1,48 +1,21 @@
-name: Indicar uma publicação
-description: Enviar DOI e evidência territorial para a fila de curadoria
-title: '[Indicação] DOI do trabalho'
+name: Indicar um trabalho
+description: Basta informar o DOI ou o link da publicação
+title: '[Indicação] Trabalho para o acervo'
 body:
   - type: markdown
     attributes:
       value: |
-        Prefira o [formulário do atlas](https://adirson52.github.io/cefavela-research/contribuir.html), que consulta o DOI e permite escolher territórios.
-        Esta fila é pública. Não inclua PDF, resumo completo, telefone, e-mail ou dados pessoais no corpo da indicação. Seu usuário do GitHub será identificado como autor da issue.
-        A ficha abaixo pode ser enviada incompleta; a curadoria precisa completá-la e conferir as fontes antes de aprovar.
-  - type: textarea
-    id: ficha
+        Nós conferimos a referência e os locais estudados. Não é preciso classificar o trabalho.
+        A indicação é pública. Não inclua dados pessoais, PDFs ou textos integrais.
+  - type: input
+    id: referencia
     attributes:
-      label: Ficha da publicação
-      description: Preencha o DOI e o link original. Preserve a estrutura JSON; a curadoria completará o necessário.
-      render: json
-      value: |
-        {
-          "schema_version": 1,
-          "mode": "inclusion",
-          "doi": "",
-          "title": "",
-          "year": null,
-          "original_url": "",
-          "source_url": "",
-          "metadata_confirmed": false,
-          "brazil_favela_confirmed": false,
-          "reading_level": "abstract",
-          "theme": "",
-          "summary": "",
-          "territories": [],
-          "research_approach": "Não identificada",
-          "research_design": []
-        }
+      label: DOI ou link do trabalho
+      placeholder: https://doi.org/… ou link da publicação
     validations:
       required: true
   - type: textarea
-    id: contexto
+    id: observacao
     attributes:
-      label: Contexto para a curadoria
-      description: Indique o local estudado e onde ele aparece na fonte, se ainda não constar na ficha.
-  - type: checkboxes
-    id: publico
-    attributes:
-      label: Conteúdo público
-      options:
-        - label: Entendo que a indicação será pública e contém apenas referências e evidências curtas.
-          required: true
+      label: Quer acrescentar algo? (opcional)
+      placeholder: Por exemplo, a favela estudada ou por que vale incluir o trabalho.

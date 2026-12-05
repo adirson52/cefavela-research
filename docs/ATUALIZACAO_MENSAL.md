@@ -1,12 +1,12 @@
-# Atualização mensal do atlas
+# Coleta e atualização do acervo
 
-A rotina separa descoberta e curadoria. No dia **5, às 09:17 de Brasília (12:17 UTC)**, o workflow **Coletar candidatos mensais** consulta fontes bibliográficas, deduplica os resultados e grava a fila em `queue/YYYY-MM.json` e `.csv`. A coleta não modifica `studies.json` nem publica candidatos no mapa.
+**Agendamentos adiados em 04/12/2026, por orientação do usuário.** A tarefa mensal do Codex está desativada e o evento `schedule` foi retirado do coletor no GitHub. A automação recorrente será tratada posteriormente via GitHub Actions; não reativar a tarefa do Codex.
 
-O GitHub pode atrasar execuções agendadas. O workflow também pode ser iniciado em **Actions → Coletar candidatos mensais → Run workflow**. Deixe `month` vazio para o mês anterior ou informe um mês encerrado no formato `YYYY-MM`. A rotina só começa a funcionar no serviço depois que seus arquivos estiverem na branch padrão com Actions habilitado.
+O workflow **Coletar candidatos mensais** continua disponível para execução manual em **Actions → Run workflow**. Deixe `month` vazio para o mês anterior ou informe um mês encerrado no formato `YYYY-MM`. Ele consulta as fontes, deduplica e grava `queue/YYYY-MM.json` e `.csv`, sem incluir candidatos no mapa.
 
-A rotina foi publicada e executada com sucesso em 04/12/2026 para novembro: 21 consultas, 38.589 ocorrências recebidas e 10.570 candidatos únicos persistidos, todos ainda sujeitos à curadoria. A execução inclui a janela de recuperação e registros anteriores; esses números não representam trabalhos publicados somente em novembro. [Execução e logs](https://github.com/adirson52/cefavela-research/actions/runs/47455473922).
+A execução histórica de novembro/2026 terminou com 21 consultas, 38.589 ocorrências recebidas e 10.570 candidatos únicos persistidos, todos sujeitos à curadoria. Inclui recuperação retrospectiva; os números não representam apenas trabalhos publicados em novembro. [Execução e logs](https://github.com/adirson52/cefavela-research/actions/runs/47455473922).
 
-A curadoria assistida está agendada no Codex para o dia **6, às 09h de Brasília**, com prioridade para o mês encerrado e indexações tardias. Ela confere as fontes, aplica somente fichas aprovadas, testa e publica no mesmo repositório. Essa etapa depende da disponibilidade do computador e do aplicativo; a coleta no GitHub funciona independentemente. Pendências permanecem na fila, com decisões e limites registrados. O agendamento não significa revisão automática irrestrita de todos os candidatos.
+As filas e o histórico de decisões permanecem preservados. A conferência das fontes, a inclusão e a publicação podem ser feitas manualmente conforme [CADASTRO_MANUAL.md](CADASTRO_MANUAL.md).
 
 ## Fontes e janela de recuperação
 

@@ -1,21 +1,19 @@
 # Indicar um trabalho
 
-O [formulário do atlas](https://adirson52.github.io/cefavela-research/contribuir.html) recebe referências com DOI e link original. A indicação fica em uma issue pública do repositório; somente entra no atlas após conferência e aprovação da curadoria. O site não recebe nem hospeda artigos ou PDFs.
+O [formulário](https://adirson52.github.io/cefavela-research/contribuir.html) pede somente **DOI ou link da publicação**. A observação é opcional. A pessoa não precisa localizar polígonos, classificar métodos, escrever uma síntese ou extrair evidências.
 
-1. Informe o DOI e clique em **Consultar DOI**. Confira título, autoria e ano na fonte original. O formulário usa a Crossref, sem chave no navegador.
-2. Escolha o município, a FCU ou outra abrangência efetivamente pesquisada. Confira município e UF. Acrescente a URL da evidência e um trecho curto que comprove o vínculo. Use **Adicionar vínculo territorial** para cada local.
-3. Se possível, indique tema e síntese própria. A classificação metodológica exige fonte e trecho. Um possível vínculo CEFAVELA entra apenas como candidato ao piloto.
-4. Clique em **Revisar indicação** e depois em **Abrir indicação no GitHub**. Entre na sua conta e confirme a criação da issue. Até essa confirmação, o formulário apenas preparou os dados; nada foi salvo na fila.
+1. Cole o DOI ou o link e clique em **Continuar**. Quando há DOI, a consulta tenta preencher título, autoria e ano automaticamente.
+2. Confira a referência e clique em **Enviar indicação pelo GitHub**. Entre na sua conta e confirme o envio. Até essa confirmação, a indicação não foi salva.
 
-A fila é pública e o GitHub identifica seu usuário como autor da issue. Não inclua telefone, e-mail, dados de participantes, PDFs ou resumo integral. O formulário não pede dados pessoais nem credenciais. A autoria bibliográfica do trabalho permanece na referência.
+O DOI continua obrigatório para uma obra entrar no acervo publicado, mas não para sugerir um link: a curadoria identifica o DOI e confere os dados depois. Se a Crossref estiver indisponível, a indicação pode seguir pendente, sem metadados inventados. O site não hospeda PDFs ou textos integrais.
 
-Quando o DOI já consta no atlas, a indicação é marcada como **correção**. A rotina automática de inclusão recusa correções, que precisam de revisão específica do registro existente. Ela nunca cria outra cópia do mesmo DOI.
-
-Se a consulta falhar, tente novamente ou use o [formulário direto do GitHub](https://github.com/adirson52/cefavela-research/issues/new?template=indicar.yml). DOIs sem metadados suficientes na Crossref precisam de conferência editorial específica; não há preenchimento inventado nem importação automática de um registro incompleto.
+A indicação é pública e seu usuário do GitHub aparece como autor. Não inclua dados pessoais. Um DOI já publicado é sinalizado como correção ou informação adicional. O [formulário direto do GitHub](https://github.com/adirson52/cefavela-research/issues/new?template=indicar.yml) também pede apenas referência e observação.
 
 ## Aprovar uma indicação
 
-A curadoria abre a fonte, confere o recorte brasileiro e a relação com favelas/comunidades, verifica os códigos no catálogo e completa o único bloco JSON da issue. O formulário é simples para quem indica; o bloco estruturado permite validar a decisão antes de publicar.
+As indicações do site chegam com `mode: "suggestion"`, sem confirmações de elegibilidade e sem vínculos territoriais atribuídos. O formulário direto do GitHub chega como texto simples. Nenhum desses formatos entra automaticamente no acervo ao receber uma etiqueta.
+
+A curadoria abre a fonte, identifica e confere o DOI, verifica o recorte brasileiro e a relação com favelas/comunidades, documenta os territórios e prepara uma ficha completa num único bloco JSON da issue. Somente após essa conferência muda o modo para `inclusion` e aplica a etiqueta. O validador recusa sugestões incompletas e correções. A observação de quem indica é uma pista, não uma evidência validada.
 
 Antes da aprovação, a ficha precisa conter:
 

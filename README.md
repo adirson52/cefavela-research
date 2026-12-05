@@ -1,6 +1,6 @@
 # CEFAVELA Research
 
-Atlas bibliográfico experimental para consultar estudos sobre favelas brasileiras por tema e território. Busca simples, mapa interativo e links às publicações originais. Interface própria, sem logotipos institucionais e sem serviços pagos de hospedagem.
+Acervo de pesquisas para consultar estudos sobre favelas brasileiras por tema e território. Busca simples, mapa interativo e links às publicações originais. Interface própria, sem logotipos institucionais e sem serviços pagos de hospedagem.
 
 **Site:** [adirson52.github.io/cefavela-research](https://adirson52.github.io/cefavela-research/)
 
@@ -21,7 +21,7 @@ Os resultados são exploratórios: não constituem censo da produção, revisão
 - CSV e JSON de todos os resultados filtrados, preservando relações muitos para muitos.
 - Interface responsiva, acesso por teclado e recuperação de falhas de carregamento.
 - Geometrias locais carregadas sob demanda; mapa de ruas opcional.
-- [Indicação manual por DOI](contribuir.html), fila persistente de curadoria e coleta mensal auditável.
+- [Indicação por DOI ou link](contribuir.html), fila de curadoria e coletor com execução manual; agendamentos adiados.
 - Coleção CEFAVELA experimental: somente trabalhos com vínculo específico confirmado na fonte.
 
 ## Executar e testar

@@ -55,9 +55,11 @@
     "retrieved_occurrences": 38589,
     "persisted_unique_candidates": 10570,
     "newly_published_studies": 0,
-    "collection_schedule": "Day5 09:17 America/Sao_Paulo",
-    "curation_schedule": "Day6 09:00 America/Sao_Paulo",
-    "curation_requires_local_codex_available": true
+    "collection_schedule": null,
+    "curation_schedule": null,
+    "schedule_status": "deferred_by_user_2026-12-04",
+    "codex_automation_status": "PAUSED",
+    "github_collector_trigger": "workflow_dispatch_only"
   },
   "bibliographic_links": {
     "unique_urls": 701,
@@ -69,5 +71,12 @@
     "studies_with_accessible_source": 197,
     "reused_with_original_timestamps": 287,
     "http404": 0
+  },
+  "manual_entry_current": {
+    "form": "DOI or publication URL; optional note",
+    "curation_required": true,
+    "checked_at": "2026-12-04",
+    "local_browser_checks": 13,
+    "public_verification": "see subsequent deployment and project evidence"
   }
 }

@@ -4,7 +4,7 @@ Base: da18c3853cc58442e23a7f4b6f07d7ff55a2b390. Plano aprovado pelo usuário em 
 
 - [x] Curadoria expandida e métodos: 197 referências com DOI, limites de triagem documentados.
 - [x] Interface simplificada e mapa bidirecional: 21 municípios e 19 FCUs, provas locais e públicas aprovadas.
-- [x] Cadastro manual testado e atualização mensal executada no GitHub; curadoria agendada no Codex.
+- [x] Cadastro manual testado e atualização mensal executada no GitHub; agendamentos posteriormente adiados pelo usuário, conforme ATUALIZACAO_MENSAL.md.
 - [x] Integração e revisão independente, com relatórios de links e testes.
 - [x] Metodologia, arquitetura, procedimentos e evidências documentados para entrega.
 

@@ -26,7 +26,7 @@ O filtro inclui somente obras marcadas `collection.cefavela.status = confirmed`,
 
 O [formulário de indicação](../contribuir.html) consulta um DOI e prepara uma solicitação de curadoria no GitHub. O envio só é persistido depois que o usuário confirma a criação da issue; indicações não entram diretamente no atlas. Não são recebidos PDFs ou dados de participantes. A equipe confere elegibilidade, síntese e vínculos antes de aprovar.
 
-A rotina mensal coleta o mês anterior e uma janela de recuperação para indexação tardia, deduplica contra o acervo e gera uma fila auditável. A curadoria distingue candidatos de registros efetivamente publicados. Falhas não apagam a base anterior e uma repetição não deve duplicar referências. Procedimentos: [cadastro manual](CADASTRO_MANUAL.md) e [atualização mensal](ATUALIZACAO_MENSAL.md).
+O coletor, atualmente disponível por execução manual e sem agendamento, recupera o mês anterior e uma janela de recuperação para indexação tardia, deduplica contra o acervo e gera uma fila auditável. A curadoria distingue candidatos de registros efetivamente publicados. Falhas não apagam a base anterior e uma repetição não deve duplicar referências. Procedimentos: [cadastro manual](CADASTRO_MANUAL.md) e [atualização mensal](ATUALIZACAO_MENSAL.md).
 
 ## Curadoria científica
 

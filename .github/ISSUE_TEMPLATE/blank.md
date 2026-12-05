@@ -1,9 +1,9 @@
 ---
-name: Ficha preparada no atlas
-about: Use quando a ficha foi preparada no formulário do site
+name: Indicação preparada no site
+about: Referência preparada pelo formulário CEFAVELA Research
 title: '[Indicação] '
 ---
 
-Cole a ficha JSON preparada no formulário do atlas dentro de um único bloco de código json.
+Informe o DOI ou o link do trabalho. Uma observação é opcional.
 
-Não inclua PDFs, resumos integrais ou dados pessoais. A inclusão depende de conferência e aprovação pela curadoria.
+A curadoria confere a referência e completa os dados antes da inclusão. Não inclua dados pessoais, PDFs ou textos integrais.

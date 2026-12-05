@@ -71,6 +71,14 @@ class IngestionContract(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'título'):
             ing.build_study(self.payload, other, self.catalog, '2026-12-04')
 
+    def test_simple_suggestion_is_not_an_approved_inclusion(self):
+        suggestion = {'schema_version': 1, 'mode': 'suggestion',
+                      'doi': self.meta['DOI'], 'original_url': 'https://doi.org/' + self.meta['DOI'],
+                      'submitter_note': 'Pode interessar ao acervo', 'territories': [],
+                      'metadata_confirmed': False, 'brazil_favela_confirmed': False}
+        with self.assertRaisesRegex(ValueError, 'curadoria precisa completar'):
+            ing.build_study(suggestion, self.meta, self.catalog, '2026-12-04')
+
     def test_unknown_or_inconsistent_territory_rejected(self):
         for change in [{'fcu_id': '99999999999'}, {'municipality_id': '3550308'}, {'level': 'affiliation'}]:
             bad = copy.deepcopy(self.payload)

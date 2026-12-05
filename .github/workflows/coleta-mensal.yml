@@ -1,9 +1,7 @@
 name: Coletar candidatos mensais
 
 on:
-  schedule:
-    # Dia 5 às 09:17 de Brasília (UTC-03). Schedules podem atrasar no GitHub.
-    - cron: '17 12 5 * *'
+  # Agendamento adiado pelo usuário em 04/12/2026; execução manual preservada.
   workflow_dispatch:
     inputs:
       month:

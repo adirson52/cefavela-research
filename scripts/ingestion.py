@@ -216,6 +216,8 @@ def validate_territories(rows, catalog, checked_at):
 
 def build_study(payload, meta, catalog, checked_at=None, *, approval=None):
     checked_at = checked_at or date.today().isoformat()
+    if payload.get('mode') == 'suggestion':
+        raise ValueError('Indicação simples: a curadoria precisa completar e conferir a ficha de inclusão')
     if payload.get('schema_version') != 1 or payload.get('mode', 'inclusion') != 'inclusion':
         raise ValueError('Correções exigem revisão específica; esta rotina só inclui referências novas')
     for field in ('metadata_confirmed', 'brazil_favela_confirmed'):
