@@ -60312,7 +60312,27 @@
         "method": "Curadoria assistida por IA; nomes e seções conferidos, sem revisão humana independente.",
         "supporting_sources": []
       }
-    ]
+    ],
+    "access_url": "https://www.researchgate.net/publication/368778075_Para_alem_das_favelas_cariocas_genese_da_acao_estatal_em_Curitiba_1946-1965",
+    "access_label": "Ver no ResearchGate",
+    "alternative_links": [
+      {
+        "label": "Acesso alternativo · ResearchGate",
+        "url": "https://www.researchgate.net/publication/368778075_Para_alem_das_favelas_cariocas_genese_da_acao_estatal_em_Curitiba_1946-1965",
+        "checked_at": "2026-12-05",
+        "verification": "Título, autores e DOI correspondentes; página pública e texto disponíveis no navegador de pesquisa. Acesso automatizado direto pode ser bloqueado."
+      }
+    ],
+    "publication_access": {
+      "status": "publisher_maintenance",
+      "checked_at": "2026-12-05T17:14:20.225161-03:00",
+      "doi_registered": true,
+      "note": "O DOI original está registrado, mas a revista redireciona para uma página de manutenção do Arquivo Nacional. Use o acesso alternativo no ResearchGate.",
+      "publisher_url": "https://revistaacervo.an.gov.br/index.php/revistaacervo/article/view/1875",
+      "resolved_url": "https://www.gov.br/arquivonacional/pt-br/servicos/atendimento/servico-em-manutencao",
+      "http_status": 200,
+      "content_available": false
+    }
   },
   {
     "id": "atlas-73e190531fa2fe2d1321",
