@@ -37,3 +37,29 @@ test('Panorama preserva papéis de autoria e não confunde comunidades declarada
   assert.deepEqual(s.fcu_ids,[]);
   assert.equal(s.territorial_review.mapping_complete,false);
 });
+
+test('nomes encontrados não substituem o recorte e a tabela de Campina Grande conserva lacunas',()=>{
+  assert.deepEqual(get('10.5380/tes.v11i1.57288').fcu_ids,['33045570077']);
+  const cg=get('10.5752/p.2318-2962.2025v35n83p1297');
+  assert.equal(cg.reported_scope.named_settlements,50);
+  assert.equal(cg.reported_scope.table_rows,51);
+  assert.equal(cg.fcu_ids.length,9);
+  assert.equal(cg.territorial_review.mapping_complete,false);
+  assert.ok(cg.communities.includes('Malvinas I')&&cg.communities.includes('Malvinas II'));
+  assert.ok(!cg.fcu_ids.includes('25040090017'));
+});
+test('Maré e Manguinhos preservam a diferença entre universo declarado e FCUs comprovadas',()=>{
+  const mare=get('10.11117/rdp.v21i112.7715');
+  assert.equal(mare.year,2024);assert.deepEqual(mare.fcu_ids,[]);
+  assert.ok(mare.title.includes('Mulheres do Conjunto de Favelas da Maré'));
+  const m=get('10.1016/j.lana.2022.100338');
+  assert.equal(m.reported_scope.communities,16);assert.equal(m.fcu_ids.length,2);
+  assert.equal(m.territorial_review.mapping_complete,false);
+});
+test('casos relacionados e identidade bibliográfica incerta não viram inclusões duplicadas',()=>{
+  for(const doi of ['10.36704/pendes.v5i1.9837','10.5821/siiu.12653','10.22533/at.ed.2163342314124']){
+    assert.ok(!studies.some(s=>s.doi===doi));
+  }
+  assert.deepEqual(get('10.1080/13604813.2018.1549205').fcu_ids.sort(),['33045570100','33045570124']);
+  assert.deepEqual(get('10.26694/caedu.v3i3.2578').authors_full,['Leonardo Souza das Neves']);
+});

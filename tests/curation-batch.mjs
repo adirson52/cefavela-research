@@ -16,9 +16,10 @@ const ready=()=>page.waitForFunction(()=>CefavelaResearch.getState().status==='r
 try{
   assert.equal((await page.goto(base)).status(),200);await ready();
   const studies=await(await page.request.get(base+'studies.json')).json();
-  const batch=await(await page.request.get(base+'data/curation-rounds/2026-12-05-lote30.json')).json();
+  const batchFile=process.env.CEFAVELA_CURATION_ROUND||'2026-12-05-lote30.json';
+  const batch=await(await page.request.get(base+'data/curation-rounds/'+batchFile)).json();
   const included=batch.decisions.filter(d=>d.outcome==='ready');
-  assert.equal(included.length,20);
+  assert.equal(included.length,batch.new_inclusions);
   for(const decision of included){
     const study=studies.find(s=>s.doi===decision.doi);assert.ok(study);
     await page.locator('#clear-all').click();

@@ -1,0 +1,354 @@
+{
+  "round": "curadoria-20261205-mobile-lote12",
+  "checked_at": "2026-12-05",
+  "candidates_examined": 12,
+  "new_inclusions": 9,
+  "remaining_in_batch": 3,
+  "revisited_expansion_decisions": 3,
+  "bibliographic_corrections_existing": [],
+  "new_study_fcu_links": 18,
+  "new_fcu_ids": [
+    "25040090001",
+    "25040090004",
+    "25040090006",
+    "25040090008",
+    "25040090009",
+    "25040090014",
+    "25040090016",
+    "25040090022",
+    "33045570127",
+    "33045570763",
+    "35510090002"
+  ],
+  "studies_before": 1054,
+  "studies_after": 1063,
+  "studies_with_multiple_fcus": 124,
+  "coverage": {
+    "checked_at": "2026-12-05",
+    "validated_studies": 1063,
+    "municipalities_linked": 74,
+    "fcus_linked": 320,
+    "study_fcu_links": 898,
+    "studies_with_fcu": 474,
+    "themes": {
+      "Ambiente e riscos": 55,
+      "Cartografia e métodos": 86,
+      "Educação e juventude": 55,
+      "Mobilidade e acessibilidade": 15,
+      "Participação e cultura": 175,
+      "Políticas públicas e direitos": 168,
+      "Saneamento e infraestrutura": 57,
+      "Saúde e bem-estar": 149,
+      "Território e sociedade": 96,
+      "Trabalho e economia": 77,
+      "Urbanização e habitação": 130
+    },
+    "scopes": {
+      "Abrangência indeterminada": 72,
+      "Estadual": 19,
+      "FCU específica": 257,
+      "Metropolitana": 19,
+      "Municipal": 544,
+      "Múltiplas FCUs": 48,
+      "Nacional": 93,
+      "Regional": 11
+    },
+    "publication_types": {
+      "Artigo científico": 883,
+      "Artigo de dados": 1,
+      "Capítulo de livro": 61,
+      "Dissertação": 8,
+      "Ensaio": 1,
+      "Entrevista": 1,
+      "Livro": 4,
+      "Monografia": 4,
+      "Nota de pesquisa": 1,
+      "Preprint": 20,
+      "Protocolo de estudo": 1,
+      "Publicação científica": 7,
+      "Relato de experiência": 2,
+      "Relatório": 1,
+      "Revisão": 3,
+      "Trabalho em anais": 64,
+      "Verbete": 1
+    },
+    "cartography": {
+      "states": 27,
+      "municipalities": 5570,
+      "fcus": 14511,
+      "reference_year": 2022
+    },
+    "studies_sha256": "0aeb9de270e768a905f8f0b41ba2a70da91565e63830dd58efc2086d1ba3ac6e",
+    "limitations": [
+      "Acervo exploratório, sem pretensão de revisão sistemática exaustiva.",
+      "Associações nominais sem correspondência oficial inequívoca ficam no nível territorial comprovado.",
+      "Polígono de referência 2022 não é delimitação da amostra ou garantia de estabilidade histórica."
+    ],
+    "research_approaches": {
+      "Métodos mistos": 31,
+      "Não identificada": 320,
+      "Não se aplica": 66,
+      "Qualitativa": 460,
+      "Quantitativa": 186
+    },
+    "review_window": {
+      "from_year": 2017,
+      "through_year": 2026,
+      "current_year_partial": true,
+      "studies": 1036
+    },
+    "cefavela_confirmed": 1
+  },
+  "discovery": {
+    "checked_at": "2026-12-05",
+    "operational_candidates": 15739,
+    "prior_screening_unique": 205,
+    "expansion_decisions": 1320,
+    "overlapping_decisions": 3,
+    "overlap_keys": [
+      "10.22478/ufpb.1981-0695.2017v12n1.34516",
+      "10.33448/rsd-v12i14.44488",
+      "10.33675/amst/2022/2/7"
+    ],
+    "individually_screened_unique": 1522,
+    "not_individually_screened": 14217,
+    "screened_percent": 9.67,
+    "latest_outcomes": {
+      "included": 1063,
+      "pending_source_or_identifier": 93,
+      "excluded": 177,
+      "held_validation": 189
+    },
+    "published_studies": 1063,
+    "formal_review_complete": false,
+    "note": "Decisões incluem fichas ainda pendentes. Extração automática não equivale a leitura individual nem validação científica; não se afirma exaustividade.",
+    "source_files": [
+      {
+        "path": "dados/atlas_v2/candidate_pool.json",
+        "sha256": "f96c7f3a54c88febe6275b34ee5259713f9a3db8c3ed93b926ef14cd3913c77f"
+      },
+      {
+        "path": "dados/atlas_v2/screening_decisions.json",
+        "sha256": "8988f8192f00264173d67867102dc5d00f3613d2bcca7dba1c5346f4af0d9abb"
+      },
+      {
+        "path": "dados/atlas_v2/pending_candidates.json",
+        "sha256": "f176f77913d3bc3055fc88b441b2934077c0890710bfa608497e8d90d44864dd"
+      },
+      {
+        "path": "dashboard/data/expansion-decisions.json",
+        "sha256": "3e6e7db210861de0bb5c78fedfa02710d696cd8459ee8d5132f1f35f82f316ee"
+      }
+    ]
+  },
+  "decisions": [
+    {
+      "doi": "10.5380/tes.v11i1.57288",
+      "decision": "include",
+      "outcome": "ready",
+      "reason": "Somente Vidigal comprovado. Nove candidatos nominais automáticos não equivalem a nove favelas estudadas.",
+      "metadata_source": "https://api.crossref.org/works/10.5380%2Ftes.v11i1.57288",
+      "curation_round": "curadoria-20261205-mobile-lote12",
+      "checked_at": "2026-12-05",
+      "title": "Turismo de base comunitária: uma possibilidade no Morro do Vidigal (Rio de Janeiro, Brasil)?",
+      "fcu_ids": [
+        "33045570077"
+      ],
+      "reading_scope": "Resumo e PDF pp. 1, 3 e 4. Leitura de seções selecionadas assistida por IA; sem leitura integral nem segundo revisor humano."
+    },
+    {
+      "doi": "10.35699/2525-3263.2020.26327",
+      "decision": "include",
+      "outcome": "ready",
+      "reason": "A associação é com a comunidade analisada, não com todo o município ou todas as favelas mencionadas historicamente.",
+      "metadata_source": "https://api.crossref.org/works/10.35699%2F2525-3263.2020.26327",
+      "curation_round": "curadoria-20261205-mobile-lote12",
+      "checked_at": "2026-12-05",
+      "title": "Planejamento urbano e participação popular: Pedreira Prado Lopes na vanguarda de políticas urbanas em vilas e favelas",
+      "fcu_ids": [
+        "31062000095"
+      ],
+      "reading_scope": "Resumo e introdução, PDF pp. 1–2. Leitura de seções selecionadas assistida por IA; sem leitura integral nem segundo revisor humano."
+    },
+    {
+      "doi": "10.36704/pendes.v5i1.9837",
+      "decision": "pending",
+      "outcome": "held",
+      "reason": "Caso Favela Verde: o texto situa a intervenção no Morro Santa Marta, mas a legenda da Figura 2 a identifica no Complexo do Alemão (PDF p.10/impresso p.32). Divergência territorial interna preservada para conferência; não vincular os dois locais por inferência.",
+      "metadata_source": "https://api.crossref.org/works/10.36704%2Fpendes.v5i1.9837",
+      "curation_round": "curadoria-20261205-mobile-lote12",
+      "checked_at": "2026-12-05",
+      "title": "Design Sustentável como estratégia para soluções baseadas na natureza",
+      "fcu_ids": [],
+      "reading_scope": "Metadados, resumo e trechos selecionados; inclusão ainda pendente."
+    },
+    {
+      "doi": "10.11117/rdp.v21i112.7715",
+      "decision": "include",
+      "outcome": "ready",
+      "reason": "A Maré é recorte demonstrado, mas a distribuição dos dados entre favelas não foi delimitada. Sem criação automática de vínculos com todas as FCUs do complexo.",
+      "metadata_source": "https://api.crossref.org/works/10.11117%2Frdp.v21i112.7715",
+      "curation_round": "curadoria-20261205-mobile-lote12",
+      "checked_at": "2026-12-05",
+      "title": "Ventres Livres, Corpos Cativos: Da Injustiça Urbana à Injustiça Reprodutiva nos Corpos-Território das Mulheres do Conjunto de Favelas da Maré",
+      "fcu_ids": [],
+      "reading_scope": "Capa, resumo, introdução e seções selecionadas, PDF pp. 1–4, 20, 22 e 24. Leitura de seções selecionadas assistida por IA; sem leitura integral nem segundo revisor humano."
+    },
+    {
+      "doi": "10.1080/13604813.2018.1549205",
+      "decision": "include",
+      "outcome": "ready",
+      "reason": "Manuscrito aceito em repositório universitário oficial, identidade conferida com DOI. A página da editora retornou 403; não foi tratada como referência inexistente.",
+      "metadata_source": "https://api.crossref.org/works/10.1080%2F13604813.2018.1549205",
+      "curation_round": "curadoria-20261205-mobile-lote12",
+      "checked_at": "2026-12-05",
+      "review_history": [
+        {
+          "doi": "10.1080/13604813.2018.1549205",
+          "decision": "include",
+          "outcome": "held",
+          "reason": "Artigo analisa urbanização e gentrificação em duas favelas cariocas; há capítulo de 2022 com título idêntico a verificar.",
+          "validation_issue": "Versões indicadas pela leitura aguardam decisão: ['10.4324/9781003341239-23']"
+        }
+      ],
+      "title": "Socio-spatial legibility, discipline, and gentrification through favela upgrading in Rio de Janeiro",
+      "fcu_ids": [
+        "33045570100",
+        "33045570124"
+      ],
+      "reading_scope": "Identificação, resumo e métodos, PDF pp. 1, 7 e 8. Leitura de seções selecionadas assistida por IA; sem leitura integral nem segundo revisor humano."
+    },
+    {
+      "doi": "10.1016/j.lana.2022.100338",
+      "decision": "include",
+      "outcome": "ready",
+      "reason": "O estudo declara 16 favelas. Mandela de Pedra e Parque Oswaldo Cruz conferidos nos resultados/discussão. Bonsucesso/Perereca e Ex-combatentes preservados sem código. A figura e os suplementos não foram recuperados: PMC apresentou verificação de navegador e a API de suplementos excedeu o tempo de resposta. Cobertura parcial explícita.",
+      "metadata_source": "https://api.crossref.org/works/10.1016%2Fj.lana.2022.100338",
+      "curation_round": "curadoria-20261205-mobile-lote12",
+      "checked_at": "2026-12-05",
+      "title": "Prevalence and predictors of anti-SARS-CoV-2 serology in a highly vulnerable population of Rio de Janeiro: A population-based serosurvey",
+      "fcu_ids": [
+        "33045570226",
+        "33045570700"
+      ],
+      "reading_scope": "Resumo, área de estudo, recrutamento, análise estatística, resultados territoriais e discussão do XML editorial. Leitura de seções selecionadas assistida por IA; sem leitura integral nem segundo revisor humano."
+    },
+    {
+      "doi": "10.51359/2525-6092.2024.262081",
+      "decision": "include",
+      "outcome": "ready",
+      "reason": "Dois casos efetivamente estudados. Apenas Horto associado a código FCU; Trapicheiros retido nominalmente. Homônimo Parque Horto Florestal descartado pelo contexto geográfico.",
+      "metadata_source": "https://api.crossref.org/works/10.51359%2F2525-6092.2024.262081",
+      "curation_round": "curadoria-20261205-mobile-lote12",
+      "checked_at": "2026-12-05",
+      "title": "História, memória e táticas discursivas em conflitos fundiários urbanos: Trapicheiros e Horto, Rio de Janeiro",
+      "fcu_ids": [
+        "33045570763"
+      ],
+      "reading_scope": "Resumo, introdução, métodos e seções dos casos, PDF pp. 1, 3–4, 11 e 13. Leitura de seções selecionadas assistida por IA; sem leitura integral nem segundo revisor humano."
+    },
+    {
+      "doi": "10.1007/s11356-022-19736-4",
+      "decision": "include",
+      "outcome": "ready",
+      "reason": "Três áreas de palafitas declaradas. Apenas Sambaiatuba ligada ao catálogo nesta rodada. Piçarro e Cachetas aparecem como vias dos canais; equivalência com polígonos exige mapa/validação adicional. Santos é município vizinho, não vínculo automático.",
+      "metadata_source": "https://api.crossref.org/works/10.1007%2Fs11356-022-19736-4",
+      "curation_round": "curadoria-20261205-mobile-lote12",
+      "checked_at": "2026-12-05",
+      "title": "Occurrence of pharmaceuticals and cocaine in the urban drainage channels located on the outskirts of the São Vicente Island (São Paulo, Brazil) and related ecological risk assessment",
+      "fcu_ids": [
+        "35510090002"
+      ],
+      "reading_scope": "Resumo, introdução e seção Study site description and sample collection do XML editorial. Leitura de seções selecionadas assistida por IA; sem leitura integral nem segundo revisor humano."
+    },
+    {
+      "doi": "10.5821/siiu.12653",
+      "decision": "pending",
+      "outcome": "held",
+      "reason": "Anais de 2023 analisam o projeto Rocinha 4D; o acervo já contém trabalho de 2026 do mesmo primeiro autor sobre o projeto, DOI 10.5821/conference-9791388098666.97. Comparação entre versões e delimitação da contribuição ainda pendentes; não incluir como novo estudo independente antes disso.",
+      "metadata_source": "https://api.crossref.org/works/10.5821%2Fsiiu.12653",
+      "curation_round": "curadoria-20261205-mobile-lote12",
+      "checked_at": "2026-12-05",
+      "related_versions": [
+        "10.5821/conference-9791388098666.97"
+      ],
+      "review_history": [
+        {
+          "doi": "10.5821/siiu.12653",
+          "decision": "include",
+          "outcome": "held",
+          "reason": "Estudo de caso sobre mapeamento 4D da Rocinha; possível trabalho relacionado ao artigo de 2026 sobre Favela 4D deve ser comparado.",
+          "validation_issue": "Versões indicadas pela leitura aguardam decisão: ['10.5821/conference-9791388098666.97']"
+        }
+      ],
+      "title": "A utilização de tics em territórios autoproduzidos: o mapeamento 4d da Rocinha e o direito à cidade",
+      "fcu_ids": [],
+      "reading_scope": "Metadados, resumo e trechos selecionados; inclusão ainda pendente."
+    },
+    {
+      "doi": "10.5752/p.2318-2962.2025v35n83p1297",
+      "decision": "include",
+      "outcome": "ready",
+      "reason": "Quadro 1 tem 51 linhas e 50 nomes distintos (José Pinheiro repetido). Nove correspondências nominais no município confirmadas; nomes próximos, subdivisões e Tambor permanecem sem equivalência automática. Não transformar Malvinas I/II, Ramadinha ou Três Irmãs em unidades diferentes apenas por semelhança.",
+      "metadata_source": "https://api.crossref.org/works/10.5752%2Fp.2318-2962.2025v35n83p1297",
+      "curation_round": "curadoria-20261205-mobile-lote12",
+      "checked_at": "2026-12-05",
+      "title": "Limites das intervenções urbanas no controle de riscos hidrológicos em assentamentos populares: o PAC-UAP em Campina Grande",
+      "fcu_ids": [
+        "25040090001",
+        "25040090002",
+        "25040090004",
+        "25040090006",
+        "25040090008",
+        "25040090009",
+        "25040090014",
+        "25040090016",
+        "25040090022"
+      ],
+      "reading_scope": "Resumo, métodos e resultados, PDF pp. 1, 3 e 15–18; inspeção visual do Quadro 1, p.1314. Leitura de seções selecionadas assistida por IA; sem leitura integral nem segundo revisor humano."
+    },
+    {
+      "doi": "10.22533/at.ed.2163342314124",
+      "decision": "pending",
+      "outcome": "held",
+      "reason": "Revisita à pendência anterior: PDF do Scientific Journal ANAP, DOI consultado na Atena. Identidade da versão canônica ainda não resolvida; preservar decisão e fontes anteriores.",
+      "metadata_source": "https://api.crossref.org/works/10.22533%2Fat.ed.2163342314124",
+      "curation_round": "curadoria-20261205-mobile-lote12",
+      "checked_at": "2026-12-05",
+      "review_history": [
+        {
+          "doi": "10.22533/at.ed.2163342314124",
+          "decision": "pending",
+          "outcome": "held",
+          "reason": "PDF recuperado pertence ao Scientific Journal ANAP, enquanto o DOI consultado resolve para Atena. Título e autores semelhantes exigem revisão de versão e escolha da referência canônica.",
+          "metadata_source": "https://api.crossref.org/works/10.22533%2Fat.ed.2163342314124",
+          "curation_round": "curadoria-20261205-lote30",
+          "checked_at": "2026-12-05"
+        }
+      ],
+      "title": "Participatory Sensitive Metaverses: Cultural Landscape Registry/UNESCO",
+      "fcu_ids": [],
+      "reading_scope": "Metadados, resumo e trechos selecionados; inclusão ainda pendente."
+    },
+    {
+      "doi": "10.26694/caedu.v3i3.2578",
+      "decision": "include",
+      "outcome": "ready",
+      "reason": "Autoria corrigida pelo PDF: Leonardo, não Leoardo. A fonte declara desdobramento de trabalho de conclusão de curso, não incluído separadamente nesta rodada.",
+      "metadata_source": "https://api.crossref.org/works/10.26694%2Fcaedu.v3i3.2578",
+      "curation_round": "curadoria-20261205-mobile-lote12",
+      "checked_at": "2026-12-05",
+      "title": "Análise do apoio das igrejas evangélicas à política de morte: “Eu sou Messias, mas não faço milagre”",
+      "fcu_ids": [
+        "33045570127"
+      ],
+      "reading_scope": "Resumo, identificação, objetivos e metodologia, PDF pp. 1 e 3–5. Leitura de seções selecionadas assistida por IA; sem leitura integral nem segundo revisor humano."
+    }
+  ],
+  "limitations": [
+    "Curadoria assistida por IA; sem segundo revisor humano independente.",
+    "Leitura de seções selecionadas e inspeção de figuras/tabelas, não leitura integral de todos os textos.",
+    "Nomes ambíguos e listas incompletas permanecem sem polígonos; universo declarado preservado.",
+    "Três fichas pendentes neste lote; análise dos 15.739 ainda em curso."
+  ]
+}

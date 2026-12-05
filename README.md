@@ -6,7 +6,7 @@ Acervo de pesquisas para consultar estudos sobre favelas brasileiras por tema e 
 
 ## Acervo e cartografia
 
-A edição atual reúne **1.054 trabalhos**, com associações documentadas a **74 municípios e 309 FCUs**. A [curadoria de 05/12/2026](docs/CURADORIA_20261205.md) acrescentou 20 referências e 30 vínculos estudo–FCU; **121 trabalhos estão associados a mais de uma FCU**. Toda ficha pública possui DOI conferido, link original, autoria, síntese própria e evidência do recorte territorial. A consulta abre nos dez anos civis mais recentes; **Todo o acervo** inclui o histórico. As [contagens e a data de atualização](data/coverage.json) são recalculadas a cada inclusão. Iniciais de autores não são expandidas por suposição. As auditorias da [expansão anterior](docs/EXPANSAO_1000.md) e do [aprofundamento municipal](docs/APROFUNDAMENTO_MUNICIPAL.md) preservam as decisões dessas rodadas.
+A edição atual reúne **1.063 trabalhos**, com associações documentadas a **74 municípios e 320 FCUs**. A [rodada de leitura e navegação móvel](docs/MOBILE_CURADORIA_20261205.md) acrescentou nove artigos e 18 vínculos estudo–FCU; **124 trabalhos estão associados a mais de uma FCU**. Toda ficha pública possui DOI conferido, link original, autoria, síntese própria e evidência do recorte territorial. A consulta abre nos dez anos civis mais recentes; **Todo o acervo** inclui o histórico. As [contagens e a data de atualização](data/coverage.json) são recalculadas a cada inclusão. Iniciais de autores não são expandidas por suposição. As auditorias da [curadoria anterior](docs/CURADORIA_20261205.md), da [expansão](docs/EXPANSAO_1000.md) e do [aprofundamento municipal](docs/APROFUNDAMENTO_MUNICIPAL.md) preservam as decisões dessas rodadas.
 
 O catálogo cartográfico contém **27 UFs, 5.570 unidades municipais de referência 2022 e 14.511 FCUs** do IBGE. Ter um polígono no mapa não significa ter estudos associados. Complexos e comunidades sem correspondência oficial inequívoca permanecem no nível comprovado. A quantidade de municípios/FCUs com estudos e de relações documentadas está nos indicadores.
 
@@ -20,6 +20,7 @@ Os resultados são exploratórios: não constituem censo da produção, revisão
 - Contagem de estudos por território, ficha completa, fontes e evidência de cada associação.
 - CSV e JSON de todos os resultados filtrados, preservando relações muitos para muitos.
 - Interface responsiva, acesso por teclado e recuperação de falhas de carregamento.
+- No celular, rolagem livre sobre o mapa, ativação explícita da navegação e atalhos entre mapa e estudos.
 - Geometrias locais carregadas sob demanda; mapa de ruas opcional.
 - [Indicação por DOI ou link](contribuir.html), fila de curadoria e coletor com execução manual; agendamentos adiados.
 - Coleção CEFAVELA experimental: somente trabalhos com vínculo específico confirmado na fonte.
@@ -41,9 +42,12 @@ python -m unittest discover -s tests -p 'test_*.py'
 
 `npm run test:browser` usa Playwright disponível no ambiente. Configure `CEFAVELA_PLAYWRIGHT` com o caminho de seu módulo, `CEFAVELA_BASE_URL` com a URL local ou pública e `CEFAVELA_QA_OUTPUT` com a pasta dos relatórios. No Windows usa Edge; `CEFAVELA_BROWSER_CHANNEL` permite escolher outro canal instalado.
 
+`node tests/mobile-ux.mjs` verifica gestos reais de toque via CDP, foco, leitura e alternância entre ficha e mapa. `node tests/curation-batch.mjs` verifica cada nova ficha; `CEFAVELA_CURATION_ROUND` seleciona o nome do JSON em `data/curation-rounds`.
+
 ## Documentação
 
 - [Metodologia, fontes e limites científicos](docs/METODOLOGIA.md)
+- [Leitura dos textos e melhorias para celular](docs/MOBILE_CURADORIA_20261205.md)
 - [Expansão para mais de mil trabalhos e decisões de curadoria](docs/EXPANSAO_1000.md)
 - [Arquitetura e contrato de dados](docs/ARQUITETURA.md)
 - [Cartografia, licenças e divergências oficiais](docs/FONTES_CARTOGRAFICAS.md)

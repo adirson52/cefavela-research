@@ -1,5 +1,6 @@
 import { normalize, filterStudies, territorialMatches, studyTerritories, studyMapTargets, inReviewWindow, REVIEW_LABEL, deduplicateStudies, toCSV } from './core.js';
 import { createSearchIndex, searchSuggestions, remainingQuery } from './search.js';
+import { initMobileNavigation } from './mobile.js';
 
 const $ = id => document.getElementById(id);
 const number = value => Number(value).toLocaleString('pt-BR');
@@ -19,6 +20,7 @@ const state = {
 const geometryCache = new Map();
 let municipalities = new Map(), fcus = new Map(), states = new Map(), searchIndex = null;
 let activeStudyTrigger = null;
+let mobileNavigation = null;
 
 // The same state powers the interface, exports and cartographic integrations.
 window.CefavelaResearch = Object.freeze({
@@ -337,6 +339,7 @@ function initMap() {
   state.map.attributionControl.setPrefix('<a href="https://leafletjs.com" target="_blank" rel="noopener noreferrer">Leaflet</a>');
   state.map.attributionControl.addAttribution('Limites: <a href="https://www.ibge.gov.br/geociencias/" target="_blank" rel="noopener noreferrer">IBGE</a>');
   state.map.fitBounds([[-34.0, -74.0], [5.5, -34.5]], { padding: [15, 15], animate: false });
+  mobileNavigation = initMobileNavigation(state.map);
   new ResizeObserver(() => {
     state.map?.invalidateSize({ pan: false });
     if (state.geometry.status === 'ready') fitSelection();
@@ -468,6 +471,7 @@ function focusStudyTerritory(level, id) {
   state.studyFocus = { level, id: String(id) };
   if (state.layer) state.layer.eachLayer(layer => layer.setStyle?.(featureStyle(layer.feature)));
   updateStudyMapContext(); fitSelection();
+  mobileNavigation?.showMap();
 }
 function updateStudyMapContext() {
   if (!state.selectedStudy) return;
@@ -477,7 +481,8 @@ function updateStudyMapContext() {
   $('breadcrumbs').replaceChildren(button('Voltar ao recorte', () => closeStudy()), element('span', '/', 'separator'), element('span', 'Publicação selecionada'));
   $('map-instruction').textContent = plan.national ? 'Abrangência nacional. O mapa não atribui o estudo a cada município ou FCU.' : plan.targets.length ? `${plan.targets.length} ${plan.targets.length === 1 ? 'território documentado' : 'territórios documentados'}. Selecione um limite ou um nome na ficha para enquadrar.` : 'Sem limite territorial específico confirmado. Consulte a abrangência e as evidências na ficha.';
   const partial = state.geometry.partial || plan.mappingIncomplete || plan.nominalNames.length || plan.unknownIds.length;
-  const note = partial ? `Cobertura cartográfica parcial.${plan.nominalNames.length ? ` Nomes sem polígono oficial vinculado: ${plan.nominalNames.join('; ')}.` : ''}${state.geometry.errors?.length ? ' Alguns limites não puderam ser carregados; tente novamente.' : ''} A ficha preserva os territórios e suas fontes.` : '';
+  const nominalNote = plan.nominalNames.length > 4 ? ` ${plan.nominalNames.length} nomes ainda sem polígono vinculado; consulte a lista na ficha.` : plan.nominalNames.length ? ` Nomes sem polígono oficial vinculado: ${plan.nominalNames.join('; ')}.` : '';
+  const note = partial ? `Cobertura cartográfica parcial.${nominalNote}${state.geometry.errors?.length ? ' Alguns limites não puderam ser carregados; tente novamente.' : ''} A ficha preserva os territórios e suas fontes.` : '';
   $('cartographic-note').textContent = note; $('cartographic-note').hidden = !note;
   $('study-map-note') && ($('study-map-note').textContent = note || (plan.national ? 'Abrangência nacional, sem atribuição automática às FCUs.' : plan.targets.length ? 'O mapa reúne os vínculos comprovados, independentemente dos filtros da busca.' : 'Nenhum ponto ou polígono foi atribuído sem evidência.'));
   for (const node of document.querySelectorAll('[data-study-focus]')) node.setAttribute('aria-pressed', String(node.dataset.studyFocus === `${state.studyFocus?.level}:${state.studyFocus?.id}`));
@@ -501,6 +506,7 @@ function addSource(box, label, value) {
   link.append(element('small', new URL(link.href).hostname)); box.append(link);
 }
 function openStudy(study, trigger) {
+  mobileNavigation?.lock();
   state.selectedStudy = study; state.studyFocus = null;
   activeStudyTrigger = trigger;
   hideSuggestions();
@@ -514,11 +520,17 @@ function openStudy(study, trigger) {
   const original = externalLink('Ver publicação original', study.original_url || study.url || (study.doi ? `https://doi.org/${study.doi}` : null), 'button primary');
   if (original) body.append(original);
   const mapActions = element('section', null, 'study-map-actions');
-  const all = button('Ver todos os territórios deste trabalho', () => { state.studyFocus = null; updateStudyMapContext(); if (state.layer) state.layer.eachLayer(layer => layer.setStyle?.(featureStyle(layer.feature))); fitSelection(); }, 'button');
+  const all = button('Ver todos os territórios deste trabalho', () => { state.studyFocus = null; updateStudyMapContext(); if (state.layer) state.layer.eachLayer(layer => layer.setStyle?.(featureStyle(layer.feature))); fitSelection(); mobileNavigation?.showMap(); }, 'button');
   all.id = 'view-study-territories'; mapActions.append(all);
   const note = element('p'); note.id = 'study-map-note'; mapActions.append(note);
+  const mapPlan = studyMapTargets(study, state.catalog);
+  if (mapPlan.nominalNames.length > 4) {
+    const names = element('details'); names.id = 'study-unmapped';
+    names.append(element('summary', `Nomes sem polígono (${mapPlan.nominalNames.length})`), element('p', mapPlan.nominalNames.join('; ')));
+    mapActions.append(names);
+  }
   const territoryList = element('div', null, 'study-territory-list');
-  for (const target of studyMapTargets(study, state.catalog).targets) {
+  for (const target of mapPlan.targets) {
     const context = target.level === 'fcu' ? `FCU · ${municipalities.get(String(target.municipality_id))?.name || ''} · ${target.uf}` : target.level === 'municipality' ? `Município · ${target.uf}` : `Estado · ${target.uf}`;
     const place = button('', () => focusStudyTerritory(target.level, target.id), 'study-territory-button');
     place.dataset.studyFocus = `${target.level}:${target.id}`; place.setAttribute('aria-pressed', 'false');
@@ -581,12 +593,8 @@ function openStudy(study, trigger) {
   document.body.dataset.studyOpen = 'true'; document.querySelector('.results-panel').setAttribute('aria-labelledby', 'study-title');
   updateStudyMapContext(); loadGeometry();
   title.focus({ preventScroll: true });
-  if (matchMedia('(max-width: 720px)').matches) {
-    // A sticky map's viewport rectangle is already at the top after a card click.
-    // Anchor to its normal grid position so the beginning of the ficha stays visible.
-    const workspace = document.querySelector('.workspace');
-    const top = document.querySelector('.filter-panel').getBoundingClientRect().bottom + window.scrollY + parseFloat(getComputedStyle(workspace).rowGap);
-    window.scrollTo({ top, behavior: 'auto' });
+  if (mobileNavigation?.isMobile) {
+    mobileNavigation?.showResults();
   }
 }
 function closeStudy(reload = true) {
@@ -595,7 +603,12 @@ function closeStudy(reload = true) {
   $('study-dialog').hidden = true; $('result-view').hidden = false; delete document.body.dataset.studyOpen;
   document.querySelector('.results-panel').setAttribute('aria-labelledby', 'results-title');
   updateContext();
-  if (reload) { loadGeometry(); (activeStudyTrigger?.isConnected ? activeStudyTrigger : $('q'))?.focus({ preventScroll: true }); }
+  if (reload) {
+    loadGeometry();
+    const target = activeStudyTrigger?.isConnected ? activeStudyTrigger : $('q');
+    target?.focus({ preventScroll: true });
+    if (mobileNavigation?.isMobile) target?.scrollIntoView({ block: 'start', behavior: 'auto' });
+  }
   activeStudyTrigger = null;
 }
 function download(type) {

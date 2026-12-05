@@ -617,10 +617,24 @@
   },
   {
     "doi": "10.5821/siiu.12653",
-    "decision": "include",
+    "decision": "pending",
     "outcome": "held",
-    "reason": "Estudo de caso sobre mapeamento 4D da Rocinha; possível trabalho relacionado ao artigo de 2026 sobre Favela 4D deve ser comparado.",
-    "validation_issue": "Versões indicadas pela leitura aguardam decisão: ['10.5821/conference-9791388098666.97']"
+    "reason": "Anais de 2023 analisam o projeto Rocinha 4D; o acervo já contém trabalho de 2026 do mesmo primeiro autor sobre o projeto, DOI 10.5821/conference-9791388098666.97. Comparação entre versões e delimitação da contribuição ainda pendentes; não incluir como novo estudo independente antes disso.",
+    "metadata_source": "https://api.crossref.org/works/10.5821%2Fsiiu.12653",
+    "curation_round": "curadoria-20261205-mobile-lote12",
+    "checked_at": "2026-12-05",
+    "related_versions": [
+      "10.5821/conference-9791388098666.97"
+    ],
+    "review_history": [
+      {
+        "doi": "10.5821/siiu.12653",
+        "decision": "include",
+        "outcome": "held",
+        "reason": "Estudo de caso sobre mapeamento 4D da Rocinha; possível trabalho relacionado ao artigo de 2026 sobre Favela 4D deve ser comparado.",
+        "validation_issue": "Versões indicadas pela leitura aguardam decisão: ['10.5821/conference-9791388098666.97']"
+      }
+    ]
   },
   {
     "doi": "10.29327/25955187.1190990",
@@ -1007,9 +1021,20 @@
   {
     "doi": "10.1080/13604813.2018.1549205",
     "decision": "include",
-    "outcome": "held",
-    "reason": "Artigo analisa urbanização e gentrificação em duas favelas cariocas; há capítulo de 2022 com título idêntico a verificar.",
-    "validation_issue": "Versões indicadas pela leitura aguardam decisão: ['10.4324/9781003341239-23']"
+    "outcome": "ready",
+    "reason": "Manuscrito aceito em repositório universitário oficial, identidade conferida com DOI. A página da editora retornou 403; não foi tratada como referência inexistente.",
+    "metadata_source": "https://api.crossref.org/works/10.1080%2F13604813.2018.1549205",
+    "curation_round": "curadoria-20261205-mobile-lote12",
+    "checked_at": "2026-12-05",
+    "review_history": [
+      {
+        "doi": "10.1080/13604813.2018.1549205",
+        "decision": "include",
+        "outcome": "held",
+        "reason": "Artigo analisa urbanização e gentrificação em duas favelas cariocas; há capítulo de 2022 com título idêntico a verificar.",
+        "validation_issue": "Versões indicadas pela leitura aguardam decisão: ['10.4324/9781003341239-23']"
+      }
+    ]
   },
   {
     "doi": "10.5821/siiu.14469",
@@ -9857,9 +9882,101 @@
     "doi": "10.22533/at.ed.2163342314124",
     "decision": "pending",
     "outcome": "held",
-    "reason": "PDF recuperado pertence ao Scientific Journal ANAP, enquanto o DOI consultado resolve para Atena. Título e autores semelhantes exigem revisão de versão e escolha da referência canônica.",
+    "reason": "Revisita à pendência anterior: PDF do Scientific Journal ANAP, DOI consultado na Atena. Identidade da versão canônica ainda não resolvida; preservar decisão e fontes anteriores.",
     "metadata_source": "https://api.crossref.org/works/10.22533%2Fat.ed.2163342314124",
-    "curation_round": "curadoria-20261205-lote30",
+    "curation_round": "curadoria-20261205-mobile-lote12",
+    "checked_at": "2026-12-05",
+    "review_history": [
+      {
+        "doi": "10.22533/at.ed.2163342314124",
+        "decision": "pending",
+        "outcome": "held",
+        "reason": "PDF recuperado pertence ao Scientific Journal ANAP, enquanto o DOI consultado resolve para Atena. Título e autores semelhantes exigem revisão de versão e escolha da referência canônica.",
+        "metadata_source": "https://api.crossref.org/works/10.22533%2Fat.ed.2163342314124",
+        "curation_round": "curadoria-20261205-lote30",
+        "checked_at": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "doi": "10.5380/tes.v11i1.57288",
+    "decision": "include",
+    "outcome": "ready",
+    "reason": "Somente Vidigal comprovado. Nove candidatos nominais automáticos não equivalem a nove favelas estudadas.",
+    "metadata_source": "https://api.crossref.org/works/10.5380%2Ftes.v11i1.57288",
+    "curation_round": "curadoria-20261205-mobile-lote12",
+    "checked_at": "2026-12-05"
+  },
+  {
+    "doi": "10.35699/2525-3263.2020.26327",
+    "decision": "include",
+    "outcome": "ready",
+    "reason": "A associação é com a comunidade analisada, não com todo o município ou todas as favelas mencionadas historicamente.",
+    "metadata_source": "https://api.crossref.org/works/10.35699%2F2525-3263.2020.26327",
+    "curation_round": "curadoria-20261205-mobile-lote12",
+    "checked_at": "2026-12-05"
+  },
+  {
+    "doi": "10.36704/pendes.v5i1.9837",
+    "decision": "pending",
+    "outcome": "held",
+    "reason": "Caso Favela Verde: o texto situa a intervenção no Morro Santa Marta, mas a legenda da Figura 2 a identifica no Complexo do Alemão (PDF p.10/impresso p.32). Divergência territorial interna preservada para conferência; não vincular os dois locais por inferência.",
+    "metadata_source": "https://api.crossref.org/works/10.36704%2Fpendes.v5i1.9837",
+    "curation_round": "curadoria-20261205-mobile-lote12",
+    "checked_at": "2026-12-05"
+  },
+  {
+    "doi": "10.11117/rdp.v21i112.7715",
+    "decision": "include",
+    "outcome": "ready",
+    "reason": "A Maré é recorte demonstrado, mas a distribuição dos dados entre favelas não foi delimitada. Sem criação automática de vínculos com todas as FCUs do complexo.",
+    "metadata_source": "https://api.crossref.org/works/10.11117%2Frdp.v21i112.7715",
+    "curation_round": "curadoria-20261205-mobile-lote12",
+    "checked_at": "2026-12-05"
+  },
+  {
+    "doi": "10.1016/j.lana.2022.100338",
+    "decision": "include",
+    "outcome": "ready",
+    "reason": "O estudo declara 16 favelas. Mandela de Pedra e Parque Oswaldo Cruz conferidos nos resultados/discussão. Bonsucesso/Perereca e Ex-combatentes preservados sem código. A figura e os suplementos não foram recuperados: PMC apresentou verificação de navegador e a API de suplementos excedeu o tempo de resposta. Cobertura parcial explícita.",
+    "metadata_source": "https://api.crossref.org/works/10.1016%2Fj.lana.2022.100338",
+    "curation_round": "curadoria-20261205-mobile-lote12",
+    "checked_at": "2026-12-05"
+  },
+  {
+    "doi": "10.51359/2525-6092.2024.262081",
+    "decision": "include",
+    "outcome": "ready",
+    "reason": "Dois casos efetivamente estudados. Apenas Horto associado a código FCU; Trapicheiros retido nominalmente. Homônimo Parque Horto Florestal descartado pelo contexto geográfico.",
+    "metadata_source": "https://api.crossref.org/works/10.51359%2F2525-6092.2024.262081",
+    "curation_round": "curadoria-20261205-mobile-lote12",
+    "checked_at": "2026-12-05"
+  },
+  {
+    "doi": "10.1007/s11356-022-19736-4",
+    "decision": "include",
+    "outcome": "ready",
+    "reason": "Três áreas de palafitas declaradas. Apenas Sambaiatuba ligada ao catálogo nesta rodada. Piçarro e Cachetas aparecem como vias dos canais; equivalência com polígonos exige mapa/validação adicional. Santos é município vizinho, não vínculo automático.",
+    "metadata_source": "https://api.crossref.org/works/10.1007%2Fs11356-022-19736-4",
+    "curation_round": "curadoria-20261205-mobile-lote12",
+    "checked_at": "2026-12-05"
+  },
+  {
+    "doi": "10.5752/p.2318-2962.2025v35n83p1297",
+    "decision": "include",
+    "outcome": "ready",
+    "reason": "Quadro 1 tem 51 linhas e 50 nomes distintos (José Pinheiro repetido). Nove correspondências nominais no município confirmadas; nomes próximos, subdivisões e Tambor permanecem sem equivalência automática. Não transformar Malvinas I/II, Ramadinha ou Três Irmãs em unidades diferentes apenas por semelhança.",
+    "metadata_source": "https://api.crossref.org/works/10.5752%2Fp.2318-2962.2025v35n83p1297",
+    "curation_round": "curadoria-20261205-mobile-lote12",
+    "checked_at": "2026-12-05"
+  },
+  {
+    "doi": "10.26694/caedu.v3i3.2578",
+    "decision": "include",
+    "outcome": "ready",
+    "reason": "Autoria corrigida pelo PDF: Leonardo, não Leoardo. A fonte declara desdobramento de trabalho de conclusão de curso, não incluído separadamente nesta rodada.",
+    "metadata_source": "https://api.crossref.org/works/10.26694%2Fcaedu.v3i3.2578",
+    "curation_round": "curadoria-20261205-mobile-lote12",
     "checked_at": "2026-12-05"
   }
 ]
