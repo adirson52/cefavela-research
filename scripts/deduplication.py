@@ -22,6 +22,13 @@ def possible_versions(row, references):
         if row.get('doi') == other.get('doi'):
             continue
         other_title = normalized(other.get('title'))
+        linked = (row.get('doi') in (other.get('related_versions') or []) or
+                  other.get('doi') in (row.get('related_versions') or []))
+        if linked:
+            found.append({'doi': other['doi'],
+                          'title_similarity': round(SequenceMatcher(None, title, other_title).ratio(), 4),
+                          'reason': 'Relação entre versões já documentada no acervo'})
+            continue
         exact = title == other_title
         if not exact:
             years = (row.get('year'), other.get('year'))
@@ -37,16 +44,21 @@ def possible_versions(row, references):
 
 def annotate_queue(rows, references=()):
     # Index by exact title and full author/year to avoid comparing every pair.
-    title_index, author_year_index = {}, {}
+    title_index, author_year_index, related_index = {}, {}, {}
     all_rows = [*references, *rows]
+    doi_index = {row['doi']: row for row in all_rows}
     for row in all_rows:
         title_index.setdefault(normalized(row.get('title')), []).append(row)
+        for doi in row.get('related_versions') or []:
+            related_index.setdefault(doi, []).append(row)
         if isinstance(row.get('year'), int):
             for name in authors(row):
                 author_year_index.setdefault((name, row['year']), []).append(row)
     result = []
     for row in rows:
         candidates = list(title_index.get(normalized(row.get('title')), []))
+        candidates.extend(related_index.get(row['doi'], []))
+        candidates.extend(doi_index[doi] for doi in row.get('related_versions') or [] if doi in doi_index)
         if isinstance(row.get('year'), int):
             for name in authors(row):
                 for year in range(row['year']-1, row['year']+2):

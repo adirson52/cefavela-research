@@ -116,6 +116,22 @@ class IngestionContract(unittest.TestCase):
         self.assertEqual(result['scope'], 'Municipal')
         self.assertEqual(result['municipality_ids'], ['3304557', '3550308'])
 
+    def test_known_translation_cannot_bypass_review_with_a_different_title(self):
+        original = ing.build_study(self.payload, self.meta, self.catalog, '2026-12-05')
+        translated_doi = '10.1590/2236-9996.2026-6672159'
+        original['related_versions'] = [translated_doi]
+        path = self.root/'studies.json'
+        ing.merge_studies(path, [original])
+        payload, meta = copy.deepcopy(self.payload), copy.deepcopy(self.meta)
+        payload['doi'] = meta['DOI'] = translated_doi
+        payload['original_url'] = 'https://doi.org/' + translated_doi
+        payload['title'] = meta['title'][0] = 'Entre becos e escadarias: mobilidade, território e envelhecimento em favelas brasileiras'
+        translated = ing.build_study(payload, meta, self.catalog, '2026-12-05')
+        before = path.read_bytes()
+        with self.assertRaisesRegex(ValueError, 'versão'):
+            ing.merge_studies(path, [translated])
+        self.assertEqual(path.read_bytes(), before)
+
     def test_default_unknown_method_and_no_cefavela_inference(self):
         result = ing.build_study(self.payload, self.meta, self.catalog, '2026-12-04')
         self.assertEqual(result['research_approach'], 'Não identificada')
@@ -239,6 +255,19 @@ class MonthlyContract(unittest.TestCase):
         result = monthly.merge_queue({'candidates':[]}, [candidate], run, {original['doi']}, references=[original])
         self.assertEqual(len(result['candidates']),1)
         self.assertEqual(result['candidates'][0]['possible_versions'][0]['doi'], original['doi'])
+
+    def test_queue_keeps_known_translation_flag_when_author_strings_differ(self):
+        original = {'doi':'10.1590/s0103-4014.2023.37107.002',
+                    'title':'Autoconstrução e produção da cidade: outra genealogia dos estudos de infraestruturas urbanas',
+                    'year':2023, 'authors_full':['Mariana Cavalcanti','Marcella Araujo'],
+                    'related_versions':['10.1590/s0103-4014.2023.37107.002en']}
+        candidate = {'doi':'10.1590/s0103-4014.2023.37107.002en',
+                     'title':'Autoconstruction and city production: another genealogy of urban infrastructure studies',
+                     'year':2023, 'authors':['M. Cavalcanti','M. Araujo']}
+        run = {'status':'complete', 'finished_at':'2026-12-05T00:00:00Z'}
+        result = monthly.merge_queue({'candidates':[]}, [candidate], run, {original['doi']}, references=[original])
+        self.assertEqual(len(result['candidates']), 1)
+        self.assertEqual([x['doi'] for x in result['candidates'][0]['possible_versions']], [original['doi']])
 
     def test_openalex_public_pagination_and_quota_failure_remain_auditable(self):
         responses = iter([{'meta': {'count': 3}, 'results': [{'doi': 'https://doi.org/10.1234/a'}, {'doi': 'https://doi.org/10.1234/b'}]}])

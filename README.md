@@ -6,7 +6,7 @@ Acervo de pesquisas para consultar estudos sobre favelas brasileiras por tema e 
 
 ## Acervo e cartografia
 
-A edição atual reúne **1.063 trabalhos**, com associações documentadas a **74 municípios e 320 FCUs**. A [rodada de leitura e navegação móvel](docs/MOBILE_CURADORIA_20261205.md) acrescentou nove artigos e 18 vínculos estudo–FCU; **124 trabalhos estão associados a mais de uma FCU**. Toda ficha pública possui DOI conferido, link original, autoria, síntese própria e evidência do recorte territorial. A consulta abre nos dez anos civis mais recentes; **Todo o acervo** inclui o histórico. As [contagens e a data de atualização](data/coverage.json) são recalculadas a cada inclusão. Iniciais de autores não são expandidas por suposição. As auditorias da [curadoria anterior](docs/CURADORIA_20261205.md), da [expansão](docs/EXPANSAO_1000.md) e do [aprofundamento municipal](docs/APROFUNDAMENTO_MUNICIPAL.md) preservam as decisões dessas rodadas.
+A edição atual reúne **1.083 trabalhos**, com associações documentadas a **75 municípios e 330 FCUs**. A [rodada de leitura no marco de 1.000 candidatos processados](docs/CURADORIA_MARCO1000_20261205.md) acrescentou vinte artigos e 32 vínculos estudo–FCU; **133 trabalhos estão associados a mais de uma FCU**. Toda ficha pública possui DOI conferido, link original, autoria, síntese própria e evidência do recorte territorial. A consulta abre nos dez anos civis mais recentes; **Todo o acervo** inclui o histórico. As [contagens e a data de atualização](data/coverage.json) são recalculadas a cada inclusão. Iniciais de autores não são expandidas por suposição. As auditorias da [rodada móvel](docs/MOBILE_CURADORIA_20261205.md), da [curadoria anterior](docs/CURADORIA_20261205.md), da [expansão](docs/EXPANSAO_1000.md) e do [aprofundamento municipal](docs/APROFUNDAMENTO_MUNICIPAL.md) preservam as decisões anteriores.
 
 O catálogo cartográfico contém **27 UFs, 5.570 unidades municipais de referência 2022 e 14.511 FCUs** do IBGE. Ter um polígono no mapa não significa ter estudos associados. Complexos e comunidades sem correspondência oficial inequívoca permanecem no nível comprovado. A quantidade de municípios/FCUs com estudos e de relações documentadas está nos indicadores.
 
@@ -47,6 +47,7 @@ python -m unittest discover -s tests -p 'test_*.py'
 ## Documentação
 
 - [Metodologia, fontes e limites científicos](docs/METODOLOGIA.md)
+- [Curadoria no marco de 1.000 candidatos processados](docs/CURADORIA_MARCO1000_20261205.md)
 - [Leitura dos textos e melhorias para celular](docs/MOBILE_CURADORIA_20261205.md)
 - [Expansão para mais de mil trabalhos e decisões de curadoria](docs/EXPANSAO_1000.md)
 - [Arquitetura e contrato de dados](docs/ARQUITETURA.md)

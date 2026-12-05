@@ -1,35 +1,35 @@
 {
   "checked_at": "2026-12-05",
-  "validated_studies": 1063,
-  "municipalities_linked": 74,
-  "fcus_linked": 320,
-  "study_fcu_links": 898,
-  "studies_with_fcu": 474,
+  "validated_studies": 1083,
+  "municipalities_linked": 75,
+  "fcus_linked": 330,
+  "study_fcu_links": 930,
+  "studies_with_fcu": 488,
   "themes": {
     "Ambiente e riscos": 55,
     "Cartografia e métodos": 86,
-    "Educação e juventude": 55,
+    "Educação e juventude": 57,
     "Mobilidade e acessibilidade": 15,
-    "Participação e cultura": 175,
-    "Políticas públicas e direitos": 168,
-    "Saneamento e infraestrutura": 57,
-    "Saúde e bem-estar": 149,
-    "Território e sociedade": 96,
-    "Trabalho e economia": 77,
-    "Urbanização e habitação": 130
+    "Participação e cultura": 177,
+    "Políticas públicas e direitos": 171,
+    "Saneamento e infraestrutura": 58,
+    "Saúde e bem-estar": 154,
+    "Território e sociedade": 98,
+    "Trabalho e economia": 78,
+    "Urbanização e habitação": 134
   },
   "scopes": {
     "Abrangência indeterminada": 72,
     "Estadual": 19,
-    "FCU específica": 257,
+    "FCU específica": 259,
     "Metropolitana": 19,
-    "Municipal": 544,
-    "Múltiplas FCUs": 48,
-    "Nacional": 93,
+    "Municipal": 554,
+    "Múltiplas FCUs": 55,
+    "Nacional": 94,
     "Regional": 11
   },
   "publication_types": {
-    "Artigo científico": 883,
+    "Artigo científico": 903,
     "Artigo de dados": 1,
     "Capítulo de livro": 61,
     "Dissertação": 8,
@@ -53,24 +53,24 @@
     "fcus": 14511,
     "reference_year": 2022
   },
-  "studies_sha256": "0aeb9de270e768a905f8f0b41ba2a70da91565e63830dd58efc2086d1ba3ac6e",
+  "studies_sha256": "0d9b173d4a1d77fed73457b812cf59071c82eff75534fc92e06e007234c5fa42",
   "limitations": [
     "Acervo exploratório, sem pretensão de revisão sistemática exaustiva.",
     "Associações nominais sem correspondência oficial inequívoca ficam no nível territorial comprovado.",
     "Polígono de referência 2022 não é delimitação da amostra ou garantia de estabilidade histórica."
   ],
   "research_approaches": {
-    "Métodos mistos": 31,
-    "Não identificada": 320,
-    "Não se aplica": 66,
-    "Qualitativa": 460,
-    "Quantitativa": 186
+    "Métodos mistos": 32,
+    "Não identificada": 322,
+    "Não se aplica": 67,
+    "Qualitativa": 473,
+    "Quantitativa": 189
   },
   "review_window": {
     "from_year": 2017,
     "through_year": 2026,
     "current_year_partial": true,
-    "studies": 1036
+    "studies": 1056
   },
   "cefavela_confirmed": 1
 }

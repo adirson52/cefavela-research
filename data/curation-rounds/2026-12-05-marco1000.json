@@ -1,0 +1,460 @@
+{
+  "round": "curadoria-marco1000-20261205",
+  "checked_at": "2026-12-05",
+  "candidates_examined": 20,
+  "new_inclusions": 20,
+  "remaining_in_batch": 0,
+  "revisited_expansion_decisions": 0,
+  "bibliographic_corrections_existing": [],
+  "new_study_fcu_links": 32,
+  "new_fcu_ids": [
+    "23044000283",
+    "29274080362",
+    "31702060001",
+    "31702060003",
+    "31702060004",
+    "31702060010",
+    "31702060011",
+    "33045570263",
+    "35485000002",
+    "41137000047"
+  ],
+  "studies_before": 1063,
+  "studies_after": 1083,
+  "studies_with_multiple_fcus": 133,
+  "coverage": {
+    "checked_at": "2026-12-05",
+    "validated_studies": 1083,
+    "municipalities_linked": 75,
+    "fcus_linked": 330,
+    "study_fcu_links": 930,
+    "studies_with_fcu": 488,
+    "themes": {
+      "Ambiente e riscos": 55,
+      "Cartografia e métodos": 86,
+      "Educação e juventude": 57,
+      "Mobilidade e acessibilidade": 15,
+      "Participação e cultura": 177,
+      "Políticas públicas e direitos": 171,
+      "Saneamento e infraestrutura": 58,
+      "Saúde e bem-estar": 154,
+      "Território e sociedade": 98,
+      "Trabalho e economia": 78,
+      "Urbanização e habitação": 134
+    },
+    "scopes": {
+      "Abrangência indeterminada": 72,
+      "Estadual": 19,
+      "FCU específica": 259,
+      "Metropolitana": 19,
+      "Municipal": 554,
+      "Múltiplas FCUs": 55,
+      "Nacional": 94,
+      "Regional": 11
+    },
+    "publication_types": {
+      "Artigo científico": 903,
+      "Artigo de dados": 1,
+      "Capítulo de livro": 61,
+      "Dissertação": 8,
+      "Ensaio": 1,
+      "Entrevista": 1,
+      "Livro": 4,
+      "Monografia": 4,
+      "Nota de pesquisa": 1,
+      "Preprint": 20,
+      "Protocolo de estudo": 1,
+      "Publicação científica": 7,
+      "Relato de experiência": 2,
+      "Relatório": 1,
+      "Revisão": 3,
+      "Trabalho em anais": 64,
+      "Verbete": 1
+    },
+    "cartography": {
+      "states": 27,
+      "municipalities": 5570,
+      "fcus": 14511,
+      "reference_year": 2022
+    },
+    "studies_sha256": "0d9b173d4a1d77fed73457b812cf59071c82eff75534fc92e06e007234c5fa42",
+    "limitations": [
+      "Acervo exploratório, sem pretensão de revisão sistemática exaustiva.",
+      "Associações nominais sem correspondência oficial inequívoca ficam no nível territorial comprovado.",
+      "Polígono de referência 2022 não é delimitação da amostra ou garantia de estabilidade histórica."
+    ],
+    "research_approaches": {
+      "Métodos mistos": 32,
+      "Não identificada": 322,
+      "Não se aplica": 67,
+      "Qualitativa": 473,
+      "Quantitativa": 189
+    },
+    "review_window": {
+      "from_year": 2017,
+      "through_year": 2026,
+      "current_year_partial": true,
+      "studies": 1056
+    },
+    "cefavela_confirmed": 1
+  },
+  "discovery": {
+    "checked_at": "2026-12-05",
+    "operational_candidates": 15739,
+    "prior_screening_unique": 205,
+    "expansion_decisions": 1340,
+    "overlapping_decisions": 3,
+    "overlap_keys": [
+      "10.22478/ufpb.1981-0695.2017v12n1.34516",
+      "10.33448/rsd-v12i14.44488",
+      "10.33675/amst/2022/2/7"
+    ],
+    "individually_screened_unique": 1542,
+    "not_individually_screened": 14197,
+    "screened_percent": 9.8,
+    "latest_outcomes": {
+      "included": 1083,
+      "pending_source_or_identifier": 93,
+      "excluded": 177,
+      "held_validation": 189
+    },
+    "published_studies": 1083,
+    "formal_review_complete": false,
+    "note": "Decisões incluem fichas ainda pendentes. Extração automática não equivale a leitura individual nem validação científica; não se afirma exaustividade.",
+    "source_files": [
+      {
+        "path": "dados/atlas_v2/candidate_pool.json",
+        "sha256": "f96c7f3a54c88febe6275b34ee5259713f9a3db8c3ed93b926ef14cd3913c77f"
+      },
+      {
+        "path": "dados/atlas_v2/screening_decisions.json",
+        "sha256": "8988f8192f00264173d67867102dc5d00f3613d2bcca7dba1c5346f4af0d9abb"
+      },
+      {
+        "path": "dados/atlas_v2/pending_candidates.json",
+        "sha256": "f176f77913d3bc3055fc88b441b2934077c0890710bfa608497e8d90d44864dd"
+      },
+      {
+        "path": "dashboard/data/expansion-decisions.json",
+        "sha256": "77653f3ab254e7fd433407ee1634d1154e0804a4446c8cbe3b44c53910290278"
+      }
+    ]
+  },
+  "decisions": [
+    {
+      "doi": "10.1590/s2178-14942018000300003",
+      "decision": "include",
+      "outcome": "ready",
+      "reason": "Comparação histórica em duas cidades. Preservadas a renomeação e a diferença entre área histórica e catálogo de 2022. Outros nomes em convites, bases partidárias e referências não foram convertidos automaticamente em amostra.",
+      "metadata_source": "https://api.crossref.org/works/10.1590%2Fs2178-14942018000300003",
+      "curation_round": "curadoria-marco1000-20261205",
+      "checked_at": "2026-12-05",
+      "review_history": [],
+      "title": "ASSOCIATIVISMOS DE TRABALHADORES FAVELADOS NO RIO DE JANEIRO E EM BELO HORIZONTE (1954-1964)",
+      "fcu_ids": [
+        "33045570007",
+        "33045570190"
+      ],
+      "reading_scope": "Resumo, introdução e documentos/casos, PDF pp.3–4,7,9,11–13. Leitura de seções selecionadas assistida por IA; sem declaração de leitura integral ou segundo revisor humano."
+    },
+    {
+      "doi": "10.14393/oreg-v9-n3-2018-48494",
+      "decision": "include",
+      "outcome": "ready",
+      "reason": "Cinco códigos oficiais ligados às ocupações estudadas. Nove outros rótulos da Figura 9 preservados; Irmã Dulce II não foi equiparada a Irmã Dulce, nem Vitória a Jardim Vitória. As 24 ocorrências de ocupação em 2011–2016 não equivalem a 24 FCUs atuais.",
+      "metadata_source": "https://api.crossref.org/works/10.14393%2Foreg-v9-n3-2018-48494",
+      "curation_round": "curadoria-marco1000-20261205",
+      "checked_at": "2026-12-05",
+      "review_history": [],
+      "title": "Implicações espaciais da crise urbana em Uberlândia-MG: dos espaços de valorização imobiliária às ocupações dos Sem Teto",
+      "fcu_ids": [
+        "31702060001",
+        "31702060003",
+        "31702060004",
+        "31702060010",
+        "31702060011"
+      ],
+      "reading_scope": "Resumo, procedimentos e casos, PDF pp.1–2,13–19; inspeção visual da Figura 9. Leitura de seções selecionadas assistida por IA; sem declaração de leitura integral ou segundo revisor humano."
+    },
+    {
+      "doi": "10.1590/1413-812320232812.04812023",
+      "decision": "include",
+      "outcome": "ready",
+      "reason": "Quatro territórios de campo declarados, dois códigos FCU confirmados. Catumbi é um bairro e Manguinhos um conjunto; não se distribuem as 36 entrevistas por todos os seus polígonos.",
+      "metadata_source": "https://api.crossref.org/works/10.1590%2F1413-812320232812.04812023",
+      "curation_round": "curadoria-marco1000-20261205",
+      "checked_at": "2026-12-05",
+      "review_history": [],
+      "title": "Coletivos organizados, ativismo social e narrativas da pandemia em territórios vulneráveis na cidade do Rio de Janeiro, Brasil",
+      "fcu_ids": [
+        "33045570053",
+        "33045570382"
+      ],
+      "reading_scope": "Resumo e métodos, PDF pp.1–3. Leitura de seções selecionadas assistida por IA; sem declaração de leitura integral ou segundo revisor humano."
+    },
+    {
+      "doi": "10.12804/revistas.urosario.edu.co/territorios/a.9029",
+      "decision": "include",
+      "outcome": "ready",
+      "reason": "Três áreas de campo nomeadas. Curuzu e San Martin ficam nominais: a figura geral não resolve sua equivalência com unidades FCU. O mapa é uma referência dos territórios, não o limite das entrevistas.",
+      "metadata_source": "https://api.crossref.org/works/10.12804%2Frevistas.urosario.edu.co%2Fterritorios%2Fa.9029",
+      "curation_round": "curadoria-marco1000-20261205",
+      "checked_at": "2026-12-05",
+      "review_history": [],
+      "title": "Salvador de Bahía: culturas de rebeldía y descolonización de la educación en un contexto biopolítico de desarrollo urbano desigual",
+      "fcu_ids": [
+        "29274080362"
+      ],
+      "reading_scope": "Identificação, resumo e métodos, PDF pp.1–5; inspeção do mapa geral na Figura 1. Leitura de seções selecionadas assistida por IA; sem declaração de leitura integral ou segundo revisor humano."
+    },
+    {
+      "doi": "10.1590/s0104-12902019181034",
+      "decision": "include",
+      "outcome": "ready",
+      "reason": "Dez favelas/aglomerados analisados, cinco vinculados a códigos nesta rodada. Serra, Morro das Pedras, São José, Santa Lúcia e Jardim Felicidade requerem reconciliação dos limites. Não inferir efeito causal da intervenção a partir deste desenho descritivo.",
+      "metadata_source": "https://api.crossref.org/works/10.1590%2Fs0104-12902019181034",
+      "curation_round": "curadoria-marco1000-20261205",
+      "checked_at": "2026-12-05",
+      "review_history": [],
+      "title": "Homicídios em Belo Horizonte, MG: um retrato das iniquidades nas cidades",
+      "fcu_ids": [
+        "31062000089",
+        "31062000095",
+        "31062000123",
+        "31062000133",
+        "31062000240"
+      ],
+      "reading_scope": "Resumo e métodos, PDF pp.1–2,6; identificação dos dez territórios na lista metodológica. Leitura de seções selecionadas assistida por IA; sem declaração de leitura integral ou segundo revisor humano."
+    },
+    {
+      "doi": "10.1186/s12978-022-01437-3",
+      "decision": "include",
+      "outcome": "ready",
+      "reason": "Cinco nomes de comunidades entre as duas etapas, quatro códigos FCU. Cidade de Deus permanece nominal: não foi equiparada ao polígono Moquiço apenas por pertencer à mesma região administrativa. A etapa quantitativa não ocorreu na Rocinha.",
+      "metadata_source": "https://api.crossref.org/works/10.1186%2Fs12978-022-01437-3",
+      "curation_round": "curadoria-marco1000-20261205",
+      "checked_at": "2026-12-05",
+      "review_history": [],
+      "title": "Personal beliefs and social norms regarding the sexual exploitation of girls in age-disparate transactional sexual relationships in Brazil: a mixed-methods study",
+      "fcu_ids": [
+        "33045570053",
+        "33045570061",
+        "33045570100",
+        "33045570124"
+      ],
+      "reading_scope": "Resumo, Study setting e seções de coleta/análise qualitativa e quantitativa do XML editorial. Leitura de seções selecionadas assistida por IA; sem declaração de leitura integral ou segundo revisor humano."
+    },
+    {
+      "doi": "10.15273/jue.v11i1.10862",
+      "decision": "include",
+      "outcome": "ready",
+      "reason": "Serrinha é o objeto de campo. Casa São José é uma instituição de entrada no campo, não outra comunidade; Caeira/Transcaeira não foi associada automaticamente.",
+      "metadata_source": "https://api.crossref.org/works/10.15273%2Fjue.v11i1.10862",
+      "curation_round": "curadoria-marco1000-20261205",
+      "checked_at": "2026-12-05",
+      "review_history": [],
+      "title": "Why We Love It Here: Exploration of Affection and Attachment in a Brazilian Urban Periphery",
+      "fcu_ids": [
+        "42054070056"
+      ],
+      "reading_scope": "Resumo e metodologia, PDF pp.1,5–6. Leitura de seções selecionadas assistida por IA; sem declaração de leitura integral ou segundo revisor humano."
+    },
+    {
+      "doi": "10.14393/rct185171013",
+      "decision": "include",
+      "outcome": "ready",
+      "reason": "Colosso confirmado como área estudada. A antiga Bratac/Nossa Senhora da Paz permanece nominal; não equiparar conjuntos habitacionais regularizados a FCUs por proximidade. Grupo focal descrito no futuro, não como coleta concluída.",
+      "metadata_source": "https://api.crossref.org/works/10.14393%2Frct185171013",
+      "curation_round": "curadoria-marco1000-20261205",
+      "checked_at": "2026-12-05",
+      "review_history": [],
+      "title": "Aproximações sobre a segregação socioespacial a partir da pesquisa-ação em Londrina/PR",
+      "fcu_ids": [
+        "41137000047"
+      ],
+      "reading_scope": "Resumo, delimitação, metodologia e primeiros resultados, PDF pp.1–3,12–13. Leitura de seções selecionadas assistida por IA; sem declaração de leitura integral ou segundo revisor humano."
+    },
+    {
+      "doi": "10.11606/issn.1981-3341.pontourbe.2024.226624",
+      "decision": "include",
+      "outcome": "ready",
+      "reason": "Baixa do Sapateiro tem caso documental. A lista das 16 favelas da Maré não é a amostra declarada para cada situação. Timbau/Portelinha aparecem como locais de encontros e não foram convertidos em casos estudados. Anonimizações preservadas.",
+      "metadata_source": "https://api.crossref.org/works/10.11606%2Fissn.1981-3341.pontourbe.2024.226624",
+      "curation_round": "curadoria-marco1000-20261205",
+      "checked_at": "2026-12-05",
+      "review_history": [],
+      "title": "Circuitos urbanos do terror de Estado: Uma abordagem antirracista e interseccional da militarização",
+      "fcu_ids": [
+        "33045570405"
+      ],
+      "reading_scope": "Resumo e delimitação analítica, PDF pp.1–6. Leitura de seções selecionadas assistida por IA; sem declaração de leitura integral ou segundo revisor humano."
+    },
+    {
+      "doi": "10.1590/s0103-4014.2023.37107.002",
+      "decision": "include",
+      "outcome": "ready",
+      "reason": "Uma ficha para o artigo em português e sua tradução editorial. A relação has-translation foi conferida na Crossref. Abrangência bibliográfica brasileira; sem converter territórios de obras citadas em novos vínculos empíricos.",
+      "metadata_source": "https://api.crossref.org/works/10.1590%2Fs0103-4014.2023.37107.002",
+      "curation_round": "curadoria-marco1000-20261205",
+      "checked_at": "2026-12-05",
+      "related_versions": [
+        "10.1590/s0103-4014.2023.37107.002en"
+      ],
+      "review_history": [],
+      "title": "Autoconstrução e produção da cidade: outra genealogia dos estudos de infraestruturas urbanas",
+      "fcu_ids": [],
+      "reading_scope": "Resumo e seções analíticas, PDF pp.2,4–5,9–10,12; tradução editorial conferida com o DOI do original. Leitura de seções selecionadas assistida por IA; sem declaração de leitura integral ou segundo revisor humano."
+    },
+    {
+      "doi": "10.1177/12063312221130242",
+      "decision": "include",
+      "outcome": "ready",
+      "reason": "Notas 1 e 2 declaram pseudônimos nos campos principais; anonimato preservado. Dois campos exploratórios nomeados têm códigos oficiais. SAGE retornou 403; uma rota DSpace entregou HTML intermediário com HTTP 200. O PDF foi recuperado pelo portal de pesquisa de Utrecht e seu hash coincide com o arquivo lido.",
+      "metadata_source": "https://api.crossref.org/works/10.1177%2F12063312221130242",
+      "curation_round": "curadoria-marco1000-20261205",
+      "checked_at": "2026-12-05",
+      "review_history": [],
+      "title": "Rights and Stones: Pentecostal Autoconstruction and Citizenship in Rio de Janeiro",
+      "fcu_ids": [
+        "33045570082",
+        "33045570103"
+      ],
+      "reading_scope": "Identificação da edição, resumo, campo/métodos e notas de anonimização, PDF pp.1–2,5,14. Leitura de seções selecionadas assistida por IA; sem declaração de leitura integral ou segundo revisor humano."
+    },
+    {
+      "doi": "10.1590/1809-43412023v20d902",
+      "decision": "include",
+      "outcome": "ready",
+      "reason": "Dique da Vila Gilda é referência territorial da pesquisa; o trabalho inclui trajetos no entorno e análise da gestão municipal, sem delimitar cada percurso pelo polígono FCU.",
+      "metadata_source": "https://api.crossref.org/works/10.1590%2F1809-43412023v20d902",
+      "curation_round": "curadoria-marco1000-20261205",
+      "checked_at": "2026-12-05",
+      "review_history": [],
+      "title": "“They don’t stop and analyse that what we’re recycling is coming from their homes”: Pathways of waste and autonomous waste-pickers in Santos- São Paulo, Brazil",
+      "fcu_ids": [
+        "35485000002"
+      ],
+      "reading_scope": "Resumo, escolhas metodológicas e território/casos, PDF pp.1–4,9,13–14. Leitura de seções selecionadas assistida por IA; sem declaração de leitura integral ou segundo revisor humano."
+    },
+    {
+      "doi": "10.21669/tomo.v45.24404",
+      "decision": "include",
+      "outcome": "ready",
+      "reason": "A favela antiga e o conjunto de reassentamento pertencem à trajetória estudada. Não houve correspondência segura com o catálogo FCU de 2022; a ausência de polígono não exclui o estudo.",
+      "metadata_source": "https://api.crossref.org/works/10.21669%2Ftomo.v45.24404",
+      "curation_round": "curadoria-marco1000-20261205",
+      "checked_at": "2026-12-05",
+      "review_history": [],
+      "title": "A paisagem urbana e o existir citadino: o círculo cultural como leitura e construção de visualidades e subjetividades em Campos dos Goytacazes, Rio de Janeiro",
+      "fcu_ids": [],
+      "reading_scope": "Resumo, métodos e localização histórica, PDF pp.1,5–6. Leitura de seções selecionadas assistida por IA; sem declaração de leitura integral ou segundo revisor humano."
+    },
+    {
+      "doi": "10.1590/1809-43412017v14n3p149",
+      "decision": "include",
+      "outcome": "ready",
+      "reason": "Borel e outros nomes em referências não comprovam que todo o material descrito foi coletado ali. Ano 2017 conferido no citation_publication_date da SciELO; Crossref registra disponibilização em 2018.",
+      "metadata_source": "https://api.crossref.org/works/10.1590%2F1809-43412017v14n3p149",
+      "curation_round": "curadoria-marco1000-20261205",
+      "checked_at": "2026-12-05",
+      "review_history": [],
+      "title": "STATE, MARKET AND ADMINISTRATION OF TERRITORIES IN THE CITY OF RIO DE JANEIRO",
+      "fcu_ids": [],
+      "reading_scope": "Resumo, delimitação e seção etnográfica, PDF pp.1,3–4,13,15; ano editorial no HTML SciELO. Leitura de seções selecionadas assistida por IA; sem declaração de leitura integral ou segundo revisor humano."
+    },
+    {
+      "doi": "10.1590/010318138651932366491",
+      "decision": "include",
+      "outcome": "ready",
+      "reason": "Rocinha e outras localidades aparecem em exemplos de circulação de campanhas, sem delimitar o campo principal. Não foram associadas automaticamente a esta etnografia.",
+      "metadata_source": "https://api.crossref.org/works/10.1590%2F010318138651932366491",
+      "curation_round": "curadoria-marco1000-20261205",
+      "checked_at": "2026-12-05",
+      "review_history": [],
+      "title": "LETRAMENTOS DE SOBREVIVÊNCIA EM REDES DIGITAIS: CAMINHOS POSSÍVEIS NA LUTA POR DIREITOS HUMANOS",
+      "fcu_ids": [],
+      "reading_scope": "Resumo e contextualização do campo, PDF pp.1,5,7–8. Leitura de seções selecionadas assistida por IA; sem declaração de leitura integral ou segundo revisor humano."
+    },
+    {
+      "doi": "10.1590/2175-3369.016.e20230250",
+      "decision": "include",
+      "outcome": "ready",
+      "reason": "Três vínculos FCU apoiados em resultados, não apenas em menções históricas. Pirambu e Mucuripe não foram reduzidos a polígonos com nomes parciais. Abordagem mantida como não identificada, sem rotular automaticamente como métodos mistos.",
+      "metadata_source": "https://api.crossref.org/works/10.1590%2F2175-3369.016.e20230250",
+      "curation_round": "curadoria-marco1000-20261205",
+      "checked_at": "2026-12-05",
+      "review_history": [],
+      "title": "Raça e terra: implicações do racismo fundiário na segregação urbana em Fortaleza-CE",
+      "fcu_ids": [
+        "23044000081",
+        "23044000283",
+        "23044000611"
+      ],
+      "reading_scope": "Objetivo/procedimentos e resultados territoriais, PDF pp.3,10–12. Leitura de seções selecionadas assistida por IA; sem declaração de leitura integral ou segundo revisor humano."
+    },
+    {
+      "doi": "10.1017/lap.2023.35",
+      "decision": "include",
+      "outcome": "ready",
+      "reason": "Recorte municipal comprovado. Detecções automáticas de sobrenomes como Marques não são nomes de FCUs. Ano da edição impressa: 2024; disponibilização online: 2023.",
+      "metadata_source": "https://api.crossref.org/works/10.1017%2Flap.2023.35",
+      "curation_round": "curadoria-marco1000-20261205",
+      "checked_at": "2026-12-05",
+      "review_history": [],
+      "title": "The Bureaucratic Politics of Urban Land Rights: (Non)Programmatic Distribution in São Paulo’s Land Regularization Policy",
+      "fcu_ids": [],
+      "reading_scope": "Introdução, métodos e política estudada, PDF pp.2,6–7,9. Leitura de seções selecionadas assistida por IA; sem declaração de leitura integral ou segundo revisor humano."
+    },
+    {
+      "doi": "10.1371/journal.pgph.0004786",
+      "decision": "include",
+      "outcome": "ready",
+      "reason": "Quatro áreas declaradas, duas correspondências FCU. A Figura 1 mostra recortes locais, mas não resolve a sobreposição com os vários polígonos de Calabetão nem a composição Jardim Santo Inácio/Mata Escura. Não converter quatro áreas automaticamente em cinco ou mais FCUs.",
+      "metadata_source": "https://api.crossref.org/works/10.1371%2Fjournal.pgph.0004786",
+      "curation_round": "curadoria-marco1000-20261205",
+      "checked_at": "2026-12-05",
+      "review_history": [],
+      "title": "Gender differences in Leptospira exposure risk, perceptions of disease severity, and high-risk behaviours in Salvador, Brazil: A cross-sectional study",
+      "fcu_ids": [
+        "29274080229",
+        "29274080294"
+      ],
+      "reading_scope": "Resumo, desenho, área, população e resultados selecionados do XML; Figura 1 editorial inspecionada visualmente. Leitura de seções selecionadas assistida por IA; sem declaração de leitura integral ou segundo revisor humano."
+    },
+    {
+      "doi": "10.1186/s12889-019-7716-y",
+      "decision": "include",
+      "outcome": "ready",
+      "reason": "Dois territórios confirmados. A seção metodológica declara ensaio não randomizado; a palavra randomization em uma legenda não foi usada para reclassificá-lo como ensaio randomizado.",
+      "metadata_source": "https://api.crossref.org/works/10.1186%2Fs12889-019-7716-y",
+      "curation_round": "curadoria-marco1000-20261205",
+      "checked_at": "2026-12-05",
+      "review_history": [],
+      "title": "Supervised training in primary care units but not self-directed physical activity lowered cardiovascular risk in Brazilian low-income patients: a controlled trial",
+      "fcu_ids": [
+        "33045570206",
+        "33045570263"
+      ],
+      "reading_scope": "Resumo e Participants, incluindo recrutamento, alocação voluntária e perdas do acompanhamento. Leitura de seções selecionadas assistida por IA; sem declaração de leitura integral ou segundo revisor humano."
+    },
+    {
+      "doi": "10.1590/s0103-733120263603546en",
+      "decision": "include",
+      "outcome": "ready",
+      "reason": "Amostra deste artigo: 37 entrevistas de uma área. Cabana Pai Tomás, Pedreira Prado Lopes e Serra são campos do projeto maior e não foram vinculados como se integrassem esta análise. DOI inglês conferido na Crossref e na publicação.",
+      "metadata_source": "https://api.crossref.org/works/10.1590%2Fs0103-733120263603546en",
+      "curation_round": "curadoria-marco1000-20261205",
+      "checked_at": "2026-12-05",
+      "review_history": [],
+      "title": "Between dignity and distress: reconfigurations of violence and the health-disease process in the context of urban transformation interventions in the city of Belo Horizonte, Brazil",
+      "fcu_ids": [],
+      "reading_scope": "Resumo, Methods e Participants, PDF pp.1,3–4. Leitura de seções selecionadas assistida por IA; sem declaração de leitura integral ou segundo revisor humano."
+    }
+  ],
+  "limitations": [
+    "Curadoria assistida por IA; sem segundo revisor humano independente.",
+    "Leitura de seções selecionadas e inspeção de figuras/tabelas, não leitura integral de todos os textos.",
+    "Nomes ambíguos e listas incompletas permanecem sem polígonos; universo declarado preservado.",
+    "Vinte fichas incluídas; reconciliações cartográficas explicitadas nas fichas. A análise dos 15.739 continua em curso."
+  ]
+}

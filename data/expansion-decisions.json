@@ -9978,5 +9978,208 @@
     "metadata_source": "https://api.crossref.org/works/10.26694%2Fcaedu.v3i3.2578",
     "curation_round": "curadoria-20261205-mobile-lote12",
     "checked_at": "2026-12-05"
+  },
+  {
+    "doi": "10.1590/s2178-14942018000300003",
+    "decision": "include",
+    "outcome": "ready",
+    "reason": "Comparação histórica em duas cidades. Preservadas a renomeação e a diferença entre área histórica e catálogo de 2022. Outros nomes em convites, bases partidárias e referências não foram convertidos automaticamente em amostra.",
+    "metadata_source": "https://api.crossref.org/works/10.1590%2Fs2178-14942018000300003",
+    "curation_round": "curadoria-marco1000-20261205",
+    "checked_at": "2026-12-05",
+    "review_history": []
+  },
+  {
+    "doi": "10.14393/oreg-v9-n3-2018-48494",
+    "decision": "include",
+    "outcome": "ready",
+    "reason": "Cinco códigos oficiais ligados às ocupações estudadas. Nove outros rótulos da Figura 9 preservados; Irmã Dulce II não foi equiparada a Irmã Dulce, nem Vitória a Jardim Vitória. As 24 ocorrências de ocupação em 2011–2016 não equivalem a 24 FCUs atuais.",
+    "metadata_source": "https://api.crossref.org/works/10.14393%2Foreg-v9-n3-2018-48494",
+    "curation_round": "curadoria-marco1000-20261205",
+    "checked_at": "2026-12-05",
+    "review_history": []
+  },
+  {
+    "doi": "10.1590/1413-812320232812.04812023",
+    "decision": "include",
+    "outcome": "ready",
+    "reason": "Quatro territórios de campo declarados, dois códigos FCU confirmados. Catumbi é um bairro e Manguinhos um conjunto; não se distribuem as 36 entrevistas por todos os seus polígonos.",
+    "metadata_source": "https://api.crossref.org/works/10.1590%2F1413-812320232812.04812023",
+    "curation_round": "curadoria-marco1000-20261205",
+    "checked_at": "2026-12-05",
+    "review_history": []
+  },
+  {
+    "doi": "10.12804/revistas.urosario.edu.co/territorios/a.9029",
+    "decision": "include",
+    "outcome": "ready",
+    "reason": "Três áreas de campo nomeadas. Curuzu e San Martin ficam nominais: a figura geral não resolve sua equivalência com unidades FCU. O mapa é uma referência dos territórios, não o limite das entrevistas.",
+    "metadata_source": "https://api.crossref.org/works/10.12804%2Frevistas.urosario.edu.co%2Fterritorios%2Fa.9029",
+    "curation_round": "curadoria-marco1000-20261205",
+    "checked_at": "2026-12-05",
+    "review_history": []
+  },
+  {
+    "doi": "10.1590/s0104-12902019181034",
+    "decision": "include",
+    "outcome": "ready",
+    "reason": "Dez favelas/aglomerados analisados, cinco vinculados a códigos nesta rodada. Serra, Morro das Pedras, São José, Santa Lúcia e Jardim Felicidade requerem reconciliação dos limites. Não inferir efeito causal da intervenção a partir deste desenho descritivo.",
+    "metadata_source": "https://api.crossref.org/works/10.1590%2Fs0104-12902019181034",
+    "curation_round": "curadoria-marco1000-20261205",
+    "checked_at": "2026-12-05",
+    "review_history": []
+  },
+  {
+    "doi": "10.1186/s12978-022-01437-3",
+    "decision": "include",
+    "outcome": "ready",
+    "reason": "Cinco nomes de comunidades entre as duas etapas, quatro códigos FCU. Cidade de Deus permanece nominal: não foi equiparada ao polígono Moquiço apenas por pertencer à mesma região administrativa. A etapa quantitativa não ocorreu na Rocinha.",
+    "metadata_source": "https://api.crossref.org/works/10.1186%2Fs12978-022-01437-3",
+    "curation_round": "curadoria-marco1000-20261205",
+    "checked_at": "2026-12-05",
+    "review_history": []
+  },
+  {
+    "doi": "10.15273/jue.v11i1.10862",
+    "decision": "include",
+    "outcome": "ready",
+    "reason": "Serrinha é o objeto de campo. Casa São José é uma instituição de entrada no campo, não outra comunidade; Caeira/Transcaeira não foi associada automaticamente.",
+    "metadata_source": "https://api.crossref.org/works/10.15273%2Fjue.v11i1.10862",
+    "curation_round": "curadoria-marco1000-20261205",
+    "checked_at": "2026-12-05",
+    "review_history": []
+  },
+  {
+    "doi": "10.14393/rct185171013",
+    "decision": "include",
+    "outcome": "ready",
+    "reason": "Colosso confirmado como área estudada. A antiga Bratac/Nossa Senhora da Paz permanece nominal; não equiparar conjuntos habitacionais regularizados a FCUs por proximidade. Grupo focal descrito no futuro, não como coleta concluída.",
+    "metadata_source": "https://api.crossref.org/works/10.14393%2Frct185171013",
+    "curation_round": "curadoria-marco1000-20261205",
+    "checked_at": "2026-12-05",
+    "review_history": []
+  },
+  {
+    "doi": "10.11606/issn.1981-3341.pontourbe.2024.226624",
+    "decision": "include",
+    "outcome": "ready",
+    "reason": "Baixa do Sapateiro tem caso documental. A lista das 16 favelas da Maré não é a amostra declarada para cada situação. Timbau/Portelinha aparecem como locais de encontros e não foram convertidos em casos estudados. Anonimizações preservadas.",
+    "metadata_source": "https://api.crossref.org/works/10.11606%2Fissn.1981-3341.pontourbe.2024.226624",
+    "curation_round": "curadoria-marco1000-20261205",
+    "checked_at": "2026-12-05",
+    "review_history": []
+  },
+  {
+    "doi": "10.1590/s0103-4014.2023.37107.002",
+    "decision": "include",
+    "outcome": "ready",
+    "reason": "Uma ficha para o artigo em português e sua tradução editorial. A relação has-translation foi conferida na Crossref. Abrangência bibliográfica brasileira; sem converter territórios de obras citadas em novos vínculos empíricos.",
+    "metadata_source": "https://api.crossref.org/works/10.1590%2Fs0103-4014.2023.37107.002",
+    "curation_round": "curadoria-marco1000-20261205",
+    "checked_at": "2026-12-05",
+    "related_versions": [
+      "10.1590/s0103-4014.2023.37107.002en"
+    ],
+    "review_history": []
+  },
+  {
+    "doi": "10.1177/12063312221130242",
+    "decision": "include",
+    "outcome": "ready",
+    "reason": "Notas 1 e 2 declaram pseudônimos nos campos principais; anonimato preservado. Dois campos exploratórios nomeados têm códigos oficiais. SAGE retornou 403; uma rota DSpace entregou HTML intermediário com HTTP 200. O PDF foi recuperado pelo portal de pesquisa de Utrecht e seu hash coincide com o arquivo lido.",
+    "metadata_source": "https://api.crossref.org/works/10.1177%2F12063312221130242",
+    "curation_round": "curadoria-marco1000-20261205",
+    "checked_at": "2026-12-05",
+    "review_history": []
+  },
+  {
+    "doi": "10.1590/1809-43412023v20d902",
+    "decision": "include",
+    "outcome": "ready",
+    "reason": "Dique da Vila Gilda é referência territorial da pesquisa; o trabalho inclui trajetos no entorno e análise da gestão municipal, sem delimitar cada percurso pelo polígono FCU.",
+    "metadata_source": "https://api.crossref.org/works/10.1590%2F1809-43412023v20d902",
+    "curation_round": "curadoria-marco1000-20261205",
+    "checked_at": "2026-12-05",
+    "review_history": []
+  },
+  {
+    "doi": "10.21669/tomo.v45.24404",
+    "decision": "include",
+    "outcome": "ready",
+    "reason": "A favela antiga e o conjunto de reassentamento pertencem à trajetória estudada. Não houve correspondência segura com o catálogo FCU de 2022; a ausência de polígono não exclui o estudo.",
+    "metadata_source": "https://api.crossref.org/works/10.21669%2Ftomo.v45.24404",
+    "curation_round": "curadoria-marco1000-20261205",
+    "checked_at": "2026-12-05",
+    "review_history": []
+  },
+  {
+    "doi": "10.1590/1809-43412017v14n3p149",
+    "decision": "include",
+    "outcome": "ready",
+    "reason": "Borel e outros nomes em referências não comprovam que todo o material descrito foi coletado ali. Ano 2017 conferido no citation_publication_date da SciELO; Crossref registra disponibilização em 2018.",
+    "metadata_source": "https://api.crossref.org/works/10.1590%2F1809-43412017v14n3p149",
+    "curation_round": "curadoria-marco1000-20261205",
+    "checked_at": "2026-12-05",
+    "review_history": []
+  },
+  {
+    "doi": "10.1590/010318138651932366491",
+    "decision": "include",
+    "outcome": "ready",
+    "reason": "Rocinha e outras localidades aparecem em exemplos de circulação de campanhas, sem delimitar o campo principal. Não foram associadas automaticamente a esta etnografia.",
+    "metadata_source": "https://api.crossref.org/works/10.1590%2F010318138651932366491",
+    "curation_round": "curadoria-marco1000-20261205",
+    "checked_at": "2026-12-05",
+    "review_history": []
+  },
+  {
+    "doi": "10.1590/2175-3369.016.e20230250",
+    "decision": "include",
+    "outcome": "ready",
+    "reason": "Três vínculos FCU apoiados em resultados, não apenas em menções históricas. Pirambu e Mucuripe não foram reduzidos a polígonos com nomes parciais. Abordagem mantida como não identificada, sem rotular automaticamente como métodos mistos.",
+    "metadata_source": "https://api.crossref.org/works/10.1590%2F2175-3369.016.e20230250",
+    "curation_round": "curadoria-marco1000-20261205",
+    "checked_at": "2026-12-05",
+    "review_history": []
+  },
+  {
+    "doi": "10.1017/lap.2023.35",
+    "decision": "include",
+    "outcome": "ready",
+    "reason": "Recorte municipal comprovado. Detecções automáticas de sobrenomes como Marques não são nomes de FCUs. Ano da edição impressa: 2024; disponibilização online: 2023.",
+    "metadata_source": "https://api.crossref.org/works/10.1017%2Flap.2023.35",
+    "curation_round": "curadoria-marco1000-20261205",
+    "checked_at": "2026-12-05",
+    "review_history": []
+  },
+  {
+    "doi": "10.1371/journal.pgph.0004786",
+    "decision": "include",
+    "outcome": "ready",
+    "reason": "Quatro áreas declaradas, duas correspondências FCU. A Figura 1 mostra recortes locais, mas não resolve a sobreposição com os vários polígonos de Calabetão nem a composição Jardim Santo Inácio/Mata Escura. Não converter quatro áreas automaticamente em cinco ou mais FCUs.",
+    "metadata_source": "https://api.crossref.org/works/10.1371%2Fjournal.pgph.0004786",
+    "curation_round": "curadoria-marco1000-20261205",
+    "checked_at": "2026-12-05",
+    "review_history": []
+  },
+  {
+    "doi": "10.1186/s12889-019-7716-y",
+    "decision": "include",
+    "outcome": "ready",
+    "reason": "Dois territórios confirmados. A seção metodológica declara ensaio não randomizado; a palavra randomization em uma legenda não foi usada para reclassificá-lo como ensaio randomizado.",
+    "metadata_source": "https://api.crossref.org/works/10.1186%2Fs12889-019-7716-y",
+    "curation_round": "curadoria-marco1000-20261205",
+    "checked_at": "2026-12-05",
+    "review_history": []
+  },
+  {
+    "doi": "10.1590/s0103-733120263603546en",
+    "decision": "include",
+    "outcome": "ready",
+    "reason": "Amostra deste artigo: 37 entrevistas de uma área. Cabana Pai Tomás, Pedreira Prado Lopes e Serra são campos do projeto maior e não foram vinculados como se integrassem esta análise. DOI inglês conferido na Crossref e na publicação.",
+    "metadata_source": "https://api.crossref.org/works/10.1590%2Fs0103-733120263603546en",
+    "curation_round": "curadoria-marco1000-20261205",
+    "checked_at": "2026-12-05",
+    "review_history": []
   }
 ]

@@ -30,7 +30,10 @@ try{
     await page.locator(`#results button[data-study-id="${study.id}"]`).first().click();await ready();
     const state=await page.evaluate(()=>CefavelaResearch.getState());
     assert.equal(state.selectedStudy.id,study.id);
-    assert.equal(state.geometry.targetCount,study.fcu_ids.length||study.municipality_ids.length);
+    // A publication may have FCUs in one city and municipal evidence in another.
+    const citiesWithFCUs=new Set(study.territories.filter(t=>t.level==='fcu'&&t.fcu_id).map(t=>t.municipality_id));
+    const expectedTargets=study.fcu_ids.length+study.municipality_ids.filter(id=>!citiesWithFCUs.has(id)).length;
+    assert.equal(state.geometry.targetCount,expectedTargets);
     assert.equal(state.geometry.mappedCount,state.geometry.targetCount);
     assert.equal(state.geometry.partial,!study.territorial_review.mapping_complete);
     assert.ok(await page.locator('#study-content a').evaluateAll((links,url)=>links.some(link=>link.href===url),study.original_url));

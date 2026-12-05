@@ -10,6 +10,10 @@
 
 O contrato atual complementa a [especificação inicial](ESPECIFICACAO.md) com os campos da [edição v2](ATLAS_V2.md). DOI e link original HTTPS são obrigatórios. O portal aceita várias relações territoriais por estudo. Os arrays `municipality_ids` e `fcu_ids` devem coincidir com os vínculos documentados em `territories`. Para submissões e lotes curados, siga [CADASTRO_MANUAL.md](CADASTRO_MANUAL.md); para descoberta recorrente, [ATUALIZACAO_MENSAL.md](ATUALIZACAO_MENSAL.md).
 
+## Marcos da execução integral
+
+Na execução integral iniciada em 05/12/2026, o usuário definiu publicação em marcos de 500 candidatos processados pelo Python. O primeiro marco desta decisão é 1.000; o seguinte é 1.500. Consulte o checkpoint e o registro local de marcos antes de preparar cada entrega. O contador não aprova referências: publique somente fichas cuja curadoria e testes estejam concluídos, preservando pendências e o histórico. Não confunda este ritmo com o coletor mensal ou com curadoria automática por IA.
+
 ## Atualizar a cartografia
 
 Confira a data de referência e a licença da nova fonte. Preserve cópia e hash das geometrias originais. Gere derivados em coordenadas geográficas e registre simplificação, correções topológicas e contagens. Compatibilidade de códigos não implica que duas edições tenham geometria idêntica: mudanças devem ser explicitadas.
