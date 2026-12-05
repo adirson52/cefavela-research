@@ -2,25 +2,25 @@
   "checked_at": "2026-12-05",
   "operational_candidates": 15739,
   "prior_screening_unique": 205,
-  "expansion_decisions": 1287,
+  "expansion_decisions": 1311,
   "overlapping_decisions": 3,
   "overlap_keys": [
     "10.22478/ufpb.1981-0695.2017v12n1.34516",
     "10.33448/rsd-v12i14.44488",
     "10.33675/amst/2022/2/7"
   ],
-  "individually_screened_unique": 1489,
-  "not_individually_screened": 14250,
-  "screened_percent": 9.46,
+  "individually_screened_unique": 1513,
+  "not_individually_screened": 14226,
+  "screened_percent": 9.61,
   "latest_outcomes": {
-    "included": 1034,
+    "included": 1054,
     "pending_source_or_identifier": 93,
     "excluded": 177,
-    "held_validation": 185
+    "held_validation": 189
   },
-  "published_studies": 1034,
+  "published_studies": 1054,
   "formal_review_complete": false,
-  "note": "Candidatos recuperados não são trabalhos elegíveis confirmados. Triagem por título/resumo e decisões pendentes não equivalem à leitura integral. A revisão territorial dos trabalhos publicados não aumenta o número de candidatos triados.",
+  "note": "Decisões incluem fichas ainda pendentes. Recuperação automática não equivale a leitura individual ou validação científica. As contagens não demonstram exaustividade.",
   "source_files": [
     {
       "path": "dados/atlas_v2/candidate_pool.json",
@@ -36,7 +36,7 @@
     },
     {
       "path": "dashboard/data/expansion-decisions.json",
-      "sha256": "d1ef50bee611479a75562c644397b22df3fa4fe665852be1c756d2ea6edb2ff0"
+      "sha256": "e3d529fc5cc05eb89c68564226fdd41d6360e533abc0a9c5361152a245dea91c"
     }
   ]
 }

@@ -180,9 +180,12 @@ test('seguimento municipal preserva a revisão anterior e publica somente víncu
   for(const decision of followup.decisions){
     const s=current.get(decision.id);
     assert.ok(s,`${decision.id}: estudo preservado`);
-    assert.equal(s.territorial_review.round,followup.edition);
-    assert.equal(s.territorial_review.mapping_complete,decision.mapping_complete);
-    const history=s.territorial_review_history.at(-1);
+    const revisions=[s.territorial_review,...s.territorial_review_history];
+    const followed=revisions.find(r=>r.round===followup.edition);
+    assert.ok(followed,'A decisão histórica deve permanecer acessível após novas revisões');
+    assert.equal(followed.mapping_complete,decision.mapping_complete);
+    const history=revisions.find(r=>r.round===prior.edition);
+    assert.ok(history,'A decisão original deve ser preservada');
     assert.equal(history.round,prior.edition);
     assert.equal(history.source_sha256,old.get(s.id).source_sha256);
     assert.equal(history.note,old.get(s.id).note);
@@ -197,11 +200,12 @@ test('seguimento municipal preserva a revisão anterior e publica somente víncu
   for(const d of prior.decisions){
     for(const id of d.added_fcu_ids)assert.ok(current.get(d.id).fcu_ids.includes(id),'vínculo anterior preservado');
   }
-  assert.equal(summary.after.study_fcu_links,studies.reduce((n,s)=>n+s.fcu_ids.length,0));
-  assert.equal(summary.after.studies_with_fcu,studies.filter(s=>s.fcu_ids.length).length);
-  assert.equal(summary.after.multiple_fcu_studies,studies.filter(s=>s.fcu_ids.length>1).length);
-  assert.equal(summary.after.fcus,new Set(studies.flatMap(s=>s.fcu_ids)).size);
-  assert.equal(summary.municipality_without_fcu_after,studies.filter(s=>s.municipality_ids.length&&!s.fcu_ids.length).length);
+  const historical=studies.filter(s=>old.has(s.id));
+  assert.equal(summary.after.study_fcu_links,historical.reduce((n,s)=>n+s.fcu_ids.length,0));
+  assert.equal(summary.after.studies_with_fcu,historical.filter(s=>s.fcu_ids.length).length);
+  assert.equal(summary.after.multiple_fcu_studies,historical.filter(s=>s.fcu_ids.length>1).length);
+  assert.equal(summary.after.fcus,new Set(historical.flatMap(s=>s.fcu_ids)).size);
+  assert.equal(summary.municipality_without_fcu_after,historical.filter(s=>s.municipality_ids.length&&!s.fcu_ids.length).length);
   const metropolitan=studies.find(s=>s.doi==='10.20336/rbs.477');
   assert.equal(metropolitan.scope,'Metropolitana');
   assert.deepEqual(metropolitan.municipality_ids,[],'região metropolitana não comprova o município capital');

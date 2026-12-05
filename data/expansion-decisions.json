@@ -1460,9 +1460,20 @@
   {
     "doi": "10.5327/276455760501006",
     "decision": "include",
-    "outcome": "held",
-    "reason": "Avalia os quatro componentes do saneamento na Rocinha por matriz SWOT e fontes de campo e secundárias.",
-    "validation_issue": "Versões indicadas pela leitura aguardam decisão: ['10.22533/at.ed.6152518127']"
+    "outcome": "ready",
+    "reason": "Analisa abastecimento de água, esgoto, resíduos sólidos e drenagem na Rocinha. Organiza dados secundários, observações de campo e documentos técnicos em uma matriz SWOT, discutindo fragilidades da infraestrutura e possibilidades de articulação comunitária e institucional. A matriz oferece um diagnóstico contextual e requer atualização para acompanhar mudanças no território.",
+    "metadata_source": "https://api.crossref.org/works/10.5327%2F276455760501006",
+    "curation_round": "curadoria-20261205-lote30",
+    "checked_at": "2026-12-05",
+    "review_history": [
+      {
+        "doi": "10.5327/276455760501006",
+        "decision": "include",
+        "outcome": "held",
+        "reason": "Avalia os quatro componentes do saneamento na Rocinha por matriz SWOT e fontes de campo e secundárias.",
+        "validation_issue": "Versões indicadas pela leitura aguardam decisão: ['10.22533/at.ed.6152518127']"
+      }
+    ]
   },
   {
     "doi": "10.1371/journal.pntd.0006415",
@@ -4594,10 +4605,21 @@
   },
   {
     "doi": "10.17771/pucrio.acad.58135",
-    "decision": "include",
+    "decision": "pending",
     "outcome": "held",
-    "reason": "Dissertação analisa políticas urbanas, riscos e vulnerabilidades na Rocinha entre 2006 e 2014.",
-    "validation_issue": "Registrador exige conferência: {'http_status': 200, 'metadata_error': 'Crossref sem título, autoria completa ou ano válido; exige conferência editorial', 'title_similarity': 1.0}"
+    "reason": "Dissertação de 2022 identificada na folha de rosto; ano ausente na Crossref. Falta completar a ficha e a validação documental complementar.",
+    "metadata_source": "https://api.crossref.org/works/10.17771%2Fpucrio.acad.58135",
+    "curation_round": "curadoria-20261205-lote30",
+    "checked_at": "2026-12-05",
+    "review_history": [
+      {
+        "doi": "10.17771/pucrio.acad.58135",
+        "decision": "include",
+        "outcome": "held",
+        "reason": "Dissertação analisa políticas urbanas, riscos e vulnerabilidades na Rocinha entre 2006 e 2014.",
+        "validation_issue": "Registrador exige conferência: {'http_status': 200, 'metadata_error': 'Crossref sem título, autoria completa ou ano válido; exige conferência editorial', 'title_similarity': 1.0}"
+      }
+    ]
   },
   {
     "doi": "10.17771/pucrio.acad.63930",
@@ -4933,10 +4955,21 @@
   },
   {
     "doi": "10.17771/pucrio.acad.59272",
-    "decision": "include",
+    "decision": "pending",
     "outcome": "held",
-    "reason": "Estuda territorialidade e resistência de mulheres da Rocinha.",
-    "validation_issue": "Registrador exige conferência: {'http_status': 200, 'metadata_error': 'Crossref sem título, autoria completa ou ano válido; exige conferência editorial', 'title_similarity': 1.0}"
+    "reason": "Dissertação de 2022 identificada na folha de rosto; ano ausente na Crossref. Falta completar a ficha e a validação documental complementar.",
+    "metadata_source": "https://api.crossref.org/works/10.17771%2Fpucrio.acad.59272",
+    "curation_round": "curadoria-20261205-lote30",
+    "checked_at": "2026-12-05",
+    "review_history": [
+      {
+        "doi": "10.17771/pucrio.acad.59272",
+        "decision": "include",
+        "outcome": "held",
+        "reason": "Estuda territorialidade e resistência de mulheres da Rocinha.",
+        "validation_issue": "Registrador exige conferência: {'http_status': 200, 'metadata_error': 'Crossref sem título, autoria completa ou ano válido; exige conferência editorial', 'title_similarity': 1.0}"
+      }
+    ]
   },
   {
     "doi": "10.11606/t.8.2022.tde-16022023-201649",
@@ -5667,10 +5700,21 @@
   },
   {
     "doi": "10.34624/postip.v3i3.3334",
-    "decision": "include",
+    "decision": "pending",
     "outcome": "held",
-    "reason": "Etnografia musical no Morro das Pedras.",
-    "validation_issue": "Registrador exige conferência: {'http_status': 404, 'metadata_error': None, 'title_similarity': None}"
+    "reason": "DOI válido registrado na DataCite. Fonte e resumo recuperados, mas a ingestão atual só aceita Crossref; requer fluxo controlado para esse registrador e conferência final da ficha.",
+    "metadata_source": "https://api.datacite.org/dois/10.34624%2Fpostip.v3i3.3334",
+    "curation_round": "curadoria-20261205-lote30",
+    "checked_at": "2026-12-05",
+    "review_history": [
+      {
+        "doi": "10.34624/postip.v3i3.3334",
+        "decision": "include",
+        "outcome": "held",
+        "reason": "Etnografia musical no Morro das Pedras.",
+        "validation_issue": "Registrador exige conferência: {'http_status': 404, 'metadata_error': None, 'title_similarity': None}"
+      }
+    ]
   },
   {
     "doi": "10.11606/d.6.2022.tde-01022023-153241",
@@ -6847,7 +6891,18 @@
     "doi": "10.21576/pa.2021v19i2.1938",
     "decision": "pending",
     "outcome": "pending",
-    "reason": "Texto disponível contextualiza favelas e a chegada da Covid-19, mas não apresenta investigação, análise específica ou resultados suficientes para síntese científica."
+    "reason": "Resumo pertinente sobre favelas e COVID-19; falta concluir o exame do recorte territorial no texto antes de inserir.",
+    "metadata_source": "https://api.crossref.org/works/10.21576%2Fpa.2021v19i2.1938",
+    "curation_round": "curadoria-20261205-lote30",
+    "checked_at": "2026-12-05",
+    "review_history": [
+      {
+        "doi": "10.21576/pa.2021v19i2.1938",
+        "decision": "pending",
+        "outcome": "pending",
+        "reason": "Texto disponível contextualiza favelas e a chegada da Covid-19, mas não apresenta investigação, análise específica ou resultados suficientes para síntese científica."
+      }
+    ]
   },
   {
     "doi": "10.15603/2175-7755/cs.v47.pe2025-006",
@@ -8626,9 +8681,20 @@
   {
     "doi": "10.14393/rcg186312",
     "decision": "include",
-    "outcome": "held",
-    "reason": "Analisa desigualdades internas no Alemão e Rocinha; comparar estudo posterior com três casos.",
-    "validation_issue": "Versões indicadas pela leitura aguardam decisão: ['10.12957/cdf.2016.35870']"
+    "outcome": "ready",
+    "reason": "Compara desigualdades internas da Rocinha e do Complexo do Alemão usando dados dos setores censitários de 2010 e o índice de Moran. Analisa agrupamentos de renda e variáveis sociais e de infraestrutura, argumentando que a heterogeneidade observada na cidade também aparece nos recortes estudados. Os limites de bairro utilizados não foram equiparados automaticamente a todas as FCUs atuais.",
+    "metadata_source": "https://api.crossref.org/works/10.14393%2Frcg186312",
+    "curation_round": "curadoria-20261205-lote30",
+    "checked_at": "2026-12-05",
+    "review_history": [
+      {
+        "doi": "10.14393/rcg186312",
+        "decision": "include",
+        "outcome": "held",
+        "reason": "Analisa desigualdades internas no Alemão e Rocinha; comparar estudo posterior com três casos.",
+        "validation_issue": "Versões indicadas pela leitura aguardam decisão: ['10.12957/cdf.2016.35870']"
+      }
+    ]
   },
   {
     "doi": "10.11606/issn.2176-1507.v23i1p59-73",
@@ -9579,5 +9645,221 @@
     "reason": "Preprint compara projetos de mapeamento de assentamentos informais em São Paulo e Cidade do México; não foi encontrada versão da mesma obra na base publicada.",
     "source_text_sha256": "ccc65f698b0591034fdffc7c9b2e31e04c9426c5f3ab8512ddc6e00c5055a8f4",
     "metadata_source": "https://api.crossref.org/works/10.31235%2Fosf.io%2Fv9mgw"
+  },
+  {
+    "doi": "10.30749/2594-8261.v10n1p217-245",
+    "decision": "include",
+    "outcome": "ready",
+    "reason": "Compara aplicações de um modelo de diagnóstico e inovação urbana em Copacabana, Gávea e favelas do Rio de Janeiro. Combina questionários, entrevistas e fóruns para organizar prioridades locais. Os métodos nomeiam oito favelas; a participação foi desigual e o recorte da Rocinha é parcial, impedindo tratar os resultados como representativos de toda a população dessas áreas.",
+    "metadata_source": "https://api.crossref.org/works/10.30749%2F2594-8261.v10n1p217-245",
+    "curation_round": "curadoria-20261205-lote30",
+    "checked_at": "2026-12-05"
+  },
+  {
+    "doi": "10.17771/pucrio.osq.74424",
+    "decision": "include",
+    "outcome": "ready",
+    "reason": "Reconstrói a atuação do programa BEMDOC no Rio de Janeiro entre 1964 e 1966, com documentos de arquivos e análise histórica das relações entre técnicos, instituições e moradores. Examina quatro favelas e aprofunda Vila Proletária da Penha, discutindo participação comunitária, modernização e conflitos na implementação do programa.",
+    "metadata_source": "https://api.crossref.org/works/10.17771%2Fpucrio.osq.74424",
+    "curation_round": "curadoria-20261205-lote30",
+    "checked_at": "2026-12-05"
+  },
+  {
+    "doi": "10.1590/scielopreprints.18216",
+    "decision": "include",
+    "outcome": "ready",
+    "reason": "Preprint que examina precariedades no interior de moradias de Heliópolis, em São Paulo. Utiliza levantamento domiciliar com entrevistas assistidas por computador e levantamento arquitetônico para discutir limites da autoconstrução e das políticas de urbanização. O recorte empírico é Heliópolis; menções a outras favelas na literatura não foram convertidas em novos locais da pesquisa.",
+    "metadata_source": "https://api.crossref.org/works/10.1590%2Fscielopreprints.18216",
+    "curation_round": "curadoria-20261205-lote30",
+    "checked_at": "2026-12-05"
+  },
+  {
+    "doi": "10.5327/z2176-94782721",
+    "decision": "include",
+    "outcome": "ready",
+    "reason": "Examina desigualdade socioambiental em Jardim Panorama, São Paulo, a partir de documentos públicos e informações de instituições de pesquisa. Discute a proximidade entre a favela e empreendimentos de alto padrão, relacionando segregação, gentrificação e injustiça ambiental. Parque Cidade Jardim é o condomínio usado na comparação, não outra favela pesquisada.",
+    "metadata_source": "https://api.crossref.org/works/10.5327%2Fz2176-94782721",
+    "curation_round": "curadoria-20261205-lote30",
+    "checked_at": "2026-12-05"
+  },
+  {
+    "doi": "10.29092/uacm.v22i57.1144",
+    "decision": "include",
+    "outcome": "ready",
+    "reason": "Discute violência policial e racismo em periferias brasileiras, relacionando estatísticas de homicídios a debates sobre capitalismo racial. O artigo inclui a favela Planeta dos Macacos, em Salvador, como recorte de sua discussão territorial. A síntese não atribui ao trabalho uma coleta primária que o resumo não demonstra.",
+    "metadata_source": "https://api.crossref.org/works/10.29092%2Fuacm.v22i57.1144",
+    "curation_round": "curadoria-20261205-lote30",
+    "checked_at": "2026-12-05"
+  },
+  {
+    "doi": "10.18764/2178-2229v31n2.2024.27",
+    "decision": "include",
+    "outcome": "ready",
+    "reason": "Analisa dificuldades de realizar pesquisa etnográfica em territórios empobrecidos sob controle armado. Combina revisão de literatura com estudo de caso de uma escola na favela Rio das Pedras, no Rio de Janeiro, discutindo como violência e restrições de acesso afetam o trabalho de campo e a produção de dados sobre educação e pobreza.",
+    "metadata_source": "https://api.crossref.org/works/10.18764%2F2178-2229v31n2.2024.27",
+    "curation_round": "curadoria-20261205-lote30",
+    "checked_at": "2026-12-05"
+  },
+  {
+    "doi": "10.55905/revconv.17n.13-561",
+    "decision": "include",
+    "outcome": "ready",
+    "reason": "Investiga relações entre o trabalho da mariscagem, saúde e direitos humanos de mulheres residentes em Sururu de Capote, às margens da lagoa Mundaú, em Maceió. O estudo declara abordagem mista e discute violações associadas às condições de trabalho e de vida das marisqueiras.",
+    "metadata_source": "https://api.crossref.org/works/10.55905%2Frevconv.17n.13-561",
+    "curation_round": "curadoria-20261205-lote30",
+    "checked_at": "2026-12-05"
+  },
+  {
+    "doi": "10.1017/s1743921324000371",
+    "decision": "include",
+    "outcome": "ready",
+    "reason": "Apresenta projetos de divulgação e educação em astronomia construídos com comunidades marginalizadas e indígenas no Brasil. Inclui uma experiência de aulas de astronomia e inglês com crianças do conjunto Cantagalo–Pavão-Pavãozinho, no Rio de Janeiro, durante a pandemia. Os vínculos FCU desta ficha se referem a essa experiência, não às aldeias dos demais projetos.",
+    "metadata_source": "https://api.crossref.org/works/10.1017%2Fs1743921324000371",
+    "curation_round": "curadoria-20261205-lote30",
+    "checked_at": "2026-12-05"
+  },
+  {
+    "doi": "10.11117/rdp.v18i99.5761",
+    "decision": "include",
+    "outcome": "ready",
+    "reason": "Analisa discriminação e atuação policial a partir de revisão bibliográfica e de três julgados da Corte Interamericana de Direitos Humanos. O caso brasileiro examinado é Favela Nova Brasília; os outros dois ocorreram na Argentina. A associação territorial representa a análise documental desse caso, sem atribuir trabalho de campo aos autores.",
+    "metadata_source": "https://api.crossref.org/works/10.11117%2Frdp.v18i99.5761",
+    "curation_round": "curadoria-20261205-lote30",
+    "checked_at": "2026-12-05"
+  },
+  {
+    "doi": "10.11606/issn.2176-8099.pcso.2021.188462",
+    "decision": "include",
+    "outcome": "ready",
+    "reason": "Discute cultura pentecostal, grafites e práticas políticas em favelas cariocas. Mobiliza entrevistas, observações e pesquisa sobre templos, com ênfase em Acari e comparação com Santa Marta. A nota metodológica também registra experiências de campo em Cantagalo e Pavão-Pavãozinho utilizadas na análise.",
+    "metadata_source": "https://api.crossref.org/works/10.11606%2Fissn.2176-8099.pcso.2021.188462",
+    "curation_round": "curadoria-20261205-lote30",
+    "checked_at": "2026-12-05"
+  },
+  {
+    "doi": "10.1590/1809-43412017v14n3p091",
+    "decision": "include",
+    "outcome": "ready",
+    "reason": "Examina a implantação de uma Base Comunitária de Segurança em Calabar, Salvador. A análise articula experiências de campo, entrevistas com policiais e relatos de moradores sobre policiamento e vida comunitária. O autor discute como os policiais concebem sua presença e a relação com o território.",
+    "metadata_source": "https://api.crossref.org/works/10.1590%2F1809-43412017v14n3p091",
+    "curation_round": "curadoria-20261205-lote30",
+    "checked_at": "2026-12-05"
+  },
+  {
+    "doi": "10.1038/s42949-025-00295-9",
+    "decision": "include",
+    "outcome": "ready",
+    "reason": "Propõe classificação automática de elementos da forma urbana de favelas com nuvens de pontos LiDAR e inteligência artificial. O conjunto coletado no Vidigal, Rio de Janeiro, sustenta o treinamento e a avaliação da segmentação de objetos como edificações, vegetação, terreno e fiação. O artigo discute aplicações para representar estruturas internas pouco captadas pelo mapeamento visto de cima.",
+    "metadata_source": "https://api.crossref.org/works/10.1038%2Fs42949-025-00295-9",
+    "curation_round": "curadoria-20261205-lote30",
+    "checked_at": "2026-12-05"
+  },
+  {
+    "doi": "10.17645/si.v10i1.4838",
+    "decision": "include",
+    "outcome": "ready",
+    "reason": "Discute o conceito de bens comuns a partir da mobilização comunitária de Paraisópolis, em São Paulo, durante a pandemia. Examina capacidades e limites da organização local na proteção da vida e na provisão de recursos. A contribuição é analítica e não deve ser interpretada como estimativa causal do efeito das iniciativas sobre a mortalidade.",
+    "metadata_source": "https://api.crossref.org/works/10.17645%2Fsi.v10i1.4838",
+    "curation_round": "curadoria-20261205-lote30",
+    "checked_at": "2026-12-05"
+  },
+  {
+    "doi": "10.35701/rcgs.v26.956",
+    "decision": "include",
+    "outcome": "ready",
+    "reason": "Analisa conflitos e efeitos das remoções associadas às obras do VLT de Fortaleza sobre a ZEIS do Lagamar. Combina pesquisa bibliográfica, trabalho de campo, entrevistas e acompanhamento de mobilizações por moradia, discutindo resistência comunitária e obstáculos à efetivação do direito à cidade.",
+    "metadata_source": "https://api.crossref.org/works/10.35701%2Frcgs.v26.956",
+    "curation_round": "curadoria-20261205-lote30",
+    "checked_at": "2026-12-05"
+  },
+  {
+    "doi": "10.29183/2447-3073.mix2024.v10.n4.185-200",
+    "decision": "include",
+    "outcome": "ready",
+    "reason": "Investiga como crianças de 9 e 10 anos vivenciam a transformação de uma escadaria no Morro do Papagaio, Belo Horizonte. Utiliza entrevistas, fotoelicitação e observação, com análise temática, para discutir participação infantil e direito aos espaços públicos. A tabela de caracterização apresenta quatro vilas do conjunto, mas não comprova participação de crianças de cada uma delas.",
+    "metadata_source": "https://api.crossref.org/works/10.29183%2F2447-3073.mix2024.v10.n4.185-200",
+    "curation_round": "curadoria-20261205-lote30",
+    "checked_at": "2026-12-05"
+  },
+  {
+    "doi": "10.1590/tem-1980-542x2022v280105",
+    "decision": "include",
+    "outcome": "ready",
+    "reason": "Analisa o Museu do Carnaval Tia Dodô da Portela e o protagonismo de mulheres negras na preservação de memórias do samba. O trabalho de campo e as entrevistas com moradores situam a investigação no Morro da Providência, Rio de Janeiro. Discute disputas de visibilidade e preservação do acervo e do espaço de memória.",
+    "metadata_source": "https://api.crossref.org/works/10.1590%2Ftem-1980-542x2022v280105",
+    "curation_round": "curadoria-20261205-lote30",
+    "checked_at": "2026-12-05"
+  },
+  {
+    "doi": "10.34024/rnc.2017.v25.10039",
+    "decision": "pending",
+    "outcome": "held",
+    "reason": "PDF identifica edição de 2017 e depósito Crossref indica publicação online em 2019. A distinção bibliográfica e a identidade das localidades Cidade Nova/Vila Nova Tietê ainda precisam ser consolidadas.",
+    "metadata_source": "https://api.crossref.org/works/10.34024%2Frnc.2017.v25.10039",
+    "curation_round": "curadoria-20261205-lote30",
+    "checked_at": "2026-12-05"
+  },
+  {
+    "doi": "10.1590/0034-7167-2017-0595",
+    "decision": "include",
+    "outcome": "ready",
+    "reason": "Investiga fatores que interferem na produção do cuidado por equipes de Saúde da Família na Rocinha. A pesquisa qualitativa organiza os dados em uma rede temática que inclui estrutura dos serviços, protocolos, organização das equipes e demandas de gestão. Discute os desafios de atender um território com desigualdades sociais para além dos procedimentos padronizados.",
+    "metadata_source": "https://api.crossref.org/works/10.1590%2F0034-7167-2017-0595",
+    "curation_round": "curadoria-20261205-lote30",
+    "checked_at": "2026-12-05"
+  },
+  {
+    "doi": "10.54901/educa.v9-112",
+    "decision": "include",
+    "outcome": "ready",
+    "reason": "Estuda perfis de conscientização em 500 adolescentes de 12 a 17 anos residentes na região administrativa Sol Nascente/Pôr do Sol, em Brasília. Usa questionários e análise de perfis latentes para investigar heterogeneidade nas dimensões de reflexão e ação crítica. As associações reportadas não estabelecem causalidade, e o artigo não fornece a distribuição dos participantes entre polígonos FCU.",
+    "metadata_source": "https://api.crossref.org/works/10.54901%2Feduca.v9-112",
+    "curation_round": "curadoria-20261205-lote30",
+    "checked_at": "2026-12-05"
+  },
+  {
+    "doi": "10.17771/pucrio.acad.29972",
+    "decision": "pending",
+    "outcome": "held",
+    "reason": "Dissertação de 2017 identificada na folha de rosto; Crossref não deposita ano. Falta completar a ficha e registrar a exceção documental sem usar a data técnica de criação do DOI.",
+    "metadata_source": "https://api.crossref.org/works/10.17771%2Fpucrio.acad.29972",
+    "curation_round": "curadoria-20261205-lote30",
+    "checked_at": "2026-12-05"
+  },
+  {
+    "doi": "10.17771/pucrio.acad.31452",
+    "decision": "pending",
+    "outcome": "held",
+    "reason": "Monografia de 2017 identificada na folha de rosto; Crossref não deposita ano. Falta concluir leitura do recorte e a ficha bibliográfica documentada.",
+    "metadata_source": "https://api.crossref.org/works/10.17771%2Fpucrio.acad.31452",
+    "curation_round": "curadoria-20261205-lote30",
+    "checked_at": "2026-12-05"
+  },
+  {
+    "doi": "10.17771/pucrio.acad.64291",
+    "decision": "pending",
+    "outcome": "held",
+    "reason": "Dissertação de 2023 identificada na folha de rosto; Crossref não deposita ano. Ficha e validação documental complementar pendentes.",
+    "metadata_source": "https://api.crossref.org/works/10.17771%2Fpucrio.acad.64291",
+    "curation_round": "curadoria-20261205-lote30",
+    "checked_at": "2026-12-05"
+  },
+  {
+    "doi": "10.17771/pucrio.acad.58896",
+    "decision": "pending",
+    "outcome": "held",
+    "reason": "Tese de 2022 identificada na folha de rosto; Crossref não deposita ano. Falta consolidar o recorte e a ficha sem confundir a tese com artigos derivados.",
+    "metadata_source": "https://api.crossref.org/works/10.17771%2Fpucrio.acad.58896",
+    "curation_round": "curadoria-20261205-lote30",
+    "checked_at": "2026-12-05"
+  },
+  {
+    "doi": "10.22533/at.ed.2163342314124",
+    "decision": "pending",
+    "outcome": "held",
+    "reason": "PDF recuperado pertence ao Scientific Journal ANAP, enquanto o DOI consultado resolve para Atena. Título e autores semelhantes exigem revisão de versão e escolha da referência canônica.",
+    "metadata_source": "https://api.crossref.org/works/10.22533%2Fat.ed.2163342314124",
+    "curation_round": "curadoria-20261205-lote30",
+    "checked_at": "2026-12-05"
   }
 ]

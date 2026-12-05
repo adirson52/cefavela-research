@@ -6611,6 +6611,242 @@
     ]
   },
   {
+    "id": "doi-d73b018f95d142bca53b",
+    "doi": "10.30749/2594-8261.v10n1p217-245",
+    "title": "ISC SMART CITY MODEL: OPERACIONALIZANDO A INOVAÇÃO PARA A PRÁTICA DA CULTURA DE CIDADES INTELIGENTES E SUSTENTÁVEIS EM TRÊS CONTEXTOS TERRITORIAIS DO RIO DE JANEIRO",
+    "alternative_titles": [],
+    "authors_full": [
+      "Fabienne Torres Schiavo",
+      "Claudio Freitas de Magalhães",
+      "Carlo Franzato",
+      "Marcio Ruiz Schiavo"
+    ],
+    "authors": "Fabienne Torres Schiavo; Claudio Freitas de Magalhães; Carlo Franzato; Marcio Ruiz Schiavo",
+    "year": 2026,
+    "url": "https://lexcultccjf.trf2.jus.br/index.php/LexCult/pt_BR/article/view/993",
+    "original_url": "https://lexcultccjf.trf2.jus.br/index.php/LexCult/pt_BR/article/view/993",
+    "source_url": "https://lexcultccjf.trf2.jus.br/index.php/LexCult/pt_BR/article/view/993",
+    "bibliographic_source": "Crossref + fonte conferida pela curadoria",
+    "bibliographic_status": "Conferido na fonte",
+    "publication_type": "Artigo científico",
+    "theme": "Políticas públicas e direitos",
+    "themes": [
+      "Políticas públicas e direitos",
+      "Participação e cultura"
+    ],
+    "subtheme": "Políticas públicas e direitos",
+    "summary": "Compara aplicações de um modelo de diagnóstico e inovação urbana em Copacabana, Gávea e favelas do Rio de Janeiro. Combina questionários, entrevistas e fóruns para organizar prioridades locais. Os métodos nomeiam oito favelas; a participação foi desigual e o recorte da Rocinha é parcial, impedindo tratar os resultados como representativos de toda a população dessas áreas.",
+    "scope": "Múltiplas FCUs",
+    "territories": [
+      {
+        "level": "fcu",
+        "evidence_url": "https://lexcultccjf.trf2.jus.br/index.php/LexCult/article/download/993/615",
+        "evidence_excerpt": "PavãoPavãozinho, Cantagalo",
+        "evidence_kind": "methods",
+        "note": "PDF, página 10. Recorte definido nos métodos, pp. 226–227. Chapéu Mangueira atravessa a quebra de página. Não representa amostra censitária de cada polígono.",
+        "fcu_id": "33045570076",
+        "municipality_id": "3304557",
+        "uf": "RJ",
+        "name": "Pavão-Pavãozinho",
+        "match_method": "Correspondência documental aprovada + código oficial IBGE",
+        "cartographic_reference_year": 2022,
+        "linked_at": "2026-12-05"
+      },
+      {
+        "level": "fcu",
+        "evidence_url": "https://lexcultccjf.trf2.jus.br/index.php/LexCult/article/download/993/615",
+        "evidence_excerpt": "PavãoPavãozinho, Cantagalo",
+        "evidence_kind": "methods",
+        "note": "PDF, página 10. Recorte definido nos métodos, pp. 226–227. Chapéu Mangueira atravessa a quebra de página. Não representa amostra censitária de cada polígono.",
+        "fcu_id": "33045570028",
+        "municipality_id": "3304557",
+        "uf": "RJ",
+        "name": "Morro do Cantagalo",
+        "match_method": "Correspondência documental aprovada + código oficial IBGE",
+        "cartographic_reference_year": 2022,
+        "linked_at": "2026-12-05"
+      },
+      {
+        "level": "fcu",
+        "evidence_url": "https://lexcultccjf.trf2.jus.br/index.php/LexCult/article/download/993/615",
+        "evidence_excerpt": "Morro dos Cabritos",
+        "evidence_kind": "methods",
+        "note": "PDF, página 10. Recorte definido nos métodos, pp. 226–227. Chapéu Mangueira atravessa a quebra de página. Não representa amostra censitária de cada polígono.",
+        "fcu_id": "33045570052",
+        "municipality_id": "3304557",
+        "uf": "RJ",
+        "name": "Morro dos Cabritos",
+        "match_method": "Correspondência documental aprovada + código oficial IBGE",
+        "cartographic_reference_year": 2022,
+        "linked_at": "2026-12-05"
+      },
+      {
+        "level": "fcu",
+        "evidence_url": "https://lexcultccjf.trf2.jus.br/index.php/LexCult/article/download/993/615",
+        "evidence_excerpt": "Ladeira dos Tabajaras",
+        "evidence_kind": "methods",
+        "note": "PDF, página 10. Recorte definido nos métodos, pp. 226–227. Chapéu Mangueira atravessa a quebra de página. Não representa amostra censitária de cada polígono.",
+        "fcu_id": "33045570027",
+        "municipality_id": "3304557",
+        "uf": "RJ",
+        "name": "Ladeira dos Tabajaras",
+        "match_method": "Correspondência documental aprovada + código oficial IBGE",
+        "cartographic_reference_year": 2022,
+        "linked_at": "2026-12-05"
+      },
+      {
+        "level": "fcu",
+        "evidence_url": "https://lexcultccjf.trf2.jus.br/index.php/LexCult/article/download/993/615",
+        "evidence_excerpt": "Ladeira dos Tabajaras, Chapéu",
+        "evidence_kind": "methods",
+        "note": "PDF, página 10. Recorte definido nos métodos, pp. 226–227. Chapéu Mangueira atravessa a quebra de página. Não representa amostra censitária de cada polígono.",
+        "fcu_id": "33045570124",
+        "municipality_id": "3304557",
+        "uf": "RJ",
+        "name": "Chapéu Mangueira",
+        "match_method": "Correspondência documental aprovada + código oficial IBGE",
+        "cartographic_reference_year": 2022,
+        "linked_at": "2026-12-05"
+      },
+      {
+        "level": "fcu",
+        "evidence_url": "https://lexcultccjf.trf2.jus.br/index.php/LexCult/article/download/993/615",
+        "evidence_excerpt": "Mangueira e Babilônia",
+        "evidence_kind": "methods",
+        "note": "PDF, página 11. Continuação da delimitação de Copacabana, p. 227.",
+        "fcu_id": "33045570100",
+        "municipality_id": "3304557",
+        "uf": "RJ",
+        "name": "Babilônia",
+        "match_method": "Correspondência documental aprovada + código oficial IBGE",
+        "cartographic_reference_year": 2022,
+        "linked_at": "2026-12-05"
+      },
+      {
+        "level": "fcu",
+        "evidence_url": "https://lexcultccjf.trf2.jus.br/index.php/LexCult/article/download/993/615",
+        "evidence_excerpt": "favelas da Rocinha e do Parque da Cidade",
+        "evidence_kind": "methods",
+        "note": "PDF, página 11. Aplicação do Gávea Lab; Rocinha tem recorte parcial e Parque da Cidade, 16 respondentes.",
+        "fcu_id": "33045570053",
+        "municipality_id": "3304557",
+        "uf": "RJ",
+        "name": "Rocinha",
+        "match_method": "Correspondência documental aprovada + código oficial IBGE",
+        "cartographic_reference_year": 2022,
+        "linked_at": "2026-12-05"
+      },
+      {
+        "level": "fcu",
+        "evidence_url": "https://lexcultccjf.trf2.jus.br/index.php/LexCult/article/download/993/615",
+        "evidence_excerpt": "favelas da Rocinha e do Parque da Cidade",
+        "evidence_kind": "methods",
+        "note": "PDF, página 11. Aplicação do Gávea Lab; Rocinha tem recorte parcial e Parque da Cidade, 16 respondentes.",
+        "fcu_id": "33045570101",
+        "municipality_id": "3304557",
+        "uf": "RJ",
+        "name": "Vila Parque da Cidade",
+        "match_method": "Correspondência documental aprovada + código oficial IBGE",
+        "cartographic_reference_year": 2022,
+        "linked_at": "2026-12-05"
+      }
+    ],
+    "municipality_ids": [
+      "3304557"
+    ],
+    "fcu_ids": [
+      "33045570027",
+      "33045570028",
+      "33045570052",
+      "33045570053",
+      "33045570076",
+      "33045570100",
+      "33045570101",
+      "33045570124"
+    ],
+    "communities": [
+      "Pavão-Pavãozinho",
+      "Morro do Cantagalo",
+      "Morro dos Cabritos",
+      "Ladeira dos Tabajaras",
+      "Chapéu Mangueira",
+      "Babilônia",
+      "Rocinha",
+      "Vila Parque da Cidade"
+    ],
+    "related_versions": [],
+    "evidence_url": "https://lexcultccjf.trf2.jus.br/index.php/LexCult/article/download/993/615",
+    "territory_status": "FCU oficial vinculada por evidência documental",
+    "research_approach": "Métodos mistos",
+    "research_design": [
+      "Estudo comparativo"
+    ],
+    "method_evidence": {
+      "status": "confirmed",
+      "source_url": "https://lexcultccjf.trf2.jus.br/index.php/LexCult/article/download/993/615",
+      "excerpt": "A pesquisa é aplicada, quanti-qualitativa, descritiva e comparativa.",
+      "reading_level": "methods"
+    },
+    "atlas_status": "included",
+    "review_status": "not_formally_screened",
+    "collection": {
+      "cefavela": {
+        "status": "not_assessed",
+        "evidence_url": "",
+        "note": ""
+      }
+    },
+    "in_review_window": true,
+    "validation": {
+      "checked_at": "2026-12-05",
+      "source_url": "https://lexcultccjf.trf2.jus.br/index.php/LexCult/pt_BR/article/view/993",
+      "metadata_api_url": "https://api.crossref.org/works/10.30749/2594-8261.v10n1p217-245",
+      "reading_level": "Métodos",
+      "method": "Metadados atualizados pela Crossref; elegibilidade, síntese e vínculos aprovados pela curadoria. Não equivale a revisão formal ou segundo revisor independente.",
+      "validated_fields": [
+        "title",
+        "authors",
+        "year",
+        "identifier",
+        "thematic_eligibility",
+        "summary",
+        "territory_evidence"
+      ],
+      "doi_resolution": {
+        "doi": "10.30749/2594-8261.v10n1p217-245",
+        "returned_doi": "10.30749/2594-8261.v10n1p217-245",
+        "http_status": 200,
+        "title_similarity": 1.0,
+        "source_url": "https://api.crossref.org/works/10.30749/2594-8261.v10n1p217-245"
+      },
+      "normalized_source_record_sha256": "adea1ae39b7172741d3003ab98b4040581bd2a9556ae405a6694b5c35a826c02",
+      "curation_round": "curadoria-20261205-lote30",
+      "source_hashes": [
+        "294166cff8eed9d93ab6fa4204434c395b2eabdf2f3da6a28f05cdc4eab0d936",
+        "81ad77ce29142ffa1a1f8d8bd0814f1172af3729c240ca3f62d112dcc2e9034a"
+      ],
+      "reading_note": "Resumo e trechos documentados; sem alegação de leitura integral.",
+      "approval": {
+        "kind": "local_curator",
+        "checked_at": "2026-12-05",
+        "method": "Curadoria assistida por IA nesta sessão; sem segundo revisor humano independente."
+      }
+    },
+    "territorial_review": {
+      "round": "curadoria-20261205-lote30",
+      "checked_at": "2026-12-05",
+      "outcome": "documented_associations",
+      "reading_level": "targeted_sections_and_abstract",
+      "source_url": "https://lexcultccjf.trf2.jus.br/index.php/LexCult/article/download/993/615",
+      "source_sha256": "81ad77ce29142ffa1a1f8d8bd0814f1172af3729c240ca3f62d112dcc2e9034a",
+      "mapping_complete": true,
+      "note": "Oito favelas identificadas na seção 4.1, pp. 226–227; composição e limites das amostras na seção 4.2. Gávea, Copacabana e Leme também integram o estudo, como áreas não classificadas aqui como FCUs.",
+      "new_source_consulted": true,
+      "method": "Resumo e trechos documentados; sem alegação de leitura integral.",
+      "supporting_sources": []
+    }
+  },
+  {
     "id": "doi-5583049921af00f57ef3",
     "doi": "10.22350/9786552723338",
     "title": "Jornalismo das periferias e favelas: os bastidores da profissão",
@@ -6969,6 +7205,160 @@
       "retrieval_method": "bibliographic_abstract",
       "note": "A imagem de Paraisópolis e do edifício Penthouse em São Paulo é objeto do estudo de discurso. Confirma-se o código oficial; vínculo representa objeto visual e não trabalho de campo.",
       "method": "Curadoria assistida por IA; nomes e seções conferidos, sem revisão humana independente.",
+      "supporting_sources": []
+    }
+  },
+  {
+    "id": "doi-041962c77ac68eae23c0",
+    "doi": "10.17771/pucrio.osq.74424",
+    "title": "LABORATORIOS DE MODERNIZACIÓN: EL PROGRAMA BEMDOC EN RÍO DE JANEIRO Y EL DESARROLLO COMUNITARIO EN LA GUERRA FRÍA",
+    "alternative_titles": [],
+    "authors_full": [
+      "LEANDRO BENMERGUI"
+    ],
+    "authors": "LEANDRO BENMERGUI",
+    "year": 2026,
+    "url": "https://www.maxwell.vrac.puc-rio.br/colecao.php?strSecao=resultado&nrSeq=74424&idi=4",
+    "original_url": "https://www.maxwell.vrac.puc-rio.br/colecao.php?strSecao=resultado&nrSeq=74424&idi=4",
+    "source_url": "https://www.maxwell.vrac.puc-rio.br/colecao.php?strSecao=resultado&nrSeq=74424&idi=4",
+    "bibliographic_source": "Crossref + fonte conferida pela curadoria",
+    "bibliographic_status": "Conferido na fonte",
+    "publication_type": "Artigo científico",
+    "theme": "Urbanização e habitação",
+    "themes": [
+      "Urbanização e habitação",
+      "Participação e cultura"
+    ],
+    "subtheme": "Urbanização e habitação",
+    "summary": "Reconstrói a atuação do programa BEMDOC no Rio de Janeiro entre 1964 e 1966, com documentos de arquivos e análise histórica das relações entre técnicos, instituições e moradores. Examina quatro favelas e aprofunda Vila Proletária da Penha, discutindo participação comunitária, modernização e conflitos na implementação do programa.",
+    "scope": "Múltiplas FCUs",
+    "territories": [
+      {
+        "level": "fcu",
+        "evidence_url": "https://www.redalyc.org/journal/5522/552283945004/552283945004.pdf",
+        "evidence_excerpt": "Vila Proletária da Penha",
+        "evidence_kind": "methods",
+        "note": "PDF, página 5. O nome completo na introdução esclarece a forma abreviada Vila da Penha do resumo.",
+        "fcu_id": "33045570138",
+        "municipality_id": "3304557",
+        "uf": "RJ",
+        "name": "Vila Proletária da Penha",
+        "match_method": "Correspondência documental aprovada + código oficial IBGE",
+        "cartographic_reference_year": 2022,
+        "linked_at": "2026-12-05"
+      },
+      {
+        "level": "fcu",
+        "evidence_url": "https://www.redalyc.org/journal/5522/552283945004/552283945004.pdf",
+        "evidence_excerpt": "Penha, Jacarezinho",
+        "evidence_kind": "methods",
+        "note": "PDF, página 5. Uma das quatro favelas do programa analisado.",
+        "fcu_id": "33045570382",
+        "municipality_id": "3304557",
+        "uf": "RJ",
+        "name": "Jacarezinho",
+        "match_method": "Correspondência documental aprovada + código oficial IBGE",
+        "cartographic_reference_year": 2022,
+        "linked_at": "2026-12-05"
+      },
+      {
+        "level": "fcu",
+        "evidence_url": "https://www.redalyc.org/journal/5522/552283945004/552283945004.pdf",
+        "evidence_excerpt": "Morro da Liberdade",
+        "evidence_kind": "methods",
+        "note": "PDF, página 5. Uma das quatro favelas do programa analisado.",
+        "fcu_id": "33045570171",
+        "municipality_id": "3304557",
+        "uf": "RJ",
+        "name": "Morro da Liberdade",
+        "match_method": "Correspondência documental aprovada + código oficial IBGE",
+        "cartographic_reference_year": 2022,
+        "linked_at": "2026-12-05"
+      }
+    ],
+    "municipality_ids": [
+      "3304557"
+    ],
+    "fcu_ids": [
+      "33045570138",
+      "33045570171",
+      "33045570382"
+    ],
+    "communities": [
+      "Vila Proletária da Penha",
+      "Jacarezinho",
+      "Morro da Liberdade",
+      "Nova Brasília"
+    ],
+    "related_versions": [],
+    "evidence_url": "https://www.redalyc.org/journal/5522/552283945004/552283945004.pdf",
+    "territory_status": "FCU oficial vinculada por evidência documental",
+    "research_approach": "Qualitativa",
+    "research_design": [
+      "Pesquisa histórica documental"
+    ],
+    "method_evidence": {
+      "status": "confirmed",
+      "source_url": "https://www.redalyc.org/journal/5522/552283945004/552283945004.pdf",
+      "excerpt": "del archivo personal de Anthony Leeds",
+      "reading_level": "methods"
+    },
+    "atlas_status": "included",
+    "review_status": "not_formally_screened",
+    "collection": {
+      "cefavela": {
+        "status": "not_assessed",
+        "evidence_url": "",
+        "note": ""
+      }
+    },
+    "in_review_window": true,
+    "validation": {
+      "checked_at": "2026-12-05",
+      "source_url": "https://www.maxwell.vrac.puc-rio.br/colecao.php?strSecao=resultado&nrSeq=74424&idi=4",
+      "metadata_api_url": "https://api.crossref.org/works/10.17771/pucrio.osq.74424",
+      "reading_level": "Métodos",
+      "method": "Metadados atualizados pela Crossref; elegibilidade, síntese e vínculos aprovados pela curadoria. Não equivale a revisão formal ou segundo revisor independente.",
+      "validated_fields": [
+        "title",
+        "authors",
+        "year",
+        "identifier",
+        "thematic_eligibility",
+        "summary",
+        "territory_evidence"
+      ],
+      "doi_resolution": {
+        "doi": "10.17771/pucrio.osq.74424",
+        "returned_doi": "10.17771/pucrio.osq.74424",
+        "http_status": 200,
+        "title_similarity": 1.0,
+        "source_url": "https://api.crossref.org/works/10.17771/pucrio.osq.74424"
+      },
+      "normalized_source_record_sha256": "ae56c8af33d55dbf9c30cdcbf3c757cfa587607b2f93dcc9cab42651bb4a80f0",
+      "curation_round": "curadoria-20261205-lote30",
+      "source_hashes": [
+        "398e189d6f0a4c47524ec863429db72c3749c419651986d8a328ec092f4c560d",
+        "62a533d07c3919f6b14f70e1eb9af02e692c5f1ffcf96234a8aa17b42bd9623b"
+      ],
+      "reading_note": "Resumo e trechos documentados; sem alegação de leitura integral.",
+      "approval": {
+        "kind": "local_curator",
+        "checked_at": "2026-12-05",
+        "method": "Curadoria assistida por IA nesta sessão; sem segundo revisor humano independente."
+      }
+    },
+    "territorial_review": {
+      "round": "curadoria-20261205-lote30",
+      "checked_at": "2026-12-05",
+      "outcome": "documented_associations",
+      "reading_level": "targeted_sections_and_abstract",
+      "source_url": "https://www.redalyc.org/journal/5522/552283945004/552283945004.pdf",
+      "source_sha256": "62a533d07c3919f6b14f70e1eb9af02e692c5f1ffcf96234a8aa17b42bd9623b",
+      "mapping_complete": false,
+      "note": "Três correspondências nominais no município foram vinculadas. Nova Brasília permanece sem código nesta ficha porque há homônimos no município e o trecho histórico não resolve a localização. As geometrias atuais não reconstituem limites de 1964–1966.",
+      "new_source_consulted": true,
+      "method": "Resumo e trechos documentados; sem alegação de leitura integral.",
       "supporting_sources": []
     }
   },
@@ -10641,6 +11031,128 @@
     }
   },
   {
+    "id": "doi-dd2407fe45c2cd9e1898",
+    "doi": "10.1590/scielopreprints.18216",
+    "title": "Problems Seen from Within: Intra-Dwelling Housing Precarity and the Limits of Housing Policy Traditions in Favelas",
+    "alternative_titles": [],
+    "authors_full": [
+      "Leonardo Rodrigues Pitas Piqui",
+      "Rosana Denaldi"
+    ],
+    "authors": "Leonardo Rodrigues Pitas Piqui; Rosana Denaldi",
+    "year": 2026,
+    "url": "https://preprints.scielo.org/index.php/scielo/preprint/view/18216/version/19130",
+    "original_url": "https://preprints.scielo.org/index.php/scielo/preprint/view/18216/version/19130",
+    "source_url": "https://preprints.scielo.org/index.php/scielo/preprint/view/18216/version/19130",
+    "bibliographic_source": "Crossref + fonte conferida pela curadoria",
+    "bibliographic_status": "Conferido na fonte",
+    "publication_type": "Preprint",
+    "theme": "Urbanização e habitação",
+    "themes": [
+      "Urbanização e habitação"
+    ],
+    "subtheme": "Urbanização e habitação",
+    "summary": "Preprint que examina precariedades no interior de moradias de Heliópolis, em São Paulo. Utiliza levantamento domiciliar com entrevistas assistidas por computador e levantamento arquitetônico para discutir limites da autoconstrução e das políticas de urbanização. O recorte empírico é Heliópolis; menções a outras favelas na literatura não foram convertidas em novos locais da pesquisa.",
+    "scope": "FCU específica",
+    "territories": [
+      {
+        "level": "fcu",
+        "evidence_url": "https://api.crossref.org/works/10.1590%2Fscielopreprints.18216",
+        "evidence_excerpt": "Heliópolis, São Paulo's largest favela",
+        "evidence_kind": "abstract",
+        "note": "Resumo da publicação. Levantamento domiciliar e arquitetônico explicitado no resumo e na p. 9.",
+        "fcu_id": "35503080012",
+        "municipality_id": "3550308",
+        "uf": "SP",
+        "name": "Heliópolis",
+        "match_method": "Correspondência documental aprovada + código oficial IBGE",
+        "cartographic_reference_year": 2022,
+        "linked_at": "2026-12-05"
+      }
+    ],
+    "municipality_ids": [
+      "3550308"
+    ],
+    "fcu_ids": [
+      "35503080012"
+    ],
+    "communities": [
+      "Heliópolis"
+    ],
+    "related_versions": [],
+    "evidence_url": "https://api.crossref.org/works/10.1590%2Fscielopreprints.18216",
+    "territory_status": "FCU oficial vinculada por evidência documental",
+    "research_approach": "Não identificada",
+    "research_design": [
+      "Levantamento domiciliar e arquitetônico"
+    ],
+    "method_evidence": {
+      "status": "confirmed",
+      "source_url": "https://preprints.scielo.org/index.php/scielo/preprint/download/18216/37850/38814",
+      "excerpt": "a household survey conducted using the CAPI method",
+      "reading_level": "methods"
+    },
+    "atlas_status": "included",
+    "review_status": "not_formally_screened",
+    "collection": {
+      "cefavela": {
+        "status": "not_assessed",
+        "evidence_url": "",
+        "note": ""
+      }
+    },
+    "in_review_window": true,
+    "validation": {
+      "checked_at": "2026-12-05",
+      "source_url": "https://preprints.scielo.org/index.php/scielo/preprint/view/18216/version/19130",
+      "metadata_api_url": "https://api.crossref.org/works/10.1590/scielopreprints.18216",
+      "reading_level": "Métodos",
+      "method": "Metadados atualizados pela Crossref; elegibilidade, síntese e vínculos aprovados pela curadoria. Não equivale a revisão formal ou segundo revisor independente.",
+      "validated_fields": [
+        "title",
+        "authors",
+        "year",
+        "identifier",
+        "thematic_eligibility",
+        "summary",
+        "territory_evidence"
+      ],
+      "doi_resolution": {
+        "doi": "10.1590/scielopreprints.18216",
+        "returned_doi": "10.1590/scielopreprints.18216",
+        "http_status": 200,
+        "title_similarity": 1.0,
+        "source_url": "https://api.crossref.org/works/10.1590/scielopreprints.18216"
+      },
+      "normalized_source_record_sha256": "2f501718c25817112d5b34730b368b4b716247f58fc4223752128896c5c77477",
+      "curation_round": "curadoria-20261205-lote30",
+      "source_hashes": [
+        "7a292514bced126a6a8236b07daf929bc509e9ffa479cb95f41736acb9320251",
+        "ada3084a5cb28393264a01d8929bf65f244004b4b169265f609a032d963bb1c4",
+        "ef3658b9a86037974fd3c736f87b5dd790dcfe4f89aea160b279fe332edba985"
+      ],
+      "reading_note": "Resumo e trechos documentados; sem alegação de leitura integral.",
+      "approval": {
+        "kind": "local_curator",
+        "checked_at": "2026-12-05",
+        "method": "Curadoria assistida por IA nesta sessão; sem segundo revisor humano independente."
+      }
+    },
+    "territorial_review": {
+      "round": "curadoria-20261205-lote30",
+      "checked_at": "2026-12-05",
+      "outcome": "documented_associations",
+      "reading_level": "targeted_sections_and_abstract",
+      "source_url": "https://api.crossref.org/works/10.1590%2Fscielopreprints.18216",
+      "source_sha256": "ef3658b9a86037974fd3c736f87b5dd790dcfe4f89aea160b279fe332edba985",
+      "mapping_complete": true,
+      "note": "Fonte identificada como preprint. Não se afirma avaliação por pares nem confirmação institucional CEFAVELA. O levantamento combina instrumentos; a abordagem não foi forçada para métodos mistos.",
+      "new_source_consulted": true,
+      "method": "Resumo e trechos documentados; sem alegação de leitura integral.",
+      "supporting_sources": []
+    }
+  },
+  {
     "id": "doi-68d37e3cc3e669fe31c2",
     "doi": "10.1590/2236-9996.2026-6773713-pt",
     "title": "Produção de dados sobre as favelas brasileiras e o problema da comparabilidade intercensos",
@@ -10872,6 +11384,120 @@
       "retrieval_method": "direct_source",
       "note": "A discussão compara nominalmente limites e população dessas áreas em Juiz de Fora. Sete correspondências no catálogo são propostas; Parque Cachoeira não é convertido automaticamente em Jardim Cachoeira e Fazenda Santa Candida. Os dados da tabela não foram inteiramente recuperados em HTML, então a relação permanece parcial.",
       "method": "Curadoria assistida por IA; nomes e seções conferidos, sem revisão humana independente.",
+      "supporting_sources": []
+    }
+  },
+  {
+    "id": "doi-5457f09f37b0d7db4fe7",
+    "doi": "10.54901/educa.v9-112",
+    "title": "Profiles of conscientização among adolescents in an impoverished community of the brazilian capital: a latent profile analysis",
+    "alternative_titles": [],
+    "authors_full": [
+      "Julio Cesar de Aguiar"
+    ],
+    "authors": "Julio Cesar de Aguiar",
+    "year": 2026,
+    "url": "https://revistaeduca.com.br/index.php/EDUCA/article/view/112",
+    "original_url": "https://revistaeduca.com.br/index.php/EDUCA/article/view/112",
+    "source_url": "https://revistaeduca.com.br/index.php/EDUCA/article/view/112",
+    "bibliographic_source": "Crossref + fonte conferida pela curadoria",
+    "bibliographic_status": "Conferido na fonte",
+    "publication_type": "Artigo científico",
+    "theme": "Educação e juventude",
+    "themes": [
+      "Educação e juventude"
+    ],
+    "subtheme": "Educação e juventude",
+    "summary": "Estuda perfis de conscientização em 500 adolescentes de 12 a 17 anos residentes na região administrativa Sol Nascente/Pôr do Sol, em Brasília. Usa questionários e análise de perfis latentes para investigar heterogeneidade nas dimensões de reflexão e ação crítica. As associações reportadas não estabelecem causalidade, e o artigo não fornece a distribuição dos participantes entre polígonos FCU.",
+    "scope": "Municipal",
+    "territories": [
+      {
+        "level": "municipality",
+        "evidence_url": "https://revistaeduca.com.br/index.php/EDUCA/article/download/112/44",
+        "evidence_excerpt": "residing in Sol Nascente/Pôr do Sol",
+        "evidence_kind": "methods",
+        "note": "PDF, página 7. A seção 3.1 define o recorte como região administrativa de Brasília; limites amostrais por FCU não demonstrados.",
+        "municipality_id": "5300108",
+        "uf": "DF",
+        "name": "Brasília"
+      }
+    ],
+    "municipality_ids": [
+      "5300108"
+    ],
+    "fcu_ids": [],
+    "communities": [
+      "Sol Nascente/Pôr do Sol"
+    ],
+    "related_versions": [],
+    "evidence_url": "https://revistaeduca.com.br/index.php/EDUCA/article/download/112/44",
+    "territory_status": "Abrangência documental conferida",
+    "research_approach": "Quantitativa",
+    "research_design": [
+      "Levantamento com análise de perfis latentes"
+    ],
+    "method_evidence": {
+      "status": "confirmed",
+      "source_url": "https://api.crossref.org/works/10.54901%2Feduca.v9-112",
+      "excerpt": "Using latent profile analysis",
+      "reading_level": "abstract"
+    },
+    "atlas_status": "included",
+    "review_status": "not_formally_screened",
+    "collection": {
+      "cefavela": {
+        "status": "not_assessed",
+        "evidence_url": "",
+        "note": ""
+      }
+    },
+    "in_review_window": true,
+    "validation": {
+      "checked_at": "2026-12-05",
+      "source_url": "https://revistaeduca.com.br/index.php/EDUCA/article/view/112",
+      "metadata_api_url": "https://api.crossref.org/works/10.54901/educa.v9-112",
+      "reading_level": "Resumo",
+      "method": "Metadados atualizados pela Crossref; elegibilidade, síntese e vínculos aprovados pela curadoria. Não equivale a revisão formal ou segundo revisor independente.",
+      "validated_fields": [
+        "title",
+        "authors",
+        "year",
+        "identifier",
+        "thematic_eligibility",
+        "summary",
+        "territory_evidence"
+      ],
+      "doi_resolution": {
+        "doi": "10.54901/educa.v9-112",
+        "returned_doi": "10.54901/educa.v9-112",
+        "http_status": 200,
+        "title_similarity": 1.0,
+        "source_url": "https://api.crossref.org/works/10.54901/educa.v9-112"
+      },
+      "normalized_source_record_sha256": "8b9b30ef3623a37e09b4ec357bca61281e002a16129e8d2f5733810643f58a94",
+      "curation_round": "curadoria-20261205-lote30",
+      "source_hashes": [
+        "30254769b5091aa234332da556fe8a16a5e398904b44b762823309a310e04e48",
+        "e950315e9239e57e6cf0bea156a89d92fa5472c3fb67b3d1fca727fe03cbdf98"
+      ],
+      "reading_note": "Resumo e trechos documentados; sem alegação de leitura integral.",
+      "approval": {
+        "kind": "local_curator",
+        "checked_at": "2026-12-05",
+        "method": "Curadoria assistida por IA nesta sessão; sem segundo revisor humano independente."
+      }
+    },
+    "territorial_review": {
+      "round": "curadoria-20261205-lote30",
+      "checked_at": "2026-12-05",
+      "outcome": "documented_associations",
+      "reading_level": "targeted_sections_and_abstract",
+      "source_url": "https://revistaeduca.com.br/index.php/EDUCA/article/download/112/44",
+      "source_sha256": "e950315e9239e57e6cf0bea156a89d92fa5472c3fb67b3d1fca727fe03cbdf98",
+      "mapping_complete": false,
+      "note": "Nome conjunto de região administrativa preservado. A ausência de localização desagregada impede presumir amostra nos dois polígonos oficiais.",
+      "new_source_consulted": true,
+      "method": "Resumo e trechos documentados; sem alegação de leitura integral.",
       "supporting_sources": []
     }
   },
@@ -27234,6 +27860,144 @@
     ]
   },
   {
+    "id": "doi-51686da31d415074566c",
+    "doi": "10.5327/276455760501006",
+    "title": "Os desafios do saneamento na Rocinha, a maior favela do Rio de Janeiro",
+    "alternative_titles": [],
+    "authors_full": [
+      "Larissa Rocha Abadias",
+      "Antonio Krishnamurti Beleño de Oliveira"
+    ],
+    "authors": "Larissa Rocha Abadias; Antonio Krishnamurti Beleño de Oliveira",
+    "year": 2025,
+    "url": "https://abes-dn.org.br/wp-content/uploads/2026/10/RESA_NTv5n1_65-73.pdf",
+    "original_url": "https://abes-dn.org.br/wp-content/uploads/2026/10/RESA_NTv5n1_65-73.pdf",
+    "source_url": "https://abes-dn.org.br/wp-content/uploads/2026/10/RESA_NTv5n1_65-73.pdf",
+    "bibliographic_source": "Crossref + fonte conferida pela curadoria",
+    "bibliographic_status": "Conferido na fonte",
+    "publication_type": "Artigo científico",
+    "theme": "Saneamento e infraestrutura",
+    "themes": [
+      "Saneamento e infraestrutura"
+    ],
+    "subtheme": "Saneamento e infraestrutura",
+    "summary": "Analisa abastecimento de água, esgoto, resíduos sólidos e drenagem na Rocinha. Organiza dados secundários, observações de campo e documentos técnicos em uma matriz SWOT, discutindo fragilidades da infraestrutura e possibilidades de articulação comunitária e institucional. A matriz oferece um diagnóstico contextual e requer atualização para acompanhar mudanças no território.",
+    "scope": "FCU específica",
+    "territories": [
+      {
+        "level": "fcu",
+        "evidence_url": "https://api.crossref.org/works/10.5327%2F276455760501006",
+        "evidence_excerpt": "A Rocinha, localizada na Zona Sul do município do Rio de Janeiro",
+        "evidence_kind": "abstract",
+        "note": "Resumo da publicação. Território explicitamente analisado.",
+        "fcu_id": "33045570053",
+        "municipality_id": "3304557",
+        "uf": "RJ",
+        "name": "Rocinha",
+        "match_method": "Correspondência documental aprovada + código oficial IBGE",
+        "cartographic_reference_year": 2022,
+        "linked_at": "2026-12-05"
+      }
+    ],
+    "municipality_ids": [
+      "3304557"
+    ],
+    "fcu_ids": [
+      "33045570053"
+    ],
+    "communities": [
+      "Rocinha"
+    ],
+    "related_versions": [
+      "10.17771/pucrio.acad.72426"
+    ],
+    "evidence_url": "https://api.crossref.org/works/10.5327%2F276455760501006",
+    "territory_status": "FCU oficial vinculada por evidência documental",
+    "research_approach": "Não identificada",
+    "research_design": [
+      "Diagnóstico com matriz SWOT"
+    ],
+    "method_evidence": {
+      "status": "confirmed",
+      "source_url": "https://api.crossref.org/works/10.5327%2F276455760501006",
+      "excerpt": "aplicação da matriz SWOT",
+      "reading_level": "abstract"
+    },
+    "atlas_status": "included",
+    "review_status": "not_formally_screened",
+    "collection": {
+      "cefavela": {
+        "status": "not_assessed",
+        "evidence_url": "",
+        "note": ""
+      }
+    },
+    "in_review_window": true,
+    "validation": {
+      "checked_at": "2026-12-05",
+      "source_url": "https://abes-dn.org.br/wp-content/uploads/2026/10/RESA_NTv5n1_65-73.pdf",
+      "metadata_api_url": "https://api.crossref.org/works/10.5327/276455760501006",
+      "reading_level": "Resumo",
+      "method": "Metadados atualizados pela Crossref; elegibilidade, síntese e vínculos aprovados pela curadoria. Não equivale a revisão formal ou segundo revisor independente.",
+      "validated_fields": [
+        "title",
+        "authors",
+        "year",
+        "identifier",
+        "thematic_eligibility",
+        "summary",
+        "territory_evidence"
+      ],
+      "doi_resolution": {
+        "doi": "10.5327/276455760501006",
+        "returned_doi": "10.5327/276455760501006",
+        "http_status": 200,
+        "title_similarity": 1.0,
+        "source_url": "https://api.crossref.org/works/10.5327/276455760501006"
+      },
+      "normalized_source_record_sha256": "8a0cc494bab1312a5f83ed28a0d42a2143c04e5789892a718871c128011ffd74",
+      "version_review": {
+        "status": "related_version",
+        "note": "Artigo e dissertação com o mesmo título e primeira autora. Inclui-se apenas o artigo; a dissertação permanece fora do acervo publicado, com relação registrada para evitar contagem duplicada.",
+        "evidence_url": "https://api.crossref.org/works/10.5327%2F276455760501006"
+      },
+      "curation_round": "curadoria-20261205-lote30",
+      "source_hashes": [
+        "43d2e33b4fc716e12d90f7519229794a28613cebf30befad37633f8507816b81",
+        "6be28ce4dae9d079f6559b9af18ec52452f9027d30d844fb3f25b19e1c64c136"
+      ],
+      "reading_note": "Resumo e trechos documentados; sem alegação de leitura integral.",
+      "approval": {
+        "kind": "local_curator",
+        "checked_at": "2026-12-05",
+        "method": "Curadoria assistida por IA nesta sessão; sem segundo revisor humano independente."
+      },
+      "bibliographic_corrections": [
+        {
+          "from": 2026,
+          "to": 2025,
+          "source_url": "https://doi.org/10.5327/276455760501006",
+          "note": "Ano da edição impresso em todas as páginas: v.5 n.1, 2025, pp.65–73. Crossref registra disponibilização em 20/10/2026.",
+          "field": "year",
+          "checked_at": "2026-12-05"
+        }
+      ]
+    },
+    "territorial_review": {
+      "round": "curadoria-20261205-lote30",
+      "checked_at": "2026-12-05",
+      "outcome": "documented_associations",
+      "reading_level": "targeted_sections_and_abstract",
+      "source_url": "https://api.crossref.org/works/10.5327%2F276455760501006",
+      "source_sha256": "6be28ce4dae9d079f6559b9af18ec52452f9027d30d844fb3f25b19e1c64c136",
+      "mapping_complete": true,
+      "note": "Ano editorial 2025 conferido no PDF; disponibilização online em 2026 registrada separadamente. Dissertação homônima identificada, sem segunda inclusão.",
+      "new_source_consulted": true,
+      "method": "Resumo e trechos documentados; sem alegação de leitura integral.",
+      "supporting_sources": []
+    }
+  },
+  {
     "id": "doi-e9b42bff9b5725088125",
     "doi": "10.26512/emtempos.v24i45.55170",
     "title": "Os movimentos sociais nas favelas do Rio de Janeiro (1940-1965)",
@@ -27486,19 +28250,20 @@
   {
     "id": "doi-f2f615f538eb42a7d82a",
     "doi": "10.11132/bib.lyic1496",
-    "title": "Panorama Climático das Favelas & Comunidades Invisibilizadas: Vicões e Percepções do Brasil 2025",
-    "alternative_titles": [],
+    "title": "Panorama Climático das Favelas & Comunidades Invisibilizadas: Visões e Percepções do Brasil 2025",
+    "alternative_titles": [
+      "Panorama Climático das Favelas & Comunidades Invisibilizadas: Vicões e Percepções do Brasil 2025"
+    ],
     "authors_full": [
       "Ygor Santos Melo",
       "Juliana Guedes da Motta da Silva",
-      "Camila Jordan",
-      "Hannah Arcuschin (rev.) Machado"
+      "Camila Jordan"
     ],
-    "authors": "Ygor Santos Melo; Juliana Guedes da Motta da Silva; Camila Jordan; Hannah Arcuschin (rev.) Machado",
+    "authors": "Ygor Santos Melo; Juliana Guedes da Motta da Silva; Camila Jordan",
     "year": 2025,
-    "url": "https://doi.org/10.11132/bib.lyic1496",
-    "original_url": "https://doi.org/10.11132/bib.lyic1496",
-    "source_url": "https://api.openalex.org/works/W7240538237",
+    "url": "https://repositorio-api.insper.edu.br/server/api/core/bitstreams/d3964b11-b463-4e6e-9a39-37392ba88e3f/content",
+    "original_url": "https://repositorio-api.insper.edu.br/server/api/core/bitstreams/d3964b11-b463-4e6e-9a39-37392ba88e3f/content",
+    "source_url": "https://repositorio-api.insper.edu.br/server/api/core/bitstreams/d3964b11-b463-4e6e-9a39-37392ba88e3f/content",
     "bibliographic_source": "Crossref + fonte conferida pela curadoria",
     "bibliographic_status": "Conferido na fonte",
     "publication_type": "Relatório",
@@ -27571,12 +28336,15 @@
     "evidence_url": "https://api.openalex.org/works/W7240538237",
     "territory_status": "Abrangência documental conferida",
     "research_approach": "Não identificada",
-    "research_design": [],
+    "research_design": [
+      "Pesquisa exploratória com questionários e grupos focais"
+    ],
     "method_evidence": {
-      "status": "not_assessed",
-      "source_url": "",
-      "excerpt": "",
-      "reading_level": ""
+      "status": "confirmed",
+      "source_url": "https://repositorio-api.insper.edu.br/server/api/core/bitstreams/d3964b11-b463-4e6e-9a39-37392ba88e3f/content",
+      "excerpt": "O presente estudo adota uma abordagem exploratória",
+      "reading_level": "methods",
+      "note": "A fonte integra componentes quantitativos e qualitativos, mas ressalva não adotar o modelo clássico de métodos mistos; a abordagem permanece Não identificada na taxonomia atual."
     },
     "atlas_status": "included",
     "review_status": "not_formally_screened",
@@ -27589,11 +28357,11 @@
     },
     "in_review_window": true,
     "validation": {
-      "checked_at": "2026-12-04",
-      "source_url": "https://api.openalex.org/works/W7240538237",
+      "checked_at": "2026-12-05",
+      "source_url": "https://repositorio-api.insper.edu.br/server/api/core/bitstreams/d3964b11-b463-4e6e-9a39-37392ba88e3f/content",
       "metadata_api_url": "https://api.crossref.org/works/10.11132%2Fbib.lyic1496",
-      "reading_level": "Resumo",
-      "method": "Metadados conferidos no registrador Crossref; título e resumo lidos individualmente em curadoria assistida por IA. Elegibilidade, síntese, método e territórios documentados. Não equivale a leitura integral nem revisão sistemática formal com revisores humanos.",
+      "reading_level": "Ficha catalográfica e seções selecionadas do relatório",
+      "method": "Título e papéis de autoria conferidos visualmente na ficha catalográfica, p. 2. Método e cobertura revistos em seções selecionadas; não houve leitura integral nem revisão humana independente.",
       "validated_fields": [
         "title",
         "authors",
@@ -27614,23 +28382,22 @@
       "source_text_sha256": "d7765ee4be6634033c9b469f40470f3fc2727651cf909783bec4fdbe1148894a",
       "metadata_checked_at": "2026-12-05T01:34:51.741488+00:00",
       "reading_source_original_url": "https://api.openalex.org/works/W7240538237",
-      "curation_round": "expansao-1000-20261204"
+      "curation_round": "curadoria-20261205-lote30",
+      "bibliography_source_sha256": "c0d9c61455ec87e6d0ebecd6047344da151014e2a69764feb2dd0486125699e9"
     },
     "territorial_review": {
-      "round": "municipais462-20261205",
+      "round": "curadoria-20261205-lote30",
       "checked_at": "2026-12-05",
-      "outcome": "source_unavailable",
-      "reading_level": "previous_evidence_only",
-      "source_url": "https://api.openalex.org/works/W7240538237",
-      "source_sha256": "d7765ee4be6634033c9b469f40470f3fc2727651cf909783bec4fdbe1148894a",
+      "outcome": "bibliographic_correction_and_partial_territorial_evidence",
+      "reading_level": "targeted_sections_and_visual_metadata",
+      "source_url": "https://repositorio-api.insper.edu.br/server/api/core/bitstreams/d3964b11-b463-4e6e-9a39-37392ba88e3f/content",
+      "source_sha256": "c0d9c61455ec87e6d0ebecd6047344da151014e2a69764feb2dd0486125699e9",
       "mapping_complete": false,
-      "retrieval_method": "previous_evidence",
-      "note": "O repositório retornou 403, impedindo ler a lista de 119 comunidades de 51 municípios. O resumo e os quatro municípios exemplificados na rodada anterior continuam sendo evidência parcial.",
-      "followup_action": "Obter relatório público autorizado e seu anexo territorial completo; conferir código e município de cada comunidade antes de integrar.",
-      "new_source_consulted": false,
-      "remaining_questions": [],
-      "method": "Curadoria assistida por IA; sem revisão humana independente ou leitura integral de todas as obras.",
-      "supporting_sources": []
+      "new_source_consulted": true,
+      "note": "O PDF foi acessado. O relatório declara 119 comunidades em 51 municípios; esse universo inclui localidades que não são favelas urbanas. Foram localizados 12 nomes em grupos focais e casos, sem inventário completo ou códigos FCU confirmados. Os quatro vínculos municipais anteriores continuam sendo evidência parcial, não a amostra completa. Hannah Arcuschin Machado consta como revisora, não autora.",
+      "followup_action": "Conferir municípios, homônimos e eventual inventário complementar antes de criar novos polígonos.",
+      "supporting_sources": [],
+      "method": "Conferência de ficha catalográfica e seções selecionadas."
     },
     "territorial_review_history": [
       {
@@ -27645,6 +28412,233 @@
         "note": "Pesquisa de 119 comunidades em 51 municípios de 20 estados. Resumo só exemplifica quatro municípios; acesso à fonte bloqueado com 403. A cobertura territorial está expressamente incompleta.",
         "method": "Curadoria assistida por IA; nomes e seções conferidos, sem revisão humana independente.",
         "supporting_sources": []
+      },
+      {
+        "round": "municipais462-20261205",
+        "checked_at": "2026-12-05",
+        "outcome": "source_unavailable",
+        "reading_level": "previous_evidence_only",
+        "source_url": "https://api.openalex.org/works/W7240538237",
+        "source_sha256": "d7765ee4be6634033c9b469f40470f3fc2727651cf909783bec4fdbe1148894a",
+        "mapping_complete": false,
+        "retrieval_method": "previous_evidence",
+        "note": "O repositório retornou 403, impedindo ler a lista de 119 comunidades de 51 municípios. O resumo e os quatro municípios exemplificados na rodada anterior continuam sendo evidência parcial.",
+        "followup_action": "Obter relatório público autorizado e seu anexo territorial completo; conferir código e município de cada comunidade antes de integrar.",
+        "new_source_consulted": false,
+        "remaining_questions": [],
+        "method": "Curadoria assistida por IA; sem revisão humana independente ou leitura integral de todas as obras.",
+        "supporting_sources": []
+      }
+    ],
+    "bibliographic_review_history": [
+      {
+        "checked_at": "2026-12-05",
+        "before": {
+          "title": "Panorama Climático das Favelas & Comunidades Invisibilizadas: Vicões e Percepções do Brasil 2025",
+          "authors_full": [
+            "Ygor Santos Melo",
+            "Juliana Guedes da Motta da Silva",
+            "Camila Jordan",
+            "Hannah Arcuschin (rev.) Machado"
+          ],
+          "authors": "Ygor Santos Melo; Juliana Guedes da Motta da Silva; Camila Jordan; Hannah Arcuschin (rev.) Machado",
+          "url": "https://doi.org/10.11132/bib.lyic1496",
+          "original_url": "https://doi.org/10.11132/bib.lyic1496",
+          "validation": {
+            "checked_at": "2026-12-04",
+            "source_url": "https://api.openalex.org/works/W7240538237",
+            "metadata_api_url": "https://api.crossref.org/works/10.11132%2Fbib.lyic1496",
+            "reading_level": "Resumo",
+            "method": "Metadados conferidos no registrador Crossref; título e resumo lidos individualmente em curadoria assistida por IA. Elegibilidade, síntese, método e territórios documentados. Não equivale a leitura integral nem revisão sistemática formal com revisores humanos.",
+            "validated_fields": [
+              "title",
+              "authors",
+              "year",
+              "identifier",
+              "thematic_eligibility",
+              "summary",
+              "territory_evidence"
+            ],
+            "doi_resolution": {
+              "doi": "10.11132/bib.lyic1496",
+              "returned_doi": "10.11132/bib.lyic1496",
+              "http_status": 200,
+              "title_similarity": 1.0,
+              "source_url": "https://api.crossref.org/works/10.11132%2Fbib.lyic1496"
+            },
+            "normalized_source_record_sha256": "2e73bb57a9c16a967f90949fe0d359f0de953b1ea9c5d06e65bf648758acf301",
+            "source_text_sha256": "d7765ee4be6634033c9b469f40470f3fc2727651cf909783bec4fdbe1148894a",
+            "metadata_checked_at": "2026-12-05T01:34:51.741488+00:00",
+            "reading_source_original_url": "https://api.openalex.org/works/W7240538237",
+            "curation_round": "expansao-1000-20261204"
+          }
+        },
+        "reason": "Conferência visual da ficha catalográfica, PDF p. 2."
+      }
+    ],
+    "contributors": [
+      {
+        "name": "Hannah Arcuschin Machado",
+        "role": "revisão",
+        "source_pdf_page": 2
+      }
+    ],
+    "doi_url": "https://doi.org/10.11132/bib.lyic1496",
+    "reported_scope": {
+      "communities": 119,
+      "municipalities": 51,
+      "urban_favelas_self_classified": 58,
+      "questionnaires": 124,
+      "source_pdf_pages": [
+        21,
+        29,
+        30
+      ]
+    },
+    "nominal_territories_pending": [
+      {
+        "name": "São Jerônimo",
+        "uf": "BA",
+        "municipality_as_written": "",
+        "component": "grupo_focal",
+        "pdf_page": 32,
+        "source_url": "https://repositorio-api.insper.edu.br/server/api/core/bitstreams/d3964b11-b463-4e6e-9a39-37392ba88e3f/content",
+        "nominal_relationship": "explicit_in_source",
+        "fcu_id": "",
+        "fcu_match_status": "pending",
+        "included_in_site": false
+      },
+      {
+        "name": "Dorothy Stang",
+        "uf": "DF",
+        "municipality_as_written": "",
+        "component": "grupo_focal",
+        "pdf_page": 32,
+        "source_url": "https://repositorio-api.insper.edu.br/server/api/core/bitstreams/d3964b11-b463-4e6e-9a39-37392ba88e3f/content",
+        "nominal_relationship": "explicit_in_source",
+        "fcu_id": "",
+        "fcu_match_status": "pending",
+        "included_in_site": false
+      },
+      {
+        "name": "Vila União",
+        "uf": "PR",
+        "municipality_as_written": "",
+        "component": "grupo_focal",
+        "pdf_page": 32,
+        "source_url": "https://repositorio-api.insper.edu.br/server/api/core/bitstreams/d3964b11-b463-4e6e-9a39-37392ba88e3f/content",
+        "nominal_relationship": "explicit_in_source",
+        "fcu_id": "",
+        "fcu_match_status": "pending",
+        "included_in_site": false
+      },
+      {
+        "name": "Marcio Wanderley",
+        "uf": "PE",
+        "municipality_as_written": "",
+        "component": "grupo_focal",
+        "pdf_page": 32,
+        "source_url": "https://repositorio-api.insper.edu.br/server/api/core/bitstreams/d3964b11-b463-4e6e-9a39-37392ba88e3f/content",
+        "nominal_relationship": "explicit_in_source",
+        "fcu_id": "",
+        "fcu_match_status": "pending",
+        "included_in_site": false
+      },
+      {
+        "name": "Vila Beira-Mar",
+        "uf": "RJ",
+        "municipality_as_written": "",
+        "component": "grupo_focal",
+        "pdf_page": 32,
+        "source_url": "https://repositorio-api.insper.edu.br/server/api/core/bitstreams/d3964b11-b463-4e6e-9a39-37392ba88e3f/content",
+        "nominal_relationship": "explicit_in_source",
+        "fcu_id": "",
+        "fcu_match_status": "pending",
+        "included_in_site": false
+      },
+      {
+        "name": "Quilombo dos Machado",
+        "uf": "RS",
+        "municipality_as_written": "",
+        "component": "grupo_focal",
+        "pdf_page": 32,
+        "source_url": "https://repositorio-api.insper.edu.br/server/api/core/bitstreams/d3964b11-b463-4e6e-9a39-37392ba88e3f/content",
+        "nominal_relationship": "explicit_in_source",
+        "fcu_id": "",
+        "fcu_match_status": "pending",
+        "included_in_site": false
+      },
+      {
+        "name": "Jardim Lapenna",
+        "uf": "SP",
+        "municipality_as_written": "",
+        "component": "grupo_focal",
+        "pdf_page": 32,
+        "source_url": "https://repositorio-api.insper.edu.br/server/api/core/bitstreams/d3964b11-b463-4e6e-9a39-37392ba88e3f/content",
+        "nominal_relationship": "explicit_in_source",
+        "fcu_id": "",
+        "fcu_match_status": "pending",
+        "included_in_site": false
+      },
+      {
+        "name": "Saracá",
+        "uf": "AM",
+        "municipality_as_written": "Iranduba",
+        "component": "estudo_de_caso",
+        "pdf_page": 61,
+        "source_url": "https://repositorio-api.insper.edu.br/server/api/core/bitstreams/d3964b11-b463-4e6e-9a39-37392ba88e3f/content",
+        "nominal_relationship": "explicit_in_source",
+        "fcu_id": "",
+        "fcu_match_status": "pending",
+        "included_in_site": false
+      },
+      {
+        "name": "Quilombo Quingoma",
+        "uf": "BA",
+        "municipality_as_written": "Lauro de Freitas",
+        "component": "estudo_de_caso",
+        "pdf_page": 63,
+        "source_url": "https://repositorio-api.insper.edu.br/server/api/core/bitstreams/d3964b11-b463-4e6e-9a39-37392ba88e3f/content",
+        "nominal_relationship": "explicit_in_source",
+        "fcu_id": "",
+        "fcu_match_status": "pending",
+        "included_in_site": false
+      },
+      {
+        "name": "City",
+        "uf": "SP",
+        "municipality_as_written": "",
+        "component": "estudo_de_caso",
+        "pdf_page": 64,
+        "source_url": "https://repositorio-api.insper.edu.br/server/api/core/bitstreams/d3964b11-b463-4e6e-9a39-37392ba88e3f/content",
+        "nominal_relationship": "explicit_in_source",
+        "fcu_id": "",
+        "fcu_match_status": "pending",
+        "included_in_site": false
+      },
+      {
+        "name": "Vila Costaneira",
+        "uf": "RS",
+        "municipality_as_written": "Eldorado do Sul",
+        "component": "estudo_de_caso",
+        "pdf_page": 64,
+        "source_url": "https://repositorio-api.insper.edu.br/server/api/core/bitstreams/d3964b11-b463-4e6e-9a39-37392ba88e3f/content",
+        "nominal_relationship": "explicit_in_source",
+        "fcu_id": "",
+        "fcu_match_status": "pending",
+        "included_in_site": false
+      },
+      {
+        "name": "Renascer Palmares",
+        "uf": "DF",
+        "municipality_as_written": "Sobradinho (região administrativa; não município)",
+        "component": "estudo_de_caso",
+        "pdf_page": 65,
+        "source_url": "https://repositorio-api.insper.edu.br/server/api/core/bitstreams/d3964b11-b463-4e6e-9a39-37392ba88e3f/content",
+        "nominal_relationship": "explicit_in_source",
+        "fcu_id": "",
+        "fcu_match_status": "pending",
+        "included_in_site": false
       }
     ]
   },
@@ -31784,6 +32778,130 @@
     }
   },
   {
+    "id": "doi-56ff68b9740b1c89b8ef",
+    "doi": "10.1038/s42949-025-00295-9",
+    "title": "Unveiling the internal structures of informal settlements through AI-driven automated segmentation of LiDAR data",
+    "alternative_titles": [],
+    "authors_full": [
+      "Chang Liu",
+      "Kee Moon Jang",
+      "Stefania Dimitrov",
+      "Cezar Lima Ferreira Barbalho",
+      "Fabio Duarte",
+      "Carlo Ratti"
+    ],
+    "authors": "Chang Liu; Kee Moon Jang; Stefania Dimitrov; Cezar Lima Ferreira Barbalho; Fabio Duarte; Carlo Ratti",
+    "year": 2025,
+    "url": "https://www.nature.com/articles/s42949-025-00295-9",
+    "original_url": "https://www.nature.com/articles/s42949-025-00295-9",
+    "source_url": "https://www.nature.com/articles/s42949-025-00295-9",
+    "bibliographic_source": "Crossref + fonte conferida pela curadoria",
+    "bibliographic_status": "Conferido na fonte",
+    "publication_type": "Artigo científico",
+    "theme": "Cartografia e métodos",
+    "themes": [
+      "Cartografia e métodos"
+    ],
+    "subtheme": "Cartografia e métodos",
+    "summary": "Propõe classificação automática de elementos da forma urbana de favelas com nuvens de pontos LiDAR e inteligência artificial. O conjunto coletado no Vidigal, Rio de Janeiro, sustenta o treinamento e a avaliação da segmentação de objetos como edificações, vegetação, terreno e fiação. O artigo discute aplicações para representar estruturas internas pouco captadas pelo mapeamento visto de cima.",
+    "scope": "FCU específica",
+    "territories": [
+      {
+        "level": "fcu",
+        "evidence_url": "https://www.nature.com/articles/s42949-025-00295-9.pdf",
+        "evidence_excerpt": "collected in the Vidigal favela",
+        "evidence_kind": "abstract",
+        "note": "PDF, página 1. Conjunto LiDAR do território empregado no modelo.",
+        "fcu_id": "33045570077",
+        "municipality_id": "3304557",
+        "uf": "RJ",
+        "name": "Vidigal",
+        "match_method": "Correspondência documental aprovada + código oficial IBGE",
+        "cartographic_reference_year": 2022,
+        "linked_at": "2026-12-05"
+      }
+    ],
+    "municipality_ids": [
+      "3304557"
+    ],
+    "fcu_ids": [
+      "33045570077"
+    ],
+    "communities": [
+      "Vidigal"
+    ],
+    "related_versions": [],
+    "evidence_url": "https://www.nature.com/articles/s42949-025-00295-9.pdf",
+    "territory_status": "FCU oficial vinculada por evidência documental",
+    "research_approach": "Quantitativa",
+    "research_design": [
+      "Segmentação semântica de dados LiDAR"
+    ],
+    "method_evidence": {
+      "status": "confirmed",
+      "source_url": "https://www.nature.com/articles/s42949-025-00295-9.pdf",
+      "excerpt": "High-resolution point clouds",
+      "reading_level": "abstract"
+    },
+    "atlas_status": "included",
+    "review_status": "not_formally_screened",
+    "collection": {
+      "cefavela": {
+        "status": "not_assessed",
+        "evidence_url": "",
+        "note": ""
+      }
+    },
+    "in_review_window": true,
+    "validation": {
+      "checked_at": "2026-12-05",
+      "source_url": "https://www.nature.com/articles/s42949-025-00295-9",
+      "metadata_api_url": "https://api.crossref.org/works/10.1038/s42949-025-00295-9",
+      "reading_level": "Resumo",
+      "method": "Metadados atualizados pela Crossref; elegibilidade, síntese e vínculos aprovados pela curadoria. Não equivale a revisão formal ou segundo revisor independente.",
+      "validated_fields": [
+        "title",
+        "authors",
+        "year",
+        "identifier",
+        "thematic_eligibility",
+        "summary",
+        "territory_evidence"
+      ],
+      "doi_resolution": {
+        "doi": "10.1038/s42949-025-00295-9",
+        "returned_doi": "10.1038/s42949-025-00295-9",
+        "http_status": 200,
+        "title_similarity": 1.0,
+        "source_url": "https://api.crossref.org/works/10.1038/s42949-025-00295-9"
+      },
+      "normalized_source_record_sha256": "2189a4ae0e59f71eaf2f184b88f69da4fe13861a1532a940f7565432f1b3bb36",
+      "curation_round": "curadoria-20261205-lote30",
+      "source_hashes": [
+        "786908437dfa1e6d3f055927864a59d3cc5267db6786cc93d4bd045f0b242fae"
+      ],
+      "reading_note": "Resumo e trechos documentados; sem alegação de leitura integral.",
+      "approval": {
+        "kind": "local_curator",
+        "checked_at": "2026-12-05",
+        "method": "Curadoria assistida por IA nesta sessão; sem segundo revisor humano independente."
+      }
+    },
+    "territorial_review": {
+      "round": "curadoria-20261205-lote30",
+      "checked_at": "2026-12-05",
+      "outcome": "documented_associations",
+      "reading_level": "targeted_sections_and_abstract",
+      "source_url": "https://www.nature.com/articles/s42949-025-00295-9.pdf",
+      "source_sha256": "786908437dfa1e6d3f055927864a59d3cc5267db6786cc93d4bd045f0b242fae",
+      "mapping_complete": true,
+      "note": "Local pesquisado conferido no resumo e nas fontes indicadas; leitura integral não realizada.",
+      "new_source_consulted": true,
+      "method": "Resumo e trechos documentados; sem alegação de leitura integral.",
+      "supporting_sources": []
+    }
+  },
+  {
     "id": "upgrading-slums-as-a-pathway-to-climate-resiliency-zwv3laqalp0c",
     "title": "Upgrading Slums as a Pathway to Climate Resiliency: Evaluating urban infrastructure projects impact on risk and health impacts during heatwaves",
     "authors": "Diogo Prosdocimi; Kelly Klima; Maria DeYoreo",
@@ -32210,6 +33328,134 @@
         "supporting_sources": []
       }
     ]
+  },
+  {
+    "id": "doi-878fb7718bfd3e2a4227",
+    "doi": "10.5327/z2176-94782721",
+    "title": "Urban socio-environmental inequality in the municipality of São Paulo: The case of Jardim Panorama",
+    "alternative_titles": [],
+    "authors_full": [
+      "Andrei Celestino Godinho",
+      "Ailina Tiemi Asano Oshiro",
+      "Maria Eduarda de Oliveira Pinto",
+      "Beatriz Sakamoto Lopes Ramos",
+      "Gabriela Caciatore dos Santos",
+      "Elisabete de Araújo Rodrigues",
+      "Clara Ferraresi de Oliveira Costa",
+      "Ana Paula Fracalanza"
+    ],
+    "authors": "Andrei Celestino Godinho; Ailina Tiemi Asano Oshiro; Maria Eduarda de Oliveira Pinto; Beatriz Sakamoto Lopes Ramos; Gabriela Caciatore dos Santos; Elisabete de Araújo Rodrigues; Clara Ferraresi de Oliveira Costa; Ana Paula Fracalanza",
+    "year": 2025,
+    "url": "https://www.rbciamb.com.br/Publicacoes_RBCIAMB/article/view/2721",
+    "original_url": "https://www.rbciamb.com.br/Publicacoes_RBCIAMB/article/view/2721",
+    "source_url": "https://www.rbciamb.com.br/Publicacoes_RBCIAMB/article/view/2721",
+    "bibliographic_source": "Crossref + fonte conferida pela curadoria",
+    "bibliographic_status": "Conferido na fonte",
+    "publication_type": "Artigo científico",
+    "theme": "Ambiente e riscos",
+    "themes": [
+      "Ambiente e riscos",
+      "Urbanização e habitação"
+    ],
+    "subtheme": "Ambiente e riscos",
+    "summary": "Examina desigualdade socioambiental em Jardim Panorama, São Paulo, a partir de documentos públicos e informações de instituições de pesquisa. Discute a proximidade entre a favela e empreendimentos de alto padrão, relacionando segregação, gentrificação e injustiça ambiental. Parque Cidade Jardim é o condomínio usado na comparação, não outra favela pesquisada.",
+    "scope": "FCU específica",
+    "territories": [
+      {
+        "level": "fcu",
+        "evidence_url": "https://api.crossref.org/works/10.5327%2Fz2176-94782721",
+        "evidence_excerpt": "Favela do Jardim Panorama",
+        "evidence_kind": "abstract",
+        "note": "Resumo da publicação. Nome e município confirmados no resumo.",
+        "fcu_id": "35503080439",
+        "municipality_id": "3550308",
+        "uf": "SP",
+        "name": "Jardim Panorama",
+        "match_method": "Correspondência documental aprovada + código oficial IBGE",
+        "cartographic_reference_year": 2022,
+        "linked_at": "2026-12-05"
+      }
+    ],
+    "municipality_ids": [
+      "3550308"
+    ],
+    "fcu_ids": [
+      "35503080439"
+    ],
+    "communities": [
+      "Jardim Panorama"
+    ],
+    "related_versions": [],
+    "evidence_url": "https://api.crossref.org/works/10.5327%2Fz2176-94782721",
+    "territory_status": "FCU oficial vinculada por evidência documental",
+    "research_approach": "Qualitativa",
+    "research_design": [
+      "Análise documental"
+    ],
+    "method_evidence": {
+      "status": "confirmed",
+      "source_url": "https://api.crossref.org/works/10.5327%2Fz2176-94782721",
+      "excerpt": "A qualitative approach is adopted",
+      "reading_level": "abstract"
+    },
+    "atlas_status": "included",
+    "review_status": "not_formally_screened",
+    "collection": {
+      "cefavela": {
+        "status": "not_assessed",
+        "evidence_url": "",
+        "note": ""
+      }
+    },
+    "in_review_window": true,
+    "validation": {
+      "checked_at": "2026-12-05",
+      "source_url": "https://www.rbciamb.com.br/Publicacoes_RBCIAMB/article/view/2721",
+      "metadata_api_url": "https://api.crossref.org/works/10.5327/z2176-94782721",
+      "reading_level": "Resumo",
+      "method": "Metadados atualizados pela Crossref; elegibilidade, síntese e vínculos aprovados pela curadoria. Não equivale a revisão formal ou segundo revisor independente.",
+      "validated_fields": [
+        "title",
+        "authors",
+        "year",
+        "identifier",
+        "thematic_eligibility",
+        "summary",
+        "territory_evidence"
+      ],
+      "doi_resolution": {
+        "doi": "10.5327/z2176-94782721",
+        "returned_doi": "10.5327/z2176-94782721",
+        "http_status": 200,
+        "title_similarity": 1.0,
+        "source_url": "https://api.crossref.org/works/10.5327/z2176-94782721"
+      },
+      "normalized_source_record_sha256": "c27a582160a5a20d5eb0ef985dda940c554f572899362803cb44e3837ac37927",
+      "curation_round": "curadoria-20261205-lote30",
+      "source_hashes": [
+        "ab09398b897dd3c7c2c1c92e8296d93defe6e07b13e1362e98f044dd7d530639",
+        "cecc4bf4fcf0e29c07485a272daadd59e597c6831bf9cce24ab992ec63da0556"
+      ],
+      "reading_note": "Resumo e trechos documentados; sem alegação de leitura integral.",
+      "approval": {
+        "kind": "local_curator",
+        "checked_at": "2026-12-05",
+        "method": "Curadoria assistida por IA nesta sessão; sem segundo revisor humano independente."
+      }
+    },
+    "territorial_review": {
+      "round": "curadoria-20261205-lote30",
+      "checked_at": "2026-12-05",
+      "outcome": "documented_associations",
+      "reading_level": "targeted_sections_and_abstract",
+      "source_url": "https://api.crossref.org/works/10.5327%2Fz2176-94782721",
+      "source_sha256": "ab09398b897dd3c7c2c1c92e8296d93defe6e07b13e1362e98f044dd7d530639",
+      "mapping_complete": true,
+      "note": "Local pesquisado conferido no resumo e nas fontes indicadas; leitura integral não realizada.",
+      "new_source_consulted": true,
+      "method": "Resumo e trechos documentados; sem alegação de leitura integral.",
+      "supporting_sources": []
+    }
   },
   {
     "id": "atlas-17efac5d6285e9453b6d",
@@ -32907,6 +34153,126 @@
     ]
   },
   {
+    "id": "doi-1f4a30e5e72d41e7eb6f",
+    "doi": "10.29092/uacm.v22i57.1144",
+    "title": "“La tierra está cubierta de zanjas”: debatiendo racismo, capitalismo racial y violencia policial en la periferia brasileña",
+    "alternative_titles": [],
+    "authors_full": [
+      "Erica Paula Vasconcelos"
+    ],
+    "authors": "Erica Paula Vasconcelos",
+    "year": 2025,
+    "url": "https://andamios.uacm.edu.mx/index.php/andamios/es/article/view/1144",
+    "original_url": "https://andamios.uacm.edu.mx/index.php/andamios/es/article/view/1144",
+    "source_url": "https://andamios.uacm.edu.mx/index.php/andamios/es/article/view/1144",
+    "bibliographic_source": "Crossref + fonte conferida pela curadoria",
+    "bibliographic_status": "Conferido na fonte",
+    "publication_type": "Artigo científico",
+    "theme": "Políticas públicas e direitos",
+    "themes": [
+      "Políticas públicas e direitos",
+      "Território e sociedade"
+    ],
+    "subtheme": "Políticas públicas e direitos",
+    "summary": "Discute violência policial e racismo em periferias brasileiras, relacionando estatísticas de homicídios a debates sobre capitalismo racial. O artigo inclui a favela Planeta dos Macacos, em Salvador, como recorte de sua discussão territorial. A síntese não atribui ao trabalho uma coleta primária que o resumo não demonstra.",
+    "scope": "FCU específica",
+    "territories": [
+      {
+        "level": "fcu",
+        "evidence_url": "https://api.crossref.org/works/10.29092%2Fuacm.v22i57.1144",
+        "evidence_excerpt": "conocida como el Planeta dos macacos",
+        "evidence_kind": "abstract",
+        "note": "Resumo da publicação. O mesmo resumo identifica a favela em Salvador, Bahia.",
+        "fcu_id": "29274080165",
+        "municipality_id": "2927408",
+        "uf": "BA",
+        "name": "Planeta dos Macacos",
+        "match_method": "Correspondência documental aprovada + código oficial IBGE",
+        "cartographic_reference_year": 2022,
+        "linked_at": "2026-12-05"
+      }
+    ],
+    "municipality_ids": [
+      "2927408"
+    ],
+    "fcu_ids": [
+      "29274080165"
+    ],
+    "communities": [
+      "Planeta dos Macacos"
+    ],
+    "related_versions": [],
+    "evidence_url": "https://api.crossref.org/works/10.29092%2Fuacm.v22i57.1144",
+    "territory_status": "FCU oficial vinculada por evidência documental",
+    "research_approach": "Não identificada",
+    "research_design": [],
+    "method_evidence": {
+      "status": "not_assessed",
+      "source_url": "",
+      "excerpt": "",
+      "reading_level": ""
+    },
+    "atlas_status": "included",
+    "review_status": "not_formally_screened",
+    "collection": {
+      "cefavela": {
+        "status": "not_assessed",
+        "evidence_url": "",
+        "note": ""
+      }
+    },
+    "in_review_window": true,
+    "validation": {
+      "checked_at": "2026-12-05",
+      "source_url": "https://andamios.uacm.edu.mx/index.php/andamios/es/article/view/1144",
+      "metadata_api_url": "https://api.crossref.org/works/10.29092/uacm.v22i57.1144",
+      "reading_level": "Resumo",
+      "method": "Metadados atualizados pela Crossref; elegibilidade, síntese e vínculos aprovados pela curadoria. Não equivale a revisão formal ou segundo revisor independente.",
+      "validated_fields": [
+        "title",
+        "authors",
+        "year",
+        "identifier",
+        "thematic_eligibility",
+        "summary",
+        "territory_evidence"
+      ],
+      "doi_resolution": {
+        "doi": "10.29092/uacm.v22i57.1144",
+        "returned_doi": "10.29092/uacm.v22i57.1144",
+        "http_status": 200,
+        "title_similarity": 1.0,
+        "source_url": "https://api.crossref.org/works/10.29092/uacm.v22i57.1144"
+      },
+      "normalized_source_record_sha256": "981a23f25145955f8525df0252c1519031b00244cb5a13d20bd9e8810e6826bc",
+      "curation_round": "curadoria-20261205-lote30",
+      "source_hashes": [
+        "0defa7addd8fd819a59e09a039e41e98b7d1404e3b01b0d10887b135db1e23c6",
+        "14fbbb2c006b3ff4315b9f33ce767a604f5b20e084313e3b94fd01821f6bf37d",
+        "fb21226deeeed59e6407517bff78fc36fb7c73c6dac62bad12a750ea64f36554"
+      ],
+      "reading_note": "Resumo e trechos documentados; sem alegação de leitura integral.",
+      "approval": {
+        "kind": "local_curator",
+        "checked_at": "2026-12-05",
+        "method": "Curadoria assistida por IA nesta sessão; sem segundo revisor humano independente."
+      }
+    },
+    "territorial_review": {
+      "round": "curadoria-20261205-lote30",
+      "checked_at": "2026-12-05",
+      "outcome": "documented_associations",
+      "reading_level": "targeted_sections_and_abstract",
+      "source_url": "https://api.crossref.org/works/10.29092%2Fuacm.v22i57.1144",
+      "source_sha256": "fb21226deeeed59e6407517bff78fc36fb7c73c6dac62bad12a750ea64f36554",
+      "mapping_complete": true,
+      "note": "Local pesquisado conferido no resumo e nas fontes indicadas; leitura integral não realizada.",
+      "new_source_consulted": true,
+      "method": "Resumo e trechos documentados; sem alegação de leitura integral.",
+      "supporting_sources": []
+    }
+  },
+  {
     "id": "doi-5819ff8c91e33a195630",
     "doi": "10.1590/40027/2025",
     "title": "“Nós por nós”: as ações de resiliência tecidas no Complexo da Maré (RJ) e nos quilombos do Vale do Ribeira (SP) durante a pandemia da Covid-19",
@@ -33040,6 +34406,124 @@
         "supporting_sources": []
       }
     ]
+  },
+  {
+    "id": "doi-1fb3e83e1b7dd0f03b2f",
+    "doi": "10.29183/2447-3073.mix2024.v10.n4.185-200",
+    "title": "\"BECAUSE WE ALSO HAVE OUR RIGHTS”: PHYSICAL-SPATIAL TRANSFORMATION WITH CHILDREN FROM MORRO DO PAPAGAIO",
+    "alternative_titles": [],
+    "authors_full": [
+      "Mariana Protázio Santos",
+      "Paula Barros",
+      "Marcela Rodrigues De Almeida Sanches",
+      "Anna Pires Diniz"
+    ],
+    "authors": "Mariana Protázio Santos; Paula Barros; Marcela Rodrigues De Almeida Sanches; Anna Pires Diniz",
+    "year": 2024,
+    "url": "https://ojs.sites.ufsc.br/index.php/mixsustentavel/article/download/7883/6800",
+    "original_url": "https://ojs.sites.ufsc.br/index.php/mixsustentavel/article/download/7883/6800",
+    "source_url": "https://ojs.sites.ufsc.br/index.php/mixsustentavel/article/download/7883/6800",
+    "bibliographic_source": "Crossref + fonte conferida pela curadoria",
+    "bibliographic_status": "Conferido na fonte",
+    "publication_type": "Artigo científico",
+    "theme": "Educação e juventude",
+    "themes": [
+      "Educação e juventude",
+      "Urbanização e habitação"
+    ],
+    "subtheme": "Educação e juventude",
+    "summary": "Investiga como crianças de 9 e 10 anos vivenciam a transformação de uma escadaria no Morro do Papagaio, Belo Horizonte. Utiliza entrevistas, fotoelicitação e observação, com análise temática, para discutir participação infantil e direito aos espaços públicos. A tabela de caracterização apresenta quatro vilas do conjunto, mas não comprova participação de crianças de cada uma delas.",
+    "scope": "Municipal",
+    "territories": [
+      {
+        "level": "municipality",
+        "evidence_url": "https://api.crossref.org/works/10.29183%2F2447-3073.mix2024.v10.n4.185-200",
+        "evidence_excerpt": "Morro do Papagaio favela (Belo Horizonte, Brazil)",
+        "evidence_kind": "abstract",
+        "note": "Resumo da publicação. Mantido o município enquanto não se delimita com segurança o local da intervenção no catálogo FCU.",
+        "municipality_id": "3106200",
+        "uf": "MG",
+        "name": "Belo Horizonte"
+      }
+    ],
+    "municipality_ids": [
+      "3106200"
+    ],
+    "fcu_ids": [],
+    "communities": [
+      "Morro do Papagaio"
+    ],
+    "related_versions": [],
+    "evidence_url": "https://api.crossref.org/works/10.29183%2F2447-3073.mix2024.v10.n4.185-200",
+    "territory_status": "Abrangência documental conferida",
+    "research_approach": "Qualitativa",
+    "research_design": [
+      "Estudo participativo com crianças"
+    ],
+    "method_evidence": {
+      "status": "confirmed",
+      "source_url": "https://ojs.sites.ufsc.br/index.php/mixsustentavel/article/download/7883/6800",
+      "excerpt": "This study adopted a qualitative approach",
+      "reading_level": "methods"
+    },
+    "atlas_status": "included",
+    "review_status": "not_formally_screened",
+    "collection": {
+      "cefavela": {
+        "status": "not_assessed",
+        "evidence_url": "",
+        "note": ""
+      }
+    },
+    "in_review_window": true,
+    "validation": {
+      "checked_at": "2026-12-05",
+      "source_url": "https://ojs.sites.ufsc.br/index.php/mixsustentavel/article/download/7883/6800",
+      "metadata_api_url": "https://api.crossref.org/works/10.29183/2447-3073.mix2024.v10.n4.185-200",
+      "reading_level": "Métodos",
+      "method": "Metadados atualizados pela Crossref; elegibilidade, síntese e vínculos aprovados pela curadoria. Não equivale a revisão formal ou segundo revisor independente.",
+      "validated_fields": [
+        "title",
+        "authors",
+        "year",
+        "identifier",
+        "thematic_eligibility",
+        "summary",
+        "territory_evidence"
+      ],
+      "doi_resolution": {
+        "doi": "10.29183/2447-3073.mix2024.v10.n4.185-200",
+        "returned_doi": "10.29183/2447-3073.mix2024.v10.n4.185-200",
+        "http_status": 200,
+        "title_similarity": 1.0,
+        "source_url": "https://api.crossref.org/works/10.29183/2447-3073.mix2024.v10.n4.185-200"
+      },
+      "normalized_source_record_sha256": "dcb1b0813b01c96be5ee41c2a4fef6bc74a17f778ddc0500f9e06ab6fdc277f6",
+      "curation_round": "curadoria-20261205-lote30",
+      "source_hashes": [
+        "8bd0622d34e6ad4ea44adde7bbac3488d79f652d6cbccfad5c90a983005000f7",
+        "a66bcdcf7020296fe7cdaf8851fb438e104bbfb04ff2e04b5dbcc8a3a59ffbd7"
+      ],
+      "reading_note": "Resumo e trechos documentados; sem alegação de leitura integral.",
+      "approval": {
+        "kind": "local_curator",
+        "checked_at": "2026-12-05",
+        "method": "Curadoria assistida por IA nesta sessão; sem segundo revisor humano independente."
+      }
+    },
+    "territorial_review": {
+      "round": "curadoria-20261205-lote30",
+      "checked_at": "2026-12-05",
+      "outcome": "documented_associations",
+      "reading_level": "targeted_sections_and_abstract",
+      "source_url": "https://api.crossref.org/works/10.29183%2F2447-3073.mix2024.v10.n4.185-200",
+      "source_sha256": "8bd0622d34e6ad4ea44adde7bbac3488d79f652d6cbccfad5c90a983005000f7",
+      "mapping_complete": false,
+      "note": "A seção territorial e a Tabela 1 nomeiam as vilas Estrela, Santa Rita de Cássia, Santa Lúcia e São Bento. Essa caracterização do conjunto não foi convertida em quatro amostras pesquisadas. Falta delimitar a intervenção/participantes para vincular FCUs.",
+      "new_source_consulted": true,
+      "method": "Resumo e trechos documentados; sem alegação de leitura integral.",
+      "supporting_sources": []
+    }
   },
   {
     "id": "doi-511e30809b8c726bd7b7",
@@ -36557,6 +38041,128 @@
     }
   },
   {
+    "id": "doi-60f1ac47b6952659f31f",
+    "doi": "10.35701/rcgs.v26.956",
+    "title": "CONFLITOS FUNDIÁRIOS URBANOS E DIREITO À CIDADE: O CASO DAS REMOÇÕES DO VLT DE FORTALEZA E SEUS IMPACTOS NA ZEIS DO LAGAMAR",
+    "alternative_titles": [],
+    "authors_full": [
+      "Laíssa Vitória da Silva Limeira",
+      "Wagner Vinícius Amorin"
+    ],
+    "authors": "Laíssa Vitória da Silva Limeira; Wagner Vinícius Amorin",
+    "year": 2024,
+    "url": "https://rcgs.uvanet.br/index.php/RCGS/article/view/956",
+    "original_url": "https://rcgs.uvanet.br/index.php/RCGS/article/view/956",
+    "source_url": "https://rcgs.uvanet.br/index.php/RCGS/article/view/956",
+    "bibliographic_source": "Crossref + fonte conferida pela curadoria",
+    "bibliographic_status": "Conferido na fonte",
+    "publication_type": "Artigo científico",
+    "theme": "Urbanização e habitação",
+    "themes": [
+      "Urbanização e habitação",
+      "Políticas públicas e direitos"
+    ],
+    "subtheme": "Urbanização e habitação",
+    "summary": "Analisa conflitos e efeitos das remoções associadas às obras do VLT de Fortaleza sobre a ZEIS do Lagamar. Combina pesquisa bibliográfica, trabalho de campo, entrevistas e acompanhamento de mobilizações por moradia, discutindo resistência comunitária e obstáculos à efetivação do direito à cidade.",
+    "scope": "FCU específica",
+    "territories": [
+      {
+        "level": "fcu",
+        "evidence_url": "https://api.crossref.org/works/10.35701%2Frcgs.v26.956",
+        "evidence_excerpt": "A comunidade do Lagamar é uma ZEIS da cidade de Fortaleza-CE",
+        "evidence_kind": "abstract",
+        "note": "Resumo da publicação. Recorte situado entre São João do Tauape e Alto da Balança. O vínculo nominal não equipara a ZEIS ao limite da FCU.",
+        "fcu_id": "23044000081",
+        "municipality_id": "2304400",
+        "uf": "CE",
+        "name": "Lagamar",
+        "match_method": "Correspondência documental aprovada + código oficial IBGE",
+        "cartographic_reference_year": 2022,
+        "linked_at": "2026-12-05"
+      }
+    ],
+    "municipality_ids": [
+      "2304400"
+    ],
+    "fcu_ids": [
+      "23044000081"
+    ],
+    "communities": [
+      "Lagamar"
+    ],
+    "related_versions": [],
+    "evidence_url": "https://api.crossref.org/works/10.35701%2Frcgs.v26.956",
+    "territory_status": "FCU oficial vinculada por evidência documental",
+    "research_approach": "Qualitativa",
+    "research_design": [
+      "Estudo de caso com trabalho de campo"
+    ],
+    "method_evidence": {
+      "status": "confirmed",
+      "source_url": "https://api.crossref.org/works/10.35701%2Frcgs.v26.956",
+      "excerpt": "trabalhos de campo e entrevistas",
+      "reading_level": "abstract"
+    },
+    "atlas_status": "included",
+    "review_status": "not_formally_screened",
+    "collection": {
+      "cefavela": {
+        "status": "not_assessed",
+        "evidence_url": "",
+        "note": ""
+      }
+    },
+    "in_review_window": true,
+    "validation": {
+      "checked_at": "2026-12-05",
+      "source_url": "https://rcgs.uvanet.br/index.php/RCGS/article/view/956",
+      "metadata_api_url": "https://api.crossref.org/works/10.35701/rcgs.v26.956",
+      "reading_level": "Resumo",
+      "method": "Metadados atualizados pela Crossref; elegibilidade, síntese e vínculos aprovados pela curadoria. Não equivale a revisão formal ou segundo revisor independente.",
+      "validated_fields": [
+        "title",
+        "authors",
+        "year",
+        "identifier",
+        "thematic_eligibility",
+        "summary",
+        "territory_evidence"
+      ],
+      "doi_resolution": {
+        "doi": "10.35701/rcgs.v26.956",
+        "returned_doi": "10.35701/rcgs.v26.956",
+        "http_status": 200,
+        "title_similarity": 1.0,
+        "source_url": "https://api.crossref.org/works/10.35701/rcgs.v26.956"
+      },
+      "normalized_source_record_sha256": "4227bcef1eefd0e73f0f87595409205051bc07bf18470d73dfd17431b5f05867",
+      "curation_round": "curadoria-20261205-lote30",
+      "source_hashes": [
+        "03f0c1c84084f36743da0521d5930992aa798bbc21ef5cef8ed786fa5756c752",
+        "907330f1c29f93b0031f8631a37293667a661a99b2b7b51236f85849d67c5197"
+      ],
+      "reading_note": "Resumo e trechos documentados; sem alegação de leitura integral.",
+      "approval": {
+        "kind": "local_curator",
+        "checked_at": "2026-12-05",
+        "method": "Curadoria assistida por IA nesta sessão; sem segundo revisor humano independente."
+      }
+    },
+    "territorial_review": {
+      "round": "curadoria-20261205-lote30",
+      "checked_at": "2026-12-05",
+      "outcome": "documented_associations",
+      "reading_level": "targeted_sections_and_abstract",
+      "source_url": "https://api.crossref.org/works/10.35701%2Frcgs.v26.956",
+      "source_sha256": "907330f1c29f93b0031f8631a37293667a661a99b2b7b51236f85849d67c5197",
+      "mapping_complete": true,
+      "note": "Local pesquisado conferido no resumo e nas fontes indicadas; leitura integral não realizada.",
+      "new_source_consulted": true,
+      "method": "Resumo e trechos documentados; sem alegação de leitura integral.",
+      "supporting_sources": []
+    }
+  },
+  {
     "id": "atlas-4621e9e52e82c6b0e7d7",
     "doi": "10.29327/9786527208044.893031",
     "title": "Conflitos socioambientais no processo de urbanização do córrego do Antonico, em Paraisópolis, São Paulo",
@@ -38620,6 +40226,130 @@
       "retrieval_method": "bibliographic_abstract",
       "note": "Inquérito de 721 empreendedores em 15 estados não lista estados, cidades ou favelas no resumo. Texto original HTTP 403; abrangência nacional não foi transformada em localização individual.",
       "method": "Curadoria assistida por IA; nomes e seções conferidos, sem revisão humana independente.",
+      "supporting_sources": []
+    }
+  },
+  {
+    "id": "doi-69a6d3603e6669c225f6",
+    "doi": "10.18764/2178-2229v31n2.2024.27",
+    "title": "Etnografias em locais perigosos: educação e pobreza em territórios dominados pela Milícia",
+    "alternative_titles": [],
+    "authors_full": [
+      "Antônia Valbenia Aurélio Rosa",
+      "Rafael dos Santos",
+      "Thiago Luiz Alves dos Santos"
+    ],
+    "authors": "Antônia Valbenia Aurélio Rosa; Rafael dos Santos; Thiago Luiz Alves dos Santos",
+    "year": 2024,
+    "url": "https://periodicoseletronicos.ufma.br/index.php/cadernosdepesquisa/article/view/23751",
+    "original_url": "https://periodicoseletronicos.ufma.br/index.php/cadernosdepesquisa/article/view/23751",
+    "source_url": "https://periodicoseletronicos.ufma.br/index.php/cadernosdepesquisa/article/view/23751",
+    "bibliographic_source": "Crossref + fonte conferida pela curadoria",
+    "bibliographic_status": "Conferido na fonte",
+    "publication_type": "Artigo científico",
+    "theme": "Educação e juventude",
+    "themes": [
+      "Educação e juventude",
+      "Políticas públicas e direitos"
+    ],
+    "subtheme": "Educação e juventude",
+    "summary": "Analisa dificuldades de realizar pesquisa etnográfica em territórios empobrecidos sob controle armado. Combina revisão de literatura com estudo de caso de uma escola na favela Rio das Pedras, no Rio de Janeiro, discutindo como violência e restrições de acesso afetam o trabalho de campo e a produção de dados sobre educação e pobreza.",
+    "scope": "FCU específica",
+    "territories": [
+      {
+        "level": "fcu",
+        "evidence_url": "https://api.crossref.org/works/10.18764%2F2178-2229v31n2.2024.27",
+        "evidence_excerpt": "escola na favela Rio das Pedras, no Rio de Janeiro",
+        "evidence_kind": "abstract",
+        "note": "Resumo da publicação. Escola localizada no território do estudo de caso.",
+        "fcu_id": "33045570014",
+        "municipality_id": "3304557",
+        "uf": "RJ",
+        "name": "Rio das Pedras",
+        "match_method": "Correspondência documental aprovada + código oficial IBGE",
+        "cartographic_reference_year": 2022,
+        "linked_at": "2026-12-05"
+      }
+    ],
+    "municipality_ids": [
+      "3304557"
+    ],
+    "fcu_ids": [
+      "33045570014"
+    ],
+    "communities": [
+      "Rio das Pedras"
+    ],
+    "related_versions": [],
+    "evidence_url": "https://api.crossref.org/works/10.18764%2F2178-2229v31n2.2024.27",
+    "territory_status": "FCU oficial vinculada por evidência documental",
+    "research_approach": "Qualitativa",
+    "research_design": [
+      "Etnografia",
+      "Estudo de caso"
+    ],
+    "method_evidence": {
+      "status": "confirmed",
+      "source_url": "https://api.crossref.org/works/10.18764%2F2178-2229v31n2.2024.27",
+      "excerpt": "estudos etnográficos e do estudo de caso",
+      "reading_level": "abstract"
+    },
+    "atlas_status": "included",
+    "review_status": "not_formally_screened",
+    "collection": {
+      "cefavela": {
+        "status": "not_assessed",
+        "evidence_url": "",
+        "note": ""
+      }
+    },
+    "in_review_window": true,
+    "validation": {
+      "checked_at": "2026-12-05",
+      "source_url": "https://periodicoseletronicos.ufma.br/index.php/cadernosdepesquisa/article/view/23751",
+      "metadata_api_url": "https://api.crossref.org/works/10.18764/2178-2229v31n2.2024.27",
+      "reading_level": "Resumo",
+      "method": "Metadados atualizados pela Crossref; elegibilidade, síntese e vínculos aprovados pela curadoria. Não equivale a revisão formal ou segundo revisor independente.",
+      "validated_fields": [
+        "title",
+        "authors",
+        "year",
+        "identifier",
+        "thematic_eligibility",
+        "summary",
+        "territory_evidence"
+      ],
+      "doi_resolution": {
+        "doi": "10.18764/2178-2229v31n2.2024.27",
+        "returned_doi": "10.18764/2178-2229v31n2.2024.27",
+        "http_status": 200,
+        "title_similarity": 1.0,
+        "source_url": "https://api.crossref.org/works/10.18764/2178-2229v31n2.2024.27"
+      },
+      "normalized_source_record_sha256": "b7b46516061948b5d5e55e804105e74313518c3cadefbd77158e3be6b910fcce",
+      "curation_round": "curadoria-20261205-lote30",
+      "source_hashes": [
+        "26e37a9f4affbf1c6f1326e6293fa96e101fa1b14bc40c903f0d9db7efea00b6",
+        "77d9919ef121ed6191ee16e4e8dd19ca1010394ccc269adfc669b2a8f58fccf2"
+      ],
+      "reading_note": "Resumo e trechos documentados; sem alegação de leitura integral.",
+      "approval": {
+        "kind": "local_curator",
+        "checked_at": "2026-12-05",
+        "method": "Curadoria assistida por IA nesta sessão; sem segundo revisor humano independente."
+      }
+    },
+    "territorial_review": {
+      "round": "curadoria-20261205-lote30",
+      "checked_at": "2026-12-05",
+      "outcome": "documented_associations",
+      "reading_level": "targeted_sections_and_abstract",
+      "source_url": "https://api.crossref.org/works/10.18764%2F2178-2229v31n2.2024.27",
+      "source_sha256": "77d9919ef121ed6191ee16e4e8dd19ca1010394ccc269adfc669b2a8f58fccf2",
+      "mapping_complete": true,
+      "note": "Local pesquisado conferido no resumo e nas fontes indicadas; leitura integral não realizada.",
+      "new_source_consulted": true,
+      "method": "Resumo e trechos documentados; sem alegação de leitura integral.",
       "supporting_sources": []
     }
   },
@@ -42137,6 +43867,126 @@
         "supporting_sources": []
       }
     ]
+  },
+  {
+    "id": "doi-fae97d0fb1797f9772b8",
+    "doi": "10.55905/revconv.17n.13-561",
+    "title": "O trabalho da mariscagem na lagoa Mundaú e o processo saúde-doença das mulheres marisqueiras em Maceió – Al",
+    "alternative_titles": [],
+    "authors_full": [
+      "Yana Roberta Marques da Silva Santana",
+      "Vivianny Kelly Galvão"
+    ],
+    "authors": "Yana Roberta Marques da Silva Santana; Vivianny Kelly Galvão",
+    "year": 2024,
+    "url": "https://ojs.revistacontribuciones.com/ojs/index.php/clcs/article/view/14179",
+    "original_url": "https://ojs.revistacontribuciones.com/ojs/index.php/clcs/article/view/14179",
+    "source_url": "https://ojs.revistacontribuciones.com/ojs/index.php/clcs/article/view/14179",
+    "bibliographic_source": "Crossref + fonte conferida pela curadoria",
+    "bibliographic_status": "Conferido na fonte",
+    "publication_type": "Artigo científico",
+    "theme": "Trabalho e economia",
+    "themes": [
+      "Trabalho e economia",
+      "Saúde e bem-estar"
+    ],
+    "subtheme": "Trabalho e economia",
+    "summary": "Investiga relações entre o trabalho da mariscagem, saúde e direitos humanos de mulheres residentes em Sururu de Capote, às margens da lagoa Mundaú, em Maceió. O estudo declara abordagem mista e discute violações associadas às condições de trabalho e de vida das marisqueiras.",
+    "scope": "FCU específica",
+    "territories": [
+      {
+        "level": "fcu",
+        "evidence_url": "https://api.crossref.org/works/10.55905%2Frevconv.17n.13-561",
+        "evidence_excerpt": "Favela Sururu de Capote",
+        "evidence_kind": "abstract",
+        "note": "Resumo da publicação. O resumo situa as participantes na lagoa Mundaú, Maceió/AL.",
+        "fcu_id": "27043020341",
+        "municipality_id": "2704302",
+        "uf": "AL",
+        "name": "Sururu de Capote",
+        "match_method": "Correspondência documental aprovada + código oficial IBGE",
+        "cartographic_reference_year": 2022,
+        "linked_at": "2026-12-05"
+      }
+    ],
+    "municipality_ids": [
+      "2704302"
+    ],
+    "fcu_ids": [
+      "27043020341"
+    ],
+    "communities": [
+      "Sururu de Capote"
+    ],
+    "related_versions": [],
+    "evidence_url": "https://api.crossref.org/works/10.55905%2Frevconv.17n.13-561",
+    "territory_status": "FCU oficial vinculada por evidência documental",
+    "research_approach": "Métodos mistos",
+    "research_design": [],
+    "method_evidence": {
+      "status": "confirmed",
+      "source_url": "https://api.crossref.org/works/10.55905%2Frevconv.17n.13-561",
+      "excerpt": "O estudo baseou-se numa abordagem mista",
+      "reading_level": "abstract"
+    },
+    "atlas_status": "included",
+    "review_status": "not_formally_screened",
+    "collection": {
+      "cefavela": {
+        "status": "not_assessed",
+        "evidence_url": "",
+        "note": ""
+      }
+    },
+    "in_review_window": true,
+    "validation": {
+      "checked_at": "2026-12-05",
+      "source_url": "https://ojs.revistacontribuciones.com/ojs/index.php/clcs/article/view/14179",
+      "metadata_api_url": "https://api.crossref.org/works/10.55905/revconv.17n.13-561",
+      "reading_level": "Resumo",
+      "method": "Metadados atualizados pela Crossref; elegibilidade, síntese e vínculos aprovados pela curadoria. Não equivale a revisão formal ou segundo revisor independente.",
+      "validated_fields": [
+        "title",
+        "authors",
+        "year",
+        "identifier",
+        "thematic_eligibility",
+        "summary",
+        "territory_evidence"
+      ],
+      "doi_resolution": {
+        "doi": "10.55905/revconv.17n.13-561",
+        "returned_doi": "10.55905/revconv.17n.13-561",
+        "http_status": 200,
+        "title_similarity": 1.0,
+        "source_url": "https://api.crossref.org/works/10.55905/revconv.17n.13-561"
+      },
+      "normalized_source_record_sha256": "4aeb018d9ac5c4ba166545048497a71865edb7b10b2dcecd07cb935474630c66",
+      "curation_round": "curadoria-20261205-lote30",
+      "source_hashes": [
+        "03cbe524fd445c4db60e0b4fca0bb3b7197b51ded2341b1210ae071f43c811df",
+        "a43c84049d0c040e045b44c87cd4251995678e33a644a4a3a6a0ceb9a310539b"
+      ],
+      "reading_note": "Resumo e trechos documentados; sem alegação de leitura integral.",
+      "approval": {
+        "kind": "local_curator",
+        "checked_at": "2026-12-05",
+        "method": "Curadoria assistida por IA nesta sessão; sem segundo revisor humano independente."
+      }
+    },
+    "territorial_review": {
+      "round": "curadoria-20261205-lote30",
+      "checked_at": "2026-12-05",
+      "outcome": "documented_associations",
+      "reading_level": "targeted_sections_and_abstract",
+      "source_url": "https://api.crossref.org/works/10.55905%2Frevconv.17n.13-561",
+      "source_sha256": "a43c84049d0c040e045b44c87cd4251995678e33a644a4a3a6a0ceb9a310539b",
+      "mapping_complete": true,
+      "note": "Local pesquisado conferido no resumo e nas fontes indicadas; leitura integral não realizada.",
+      "new_source_consulted": true,
+      "method": "Resumo e trechos documentados; sem alegação de leitura integral.",
+      "supporting_sources": []
+    }
   },
   {
     "id": "doi-42457f95b39087a27a09",
@@ -49103,6 +50953,154 @@
       "retrieval_method": "direct_source",
       "note": "A seção do projeto identifica as duas comunidades atendidas pelas reformas habitacionais e distingue seus municípios. As duas correspondências nominais constam do catálogo.",
       "method": "Curadoria assistida por IA; nomes e seções conferidos, sem revisão humana independente.",
+      "supporting_sources": []
+    }
+  },
+  {
+    "id": "doi-1862ba41200ae77a14f1",
+    "doi": "10.1017/s1743921324000371",
+    "title": "Astronomical outreach and education in marginalised and indigenous communities: astronomy as a tool for social development",
+    "alternative_titles": [],
+    "authors_full": [
+      "Arianna Cortesi",
+      "Claudia Mignone",
+      "Alan Alves-Brito",
+      "Gracy Moreira",
+      "Claudia Magnani",
+      "Nilson Moreira",
+      "Guilherme Moreira",
+      "Roberto Romeiro",
+      "André Victor",
+      "Maria Clara Herdinger Lourenço",
+      "Gabriela Rufino Travasso",
+      "Ana Gomes",
+      "Lorena Anastácio"
+    ],
+    "authors": "Arianna Cortesi; Claudia Mignone; Alan Alves-Brito; Gracy Moreira; Claudia Magnani; Nilson Moreira; Guilherme Moreira; Roberto Romeiro; André Victor; Maria Clara Herdinger Lourenço; Gabriela Rufino Travasso; Ana Gomes; Lorena Anastácio",
+    "year": 2023,
+    "url": "https://www.cambridge.org/core/journals/proceedings-of-the-international-astronomical-union/article/abs/astronomical-outreach-and-education-in-marginalised-and-indigenous-communities-astronomy-as-a-tool-for-social-development/15AAAA11CED088E0C3AF9DFB1BEB0CB8",
+    "original_url": "https://www.cambridge.org/core/journals/proceedings-of-the-international-astronomical-union/article/abs/astronomical-outreach-and-education-in-marginalised-and-indigenous-communities-astronomy-as-a-tool-for-social-development/15AAAA11CED088E0C3AF9DFB1BEB0CB8",
+    "source_url": "https://www.cambridge.org/core/journals/proceedings-of-the-international-astronomical-union/article/abs/astronomical-outreach-and-education-in-marginalised-and-indigenous-communities-astronomy-as-a-tool-for-social-development/15AAAA11CED088E0C3AF9DFB1BEB0CB8",
+    "bibliographic_source": "Crossref + fonte conferida pela curadoria",
+    "bibliographic_status": "Conferido na fonte",
+    "publication_type": "Trabalho em anais",
+    "theme": "Educação e juventude",
+    "themes": [
+      "Educação e juventude",
+      "Participação e cultura"
+    ],
+    "subtheme": "Educação e juventude",
+    "summary": "Apresenta projetos de divulgação e educação em astronomia construídos com comunidades marginalizadas e indígenas no Brasil. Inclui uma experiência de aulas de astronomia e inglês com crianças do conjunto Cantagalo–Pavão-Pavãozinho, no Rio de Janeiro, durante a pandemia. Os vínculos FCU desta ficha se referem a essa experiência, não às aldeias dos demais projetos.",
+    "scope": "Múltiplas FCUs",
+    "territories": [
+      {
+        "level": "fcu",
+        "evidence_url": "https://api.crossref.org/works/10.1017%2Fs1743921324000371",
+        "evidence_excerpt": "Cantagalo Pavão Pavãozinho (PPG), in Rio de Janeiro",
+        "evidence_kind": "abstract",
+        "note": "Resumo da publicação. Experiência educativa descrita no resumo do trabalho.",
+        "fcu_id": "33045570028",
+        "municipality_id": "3304557",
+        "uf": "RJ",
+        "name": "Morro do Cantagalo",
+        "match_method": "Correspondência documental aprovada + código oficial IBGE",
+        "cartographic_reference_year": 2022,
+        "linked_at": "2026-12-05"
+      },
+      {
+        "level": "fcu",
+        "evidence_url": "https://api.crossref.org/works/10.1017%2Fs1743921324000371",
+        "evidence_excerpt": "Cantagalo Pavão Pavãozinho (PPG), in Rio de Janeiro",
+        "evidence_kind": "abstract",
+        "note": "Resumo da publicação. Experiência educativa descrita no resumo do trabalho.",
+        "fcu_id": "33045570076",
+        "municipality_id": "3304557",
+        "uf": "RJ",
+        "name": "Pavão-Pavãozinho",
+        "match_method": "Correspondência documental aprovada + código oficial IBGE",
+        "cartographic_reference_year": 2022,
+        "linked_at": "2026-12-05"
+      }
+    ],
+    "municipality_ids": [
+      "3304557"
+    ],
+    "fcu_ids": [
+      "33045570028",
+      "33045570076"
+    ],
+    "communities": [
+      "Morro do Cantagalo",
+      "Pavão-Pavãozinho"
+    ],
+    "related_versions": [],
+    "evidence_url": "https://api.crossref.org/works/10.1017%2Fs1743921324000371",
+    "territory_status": "FCU oficial vinculada por evidência documental",
+    "research_approach": "Não identificada",
+    "research_design": [],
+    "method_evidence": {
+      "status": "not_assessed",
+      "source_url": "",
+      "excerpt": "",
+      "reading_level": ""
+    },
+    "atlas_status": "included",
+    "review_status": "not_formally_screened",
+    "collection": {
+      "cefavela": {
+        "status": "not_assessed",
+        "evidence_url": "",
+        "note": ""
+      }
+    },
+    "in_review_window": true,
+    "validation": {
+      "checked_at": "2026-12-05",
+      "source_url": "https://www.cambridge.org/core/journals/proceedings-of-the-international-astronomical-union/article/abs/astronomical-outreach-and-education-in-marginalised-and-indigenous-communities-astronomy-as-a-tool-for-social-development/15AAAA11CED088E0C3AF9DFB1BEB0CB8",
+      "metadata_api_url": "https://api.crossref.org/works/10.1017/s1743921324000371",
+      "reading_level": "Resumo",
+      "method": "Metadados atualizados pela Crossref; elegibilidade, síntese e vínculos aprovados pela curadoria. Não equivale a revisão formal ou segundo revisor independente.",
+      "validated_fields": [
+        "title",
+        "authors",
+        "year",
+        "identifier",
+        "thematic_eligibility",
+        "summary",
+        "territory_evidence"
+      ],
+      "doi_resolution": {
+        "doi": "10.1017/s1743921324000371",
+        "returned_doi": "10.1017/s1743921324000371",
+        "http_status": 200,
+        "title_similarity": 1.0,
+        "source_url": "https://api.crossref.org/works/10.1017/s1743921324000371"
+      },
+      "normalized_source_record_sha256": "47e6f705aa97175d41bc761b97705bfb45cdde8ff39599d913d31a7337c695f3",
+      "curation_round": "curadoria-20261205-lote30",
+      "source_hashes": [
+        "5c4bee35551a8b2114d92fa563c1afdf9dd151a882f0a2009ba9895a09253a4e",
+        "ad2628065eeeb1684d63b190ab1ae91eea174b0812ed65ce8d5a601be514c206"
+      ],
+      "reading_note": "Resumo e trechos documentados; sem alegação de leitura integral.",
+      "approval": {
+        "kind": "local_curator",
+        "checked_at": "2026-12-05",
+        "method": "Curadoria assistida por IA nesta sessão; sem segundo revisor humano independente."
+      },
+      "publication_type_note": "Contribuição em anais do simpósio IAU; Crossref classifica a série como journal-article."
+    },
+    "territorial_review": {
+      "round": "curadoria-20261205-lote30",
+      "checked_at": "2026-12-05",
+      "outcome": "documented_associations",
+      "reading_level": "targeted_sections_and_abstract",
+      "source_url": "https://api.crossref.org/works/10.1017%2Fs1743921324000371",
+      "source_sha256": "5c4bee35551a8b2114d92fa563c1afdf9dd151a882f0a2009ba9895a09253a4e",
+      "mapping_complete": false,
+      "note": "Anais do simpósio da IAU em volume datado de dezembro de 2023, disponibilizado online em 2025. A cópia arXiv foi usada apenas para leitura complementar; a referência canônica é a publicação da Cambridge. A cobertura de comunidades indígenas não está geocodificada nesta rodada.",
+      "new_source_consulted": true,
+      "method": "Resumo e trechos documentados; sem alegação de leitura integral.",
       "supporting_sources": []
     }
   },
@@ -61422,6 +63420,127 @@
     ]
   },
   {
+    "id": "doi-1a5e0f45778aadaf2dba",
+    "doi": "10.17645/si.v10i1.4838",
+    "title": "Actually Existing Commons: Using the Commons to Reclaim the City",
+    "alternative_titles": [],
+    "authors_full": [
+      "Caroline Newton",
+      "Roberto Rocco"
+    ],
+    "authors": "Caroline Newton; Roberto Rocco",
+    "year": 2022,
+    "url": "https://www.cogitatiopress.com/socialinclusion/article/view/4838",
+    "original_url": "https://www.cogitatiopress.com/socialinclusion/article/view/4838",
+    "source_url": "https://www.cogitatiopress.com/socialinclusion/article/view/4838",
+    "bibliographic_source": "Crossref + fonte conferida pela curadoria",
+    "bibliographic_status": "Conferido na fonte",
+    "publication_type": "Artigo científico",
+    "theme": "Participação e cultura",
+    "themes": [
+      "Participação e cultura",
+      "Saúde e bem-estar"
+    ],
+    "subtheme": "Participação e cultura",
+    "summary": "Discute o conceito de bens comuns a partir da mobilização comunitária de Paraisópolis, em São Paulo, durante a pandemia. Examina capacidades e limites da organização local na proteção da vida e na provisão de recursos. A contribuição é analítica e não deve ser interpretada como estimativa causal do efeito das iniciativas sobre a mortalidade.",
+    "scope": "FCU específica",
+    "territories": [
+      {
+        "level": "fcu",
+        "evidence_url": "https://api.crossref.org/works/10.17645%2Fsi.v10i1.4838",
+        "evidence_excerpt": "In Paraisópolis, a slum in São Paulo (Brazil)",
+        "evidence_kind": "abstract",
+        "note": "Resumo da publicação. Caso discutido no resumo.",
+        "fcu_id": "35503080492",
+        "municipality_id": "3550308",
+        "uf": "SP",
+        "name": "Paraisópolis",
+        "match_method": "Correspondência documental aprovada + código oficial IBGE",
+        "cartographic_reference_year": 2022,
+        "linked_at": "2026-12-05"
+      }
+    ],
+    "municipality_ids": [
+      "3550308"
+    ],
+    "fcu_ids": [
+      "35503080492"
+    ],
+    "communities": [
+      "Paraisópolis"
+    ],
+    "related_versions": [],
+    "evidence_url": "https://api.crossref.org/works/10.17645%2Fsi.v10i1.4838",
+    "territory_status": "FCU oficial vinculada por evidência documental",
+    "research_approach": "Não identificada",
+    "research_design": [],
+    "method_evidence": {
+      "status": "not_assessed",
+      "source_url": "",
+      "excerpt": "",
+      "reading_level": ""
+    },
+    "atlas_status": "included",
+    "review_status": "not_formally_screened",
+    "collection": {
+      "cefavela": {
+        "status": "not_assessed",
+        "evidence_url": "",
+        "note": ""
+      }
+    },
+    "in_review_window": true,
+    "validation": {
+      "checked_at": "2026-12-05",
+      "source_url": "https://www.cogitatiopress.com/socialinclusion/article/view/4838",
+      "metadata_api_url": "https://api.crossref.org/works/10.17645/si.v10i1.4838",
+      "reading_level": "Resumo",
+      "method": "Metadados atualizados pela Crossref; elegibilidade, síntese e vínculos aprovados pela curadoria. Não equivale a revisão formal ou segundo revisor independente.",
+      "validated_fields": [
+        "title",
+        "authors",
+        "year",
+        "identifier",
+        "thematic_eligibility",
+        "summary",
+        "territory_evidence"
+      ],
+      "doi_resolution": {
+        "doi": "10.17645/si.v10i1.4838",
+        "returned_doi": "10.17645/si.v10i1.4838",
+        "http_status": 200,
+        "title_similarity": 1.0,
+        "source_url": "https://api.crossref.org/works/10.17645/si.v10i1.4838"
+      },
+      "normalized_source_record_sha256": "59dfc133e77f52f81b19d20c415e82f281a544f8f6ad3f699911c6c865a3b550",
+      "curation_round": "curadoria-20261205-lote30",
+      "source_hashes": [
+        "a9e453dcd912f750407c646997892016eb9c3ee14f75fd0851488e4fe0d5dafd",
+        "ca86e14cec4267b78d11aa9627c4975fe1a337d3a2ddd7777b066586bc60e378",
+        "f60c6948b2e0d8bb1b85bed533017353f82796adb26eb1f8170c264a1585bde1"
+      ],
+      "reading_note": "Resumo e trechos documentados; sem alegação de leitura integral.",
+      "approval": {
+        "kind": "local_curator",
+        "checked_at": "2026-12-05",
+        "method": "Curadoria assistida por IA nesta sessão; sem segundo revisor humano independente."
+      }
+    },
+    "territorial_review": {
+      "round": "curadoria-20261205-lote30",
+      "checked_at": "2026-12-05",
+      "outcome": "documented_associations",
+      "reading_level": "targeted_sections_and_abstract",
+      "source_url": "https://api.crossref.org/works/10.17645%2Fsi.v10i1.4838",
+      "source_sha256": "f60c6948b2e0d8bb1b85bed533017353f82796adb26eb1f8170c264a1585bde1",
+      "mapping_complete": true,
+      "note": "Local pesquisado conferido no resumo e nas fontes indicadas; leitura integral não realizada.",
+      "new_source_consulted": true,
+      "method": "Resumo e trechos documentados; sem alegação de leitura integral.",
+      "supporting_sources": []
+    }
+  },
+  {
     "id": "doi-c3af8a46037fb9a27616",
     "doi": "10.37885/221211278",
     "title": "ANÁLISE DO CASO BRASIL VERSUS FAVELA NOVA BRASÍLIA: A POLÍCIA QUE ESTUPRA MULHERES",
@@ -66577,6 +68696,126 @@
         "supporting_sources": []
       }
     ]
+  },
+  {
+    "id": "doi-82d1609d185e22dee0b6",
+    "doi": "10.1590/tem-1980-542x2022v280105",
+    "title": "No rastro do Museu do Carnaval Tia Dodô da Portela: por uma proposta decolonial",
+    "alternative_titles": [],
+    "authors_full": [
+      "Angélica Ferrarez de Almeida"
+    ],
+    "authors": "Angélica Ferrarez de Almeida",
+    "year": 2022,
+    "url": "https://www.scielo.br/j/tem/a/gYbK8CBgFgPPn8ykhdGv8cL/?lang=pt",
+    "original_url": "https://www.scielo.br/j/tem/a/gYbK8CBgFgPPn8ykhdGv8cL/?lang=pt",
+    "source_url": "https://www.scielo.br/j/tem/a/gYbK8CBgFgPPn8ykhdGv8cL/?lang=pt",
+    "bibliographic_source": "Crossref + fonte conferida pela curadoria",
+    "bibliographic_status": "Conferido na fonte",
+    "publication_type": "Artigo científico",
+    "theme": "Participação e cultura",
+    "themes": [
+      "Participação e cultura"
+    ],
+    "subtheme": "Participação e cultura",
+    "summary": "Analisa o Museu do Carnaval Tia Dodô da Portela e o protagonismo de mulheres negras na preservação de memórias do samba. O trabalho de campo e as entrevistas com moradores situam a investigação no Morro da Providência, Rio de Janeiro. Discute disputas de visibilidade e preservação do acervo e do espaço de memória.",
+    "scope": "FCU específica",
+    "territories": [
+      {
+        "level": "fcu",
+        "evidence_url": "https://www.scielo.br/j/tem/a/gYbK8CBgFgPPn8ykhdGv8cL/?lang=pt&format=pdf",
+        "evidence_excerpt": "entrevistas com alguns moradores do morro da Providência",
+        "evidence_kind": "methods",
+        "note": "PDF, página 8. O trabalho de campo está explicitado na p. 119.",
+        "fcu_id": "33045570056",
+        "municipality_id": "3304557",
+        "uf": "RJ",
+        "name": "Morro da Providência",
+        "match_method": "Correspondência documental aprovada + código oficial IBGE",
+        "cartographic_reference_year": 2022,
+        "linked_at": "2026-12-05"
+      }
+    ],
+    "municipality_ids": [
+      "3304557"
+    ],
+    "fcu_ids": [
+      "33045570056"
+    ],
+    "communities": [
+      "Morro da Providência"
+    ],
+    "related_versions": [],
+    "evidence_url": "https://www.scielo.br/j/tem/a/gYbK8CBgFgPPn8ykhdGv8cL/?lang=pt&format=pdf",
+    "territory_status": "FCU oficial vinculada por evidência documental",
+    "research_approach": "Qualitativa",
+    "research_design": [
+      "Pesquisa de campo e entrevistas"
+    ],
+    "method_evidence": {
+      "status": "confirmed",
+      "source_url": "https://www.scielo.br/j/tem/a/gYbK8CBgFgPPn8ykhdGv8cL/?lang=pt&format=pdf",
+      "excerpt": "Fundamentada em trabalho de campo",
+      "reading_level": "methods"
+    },
+    "atlas_status": "included",
+    "review_status": "not_formally_screened",
+    "collection": {
+      "cefavela": {
+        "status": "not_assessed",
+        "evidence_url": "",
+        "note": ""
+      }
+    },
+    "in_review_window": true,
+    "validation": {
+      "checked_at": "2026-12-05",
+      "source_url": "https://www.scielo.br/j/tem/a/gYbK8CBgFgPPn8ykhdGv8cL/?lang=pt",
+      "metadata_api_url": "https://api.crossref.org/works/10.1590/tem-1980-542x2022v280105",
+      "reading_level": "Métodos",
+      "method": "Metadados atualizados pela Crossref; elegibilidade, síntese e vínculos aprovados pela curadoria. Não equivale a revisão formal ou segundo revisor independente.",
+      "validated_fields": [
+        "title",
+        "authors",
+        "year",
+        "identifier",
+        "thematic_eligibility",
+        "summary",
+        "territory_evidence"
+      ],
+      "doi_resolution": {
+        "doi": "10.1590/tem-1980-542x2022v280105",
+        "returned_doi": "10.1590/tem-1980-542x2022v280105",
+        "http_status": 200,
+        "title_similarity": 1.0,
+        "source_url": "https://api.crossref.org/works/10.1590/tem-1980-542x2022v280105"
+      },
+      "normalized_source_record_sha256": "4731c69e1d61b5112d2ea64a6f137be7bf089d2851ce6fd974b6f549f90a9f8d",
+      "curation_round": "curadoria-20261205-lote30",
+      "source_hashes": [
+        "09bbeddc86f433c37f337bd494a96923bc1dae107a28426a6cf1830629e81f3a",
+        "cb5feb53c3587f9ab2489a0d3ceed624e29fca4f1e154bd4b422941ff8b568e6"
+      ],
+      "reading_note": "Resumo e trechos documentados; sem alegação de leitura integral.",
+      "approval": {
+        "kind": "local_curator",
+        "checked_at": "2026-12-05",
+        "method": "Curadoria assistida por IA nesta sessão; sem segundo revisor humano independente."
+      }
+    },
+    "territorial_review": {
+      "round": "curadoria-20261205-lote30",
+      "checked_at": "2026-12-05",
+      "outcome": "documented_associations",
+      "reading_level": "targeted_sections_and_abstract",
+      "source_url": "https://www.scielo.br/j/tem/a/gYbK8CBgFgPPn8ykhdGv8cL/?lang=pt&format=pdf",
+      "source_sha256": "09bbeddc86f433c37f337bd494a96923bc1dae107a28426a6cf1830629e81f3a",
+      "mapping_complete": true,
+      "note": "Maré aparece na discussão sobre outras experiências museais; não foi tratada como campo desta pesquisa.",
+      "new_source_consulted": true,
+      "method": "Resumo e trechos documentados; sem alegação de leitura integral.",
+      "supporting_sources": []
+    }
   },
   {
     "id": "doi-8231035560a5d2b8ebf0",
@@ -73152,6 +75391,135 @@
     }
   },
   {
+    "id": "doi-d32dec7f62c69ad15310",
+    "doi": "10.11117/rdp.v18i99.5761",
+    "title": "Atuação Policial, Discriminação e Direitos Humanos: Análise dos Julgados da Corte Interamericana de Direitos Humanos",
+    "alternative_titles": [],
+    "authors_full": [
+      "Marina Nogueira de Almeida",
+      "Vanessa Chiari Gonçalves",
+      "Jessica de Jesus Mota"
+    ],
+    "authors": "Marina Nogueira de Almeida; Vanessa Chiari Gonçalves; Jessica de Jesus Mota",
+    "year": 2021,
+    "url": "https://www.portaldeperiodicos.idp.edu.br/direitopublico/article/view/5761",
+    "original_url": "https://www.portaldeperiodicos.idp.edu.br/direitopublico/article/view/5761",
+    "source_url": "https://www.portaldeperiodicos.idp.edu.br/direitopublico/article/view/5761",
+    "bibliographic_source": "Crossref + fonte conferida pela curadoria",
+    "bibliographic_status": "Conferido na fonte",
+    "publication_type": "Artigo científico",
+    "theme": "Políticas públicas e direitos",
+    "themes": [
+      "Políticas públicas e direitos",
+      "Território e sociedade"
+    ],
+    "subtheme": "Políticas públicas e direitos",
+    "summary": "Analisa discriminação e atuação policial a partir de revisão bibliográfica e de três julgados da Corte Interamericana de Direitos Humanos. O caso brasileiro examinado é Favela Nova Brasília; os outros dois ocorreram na Argentina. A associação territorial representa a análise documental desse caso, sem atribuir trabalho de campo aos autores.",
+    "scope": "FCU específica",
+    "territories": [
+      {
+        "level": "fcu",
+        "evidence_url": "https://api.crossref.org/works/10.11117%2Frdp.v18i99.5761",
+        "evidence_excerpt": "execuções ocorridas na Favela Nova Brasília",
+        "evidence_kind": "abstract",
+        "note": "Resumo da publicação. Caso Favela Nova Brasília v. Brasil. Localização no Complexo do Alemão corroborada por documentação pública do CNJ/Corte IDH.",
+        "fcu_id": "33045570195",
+        "municipality_id": "3304557",
+        "uf": "RJ",
+        "name": "Nova Brasília (RA - Alemão)",
+        "match_method": "Correspondência documental aprovada + código oficial IBGE",
+        "cartographic_reference_year": 2022,
+        "linked_at": "2026-12-05"
+      }
+    ],
+    "municipality_ids": [
+      "3304557"
+    ],
+    "fcu_ids": [
+      "33045570195"
+    ],
+    "communities": [
+      "Nova Brasília (RA - Alemão)"
+    ],
+    "related_versions": [],
+    "evidence_url": "https://api.crossref.org/works/10.11117%2Frdp.v18i99.5761",
+    "territory_status": "FCU oficial vinculada por evidência documental",
+    "research_approach": "Qualitativa",
+    "research_design": [
+      "Análise documental de casos judiciais"
+    ],
+    "method_evidence": {
+      "status": "confirmed",
+      "source_url": "https://api.crossref.org/works/10.11117%2Frdp.v18i99.5761",
+      "excerpt": "A pesquisa é de caráter qualitativo",
+      "reading_level": "abstract"
+    },
+    "atlas_status": "included",
+    "review_status": "not_formally_screened",
+    "collection": {
+      "cefavela": {
+        "status": "not_assessed",
+        "evidence_url": "",
+        "note": ""
+      }
+    },
+    "in_review_window": true,
+    "validation": {
+      "checked_at": "2026-12-05",
+      "source_url": "https://www.portaldeperiodicos.idp.edu.br/direitopublico/article/view/5761",
+      "metadata_api_url": "https://api.crossref.org/works/10.11117/rdp.v18i99.5761",
+      "reading_level": "Resumo",
+      "method": "Metadados atualizados pela Crossref; elegibilidade, síntese e vínculos aprovados pela curadoria. Não equivale a revisão formal ou segundo revisor independente.",
+      "validated_fields": [
+        "title",
+        "authors",
+        "year",
+        "identifier",
+        "thematic_eligibility",
+        "summary",
+        "territory_evidence"
+      ],
+      "doi_resolution": {
+        "doi": "10.11117/rdp.v18i99.5761",
+        "returned_doi": "10.11117/rdp.v18i99.5761",
+        "http_status": 200,
+        "title_similarity": 1.0,
+        "source_url": "https://api.crossref.org/works/10.11117/rdp.v18i99.5761"
+      },
+      "normalized_source_record_sha256": "61cf7e1e59ffbf1890d0894aea4a58b879414a33724ec321b857fc22f677669f",
+      "curation_round": "curadoria-20261205-lote30",
+      "source_hashes": [
+        "02ea6a77fb0afc7f05789269cc3bb880f295e3520291681f8f8a7b6199fe8ac4",
+        "f85af62406d209cf26025e7e77f7d86af457fcaef129a18d9f5828cf8f455c1d"
+      ],
+      "reading_note": "Resumo e trechos documentados; sem alegação de leitura integral.",
+      "approval": {
+        "kind": "local_curator",
+        "checked_at": "2026-12-05",
+        "method": "Curadoria assistida por IA nesta sessão; sem segundo revisor humano independente."
+      }
+    },
+    "territorial_review": {
+      "round": "curadoria-20261205-lote30",
+      "checked_at": "2026-12-05",
+      "outcome": "documented_associations",
+      "reading_level": "targeted_sections_and_abstract",
+      "source_url": "https://api.crossref.org/works/10.11117%2Frdp.v18i99.5761",
+      "source_sha256": "02ea6a77fb0afc7f05789269cc3bb880f295e3520291681f8f8a7b6199fe8ac4",
+      "mapping_complete": true,
+      "note": "Nova Brasília foi vinculada à RA Alemão mediante identificação do caso judicial; não ao homônimo em Santa Cruz.",
+      "new_source_consulted": true,
+      "method": "Resumo e trechos documentados; sem alegação de leitura integral.",
+      "supporting_sources": [
+        {
+          "url": "https://www.cnj.jus.br/caso-favela-nova-brasilia-cnj-apresenta-a-corte-idh-balanco-sobre-cumprimento-de-sentenca/",
+          "sha256": "2e83ed72df3d76089e28200c1ab1b7bb52999b6ce9f47ac0bc698812ba1b2d8c",
+          "purpose": "CNJ: localização do caso Nova Brasília no Complexo do Alemão"
+        }
+      ]
+    }
+  },
+  {
     "id": "study-49c8e8b27d384106",
     "title": "Babies and Bandidos: Birth outcomes in pacified favelas of Rio de Janeiro.",
     "authors": "Ildo Lautharte",
@@ -74492,6 +76860,159 @@
       "retrieval_method": "direct_source",
       "note": "As seções territoriais situam a rede e o diagnóstico de abastecimento do CEM em cinco comunidades da Penha; o grupo de alimentação acompanhado inclui depoimento de moradora do Grotão. Grotão da Penha corresponde ao Parque Proletário do Grotão, distinto de Costa Barros. Vila Cruzeiro tem correspondência nominal no mesmo complexo. Estradinha/Favelinha e Nova Jerusalém permanecem sem equivalência segura; Parque Nova Jerusalém do catálogo está em outra área do Rio.",
       "method": "Curadoria assistida por IA; nomes e seções conferidos, sem revisão humana independente.",
+      "supporting_sources": []
+    }
+  },
+  {
+    "id": "doi-1ae481325b42c22df241",
+    "doi": "10.11606/issn.2176-8099.pcso.2021.188462",
+    "title": "Cultura pentecostal em periferias cariocas: grafites e agenciamentos políticos nacionais",
+    "alternative_titles": [],
+    "authors_full": [
+      "Christina Vital da Cunha"
+    ],
+    "authors": "Christina Vital da Cunha",
+    "year": 2021,
+    "url": "https://revistas.usp.br/plural/pt_BR/article/view/188462",
+    "original_url": "https://revistas.usp.br/plural/pt_BR/article/view/188462",
+    "source_url": "https://revistas.usp.br/plural/pt_BR/article/view/188462",
+    "bibliographic_source": "Crossref + fonte conferida pela curadoria",
+    "bibliographic_status": "Conferido na fonte",
+    "publication_type": "Artigo científico",
+    "theme": "Participação e cultura",
+    "themes": [
+      "Participação e cultura"
+    ],
+    "subtheme": "Participação e cultura",
+    "summary": "Discute cultura pentecostal, grafites e práticas políticas em favelas cariocas. Mobiliza entrevistas, observações e pesquisa sobre templos, com ênfase em Acari e comparação com Santa Marta. A nota metodológica também registra experiências de campo em Cantagalo e Pavão-Pavãozinho utilizadas na análise.",
+    "scope": "Múltiplas FCUs",
+    "territories": [
+      {
+        "level": "fcu",
+        "evidence_url": "https://www.revistas.usp.br/plural/article/download/188462/174219",
+        "evidence_excerpt": "no Morro Santa Marta",
+        "evidence_kind": "methods",
+        "note": "PDF, página 4. Etnografia comparativa de 2005–2010 explicitada na p. 83.",
+        "fcu_id": "33045570075",
+        "municipality_id": "3304557",
+        "uf": "RJ",
+        "name": "Morro Santa Marta",
+        "match_method": "Correspondência documental aprovada + código oficial IBGE",
+        "cartographic_reference_year": 2022,
+        "linked_at": "2026-12-05"
+      },
+      {
+        "level": "fcu",
+        "evidence_url": "https://www.revistas.usp.br/plural/article/download/188462/174219",
+        "evidence_excerpt": "favelas como Cantagalo",
+        "evidence_kind": "methods",
+        "note": "PDF, página 4. Nota 10, p. 83: experiência de campo de 2010–2014 utilizada na análise.",
+        "fcu_id": "33045570028",
+        "municipality_id": "3304557",
+        "uf": "RJ",
+        "name": "Morro do Cantagalo",
+        "match_method": "Correspondência documental aprovada + código oficial IBGE",
+        "cartographic_reference_year": 2022,
+        "linked_at": "2026-12-05"
+      },
+      {
+        "level": "fcu",
+        "evidence_url": "https://www.revistas.usp.br/plural/article/download/188462/174219",
+        "evidence_excerpt": "Pavão - -Pavãozinho",
+        "evidence_kind": "methods",
+        "note": "PDF, página 4. Nota 10, p. 83: grafia afetada por quebra de linha na extração do PDF.",
+        "fcu_id": "33045570076",
+        "municipality_id": "3304557",
+        "uf": "RJ",
+        "name": "Pavão-Pavãozinho",
+        "match_method": "Correspondência documental aprovada + código oficial IBGE",
+        "cartographic_reference_year": 2022,
+        "linked_at": "2026-12-05"
+      }
+    ],
+    "municipality_ids": [
+      "3304557"
+    ],
+    "fcu_ids": [
+      "33045570028",
+      "33045570075",
+      "33045570076"
+    ],
+    "communities": [
+      "Morro Santa Marta",
+      "Morro do Cantagalo",
+      "Pavão-Pavãozinho",
+      "Acari"
+    ],
+    "related_versions": [],
+    "evidence_url": "https://www.revistas.usp.br/plural/article/download/188462/174219",
+    "territory_status": "FCU oficial vinculada por evidência documental",
+    "research_approach": "Qualitativa",
+    "research_design": [
+      "Etnografia"
+    ],
+    "method_evidence": {
+      "status": "confirmed",
+      "source_url": "https://www.revistas.usp.br/plural/article/download/188462/174219",
+      "excerpt": "etnografia realizada de modo intermitente",
+      "reading_level": "methods"
+    },
+    "atlas_status": "included",
+    "review_status": "not_formally_screened",
+    "collection": {
+      "cefavela": {
+        "status": "not_assessed",
+        "evidence_url": "",
+        "note": ""
+      }
+    },
+    "in_review_window": true,
+    "validation": {
+      "checked_at": "2026-12-05",
+      "source_url": "https://revistas.usp.br/plural/pt_BR/article/view/188462",
+      "metadata_api_url": "https://api.crossref.org/works/10.11606/issn.2176-8099.pcso.2021.188462",
+      "reading_level": "Métodos",
+      "method": "Metadados atualizados pela Crossref; elegibilidade, síntese e vínculos aprovados pela curadoria. Não equivale a revisão formal ou segundo revisor independente.",
+      "validated_fields": [
+        "title",
+        "authors",
+        "year",
+        "identifier",
+        "thematic_eligibility",
+        "summary",
+        "territory_evidence"
+      ],
+      "doi_resolution": {
+        "doi": "10.11606/issn.2176-8099.pcso.2021.188462",
+        "returned_doi": "10.11606/issn.2176-8099.pcso.2021.188462",
+        "http_status": 200,
+        "title_similarity": 1.0,
+        "source_url": "https://api.crossref.org/works/10.11606/issn.2176-8099.pcso.2021.188462"
+      },
+      "normalized_source_record_sha256": "b6681b84f27c1f0bc5a73ec04971352cdebaba6c5f4ebe42ffc67f4a4ac9ace1",
+      "curation_round": "curadoria-20261205-lote30",
+      "source_hashes": [
+        "52b0912d82f1ab9233af76aacf27b55203fd7399060ebb5a2b12c1825157ad59",
+        "5c4634a24dd9c2df697ea62313d6ddca2449cf561bb2072f301610db6366aac2"
+      ],
+      "reading_note": "Resumo e trechos documentados; sem alegação de leitura integral.",
+      "approval": {
+        "kind": "local_curator",
+        "checked_at": "2026-12-05",
+        "method": "Curadoria assistida por IA nesta sessão; sem segundo revisor humano independente."
+      }
+    },
+    "territorial_review": {
+      "round": "curadoria-20261205-lote30",
+      "checked_at": "2026-12-05",
+      "outcome": "documented_associations",
+      "reading_level": "targeted_sections_and_abstract",
+      "source_url": "https://www.revistas.usp.br/plural/article/download/188462/174219",
+      "source_sha256": "52b0912d82f1ab9233af76aacf27b55203fd7399060ebb5a2b12c1825157ad59",
+      "mapping_complete": false,
+      "note": "Três FCUs vinculadas. Acari permanece como nome documental sem polígono: a fonte não permite escolher entre as unidades do catálogo ou assumir todo o complexo.",
+      "new_source_consulted": true,
+      "method": "Resumo e trechos documentados; sem alegação de leitura integral.",
       "supporting_sources": []
     }
   },
@@ -124242,6 +126763,137 @@
     }
   },
   {
+    "id": "doi-607d5d36635702429ab9",
+    "doi": "10.1590/0034-7167-2017-0595",
+    "title": "The production of care in the routine of Family Health Teams",
+    "alternative_titles": [],
+    "authors_full": [
+      "Regina Cavalcante Agonigi",
+      "Simone Mendes Carvalho",
+      "Mary Ann Menezes Freire",
+      "Lucas Fernandes Gonçalves"
+    ],
+    "authors": "Regina Cavalcante Agonigi; Simone Mendes Carvalho; Mary Ann Menezes Freire; Lucas Fernandes Gonçalves",
+    "year": 2018,
+    "url": "https://www.scielo.br/j/reben/a/3dvYm9xZZ5jRZsx8gwQtqsK/?lang=en",
+    "original_url": "https://www.scielo.br/j/reben/a/3dvYm9xZZ5jRZsx8gwQtqsK/?lang=en",
+    "source_url": "https://www.scielo.br/j/reben/a/3dvYm9xZZ5jRZsx8gwQtqsK/?lang=en",
+    "bibliographic_source": "Crossref + fonte conferida pela curadoria",
+    "bibliographic_status": "Conferido na fonte",
+    "publication_type": "Artigo científico",
+    "theme": "Saúde e bem-estar",
+    "themes": [
+      "Saúde e bem-estar"
+    ],
+    "subtheme": "Saúde e bem-estar",
+    "summary": "Investiga fatores que interferem na produção do cuidado por equipes de Saúde da Família na Rocinha. A pesquisa qualitativa organiza os dados em uma rede temática que inclui estrutura dos serviços, protocolos, organização das equipes e demandas de gestão. Discute os desafios de atender um território com desigualdades sociais para além dos procedimentos padronizados.",
+    "scope": "FCU específica",
+    "territories": [
+      {
+        "level": "fcu",
+        "evidence_url": "https://api.crossref.org/works/10.1590%2F0034-7167-2017-0595",
+        "evidence_excerpt": "health units of Rocinha",
+        "evidence_kind": "abstract",
+        "note": "Resumo da publicação. Unidades da Estratégia Saúde da Família no território, conforme resumo.",
+        "fcu_id": "33045570053",
+        "municipality_id": "3304557",
+        "uf": "RJ",
+        "name": "Rocinha",
+        "match_method": "Correspondência documental aprovada + código oficial IBGE",
+        "cartographic_reference_year": 2022,
+        "linked_at": "2026-12-05"
+      }
+    ],
+    "municipality_ids": [
+      "3304557"
+    ],
+    "fcu_ids": [
+      "33045570053"
+    ],
+    "communities": [
+      "Rocinha"
+    ],
+    "related_versions": [
+      "10.6084/m9.figshare.7451642"
+    ],
+    "evidence_url": "https://api.crossref.org/works/10.1590%2F0034-7167-2017-0595",
+    "territory_status": "FCU oficial vinculada por evidência documental",
+    "research_approach": "Qualitativa",
+    "research_design": [
+      "Pesquisa qualitativa com análise temática"
+    ],
+    "method_evidence": {
+      "status": "confirmed",
+      "source_url": "https://api.crossref.org/works/10.1590%2F0034-7167-2017-0595",
+      "excerpt": "Qualitative research carried out with Family Health Strategy",
+      "reading_level": "abstract"
+    },
+    "atlas_status": "included",
+    "review_status": "not_formally_screened",
+    "collection": {
+      "cefavela": {
+        "status": "not_assessed",
+        "evidence_url": "",
+        "note": ""
+      }
+    },
+    "in_review_window": true,
+    "validation": {
+      "checked_at": "2026-12-05",
+      "source_url": "https://www.scielo.br/j/reben/a/3dvYm9xZZ5jRZsx8gwQtqsK/?lang=en",
+      "metadata_api_url": "https://api.crossref.org/works/10.1590/0034-7167-2017-0595",
+      "reading_level": "Resumo",
+      "method": "Metadados atualizados pela Crossref; elegibilidade, síntese e vínculos aprovados pela curadoria. Não equivale a revisão formal ou segundo revisor independente.",
+      "validated_fields": [
+        "title",
+        "authors",
+        "year",
+        "identifier",
+        "thematic_eligibility",
+        "summary",
+        "territory_evidence"
+      ],
+      "doi_resolution": {
+        "doi": "10.1590/0034-7167-2017-0595",
+        "returned_doi": "10.1590/0034-7167-2017-0595",
+        "http_status": 200,
+        "title_similarity": 1.0,
+        "source_url": "https://api.crossref.org/works/10.1590/0034-7167-2017-0595"
+      },
+      "normalized_source_record_sha256": "679e7bfa07a26a429f13b2ddcb2c7370474ecbe673030d1a72131c28211156d9",
+      "version_review": {
+        "status": "related_version",
+        "note": "O registro DataCite/figshare declara IsSupplementTo para este DOI. Mantido apenas o artigo como referência do estudo; o material associado não é uma segunda publicação independente.",
+        "evidence_url": "https://api.crossref.org/works/10.1590%2F0034-7167-2017-0595"
+      },
+      "curation_round": "curadoria-20261205-lote30",
+      "source_hashes": [
+        "7e83cc083554ae5a1562c4d911ecfdae2071170959ed1d84bd6d393bcedf9df8",
+        "94550912214346a6c2248a25212c8990878c06d08cc29c83626899f6759a6073",
+        "af0135d9c244ca0cf9687e2e8ea1301372941d2210ae74a71e5634a77a36a961"
+      ],
+      "reading_note": "Resumo e trechos documentados; sem alegação de leitura integral.",
+      "approval": {
+        "kind": "local_curator",
+        "checked_at": "2026-12-05",
+        "method": "Curadoria assistida por IA nesta sessão; sem segundo revisor humano independente."
+      }
+    },
+    "territorial_review": {
+      "round": "curadoria-20261205-lote30",
+      "checked_at": "2026-12-05",
+      "outcome": "documented_associations",
+      "reading_level": "targeted_sections_and_abstract",
+      "source_url": "https://api.crossref.org/works/10.1590%2F0034-7167-2017-0595",
+      "source_sha256": "7e83cc083554ae5a1562c4d911ecfdae2071170959ed1d84bd6d393bcedf9df8",
+      "mapping_complete": true,
+      "note": "O registro de título igual no figshare foi reconhecido como suplemento pelo relacionamento do registrador, sem segunda inclusão.",
+      "new_source_consulted": true,
+      "method": "Resumo e trechos documentados; sem alegação de leitura integral.",
+      "supporting_sources": []
+    }
+  },
+  {
     "id": "doi-03422cbcecd48cd021d2",
     "doi": "10.1016/j.habitatint.2018.02.002",
     "title": "The similar size of slums",
@@ -128214,6 +130866,129 @@
     ]
   },
   {
+    "id": "doi-9cb18fc7a314dbcb5d96",
+    "doi": "10.14393/rcg186312",
+    "title": "CIDADE E FAVELA: TRANSESCALARIDADE DAS DISPARIDADES SOCIAIS?",
+    "alternative_titles": [],
+    "authors_full": [
+      "Camila Lima e Silva De Carvalho"
+    ],
+    "authors": "Camila Lima e Silva De Carvalho",
+    "year": 2017,
+    "url": "https://seer.ufu.br/index.php/caminhosdegeografia/article/view/37745",
+    "original_url": "https://seer.ufu.br/index.php/caminhosdegeografia/article/view/37745",
+    "source_url": "https://seer.ufu.br/index.php/caminhosdegeografia/article/view/37745",
+    "bibliographic_source": "Crossref + fonte conferida pela curadoria",
+    "bibliographic_status": "Conferido na fonte",
+    "publication_type": "Artigo científico",
+    "theme": "Território e sociedade",
+    "themes": [
+      "Território e sociedade",
+      "Cartografia e métodos"
+    ],
+    "subtheme": "Território e sociedade",
+    "summary": "Compara desigualdades internas da Rocinha e do Complexo do Alemão usando dados dos setores censitários de 2010 e o índice de Moran. Analisa agrupamentos de renda e variáveis sociais e de infraestrutura, argumentando que a heterogeneidade observada na cidade também aparece nos recortes estudados. Os limites de bairro utilizados não foram equiparados automaticamente a todas as FCUs atuais.",
+    "scope": "Municipal",
+    "territories": [
+      {
+        "level": "fcu",
+        "evidence_url": "https://api.crossref.org/works/10.14393%2Frcg186312",
+        "evidence_excerpt": "Complexo do Alemão e da Rocinha",
+        "evidence_kind": "abstract",
+        "note": "Resumo da publicação. A seção de dados esclarece que o recorte usa bairros e setores de 2010.",
+        "fcu_id": "33045570053",
+        "municipality_id": "3304557",
+        "uf": "RJ",
+        "name": "Rocinha",
+        "match_method": "Correspondência documental aprovada + código oficial IBGE",
+        "cartographic_reference_year": 2022,
+        "linked_at": "2026-12-05"
+      }
+    ],
+    "municipality_ids": [
+      "3304557"
+    ],
+    "fcu_ids": [
+      "33045570053"
+    ],
+    "communities": [
+      "Rocinha",
+      "Complexo do Alemão"
+    ],
+    "related_versions": [],
+    "evidence_url": "https://api.crossref.org/works/10.14393%2Frcg186312",
+    "territory_status": "FCU oficial vinculada por evidência documental",
+    "research_approach": "Quantitativa",
+    "research_design": [
+      "Análise espacial de dados censitários"
+    ],
+    "method_evidence": {
+      "status": "confirmed",
+      "source_url": "https://api.crossref.org/works/10.14393%2Frcg186312",
+      "excerpt": "aplicamos o índice de Moran",
+      "reading_level": "abstract"
+    },
+    "atlas_status": "included",
+    "review_status": "not_formally_screened",
+    "collection": {
+      "cefavela": {
+        "status": "not_assessed",
+        "evidence_url": "",
+        "note": ""
+      }
+    },
+    "in_review_window": true,
+    "validation": {
+      "checked_at": "2026-12-05",
+      "source_url": "https://seer.ufu.br/index.php/caminhosdegeografia/article/view/37745",
+      "metadata_api_url": "https://api.crossref.org/works/10.14393/rcg186312",
+      "reading_level": "Resumo",
+      "method": "Metadados atualizados pela Crossref; elegibilidade, síntese e vínculos aprovados pela curadoria. Não equivale a revisão formal ou segundo revisor independente.",
+      "validated_fields": [
+        "title",
+        "authors",
+        "year",
+        "identifier",
+        "thematic_eligibility",
+        "summary",
+        "territory_evidence"
+      ],
+      "doi_resolution": {
+        "doi": "10.14393/rcg186312",
+        "returned_doi": "10.14393/rcg186312",
+        "http_status": 200,
+        "title_similarity": 1.0,
+        "source_url": "https://api.crossref.org/works/10.14393/rcg186312"
+      },
+      "normalized_source_record_sha256": "62361bc17886f97f508f2d8eee5bfb361ca7f65b1aa5fead7af4abce321faf7d",
+      "curation_round": "curadoria-20261205-lote30",
+      "source_hashes": [
+        "0d4a139dfaa6ab4e4fb98576e0f98576fd26588b67f93fd531e387adc250641a",
+        "34edcb95a8c81fae1ea03100bb2cd680b6b492315b2670bd215d19b23ab477d8",
+        "4f856325408644f5b5bf88fb05addca7ae9df7336b1f95d7614014232f4947d9"
+      ],
+      "reading_note": "Resumo e trechos documentados; sem alegação de leitura integral.",
+      "approval": {
+        "kind": "local_curator",
+        "checked_at": "2026-12-05",
+        "method": "Curadoria assistida por IA nesta sessão; sem segundo revisor humano independente."
+      }
+    },
+    "territorial_review": {
+      "round": "curadoria-20261205-lote30",
+      "checked_at": "2026-12-05",
+      "outcome": "documented_associations",
+      "reading_level": "targeted_sections_and_abstract",
+      "source_url": "https://api.crossref.org/works/10.14393%2Frcg186312",
+      "source_sha256": "4f856325408644f5b5bf88fb05addca7ae9df7336b1f95d7614014232f4947d9",
+      "mapping_complete": false,
+      "note": "Rocinha vinculada nominalmente. O Complexo do Alemão não foi reduzido ao Morro do Alemão nem expandido para suas FCUs componentes sem comprovação do recorte de 2010.",
+      "new_source_consulted": true,
+      "method": "Resumo e trechos documentados; sem alegação de leitura integral.",
+      "supporting_sources": []
+    }
+  },
+  {
     "id": "doi-458d7b148f728a83b329",
     "doi": "10.22409/geographia2016.v18i38.a13771",
     "title": "CONSUMO DE ENERGIA ELÉTRICA NAS FAVELAS E A TRANSFORMAÇÃO DE “CONSUMIDORES EM CLIENTES”",
@@ -131969,6 +134744,136 @@
         "supporting_sources": []
       }
     ]
+  },
+  {
+    "id": "doi-94c263dac841368aef49",
+    "doi": "10.1590/1809-43412017v14n3p091",
+    "title": "NOTES ON THE POLICE PRESENCE IN THE URBAN PERIPHERY OF SALVADOR",
+    "alternative_titles": [],
+    "authors_full": [
+      "Hildon Oliveira Santiago Carade"
+    ],
+    "authors": "Hildon Oliveira Santiago Carade",
+    "year": 2017,
+    "url": "https://www.scielo.br/j/vb/a/vYBzcLsrQcj64btwDNf3WcR/?lang=en",
+    "original_url": "https://www.scielo.br/j/vb/a/vYBzcLsrQcj64btwDNf3WcR/?lang=en",
+    "source_url": "https://www.scielo.br/j/vb/a/vYBzcLsrQcj64btwDNf3WcR/?lang=en",
+    "bibliographic_source": "Crossref + fonte conferida pela curadoria",
+    "bibliographic_status": "Conferido na fonte",
+    "publication_type": "Artigo científico",
+    "theme": "Políticas públicas e direitos",
+    "themes": [
+      "Políticas públicas e direitos"
+    ],
+    "subtheme": "Políticas públicas e direitos",
+    "summary": "Examina a implantação de uma Base Comunitária de Segurança em Calabar, Salvador. A análise articula experiências de campo, entrevistas com policiais e relatos de moradores sobre policiamento e vida comunitária. O autor discute como os policiais concebem sua presença e a relação com o território.",
+    "scope": "FCU específica",
+    "territories": [
+      {
+        "level": "fcu",
+        "evidence_url": "https://api.crossref.org/works/10.1590%2F1809-43412017v14n3p091",
+        "evidence_excerpt": "in Calabar, a favela",
+        "evidence_kind": "abstract",
+        "note": "Resumo da publicação. O resumo situa o estudo em Salvador, Bahia.",
+        "fcu_id": "29274080339",
+        "municipality_id": "2927408",
+        "uf": "BA",
+        "name": "Calabar",
+        "match_method": "Correspondência documental aprovada + código oficial IBGE",
+        "cartographic_reference_year": 2022,
+        "linked_at": "2026-12-05"
+      }
+    ],
+    "municipality_ids": [
+      "2927408"
+    ],
+    "fcu_ids": [
+      "29274080339"
+    ],
+    "communities": [
+      "Calabar"
+    ],
+    "related_versions": [],
+    "evidence_url": "https://api.crossref.org/works/10.1590%2F1809-43412017v14n3p091",
+    "territory_status": "FCU oficial vinculada por evidência documental",
+    "research_approach": "Qualitativa",
+    "research_design": [
+      "Pesquisa de campo com entrevistas"
+    ],
+    "method_evidence": {
+      "status": "confirmed",
+      "source_url": "https://www.scielo.br/pdf/vb/v14n3/1809-4341-vb-14-03-e143091.pdf",
+      "excerpt": "four police officers whom I had the opportunity to interview",
+      "reading_level": "methods"
+    },
+    "atlas_status": "included",
+    "review_status": "not_formally_screened",
+    "collection": {
+      "cefavela": {
+        "status": "not_assessed",
+        "evidence_url": "",
+        "note": ""
+      }
+    },
+    "in_review_window": true,
+    "validation": {
+      "checked_at": "2026-12-05",
+      "source_url": "https://www.scielo.br/j/vb/a/vYBzcLsrQcj64btwDNf3WcR/?lang=en",
+      "metadata_api_url": "https://api.crossref.org/works/10.1590/1809-43412017v14n3p091",
+      "reading_level": "Métodos",
+      "method": "Metadados atualizados pela Crossref; elegibilidade, síntese e vínculos aprovados pela curadoria. Não equivale a revisão formal ou segundo revisor independente.",
+      "validated_fields": [
+        "title",
+        "authors",
+        "year",
+        "identifier",
+        "thematic_eligibility",
+        "summary",
+        "territory_evidence"
+      ],
+      "doi_resolution": {
+        "doi": "10.1590/1809-43412017v14n3p091",
+        "returned_doi": "10.1590/1809-43412017v14n3p091",
+        "http_status": 200,
+        "title_similarity": 1.0,
+        "source_url": "https://api.crossref.org/works/10.1590/1809-43412017v14n3p091"
+      },
+      "normalized_source_record_sha256": "4db0394a63af31796e5502f90530c57bc42ca6a39561041361380959b6edb780",
+      "curation_round": "curadoria-20261205-lote30",
+      "source_hashes": [
+        "32cdd81f8e6bfde5dc6ed92253908bf320c80feb023909d7fc60cb14c20d2acc",
+        "ba303aab54b947fb2b45cbf204b21b9abc571af849d67213d7a7a737e7d9f23d"
+      ],
+      "reading_note": "Resumo e trechos documentados; sem alegação de leitura integral.",
+      "approval": {
+        "kind": "local_curator",
+        "checked_at": "2026-12-05",
+        "method": "Curadoria assistida por IA nesta sessão; sem segundo revisor humano independente."
+      },
+      "bibliographic_corrections": [
+        {
+          "from": 2018,
+          "to": 2017,
+          "source_url": "https://www.scielo.br/j/vb/a/vYBzcLsrQcj64btwDNf3WcR/?lang=en",
+          "note": "Ano editorial 2017, volume 14(3), confirmado na página SciELO. Disponibilização online em abril de 2018 registrada na Crossref.",
+          "field": "year",
+          "checked_at": "2026-12-05"
+        }
+      ]
+    },
+    "territorial_review": {
+      "round": "curadoria-20261205-lote30",
+      "checked_at": "2026-12-05",
+      "outcome": "documented_associations",
+      "reading_level": "targeted_sections_and_abstract",
+      "source_url": "https://api.crossref.org/works/10.1590%2F1809-43412017v14n3p091",
+      "source_sha256": "32cdd81f8e6bfde5dc6ed92253908bf320c80feb023909d7fc60cb14c20d2acc",
+      "mapping_complete": true,
+      "note": "Adotado o ano editorial 2017; a data online de 2018 foi preservada na validação. A menção a Santa Marta refere-se a trabalho de outros autores e não gerou vínculo nesta ficha.",
+      "new_source_consulted": true,
+      "method": "Resumo e trechos documentados; sem alegação de leitura integral.",
+      "supporting_sources": []
+    }
   },
   {
     "id": "doi-561c621dd2a888f236b6",

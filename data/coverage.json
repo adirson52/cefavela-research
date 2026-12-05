@@ -1,35 +1,35 @@
 {
   "checked_at": "2026-12-05",
-  "validated_studies": 1034,
+  "validated_studies": 1054,
   "municipalities_linked": 74,
-  "fcus_linked": 306,
-  "study_fcu_links": 850,
-  "studies_with_fcu": 448,
+  "fcus_linked": 309,
+  "study_fcu_links": 880,
+  "studies_with_fcu": 466,
   "themes": {
-    "Ambiente e riscos": 53,
-    "Cartografia e métodos": 85,
-    "Educação e juventude": 51,
+    "Ambiente e riscos": 54,
+    "Cartografia e métodos": 86,
+    "Educação e juventude": 55,
     "Mobilidade e acessibilidade": 15,
-    "Participação e cultura": 171,
-    "Políticas públicas e direitos": 164,
-    "Saneamento e infraestrutura": 55,
-    "Saúde e bem-estar": 146,
-    "Território e sociedade": 95,
-    "Trabalho e economia": 75,
-    "Urbanização e habitação": 124
+    "Participação e cultura": 174,
+    "Políticas públicas e direitos": 168,
+    "Saneamento e infraestrutura": 56,
+    "Saúde e bem-estar": 147,
+    "Território e sociedade": 96,
+    "Trabalho e economia": 76,
+    "Urbanização e habitação": 127
   },
   "scopes": {
     "Abrangência indeterminada": 72,
     "Estadual": 19,
-    "FCU específica": 239,
+    "FCU específica": 252,
     "Metropolitana": 19,
-    "Municipal": 540,
-    "Múltiplas FCUs": 41,
+    "Municipal": 543,
+    "Múltiplas FCUs": 45,
     "Nacional": 93,
     "Regional": 11
   },
   "publication_types": {
-    "Artigo científico": 856,
+    "Artigo científico": 874,
     "Artigo de dados": 1,
     "Capítulo de livro": 61,
     "Dissertação": 8,
@@ -38,13 +38,13 @@
     "Livro": 4,
     "Monografia": 4,
     "Nota de pesquisa": 1,
-    "Preprint": 19,
+    "Preprint": 20,
     "Protocolo de estudo": 1,
     "Publicação científica": 7,
     "Relato de experiência": 2,
     "Relatório": 1,
     "Revisão": 3,
-    "Trabalho em anais": 63,
+    "Trabalho em anais": 64,
     "Verbete": 1
   },
   "cartography": {
@@ -53,24 +53,24 @@
     "fcus": 14511,
     "reference_year": 2022
   },
-  "studies_sha256": "fd641bc34ed75ec1018024a9ae749e457b7913f4617e148b82e0180cb4b6386d",
+  "studies_sha256": "bfeb14aff42a08b4d8e20c47d0bad475b0fa8e6dc2204b132b77320b432805ac",
   "limitations": [
     "Acervo exploratório, sem pretensão de revisão sistemática exaustiva.",
     "Associações nominais sem correspondência oficial inequívoca ficam no nível territorial comprovado.",
     "Polígono de referência 2022 não é delimitação da amostra ou garantia de estabilidade histórica."
   ],
   "research_approaches": {
-    "Métodos mistos": 29,
-    "Não identificada": 311,
+    "Métodos mistos": 31,
+    "Não identificada": 316,
     "Não se aplica": 66,
-    "Qualitativa": 447,
-    "Quantitativa": 181
+    "Qualitativa": 457,
+    "Quantitativa": 184
   },
   "review_window": {
     "from_year": 2017,
     "through_year": 2026,
     "current_year_partial": true,
-    "studies": 1007
+    "studies": 1027
   },
   "cefavela_confirmed": 1
 }

@@ -31,7 +31,8 @@ try{
   const followup=await(await page.request.get(base+'data/municipal-followup.json')).json();
   const discovery=await(await page.request.get(base+'data/discovery-status.json')).json();
   assert.equal(followup.summary.valid_decisions,462);
-  assert.equal(discovery.individually_screened_unique,1489);
+  assert.ok(discovery.individually_screened_unique>=1489);
+  assert.equal(discovery.published_studies,studies.length);
   const multi=followup.decisions.filter(d=>d.added_fcu_ids.length>1).sort((a,b)=>b.added_fcu_ids.length-a.added_fcu_ids.length)[0];
   assert.ok(multi,'Esta edição deve conter ao menos um novo estudo com múltiplas FCUs comprovadas');
   const study=studies.find(s=>s.id===multi.id);
