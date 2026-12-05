@@ -1,0 +1,227 @@
+{
+  "round": "curadoria-marco1500-20261205",
+  "checked_at": "2026-12-05",
+  "candidates_examined": 4,
+  "new_inclusions": 4,
+  "remaining_in_batch": 0,
+  "revisited_expansion_decisions": 3,
+  "bibliographic_corrections_existing": [],
+  "new_study_fcu_links": 4,
+  "new_fcu_ids": [],
+  "studies_before": 1083,
+  "studies_after": 1087,
+  "studies_with_multiple_fcus": 134,
+  "coverage": {
+    "checked_at": "2026-12-05",
+    "validated_studies": 1087,
+    "municipalities_linked": 75,
+    "fcus_linked": 330,
+    "study_fcu_links": 934,
+    "studies_with_fcu": 491,
+    "themes": {
+      "Ambiente e riscos": 55,
+      "Cartografia e métodos": 86,
+      "Educação e juventude": 57,
+      "Mobilidade e acessibilidade": 15,
+      "Participação e cultura": 179,
+      "Políticas públicas e direitos": 171,
+      "Saneamento e infraestrutura": 59,
+      "Saúde e bem-estar": 154,
+      "Território e sociedade": 98,
+      "Trabalho e economia": 78,
+      "Urbanização e habitação": 135
+    },
+    "scopes": {
+      "Abrangência indeterminada": 72,
+      "Estadual": 19,
+      "FCU específica": 261,
+      "Metropolitana": 19,
+      "Municipal": 555,
+      "Múltiplas FCUs": 56,
+      "Nacional": 94,
+      "Regional": 11
+    },
+    "publication_types": {
+      "Artigo científico": 903,
+      "Artigo de dados": 1,
+      "Capítulo de livro": 61,
+      "Dissertação": 11,
+      "Ensaio": 1,
+      "Entrevista": 1,
+      "Livro": 4,
+      "Monografia": 4,
+      "Nota de pesquisa": 1,
+      "Preprint": 20,
+      "Protocolo de estudo": 1,
+      "Publicação científica": 7,
+      "Relato de experiência": 2,
+      "Relatório": 1,
+      "Revisão": 3,
+      "Tese": 1,
+      "Trabalho em anais": 64,
+      "Verbete": 1
+    },
+    "cartography": {
+      "states": 27,
+      "municipalities": 5570,
+      "fcus": 14511,
+      "reference_year": 2022
+    },
+    "studies_sha256": "d245aeb01c47007d98428eb114847670d3199e99aec65e33d0795a7df0769789",
+    "limitations": [
+      "Acervo exploratório, sem pretensão de revisão sistemática exaustiva.",
+      "Associações nominais sem correspondência oficial inequívoca ficam no nível territorial comprovado.",
+      "Polígono de referência 2022 não é delimitação da amostra ou garantia de estabilidade histórica."
+    ],
+    "research_approaches": {
+      "Métodos mistos": 32,
+      "Não identificada": 324,
+      "Não se aplica": 67,
+      "Qualitativa": 475,
+      "Quantitativa": 189
+    },
+    "review_window": {
+      "from_year": 2017,
+      "through_year": 2026,
+      "current_year_partial": true,
+      "studies": 1060
+    },
+    "cefavela_confirmed": 1
+  },
+  "discovery": {
+    "checked_at": "2026-12-05",
+    "operational_candidates": 15739,
+    "prior_screening_unique": 205,
+    "expansion_decisions": 1341,
+    "overlapping_decisions": 3,
+    "overlap_keys": [
+      "10.22478/ufpb.1981-0695.2017v12n1.34516",
+      "10.33448/rsd-v12i14.44488",
+      "10.33675/amst/2022/2/7"
+    ],
+    "individually_screened_unique": 1543,
+    "not_individually_screened": 14196,
+    "screened_percent": 9.8,
+    "latest_outcomes": {
+      "included": 1087,
+      "pending_source_or_identifier": 93,
+      "excluded": 177,
+      "held_validation": 186
+    },
+    "published_studies": 1087,
+    "formal_review_complete": false,
+    "note": "Decisões incluem fichas ainda pendentes. Extração automática não equivale a leitura individual nem validação científica; não se afirma exaustividade.",
+    "source_files": [
+      {
+        "path": "dados/atlas_v2/candidate_pool.json",
+        "sha256": "f96c7f3a54c88febe6275b34ee5259713f9a3db8c3ed93b926ef14cd3913c77f"
+      },
+      {
+        "path": "dados/atlas_v2/screening_decisions.json",
+        "sha256": "8988f8192f00264173d67867102dc5d00f3613d2bcca7dba1c5346f4af0d9abb"
+      },
+      {
+        "path": "dados/atlas_v2/pending_candidates.json",
+        "sha256": "f176f77913d3bc3055fc88b441b2934077c0890710bfa608497e8d90d44864dd"
+      },
+      {
+        "path": "dashboard/data/expansion-decisions.json",
+        "sha256": "494bdc9615d056639dbcce5c627054fd4bd885e252a18403fb6744d1061a5086"
+      }
+    ]
+  },
+  "decisions": [
+    {
+      "doi": "10.17771/pucrio.acad.29972",
+      "decision": "include",
+      "outcome": "ready",
+      "reason": "Campo e participantes comprovados nas pp.21–24. Nomes de outras favelas no histórico de urbanização não integram automaticamente o campo.",
+      "metadata_source": "https://api.crossref.org/works/10.17771%2Fpucrio.acad.29972",
+      "curation_round": "curadoria-marco1500-20261205",
+      "checked_at": "2026-12-05",
+      "review_history": [
+        {
+          "doi": "10.17771/pucrio.acad.29972",
+          "decision": "pending",
+          "outcome": "held",
+          "reason": "Dissertação de 2017 identificada na folha de rosto; Crossref não deposita ano. Falta completar a ficha e registrar a exceção documental sem usar a data técnica de criação do DOI.",
+          "metadata_source": "https://api.crossref.org/works/10.17771%2Fpucrio.acad.29972",
+          "curation_round": "curadoria-20261205-lote30",
+          "checked_at": "2026-12-05"
+        }
+      ],
+      "title": "A PARTICIPAÇÃO DOS FAVELADOS EM PROJETOS DE (RE)URBANIZAÇÃO: O CASO DO PAC NO PAVÃO-PAVÃOZINHO-CANTAGALO",
+      "fcu_ids": [
+        "33045570028",
+        "33045570076"
+      ],
+      "reading_scope": "PDF pp.1,3,7–10,20–25. Abordagem não classificada automaticamente como mista pela presença de questionários. Leitura de seções selecionadas assistida por IA; sem declaração de leitura integral ou segundo revisor humano."
+    },
+    {
+      "doi": "10.17771/pucrio.acad.53495",
+      "decision": "include",
+      "outcome": "ready",
+      "reason": "Rocinha é o campo brasileiro; Siloé é preservado na síntese e nos nomes, sem código IBGE fictício. O trabalho amplia a pesquisa anterior de mestrado, não é automaticamente a mesma versão.",
+      "metadata_source": "https://api.crossref.org/works/10.17771%2Fpucrio.acad.53495",
+      "curation_round": "curadoria-marco1500-20261205",
+      "checked_at": "2026-12-05",
+      "review_history": [
+        {
+          "doi": "10.17771/pucrio.acad.53495",
+          "decision": "include",
+          "outcome": "held",
+          "reason": "Tese compara gestão de resíduos da Rocinha e de Siloé em Cali, com trabalho de campo nas duas áreas.",
+          "validation_issue": "Registrador exige conferência: {'http_status': 200, 'metadata_error': 'Crossref sem título, autoria completa ou ano válido; exige conferência editorial', 'title_similarity': 1.0}"
+        }
+      ],
+      "title": "ENTRE A ROCINHA NO BRASIL E SILOÉ NA COLÔMBIA, QUAIS SÃO AS SIMILARIDADES?: ESTUDO COMPARATIVO DO PROCESSO DE DESTINAÇÃO DOS RESÍDUOS SÓLIDOS GERADOS NOS DOIS LÓCUS E SUAS FORMAS DE TRATAMENTO",
+      "fcu_ids": [
+        "33045570053"
+      ],
+      "reading_scope": "PDF pp.1,3,7–10,24–26. Comparação internacional elegível pelo campo brasileiro. Leitura de seções selecionadas assistida por IA; sem declaração de leitura integral ou segundo revisor humano."
+    },
+    {
+      "doi": "10.17771/pucrio.acad.64291",
+      "decision": "include",
+      "outcome": "ready",
+      "reason": "O campo é Rio das Pedras. Referências a coletivos de outras favelas são exemplos de comunicação e não amostra. Areal é indicado como região interna, sem identificação de FCU adicional.",
+      "metadata_source": "https://api.crossref.org/works/10.17771%2Fpucrio.acad.64291",
+      "curation_round": "curadoria-marco1500-20261205",
+      "checked_at": "2026-12-05",
+      "review_history": [
+        {
+          "doi": "10.17771/pucrio.acad.64291",
+          "decision": "pending",
+          "outcome": "held",
+          "reason": "Dissertação de 2023 identificada na folha de rosto; Crossref não deposita ano. Ficha e validação documental complementar pendentes.",
+          "metadata_source": "https://api.crossref.org/works/10.17771%2Fpucrio.acad.64291",
+          "curation_round": "curadoria-20261205-lote30",
+          "checked_at": "2026-12-05"
+        }
+      ],
+      "title": "SE VIRA: A PANDEMIA DA COVID-19 E A FAVELA DE RIO DAS PEDRAS, UM ESTUDO SOBRE FORMAS DE ORGANIZAÇÃO E RESISTÊNCIA POPULAR NO CONTEXTO PANDÊMICO",
+      "fcu_ids": [
+        "33045570014"
+      ],
+      "reading_scope": "PDF pp.1,3,6,8–10,16,70–72. Leitura de seções selecionadas assistida por IA; sem declaração de leitura integral ou segundo revisor humano."
+    },
+    {
+      "doi": "10.17771/pucrio.acad.57293",
+      "decision": "include",
+      "outcome": "ready",
+      "reason": "O quadro populacional descreve a composição do complexo, mas a análise das intervenções tem escala agregada. Subdivisões exigem reconciliação antes da cartografia. Ano 2021 na capa e no registro; menção isolada a 2016 na ficha catalográfica não define o ano da dissertação.",
+      "metadata_source": "https://api.crossref.org/works/10.17771%2Fpucrio.acad.57293",
+      "curation_round": "curadoria-marco1500-20261205",
+      "checked_at": "2026-12-05",
+      "title": "MELHORIA DA SEGURANÇA PÚBLICA POR MEIO DE INTERVENÇÕES NO ESPAÇO URBANO: ESTRATÉGIAS PARA ATUAÇÃO EM FAVELAS",
+      "fcu_ids": [],
+      "reading_scope": "PDF pp.1,3,7–10,13,15,31,75–78. Leitura de seções selecionadas assistida por IA; sem declaração de leitura integral ou segundo revisor humano."
+    }
+  ],
+  "limitations": [
+    "Curadoria assistida por IA; sem segundo revisor humano independente.",
+    "Leitura de seções selecionadas e inspeção de figuras/tabelas, não leitura integral de todos os textos.",
+    "Nomes ambíguos e listas incompletas permanecem sem polígonos; universo declarado preservado.",
+    "Quatro fichas incluídas; reconciliações cartográficas explicitadas nas fichas. A análise dos 15.739 continua em curso."
+  ]
+}

@@ -5207,9 +5207,20 @@
   {
     "doi": "10.17771/pucrio.acad.53495",
     "decision": "include",
-    "outcome": "held",
-    "reason": "Tese compara gestão de resíduos da Rocinha e de Siloé em Cali, com trabalho de campo nas duas áreas.",
-    "validation_issue": "Registrador exige conferência: {'http_status': 200, 'metadata_error': 'Crossref sem título, autoria completa ou ano válido; exige conferência editorial', 'title_similarity': 1.0}"
+    "outcome": "ready",
+    "reason": "Rocinha é o campo brasileiro; Siloé é preservado na síntese e nos nomes, sem código IBGE fictício. O trabalho amplia a pesquisa anterior de mestrado, não é automaticamente a mesma versão.",
+    "metadata_source": "https://api.crossref.org/works/10.17771%2Fpucrio.acad.53495",
+    "curation_round": "curadoria-marco1500-20261205",
+    "checked_at": "2026-12-05",
+    "review_history": [
+      {
+        "doi": "10.17771/pucrio.acad.53495",
+        "decision": "include",
+        "outcome": "held",
+        "reason": "Tese compara gestão de resíduos da Rocinha e de Siloé em Cali, com trabalho de campo nas duas áreas.",
+        "validation_issue": "Registrador exige conferência: {'http_status': 200, 'metadata_error': 'Crossref sem título, autoria completa ou ano válido; exige conferência editorial', 'title_similarity': 1.0}"
+      }
+    ]
   },
   {
     "doi": "10.1080/21670811.2018.1510738",
@@ -9844,12 +9855,23 @@
   },
   {
     "doi": "10.17771/pucrio.acad.29972",
-    "decision": "pending",
-    "outcome": "held",
-    "reason": "Dissertação de 2017 identificada na folha de rosto; Crossref não deposita ano. Falta completar a ficha e registrar a exceção documental sem usar a data técnica de criação do DOI.",
+    "decision": "include",
+    "outcome": "ready",
+    "reason": "Campo e participantes comprovados nas pp.21–24. Nomes de outras favelas no histórico de urbanização não integram automaticamente o campo.",
     "metadata_source": "https://api.crossref.org/works/10.17771%2Fpucrio.acad.29972",
-    "curation_round": "curadoria-20261205-lote30",
-    "checked_at": "2026-12-05"
+    "curation_round": "curadoria-marco1500-20261205",
+    "checked_at": "2026-12-05",
+    "review_history": [
+      {
+        "doi": "10.17771/pucrio.acad.29972",
+        "decision": "pending",
+        "outcome": "held",
+        "reason": "Dissertação de 2017 identificada na folha de rosto; Crossref não deposita ano. Falta completar a ficha e registrar a exceção documental sem usar a data técnica de criação do DOI.",
+        "metadata_source": "https://api.crossref.org/works/10.17771%2Fpucrio.acad.29972",
+        "curation_round": "curadoria-20261205-lote30",
+        "checked_at": "2026-12-05"
+      }
+    ]
   },
   {
     "doi": "10.17771/pucrio.acad.31452",
@@ -9862,12 +9884,23 @@
   },
   {
     "doi": "10.17771/pucrio.acad.64291",
-    "decision": "pending",
-    "outcome": "held",
-    "reason": "Dissertação de 2023 identificada na folha de rosto; Crossref não deposita ano. Ficha e validação documental complementar pendentes.",
+    "decision": "include",
+    "outcome": "ready",
+    "reason": "O campo é Rio das Pedras. Referências a coletivos de outras favelas são exemplos de comunicação e não amostra. Areal é indicado como região interna, sem identificação de FCU adicional.",
     "metadata_source": "https://api.crossref.org/works/10.17771%2Fpucrio.acad.64291",
-    "curation_round": "curadoria-20261205-lote30",
-    "checked_at": "2026-12-05"
+    "curation_round": "curadoria-marco1500-20261205",
+    "checked_at": "2026-12-05",
+    "review_history": [
+      {
+        "doi": "10.17771/pucrio.acad.64291",
+        "decision": "pending",
+        "outcome": "held",
+        "reason": "Dissertação de 2023 identificada na folha de rosto; Crossref não deposita ano. Ficha e validação documental complementar pendentes.",
+        "metadata_source": "https://api.crossref.org/works/10.17771%2Fpucrio.acad.64291",
+        "curation_round": "curadoria-20261205-lote30",
+        "checked_at": "2026-12-05"
+      }
+    ]
   },
   {
     "doi": "10.17771/pucrio.acad.58896",
@@ -10181,5 +10214,14 @@
     "curation_round": "curadoria-marco1000-20261205",
     "checked_at": "2026-12-05",
     "review_history": []
+  },
+  {
+    "doi": "10.17771/pucrio.acad.57293",
+    "decision": "include",
+    "outcome": "ready",
+    "reason": "O quadro populacional descreve a composição do complexo, mas a análise das intervenções tem escala agregada. Subdivisões exigem reconciliação antes da cartografia. Ano 2021 na capa e no registro; menção isolada a 2016 na ficha catalográfica não define o ano da dissertação.",
+    "metadata_source": "https://api.crossref.org/works/10.17771%2Fpucrio.acad.57293",
+    "curation_round": "curadoria-marco1500-20261205",
+    "checked_at": "2026-12-05"
   }
 ]

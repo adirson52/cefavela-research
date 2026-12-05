@@ -135,7 +135,11 @@ def metadata_fields(meta):
     authors = [plain(a.get('name') or ' '.join(filter(None, [a.get('given'), a.get('family')]))) for a in meta.get('author', [])]
     authors = [a for a in authors if a]
     year = None
-    for key in ('published-print', 'published', 'issued', 'published-online', 'posted'):
+    date_keys = ('published-print', 'published', 'issued', 'published-online', 'posted')
+    # Crossref dissertations may register only the defense/approval date.
+    if meta.get('type') == 'dissertation':
+        date_keys += ('approved',)
+    for key in date_keys:
         parts = meta.get(key, {}).get('date-parts', [[]])
         if parts and parts[0] and isinstance(parts[0][0], int):
             year = parts[0][0]

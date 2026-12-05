@@ -48,6 +48,18 @@ class IngestionContract(unittest.TestCase):
     def tearDown(self):
         self.tmp.cleanup()
 
+    def test_dissertation_approval_date_is_scoped_and_does_not_override_publication(self):
+        meta = {'title':['Uma dissertação'], 'author':[{'given':'Ana','family':'Silva'}],
+                'type':'dissertation', 'issued':{'date-parts':[[None]]},
+                'approved':{'date-parts':[[2021,5,28]]}}
+        self.assertEqual(ing.metadata_fields(meta)[2], 2021)
+        meta['published'] = {'date-parts':[[2022]]}
+        self.assertEqual(ing.metadata_fields(meta)[2], 2022)
+        del meta['published']
+        meta['type'] = 'journal-article'
+        with self.assertRaises(ValueError):
+            ing.metadata_fields(meta)
+
     def test_doi_normalization_and_invalid_inputs(self):
         self.assertEqual(ing.normalize_doi(' https://doi.org/10.1590/ABC.123 '), '10.1590/abc.123')
         for doi in ['10.1/foo', 'http://localhost/foo', '10.1234/a\nb', '10.1234/<script>', '10.1234/a?b', '10.1234/a#b']:

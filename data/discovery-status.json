@@ -2,23 +2,23 @@
   "checked_at": "2026-12-05",
   "operational_candidates": 15739,
   "prior_screening_unique": 205,
-  "expansion_decisions": 1340,
+  "expansion_decisions": 1341,
   "overlapping_decisions": 3,
   "overlap_keys": [
     "10.22478/ufpb.1981-0695.2017v12n1.34516",
     "10.33448/rsd-v12i14.44488",
     "10.33675/amst/2022/2/7"
   ],
-  "individually_screened_unique": 1542,
-  "not_individually_screened": 14197,
+  "individually_screened_unique": 1543,
+  "not_individually_screened": 14196,
   "screened_percent": 9.8,
   "latest_outcomes": {
-    "included": 1083,
+    "included": 1087,
     "pending_source_or_identifier": 93,
     "excluded": 177,
-    "held_validation": 189
+    "held_validation": 186
   },
-  "published_studies": 1083,
+  "published_studies": 1087,
   "formal_review_complete": false,
   "note": "Decisões incluem fichas ainda pendentes. Extração automática não equivale a leitura individual nem validação científica; não se afirma exaustividade.",
   "source_files": [
@@ -36,7 +36,7 @@
     },
     {
       "path": "dashboard/data/expansion-decisions.json",
-      "sha256": "77653f3ab254e7fd433407ee1634d1154e0804a4446c8cbe3b44c53910290278"
+      "sha256": "494bdc9615d056639dbcce5c627054fd4bd885e252a18403fb6744d1061a5086"
     }
   ]
 }

@@ -61864,6 +61864,165 @@
     ]
   },
   {
+    "id": "doi-9cdc257d0282e15d3d7d",
+    "doi": "10.17771/pucrio.acad.64291",
+    "title": "SE VIRA: A PANDEMIA DA COVID-19 E A FAVELA DE RIO DAS PEDRAS, UM ESTUDO SOBRE FORMAS DE ORGANIZAÇÃO E RESISTÊNCIA POPULAR NO CONTEXTO PANDÊMICO",
+    "alternative_titles": [],
+    "authors_full": [
+      "YANKA MARTINS PEREIRA"
+    ],
+    "authors": "YANKA MARTINS PEREIRA",
+    "year": 2023,
+    "url": "https://www.maxwell.vrac.puc-rio.br/colecao.php?strSecao=resultado&nrSeq=64291&idi=1",
+    "original_url": "https://www.maxwell.vrac.puc-rio.br/colecao.php?strSecao=resultado&nrSeq=64291&idi=1",
+    "source_url": "https://www.maxwell.vrac.puc-rio.br/64291/64291.PDF",
+    "bibliographic_source": "Crossref + fonte conferida pela curadoria",
+    "bibliographic_status": "Conferido na fonte",
+    "publication_type": "Dissertação",
+    "theme": "Participação e cultura",
+    "themes": [
+      "Participação e cultura",
+      "Saúde e bem-estar"
+    ],
+    "subtheme": "Participação e cultura",
+    "summary": "Investiga formas de organização e resistência na favela de Rio das Pedras durante a pandemia de covid-19. A pesquisa qualitativa exploratória realizou oito entrevistas entre outubro de 2022 e março de 2023 com organizações, comunicação comunitária e representantes de equipamentos públicos. Analisa as iniciativas locais de enfrentamento e a relação com a atuação do poder público.",
+    "scope": "FCU específica",
+    "territories": [
+      {
+        "level": "fcu",
+        "evidence_url": "https://www.maxwell.vrac.puc-rio.br/64291/64291.PDF",
+        "evidence_excerpt": "formas de resistência e articulação desenvolvida por esses grupos durante a pandemia na favela de Rio das Pedras",
+        "evidence_kind": "methods",
+        "note": "PDF p.71. Referência de localização da favela; não delimitação espacial da amostra de oito entrevistas.",
+        "fcu_id": "33045570014",
+        "municipality_id": "3304557",
+        "uf": "RJ",
+        "name": "Rio das Pedras",
+        "match_method": "Correspondência documental aprovada + código oficial IBGE",
+        "cartographic_reference_year": 2022,
+        "linked_at": "2026-12-05"
+      }
+    ],
+    "municipality_ids": [
+      "3304557"
+    ],
+    "fcu_ids": [
+      "33045570014"
+    ],
+    "communities": [
+      "Rio das Pedras"
+    ],
+    "related_versions": [],
+    "evidence_url": "https://www.maxwell.vrac.puc-rio.br/64291/64291.PDF",
+    "territory_status": "FCU oficial vinculada por evidência documental",
+    "research_approach": "Qualitativa",
+    "research_design": [
+      "Pesquisa exploratória com entrevistas semiestruturadas"
+    ],
+    "method_evidence": {
+      "status": "confirmed",
+      "source_url": "https://www.maxwell.vrac.puc-rio.br/64291/64291.PDF",
+      "excerpt": "pesquisa qualitativa e de entrevistas semiestruturadas",
+      "reading_level": "methods"
+    },
+    "atlas_status": "included",
+    "review_status": "not_formally_screened",
+    "collection": {
+      "cefavela": {
+        "status": "not_assessed",
+        "evidence_url": "",
+        "note": ""
+      }
+    },
+    "in_review_window": true,
+    "validation": {
+      "checked_at": "2026-12-05",
+      "source_url": "https://www.maxwell.vrac.puc-rio.br/64291/64291.PDF",
+      "metadata_api_url": "https://api.crossref.org/works/10.17771/pucrio.acad.64291",
+      "reading_level": "Resumo e seções selecionadas",
+      "method": "Metadados Crossref e fonte editorial/repositório oficial conferidos. Elegibilidade, síntese, método e recorte territorial avaliados em seções selecionadas, com evidências curtas. Não equivale a leitura integral nem revisão formal com revisores humanos.",
+      "validated_fields": [
+        "title",
+        "authors",
+        "year",
+        "identifier",
+        "thematic_eligibility",
+        "summary",
+        "territory_evidence"
+      ],
+      "doi_resolution": {
+        "doi": "10.17771/pucrio.acad.64291",
+        "returned_doi": "10.17771/pucrio.acad.64291",
+        "http_status": 200,
+        "title_similarity": 1.0,
+        "source_url": "https://api.crossref.org/works/10.17771/pucrio.acad.64291"
+      },
+      "normalized_source_record_sha256": "f990e7182fd0e10698c0d8d428587dc9548ad50d8c3bb367a1301666831d1420",
+      "curation_round": "curadoria-marco1500-20261205",
+      "source_hashes": [
+        "965092c64b0d4205854af521a18ba076e3629aa5a8beeb1fdd1621a94cdbdf7c"
+      ],
+      "reading_note": "PDF pp.1,3,6,8–10,16,70–72. Leitura de seções selecionadas assistida por IA; sem declaração de leitura integral ou segundo revisor humano.",
+      "approval": {
+        "kind": "local_curator",
+        "checked_at": "2026-12-05",
+        "method": "Curadoria assistida por IA; sem segundo revisor humano independente."
+      },
+      "bibliographic_corrections": [
+        {
+          "field": "publication_type",
+          "to": "Dissertação",
+          "from": "Tese ou dissertação",
+          "source_url": "https://www.maxwell.vrac.puc-rio.br/64291/64291.PDF",
+          "checked_at": "2026-12-05"
+        }
+      ],
+      "source_access_checks": [
+        {
+          "kind": "crossref",
+          "url": "https://api.crossref.org/works/10.17771%2Fpucrio.acad.64291",
+          "status": 200,
+          "final_url": "https://api.crossref.org/works/10.17771%2Fpucrio.acad.64291",
+          "sha256": "f33c64422403ec84bc9c60b9393f587dfc643c75cec3b6cf7eeed736c2a5424f",
+          "checked_at": "2026-12-05T19:19:29.403979+00:00"
+        },
+        {
+          "kind": "doi",
+          "url": "https://doi.org/10.17771/pucrio.acad.64291",
+          "status": 200,
+          "final_url": "https://www.maxwell.vrac.puc-rio.br/colecao.php?strSecao=resultado&nrSeq=64291&idi=1",
+          "sha256": "67f1215d2f85506d8bacf8725cba6739c351690ad133300d9a8b55f3f63bae30",
+          "checked_at": "2026-12-05T19:19:30.161085+00:00"
+        },
+        {
+          "kind": "texto",
+          "url": "https://www.maxwell.vrac.puc-rio.br/64291/64291.PDF",
+          "status": 200,
+          "final_url": "https://www.maxwell.vrac.puc-rio.br/64291/64291.PDF",
+          "sha256": "965092c64b0d4205854af521a18ba076e3629aa5a8beeb1fdd1621a94cdbdf7c",
+          "checked_at": "2026-12-05T19:19:36.674407+00:00"
+        }
+      ]
+    },
+    "territorial_review": {
+      "round": "curadoria-marco1500-20261205",
+      "checked_at": "2026-12-05",
+      "outcome": "documented_associations",
+      "reading_level": "targeted_sections_and_abstract",
+      "source_url": "https://www.maxwell.vrac.puc-rio.br/64291/64291.PDF",
+      "source_sha256": "965092c64b0d4205854af521a18ba076e3629aa5a8beeb1fdd1621a94cdbdf7c",
+      "mapping_complete": true,
+      "note": "O campo é Rio das Pedras. Referências a coletivos de outras favelas são exemplos de comunicação e não amostra. Areal é indicado como região interna, sem identificação de FCU adicional.",
+      "new_source_consulted": true,
+      "method": "PDF pp.1,3,6,8–10,16,70–72. Leitura de seções selecionadas assistida por IA; sem declaração de leitura integral ou segundo revisor humano.",
+      "supporting_sources": []
+    },
+    "publication_details": {
+      "institution": "Pontifícia Universidade Católica do Rio de Janeiro",
+      "date_basis": "Data de aprovação/defesa Crossref (approved), conferida na capa do PDF."
+    }
+  },
+  {
     "id": "doi-69de24bfa1294e238db9",
     "doi": "10.26512/les.v24i2.47318",
     "title": "SIGNIFICAÇÃO DA VIOLÊNCIA EM NARRATIVAS DE ADOLESCENTES MORADORES DA FAVELA",
@@ -81473,6 +81632,165 @@
     }
   },
   {
+    "id": "doi-6042d0c998724fb9c7e6",
+    "doi": "10.17771/pucrio.acad.53495",
+    "title": "ENTRE A ROCINHA NO BRASIL E SILOÉ NA COLÔMBIA, QUAIS SÃO AS SIMILARIDADES?: ESTUDO COMPARATIVO DO PROCESSO DE DESTINAÇÃO DOS RESÍDUOS SÓLIDOS GERADOS NOS DOIS LÓCUS E SUAS FORMAS DE TRATAMENTO",
+    "alternative_titles": [],
+    "authors_full": [
+      "MARIA IZABEL DE CARVALHO"
+    ],
+    "authors": "MARIA IZABEL DE CARVALHO",
+    "year": 2021,
+    "url": "https://www.maxwell.vrac.puc-rio.br/colecao.php?strSecao=resultado&nrSeq=53495&idi=1",
+    "original_url": "https://www.maxwell.vrac.puc-rio.br/colecao.php?strSecao=resultado&nrSeq=53495&idi=1",
+    "source_url": "https://www.maxwell.vrac.puc-rio.br/53495/53495.PDF",
+    "bibliographic_source": "Crossref + fonte conferida pela curadoria",
+    "bibliographic_status": "Conferido na fonte",
+    "publication_type": "Tese",
+    "theme": "Saneamento e infraestrutura",
+    "themes": [
+      "Saneamento e infraestrutura"
+    ],
+    "subtheme": "Saneamento e infraestrutura",
+    "summary": "Compara a destinação e o tratamento de resíduos na Rocinha, no Rio de Janeiro, e em Siloé, entendido no estudo como a Comuna 20 de Cali, na Colômbia. A tese combina pesquisa documental e bibliográfica, observação direta e entrevistas semiestruturadas com moradores e agentes envolvidos na gestão dos resíduos. A comparação identifica melhorias e desigualdades persistentes na prestação dos serviços.",
+    "scope": "FCU específica",
+    "territories": [
+      {
+        "level": "fcu",
+        "evidence_url": "https://www.maxwell.vrac.puc-rio.br/53495/53495.PDF",
+        "evidence_excerpt": "a favela da Rocinha - Rio de Janeiro no Brasil e Siloé (Comuna 20) em Cali na Colômbia",
+        "evidence_kind": "methods",
+        "note": "PDF p.7.",
+        "fcu_id": "33045570053",
+        "municipality_id": "3304557",
+        "uf": "RJ",
+        "name": "Rocinha",
+        "match_method": "Correspondência documental aprovada + código oficial IBGE",
+        "cartographic_reference_year": 2022,
+        "linked_at": "2026-12-05"
+      }
+    ],
+    "municipality_ids": [
+      "3304557"
+    ],
+    "fcu_ids": [
+      "33045570053"
+    ],
+    "communities": [
+      "Rocinha",
+      "Siloé / Comuna 20, Cali, Colômbia (fora do catálogo brasileiro)"
+    ],
+    "related_versions": [],
+    "evidence_url": "https://www.maxwell.vrac.puc-rio.br/53495/53495.PDF",
+    "territory_status": "FCU oficial vinculada por evidência documental",
+    "research_approach": "Qualitativa",
+    "research_design": [
+      "Estudo comparativo com observação direta e entrevistas semiestruturadas"
+    ],
+    "method_evidence": {
+      "status": "confirmed",
+      "source_url": "https://www.maxwell.vrac.puc-rio.br/53495/53495.PDF",
+      "excerpt": "estrutura metodológica de cunho qualitativo",
+      "reading_level": "methods"
+    },
+    "atlas_status": "included",
+    "review_status": "not_formally_screened",
+    "collection": {
+      "cefavela": {
+        "status": "not_assessed",
+        "evidence_url": "",
+        "note": ""
+      }
+    },
+    "in_review_window": true,
+    "validation": {
+      "checked_at": "2026-12-05",
+      "source_url": "https://www.maxwell.vrac.puc-rio.br/53495/53495.PDF",
+      "metadata_api_url": "https://api.crossref.org/works/10.17771/pucrio.acad.53495",
+      "reading_level": "Resumo e seções selecionadas",
+      "method": "Metadados Crossref e fonte editorial/repositório oficial conferidos. Elegibilidade, síntese, método e recorte territorial avaliados em seções selecionadas, com evidências curtas. Não equivale a leitura integral nem revisão formal com revisores humanos.",
+      "validated_fields": [
+        "title",
+        "authors",
+        "year",
+        "identifier",
+        "thematic_eligibility",
+        "summary",
+        "territory_evidence"
+      ],
+      "doi_resolution": {
+        "doi": "10.17771/pucrio.acad.53495",
+        "returned_doi": "10.17771/pucrio.acad.53495",
+        "http_status": 200,
+        "title_similarity": 1.0,
+        "source_url": "https://api.crossref.org/works/10.17771/pucrio.acad.53495"
+      },
+      "normalized_source_record_sha256": "42ef6aae85c8bac5bfd4a09a5921fb8eff762f26f9fb745b0d8bf4b4d509861b",
+      "curation_round": "curadoria-marco1500-20261205",
+      "source_hashes": [
+        "79aa0a39aea312879a4c0ffc7f94bf76abf4463071f4db62b4b011127002750a"
+      ],
+      "reading_note": "PDF pp.1,3,7–10,24–26. Comparação internacional elegível pelo campo brasileiro. Leitura de seções selecionadas assistida por IA; sem declaração de leitura integral ou segundo revisor humano.",
+      "approval": {
+        "kind": "local_curator",
+        "checked_at": "2026-12-05",
+        "method": "Curadoria assistida por IA; sem segundo revisor humano independente."
+      },
+      "bibliographic_corrections": [
+        {
+          "field": "publication_type",
+          "to": "Tese",
+          "from": "Tese ou dissertação",
+          "source_url": "https://www.maxwell.vrac.puc-rio.br/53495/53495.PDF",
+          "checked_at": "2026-12-05"
+        }
+      ],
+      "source_access_checks": [
+        {
+          "kind": "crossref",
+          "url": "https://api.crossref.org/works/10.17771%2Fpucrio.acad.53495",
+          "status": 200,
+          "final_url": "https://api.crossref.org/works/10.17771%2Fpucrio.acad.53495",
+          "sha256": "71b3e08e21e2c74f8a11aba510ec956ca09d251a8a596fa6e1762e5abaed3288",
+          "checked_at": "2026-12-05T19:19:29.415306+00:00"
+        },
+        {
+          "kind": "doi",
+          "url": "https://doi.org/10.17771/pucrio.acad.53495",
+          "status": 200,
+          "final_url": "https://www.maxwell.vrac.puc-rio.br/colecao.php?strSecao=resultado&nrSeq=53495&idi=1",
+          "sha256": "b818cfe2a3b9c8f8bae5b9e07dfb68113a0d7280b3632b49939037867e9f3e80",
+          "checked_at": "2026-12-05T19:19:30.161012+00:00"
+        },
+        {
+          "kind": "texto",
+          "url": "https://www.maxwell.vrac.puc-rio.br/53495/53495.PDF",
+          "status": 200,
+          "final_url": "https://www.maxwell.vrac.puc-rio.br/53495/53495.PDF",
+          "sha256": "79aa0a39aea312879a4c0ffc7f94bf76abf4463071f4db62b4b011127002750a",
+          "checked_at": "2026-12-05T19:19:41.859700+00:00"
+        }
+      ]
+    },
+    "territorial_review": {
+      "round": "curadoria-marco1500-20261205",
+      "checked_at": "2026-12-05",
+      "outcome": "documented_associations",
+      "reading_level": "targeted_sections_and_abstract",
+      "source_url": "https://www.maxwell.vrac.puc-rio.br/53495/53495.PDF",
+      "source_sha256": "79aa0a39aea312879a4c0ffc7f94bf76abf4463071f4db62b4b011127002750a",
+      "mapping_complete": false,
+      "note": "Rocinha é o campo brasileiro; Siloé é preservado na síntese e nos nomes, sem código IBGE fictício. O trabalho amplia a pesquisa anterior de mestrado, não é automaticamente a mesma versão.",
+      "new_source_consulted": true,
+      "method": "PDF pp.1,3,7–10,24–26. Comparação internacional elegível pelo campo brasileiro. Leitura de seções selecionadas assistida por IA; sem declaração de leitura integral ou segundo revisor humano.",
+      "supporting_sources": []
+    },
+    "publication_details": {
+      "institution": "Pontifícia Universidade Católica do Rio de Janeiro",
+      "date_basis": "Data de aprovação/defesa Crossref (approved), conferida na capa do PDF."
+    }
+  },
+  {
     "id": "doi-4e5c58b1c7677c3f2730",
     "doi": "10.17648/dilemas.v14n1.27708",
     "title": "Entre a vida e a morte: Normatividades, negociações e violência em uma favela de Belo Horizonte",
@@ -85326,6 +85644,159 @@
         "supporting_sources": []
       }
     ]
+  },
+  {
+    "id": "doi-ff0a170d0e81e3fc5d1c",
+    "doi": "10.17771/pucrio.acad.57293",
+    "title": "MELHORIA DA SEGURANÇA PÚBLICA POR MEIO DE INTERVENÇÕES NO ESPAÇO URBANO: ESTRATÉGIAS PARA ATUAÇÃO EM FAVELAS",
+    "alternative_titles": [],
+    "authors_full": [
+      "TALITA DOMINGUES VESPA"
+    ],
+    "authors": "TALITA DOMINGUES VESPA",
+    "year": 2021,
+    "url": "https://www.maxwell.vrac.puc-rio.br/colecao.php?strSecao=resultado&nrSeq=57293&idi=1",
+    "original_url": "https://www.maxwell.vrac.puc-rio.br/colecao.php?strSecao=resultado&nrSeq=57293&idi=1",
+    "source_url": "https://www.maxwell.vrac.puc-rio.br/57293/57293.PDF",
+    "bibliographic_source": "Crossref + fonte conferida pela curadoria",
+    "bibliographic_status": "Conferido na fonte",
+    "publication_type": "Dissertação",
+    "theme": "Urbanização e habitação",
+    "themes": [
+      "Urbanização e habitação"
+    ],
+    "subtheme": "Urbanização e habitação",
+    "summary": "Discute como o planejamento urbano pode contribuir para a segurança pública em favelas. A dissertação recorre à literatura, a experiências de Medellín e à análise das intervenções no Complexo do Alemão para propor diretrizes de urbanização. A contribuição é uma proposta fundamentada em fontes secundárias, não uma avaliação experimental da redução da criminalidade.",
+    "scope": "Municipal",
+    "territories": [
+      {
+        "level": "municipality",
+        "evidence_url": "https://www.maxwell.vrac.puc-rio.br/57293/57293.PDF",
+        "evidence_excerpt": "Análise das intervenções realizadas no Complexo do Alemão",
+        "evidence_kind": "methods",
+        "note": "PDF p.31. Complexo mantido nominal: a tabela de composição/população não demonstra intervenção estudada em cada polígono de 2022.",
+        "municipality_id": "3304557",
+        "uf": "RJ",
+        "name": "Rio de Janeiro"
+      }
+    ],
+    "municipality_ids": [
+      "3304557"
+    ],
+    "fcu_ids": [],
+    "communities": [
+      "Complexo do Alemão",
+      "Medellín, Colômbia (comparação internacional)"
+    ],
+    "related_versions": [],
+    "evidence_url": "https://www.maxwell.vrac.puc-rio.br/57293/57293.PDF",
+    "territory_status": "Abrangência documental conferida",
+    "research_approach": "Não identificada",
+    "research_design": [
+      "Pesquisa exploratória bibliográfica e análise de experiências com dados secundários"
+    ],
+    "method_evidence": {
+      "status": "confirmed",
+      "source_url": "https://www.maxwell.vrac.puc-rio.br/57293/57293.PDF",
+      "excerpt": "Levantamento de dados secundários de experiências de aplicação das teorias",
+      "reading_level": "methods"
+    },
+    "atlas_status": "included",
+    "review_status": "not_formally_screened",
+    "collection": {
+      "cefavela": {
+        "status": "not_assessed",
+        "evidence_url": "",
+        "note": ""
+      }
+    },
+    "in_review_window": true,
+    "validation": {
+      "checked_at": "2026-12-05",
+      "source_url": "https://www.maxwell.vrac.puc-rio.br/57293/57293.PDF",
+      "metadata_api_url": "https://api.crossref.org/works/10.17771/pucrio.acad.57293",
+      "reading_level": "Resumo e seções selecionadas",
+      "method": "Metadados Crossref e fonte editorial/repositório oficial conferidos. Elegibilidade, síntese, método e recorte territorial avaliados em seções selecionadas, com evidências curtas. Não equivale a leitura integral nem revisão formal com revisores humanos.",
+      "validated_fields": [
+        "title",
+        "authors",
+        "year",
+        "identifier",
+        "thematic_eligibility",
+        "summary",
+        "territory_evidence"
+      ],
+      "doi_resolution": {
+        "doi": "10.17771/pucrio.acad.57293",
+        "returned_doi": "10.17771/pucrio.acad.57293",
+        "http_status": 200,
+        "title_similarity": 1.0,
+        "source_url": "https://api.crossref.org/works/10.17771/pucrio.acad.57293"
+      },
+      "normalized_source_record_sha256": "87fa1d808b5713c9855c53d072754239278fc17f92d980b7962359ea98f5756c",
+      "curation_round": "curadoria-marco1500-20261205",
+      "source_hashes": [
+        "3484cbfb2bf4530050013ace250811b9ca093c24b89fcefc00cdcf17d962491a"
+      ],
+      "reading_note": "PDF pp.1,3,7–10,13,15,31,75–78. Leitura de seções selecionadas assistida por IA; sem declaração de leitura integral ou segundo revisor humano.",
+      "approval": {
+        "kind": "local_curator",
+        "checked_at": "2026-12-05",
+        "method": "Curadoria assistida por IA; sem segundo revisor humano independente."
+      },
+      "bibliographic_corrections": [
+        {
+          "field": "publication_type",
+          "to": "Dissertação",
+          "from": "Tese ou dissertação",
+          "source_url": "https://www.maxwell.vrac.puc-rio.br/57293/57293.PDF",
+          "checked_at": "2026-12-05"
+        }
+      ],
+      "source_access_checks": [
+        {
+          "kind": "crossref",
+          "url": "https://api.crossref.org/works/10.17771%2Fpucrio.acad.57293",
+          "status": 200,
+          "final_url": "https://api.crossref.org/works/10.17771%2Fpucrio.acad.57293",
+          "sha256": "01f28e253f0afd1865c6017e6cbfdcda1ba5d73afe0719cf9c09fe9af753741f",
+          "checked_at": "2026-12-05T19:19:37.403142+00:00"
+        },
+        {
+          "kind": "doi",
+          "url": "https://doi.org/10.17771/pucrio.acad.57293",
+          "status": 200,
+          "final_url": "https://www.maxwell.vrac.puc-rio.br/colecao.php?strSecao=resultado&nrSeq=57293&idi=1",
+          "sha256": "f5fdcd1977977426fa96a8ea4cbe955fc356afa80b49f21c6b5a1f6ab594940e",
+          "checked_at": "2026-12-05T19:19:38.739904+00:00"
+        },
+        {
+          "kind": "texto",
+          "url": "https://www.maxwell.vrac.puc-rio.br/57293/57293.PDF",
+          "status": 200,
+          "final_url": "https://www.maxwell.vrac.puc-rio.br/57293/57293.PDF",
+          "sha256": "3484cbfb2bf4530050013ace250811b9ca093c24b89fcefc00cdcf17d962491a",
+          "checked_at": "2026-12-05T19:19:41.722422+00:00"
+        }
+      ]
+    },
+    "territorial_review": {
+      "round": "curadoria-marco1500-20261205",
+      "checked_at": "2026-12-05",
+      "outcome": "documented_associations",
+      "reading_level": "targeted_sections_and_abstract",
+      "source_url": "https://www.maxwell.vrac.puc-rio.br/57293/57293.PDF",
+      "source_sha256": "3484cbfb2bf4530050013ace250811b9ca093c24b89fcefc00cdcf17d962491a",
+      "mapping_complete": false,
+      "note": "O quadro populacional descreve a composição do complexo, mas a análise das intervenções tem escala agregada. Subdivisões exigem reconciliação antes da cartografia. Ano 2021 na capa e no registro; menção isolada a 2016 na ficha catalográfica não define o ano da dissertação.",
+      "new_source_consulted": true,
+      "method": "PDF pp.1,3,7–10,13,15,31,75–78. Leitura de seções selecionadas assistida por IA; sem declaração de leitura integral ou segundo revisor humano.",
+      "supporting_sources": []
+    },
+    "publication_details": {
+      "institution": "Pontifícia Universidade Católica do Rio de Janeiro",
+      "date_basis": "Data de aprovação/defesa Crossref (approved), conferida na capa do PDF."
+    }
   },
   {
     "id": "doi-05d51166c06b81139291",
@@ -134797,6 +135268,180 @@
         "supporting_sources": []
       }
     ]
+  },
+  {
+    "id": "doi-eb68edce0596b4b89711",
+    "doi": "10.17771/pucrio.acad.29972",
+    "title": "A PARTICIPAÇÃO DOS FAVELADOS EM PROJETOS DE (RE)URBANIZAÇÃO: O CASO DO PAC NO PAVÃO-PAVÃOZINHO-CANTAGALO",
+    "alternative_titles": [],
+    "authors_full": [
+      "ANDREIA NOGUEIRA DOS SANTOS"
+    ],
+    "authors": "ANDREIA NOGUEIRA DOS SANTOS",
+    "year": 2017,
+    "url": "https://www.maxwell.vrac.puc-rio.br/colecao.php?strSecao=resultado&nrSeq=29972&idi=1",
+    "original_url": "https://www.maxwell.vrac.puc-rio.br/colecao.php?strSecao=resultado&nrSeq=29972&idi=1",
+    "source_url": "https://www.maxwell.vrac.puc-rio.br/29972/29972.PDF",
+    "bibliographic_source": "Crossref + fonte conferida pela curadoria",
+    "bibliographic_status": "Conferido na fonte",
+    "publication_type": "Dissertação",
+    "theme": "Participação e cultura",
+    "themes": [
+      "Participação e cultura"
+    ],
+    "subtheme": "Participação e cultura",
+    "summary": "Examina a participação dos moradores nas intervenções do PAC em Pavão-Pavãozinho e Cantagalo, no Rio de Janeiro. A pesquisa reúne questionários com trinta moradores remanejados, duas funcionárias e entrevistas com três lideranças, além de documentos e diário de campo. Confronta os mecanismos de informação, consulta e decisão com as possibilidades de participação dos moradores.",
+    "scope": "Múltiplas FCUs",
+    "territories": [
+      {
+        "level": "fcu",
+        "evidence_url": "https://www.maxwell.vrac.puc-rio.br/29972/29972.PDF",
+        "evidence_excerpt": "O Pavão -Pavãozinho-Cantagalo são 3 favelas interligadas",
+        "evidence_kind": "methods",
+        "note": "PDF p.22. Três nomes no estudo correspondem a duas unidades do catálogo: Pavão-Pavãozinho e Morro do Cantagalo. Não representa três polígonos distintos.",
+        "fcu_id": "33045570076",
+        "municipality_id": "3304557",
+        "uf": "RJ",
+        "name": "Pavão-Pavãozinho",
+        "match_method": "Correspondência documental aprovada + código oficial IBGE",
+        "cartographic_reference_year": 2022,
+        "linked_at": "2026-12-05"
+      },
+      {
+        "level": "fcu",
+        "evidence_url": "https://www.maxwell.vrac.puc-rio.br/29972/29972.PDF",
+        "evidence_excerpt": "O Pavão -Pavãozinho-Cantagalo são 3 favelas interligadas",
+        "evidence_kind": "methods",
+        "note": "PDF p.22. Três nomes no estudo correspondem a duas unidades do catálogo: Pavão-Pavãozinho e Morro do Cantagalo. Não representa três polígonos distintos.",
+        "fcu_id": "33045570028",
+        "municipality_id": "3304557",
+        "uf": "RJ",
+        "name": "Morro do Cantagalo",
+        "match_method": "Correspondência documental aprovada + código oficial IBGE",
+        "cartographic_reference_year": 2022,
+        "linked_at": "2026-12-05"
+      }
+    ],
+    "municipality_ids": [
+      "3304557"
+    ],
+    "fcu_ids": [
+      "33045570028",
+      "33045570076"
+    ],
+    "communities": [
+      "Pavão-Pavãozinho",
+      "Morro do Cantagalo"
+    ],
+    "related_versions": [],
+    "evidence_url": "https://www.maxwell.vrac.puc-rio.br/29972/29972.PDF",
+    "territory_status": "FCU oficial vinculada por evidência documental",
+    "research_approach": "Não identificada",
+    "research_design": [
+      "Estudo de caso com questionários, entrevistas e documentos"
+    ],
+    "method_evidence": {
+      "status": "confirmed",
+      "source_url": "https://www.maxwell.vrac.puc-rio.br/29972/29972.PDF",
+      "excerpt": "Foram aplicados questionários a trinta ( 30) moradores",
+      "reading_level": "methods"
+    },
+    "atlas_status": "included",
+    "review_status": "not_formally_screened",
+    "collection": {
+      "cefavela": {
+        "status": "not_assessed",
+        "evidence_url": "",
+        "note": ""
+      }
+    },
+    "in_review_window": true,
+    "validation": {
+      "checked_at": "2026-12-05",
+      "source_url": "https://www.maxwell.vrac.puc-rio.br/29972/29972.PDF",
+      "metadata_api_url": "https://api.crossref.org/works/10.17771/pucrio.acad.29972",
+      "reading_level": "Resumo e seções selecionadas",
+      "method": "Metadados Crossref e fonte editorial/repositório oficial conferidos. Elegibilidade, síntese, método e recorte territorial avaliados em seções selecionadas, com evidências curtas. Não equivale a leitura integral nem revisão formal com revisores humanos.",
+      "validated_fields": [
+        "title",
+        "authors",
+        "year",
+        "identifier",
+        "thematic_eligibility",
+        "summary",
+        "territory_evidence"
+      ],
+      "doi_resolution": {
+        "doi": "10.17771/pucrio.acad.29972",
+        "returned_doi": "10.17771/pucrio.acad.29972",
+        "http_status": 200,
+        "title_similarity": 1.0,
+        "source_url": "https://api.crossref.org/works/10.17771/pucrio.acad.29972"
+      },
+      "normalized_source_record_sha256": "ad46209036e55bb7615d56db01cfc0e92739b208f6c4580b2ea73c393d60a5c1",
+      "curation_round": "curadoria-marco1500-20261205",
+      "source_hashes": [
+        "9f107337505560ec958b9aef8e3ee725b3ad2d07daf69c34842891ea679c76ab"
+      ],
+      "reading_note": "PDF pp.1,3,7–10,20–25. Abordagem não classificada automaticamente como mista pela presença de questionários. Leitura de seções selecionadas assistida por IA; sem declaração de leitura integral ou segundo revisor humano.",
+      "approval": {
+        "kind": "local_curator",
+        "checked_at": "2026-12-05",
+        "method": "Curadoria assistida por IA; sem segundo revisor humano independente."
+      },
+      "bibliographic_corrections": [
+        {
+          "field": "publication_type",
+          "to": "Dissertação",
+          "from": "Tese ou dissertação",
+          "source_url": "https://www.maxwell.vrac.puc-rio.br/29972/29972.PDF",
+          "checked_at": "2026-12-05"
+        }
+      ],
+      "source_access_checks": [
+        {
+          "kind": "crossref",
+          "url": "https://api.crossref.org/works/10.17771%2Fpucrio.acad.29972",
+          "status": 200,
+          "final_url": "https://api.crossref.org/works/10.17771%2Fpucrio.acad.29972",
+          "sha256": "26bacaf96198d7b8804dc8d7293abe666aba49e3a75db3e3d7e017ebf793b527",
+          "checked_at": "2026-12-05T19:19:29.419982+00:00"
+        },
+        {
+          "kind": "doi",
+          "url": "https://doi.org/10.17771/pucrio.acad.29972",
+          "status": 200,
+          "final_url": "https://www.maxwell.vrac.puc-rio.br/colecao.php?strSecao=resultado&nrSeq=29972&idi=1",
+          "sha256": "ebd17c4ca0a08b53c0028dc440a3fae68927506e3464981270ec5932e25d5896",
+          "checked_at": "2026-12-05T19:19:30.159384+00:00"
+        },
+        {
+          "kind": "texto",
+          "url": "https://www.maxwell.vrac.puc-rio.br/29972/29972.PDF",
+          "status": 200,
+          "final_url": "https://www.maxwell.vrac.puc-rio.br/29972/29972.PDF",
+          "sha256": "9f107337505560ec958b9aef8e3ee725b3ad2d07daf69c34842891ea679c76ab",
+          "checked_at": "2026-12-05T19:19:37.510239+00:00"
+        }
+      ]
+    },
+    "territorial_review": {
+      "round": "curadoria-marco1500-20261205",
+      "checked_at": "2026-12-05",
+      "outcome": "documented_associations",
+      "reading_level": "targeted_sections_and_abstract",
+      "source_url": "https://www.maxwell.vrac.puc-rio.br/29972/29972.PDF",
+      "source_sha256": "9f107337505560ec958b9aef8e3ee725b3ad2d07daf69c34842891ea679c76ab",
+      "mapping_complete": true,
+      "note": "Campo e participantes comprovados nas pp.21–24. Nomes de outras favelas no histórico de urbanização não integram automaticamente o campo.",
+      "new_source_consulted": true,
+      "method": "PDF pp.1,3,7–10,20–25. Abordagem não classificada automaticamente como mista pela presença de questionários. Leitura de seções selecionadas assistida por IA; sem declaração de leitura integral ou segundo revisor humano.",
+      "supporting_sources": []
+    },
+    "publication_details": {
+      "institution": "Pontifícia Universidade Católica do Rio de Janeiro",
+      "date_basis": "Data de aprovação/defesa Crossref (approved), conferida na capa do PDF."
+    }
   },
   {
     "id": "doi-88a9ad5d9fc602b7b211",
