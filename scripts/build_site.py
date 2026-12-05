@@ -6,7 +6,8 @@ import json
 from pathlib import Path, PurePosixPath
 import shutil
 
-ROOT_FILES = {"index.html", "contribuir.html", "studies.json", ".nojekyll", "README.md"}
+# .nojekyll is a legacy build marker, not a public URL served by GitHub Pages.
+ROOT_FILES = {"index.html", "contribuir.html", "studies.json", "README.md"}
 PUBLIC_DIRS = {"assets", "data", "docs"}
 
 def is_public(name: str) -> bool:

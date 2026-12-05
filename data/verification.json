@@ -1,6 +1,6 @@
 {
   "edition": "atlas-v2",
-  "checked_at": "2026-12-05T00:26:13.823Z",
+  "checked_at": "2026-12-05T00:36:16.652Z",
   "node_tests": {
     "passed": 26,
     "failed": 0
@@ -23,7 +23,51 @@
     "ok": true
   },
   "publication": {
-    "status": "awaiting_deployment"
+    "status": "validated",
+    "url": "https://adirson52.github.io/cefavela-research/",
+    "implementation_commit": "99f8316c89988905e406d97cb2514e040032bfad",
+    "workflow_run": 47455474938,
+    "http_status": 200,
+    "browser": {
+      "passed": 15,
+      "ok": true,
+      "console_errors": 0,
+      "page_errors": 0,
+      "failed_own_resources": 0,
+      "metrics": {
+        "initialReadyMs": 1478,
+        "ufReadyMs": 200,
+        "municipalityReadyMs": 58
+      }
+    },
+    "manual_entry": {
+      "passed": 10,
+      "ok": true
+    },
+    "artifact_boundary": "Only allowlisted site files; scripts, tests and queue returned HTTP404; legacy .nojekyll control marker excluded from artifact."
   },
-  "historical_mvp": "verification-mvp.json"
+  "historical_mvp": "verification-mvp.json",
+  "monthly_collection": {
+    "month": "2026-11",
+    "workflow_run": 47455473922,
+    "status": "complete",
+    "queries": 21,
+    "retrieved_occurrences": 38589,
+    "persisted_unique_candidates": 10570,
+    "newly_published_studies": 0,
+    "collection_schedule": "Day5 09:17 America/Sao_Paulo",
+    "curation_schedule": "Day6 09:00 America/Sao_Paulo",
+    "curation_requires_local_codex_available": true
+  },
+  "bibliographic_links": {
+    "unique_urls": 701,
+    "counts": {
+      "ok": 499,
+      "blocked": 175,
+      "failed": 27
+    },
+    "studies_with_accessible_source": 197,
+    "reused_with_original_timestamps": 287,
+    "http404": 0
+  }
 }

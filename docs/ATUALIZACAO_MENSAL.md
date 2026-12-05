@@ -4,6 +4,10 @@ A rotina separa descoberta e curadoria. No dia **5, às 09:17 de Brasília (12:1
 
 O GitHub pode atrasar execuções agendadas. O workflow também pode ser iniciado em **Actions → Coletar candidatos mensais → Run workflow**. Deixe `month` vazio para o mês anterior ou informe um mês encerrado no formato `YYYY-MM`. A rotina só começa a funcionar no serviço depois que seus arquivos estiverem na branch padrão com Actions habilitado.
 
+A rotina foi publicada e executada com sucesso em 04/12/2026 para novembro: 21 consultas, 38.589 ocorrências recebidas e 10.570 candidatos únicos persistidos, todos ainda sujeitos à curadoria. A execução inclui a janela de recuperação e registros anteriores; esses números não representam trabalhos publicados somente em novembro. [Execução e logs](https://github.com/adirson52/cefavela-research/actions/runs/47455473922).
+
+A curadoria assistida está agendada no Codex para o dia **6, às 09h de Brasília**, com prioridade para o mês encerrado e indexações tardias. Ela confere as fontes, aplica somente fichas aprovadas, testa e publica no mesmo repositório. Essa etapa depende da disponibilidade do computador e do aplicativo; a coleta no GitHub funciona independentemente. Pendências permanecem na fila, com decisões e limites registrados. O agendamento não significa revisão automática irrestrita de todos os candidatos.
+
 ## Fontes e janela de recuperação
 
 O mês alvo limita a data de publicação até o seu último dia. O recorte bibliográfico consultado começa em 2017. A interface mantém sua janela móvel de dez anos; trabalhos anteriores já curados permanecem no histórico. O coletor aceita novos anos automaticamente.
@@ -16,7 +20,7 @@ O mês alvo limita a data de publicação até o seu último dia. O recorte bibl
 
 A Crossref contribui com metadados bibliográficos; a OpenAlex amplia a recuperação em título e resumo. Não se presume que todas as fontes indexem as mesmas palavras-chave ou resumos. Europe PMC privilegia literatura biomédica. Menção, busca nominal ou homônimo apenas gera candidato, nunca vínculo territorial. As consultas não demonstram exaustividade.
 
-A escolha do campo Crossref foi conferida com contagens reais em dezembro de2026: combinações bibliográficas com Brasil e palavras comuns recuperavam centenas de milhares de registros pouco pertinentes. Os termos desse serviço não foram tratados como um AND booleano. As consultas por título usam palavras temáticas/nomes sem essas combinações, enquanto OpenAlex mantém a busca em resumos. Nenhum corte de quantidade substitui a paginação. `select` reduz o volume transferido aos metadados necessários, sem carregar listas de referências ou textos integrais.
+A escolha do campo Crossref foi conferida com contagens reais em dezembro de 2026: combinações bibliográficas com Brasil e palavras comuns recuperavam centenas de milhares de registros pouco pertinentes. Os termos desse serviço não foram tratados como um AND booleano. As consultas por título usam palavras temáticas/nomes sem essas combinações, enquanto OpenAlex mantém a busca em resumos. Nenhum corte de quantidade substitui a paginação. `select` reduz o volume transferido aos metadados necessários, sem carregar listas de referências ou textos integrais.
 
 A OpenAlex é consultada sem chave. Se o acesso público, a quota compartilhada ou alguma rota não estiver disponível, o relatório registra a falha. A rotina não contorna limites nem transforma uma fonte indisponível em zero resultados. Os limites e recursos públicos podem mudar; os logs da execução são a evidência do acesso efetivo.
 
