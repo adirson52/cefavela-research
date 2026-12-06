@@ -1,0 +1,945 @@
+{
+  "round": "curadoria-claude-lotes01-02-20261205",
+  "checked_at": "2026-12-05",
+  "candidates_examined": 32,
+  "new_inclusions": 31,
+  "remaining_in_batch": 0,
+  "revisited_expansion_decisions": 0,
+  "bibliographic_corrections_existing": [
+    {
+      "study_id": "doi-1ccd657d084c4acc7561",
+      "doi": "10.1590/2236-9996.2022-5315.e",
+      "updates": [
+        {
+          "field": "related_versions",
+          "from": [],
+          "to": [
+            "10.1590/2236-9996.2022-5315"
+          ],
+          "source_url": "https://www.scielo.br/j/cm/a/pmx58GYv4v4ryJ9j7j3sFBF/?lang=pt&format=pdf",
+          "checked_at": "2026-12-05",
+          "round": "curadoria-claude-lotes01-02-20261205",
+          "note": "Mesmo artigo; DOI da tradução é o original com sufixo '.e'; mesma autora, volume e amostra."
+        },
+        {
+          "field": "alternative_titles",
+          "from": [],
+          "to": [
+            "Favela olímpica e pós-olímpica: dinâmicas demográficas e no mercado imobiliário do Vidigal"
+          ],
+          "source_url": "https://www.scielo.br/j/cm/a/pmx58GYv4v4ryJ9j7j3sFBF/?lang=pt&format=pdf",
+          "checked_at": "2026-12-05",
+          "round": "curadoria-claude-lotes01-02-20261205",
+          "note": "Título do original em português."
+        },
+        {
+          "field": "research_approach",
+          "from": "Quantitativa",
+          "to": "Métodos mistos",
+          "source_url": "https://www.scielo.br/j/cm/a/pmx58GYv4v4ryJ9j7j3sFBF/?lang=pt&format=pdf",
+          "checked_at": "2026-12-05",
+          "round": "curadoria-claude-lotes01-02-20261205",
+          "note": "O texto integral declara estratégias 'quali e quantitativas', com entrevistas semiestruturadas no braço qualitativo (p. 3); o registro atual se baseou só no resumo."
+        },
+        {
+          "field": "research_design",
+          "from": [
+            "Inquérito domiciliar probabilístico"
+          ],
+          "to": [
+            "Inquérito domiciliar probabilístico",
+            "Entrevistas semiestruturadas com moradores e lideranças"
+          ],
+          "source_url": "https://www.scielo.br/j/cm/a/pmx58GYv4v4ryJ9j7j3sFBF/?lang=pt&format=pdf",
+          "checked_at": "2026-12-05",
+          "round": "curadoria-claude-lotes01-02-20261205",
+          "note": "p. 3 do original."
+        },
+        {
+          "field": "method_evidence",
+          "from": {
+            "status": "confirmed",
+            "source_url": "https://api.crossref.org/works/10.1590%2F2236-9996.2022-5315.e",
+            "excerpt": "amostra probabilística sistemática",
+            "reading_level": "abstract"
+          },
+          "to": {
+            "status": "confirmed",
+            "source_url": "https://www.scielo.br/j/cm/a/pmx58GYv4v4ryJ9j7j3sFBF/?lang=pt&format=pdf",
+            "excerpt": "O levantamento realizado abrangeu estratégias de natureza metodológica distintas quali e quantitativas",
+            "reading_level": "full_text"
+          },
+          "source_url": "https://www.scielo.br/j/cm/a/pmx58GYv4v4ryJ9j7j3sFBF/?lang=pt&format=pdf",
+          "checked_at": "2026-12-05",
+          "round": "curadoria-claude-lotes01-02-20261205",
+          "note": "Original em português conferido no PDF."
+        }
+      ]
+    }
+  ],
+  "new_study_fcu_links": 100,
+  "new_fcu_ids": [
+    "21112010041",
+    "21113000013",
+    "21113000015",
+    "21113000018",
+    "21113000041",
+    "21113000043",
+    "21113000045",
+    "21113000046",
+    "21113000047",
+    "21113000050",
+    "21113000074",
+    "33045570002",
+    "33045570003",
+    "33045570026",
+    "33045570051",
+    "33045570055",
+    "33045570105",
+    "33045570146",
+    "33045570149",
+    "33045570167",
+    "33045570399",
+    "33045570515",
+    "33045570635",
+    "33045570636",
+    "33045570655",
+    "33045570657",
+    "33045570670",
+    "33045570699",
+    "33045570764",
+    "33045571097",
+    "33045571154",
+    "35060030001",
+    "35060030010",
+    "35060030013",
+    "35060030014",
+    "35060030017",
+    "35060030018",
+    "35060030020",
+    "35060030021",
+    "35060030022",
+    "35060030023",
+    "35259040005",
+    "35259040022",
+    "35259040029",
+    "35503080203",
+    "52087070090",
+    "52087070129",
+    "52087070184"
+  ],
+  "studies_before": 1087,
+  "studies_after": 1118,
+  "studies_with_multiple_fcus": 148,
+  "coverage": {
+    "checked_at": "2026-12-05",
+    "validated_studies": 1118,
+    "municipalities_linked": 78,
+    "fcus_linked": 378,
+    "study_fcu_links": 1034,
+    "studies_with_fcu": 518,
+    "themes": {
+      "Ambiente e riscos": 56,
+      "Cartografia e métodos": 86,
+      "Educação e juventude": 58,
+      "Mobilidade e acessibilidade": 15,
+      "Participação e cultura": 185,
+      "Políticas públicas e direitos": 173,
+      "Saneamento e infraestrutura": 62,
+      "Saúde e bem-estar": 154,
+      "Território e sociedade": 103,
+      "Trabalho e economia": 79,
+      "Urbanização e habitação": 147
+    },
+    "scopes": {
+      "Abrangência indeterminada": 72,
+      "Estadual": 19,
+      "FCU específica": 274,
+      "Metropolitana": 19,
+      "Municipal": 559,
+      "Múltiplas FCUs": 70,
+      "Nacional": 94,
+      "Regional": 11
+    },
+    "publication_types": {
+      "Artigo científico": 923,
+      "Artigo de dados": 1,
+      "Capítulo de livro": 61,
+      "Dissertação": 16,
+      "Ensaio": 1,
+      "Entrevista": 1,
+      "Livro": 4,
+      "Monografia": 5,
+      "Nota de pesquisa": 1,
+      "Preprint": 20,
+      "Protocolo de estudo": 1,
+      "Publicação científica": 7,
+      "Relato de experiência": 2,
+      "Relatório": 1,
+      "Revisão": 3,
+      "Tese": 6,
+      "Trabalho em anais": 64,
+      "Verbete": 1
+    },
+    "cartography": {
+      "states": 27,
+      "municipalities": 5570,
+      "fcus": 14511,
+      "reference_year": 2022
+    },
+    "studies_sha256": "a0d8b1943a105766645622c630f8c1eff9302fd57d6f004bc390aa2140049b9c",
+    "limitations": [
+      "Acervo exploratório, sem pretensão de revisão sistemática exaustiva.",
+      "Associações nominais sem correspondência oficial inequívoca ficam no nível territorial comprovado.",
+      "Polígono de referência 2022 não é delimitação da amostra ou garantia de estabilidade histórica."
+    ],
+    "research_approaches": {
+      "Métodos mistos": 38,
+      "Não identificada": 324,
+      "Não se aplica": 67,
+      "Qualitativa": 498,
+      "Quantitativa": 191
+    },
+    "review_window": {
+      "from_year": 2017,
+      "through_year": 2026,
+      "current_year_partial": true,
+      "studies": 1091
+    },
+    "cefavela_confirmed": 1
+  },
+  "discovery": {
+    "checked_at": "2026-12-05",
+    "operational_candidates": 15739,
+    "prior_screening_unique": 205,
+    "expansion_decisions": 1373,
+    "overlapping_decisions": 3,
+    "overlap_keys": [
+      "10.22478/ufpb.1981-0695.2017v12n1.34516",
+      "10.33448/rsd-v12i14.44488",
+      "10.33675/amst/2022/2/7"
+    ],
+    "individually_screened_unique": 1575,
+    "not_individually_screened": 14164,
+    "screened_percent": 10.01,
+    "latest_outcomes": {
+      "included": 1118,
+      "pending_source_or_identifier": 93,
+      "excluded": 178,
+      "held_validation": 186
+    },
+    "published_studies": 1118,
+    "formal_review_complete": false,
+    "note": "Decisões incluem fichas ainda pendentes. Extração automática não equivale a leitura individual nem validação científica; não se afirma exaustividade.",
+    "source_files": [
+      {
+        "path": "dados/atlas_v2/candidate_pool.json",
+        "sha256": "f96c7f3a54c88febe6275b34ee5259713f9a3db8c3ed93b926ef14cd3913c77f"
+      },
+      {
+        "path": "dados/atlas_v2/screening_decisions.json",
+        "sha256": "8988f8192f00264173d67867102dc5d00f3613d2bcca7dba1c5346f4af0d9abb"
+      },
+      {
+        "path": "dados/atlas_v2/pending_candidates.json",
+        "sha256": "f176f77913d3bc3055fc88b441b2934077c0890710bfa608497e8d90d44864dd"
+      },
+      {
+        "path": "dashboard/data/expansion-decisions.json",
+        "sha256": "600f39f1c39b857628f6d6a283bcee2f396ae2b9c8a8d07054ee3032b743703e"
+      }
+    ]
+  },
+  "decisions": [
+    {
+      "doi": "10.17771/pucrio.acad.66906",
+      "decision": "include",
+      "outcome": "ready",
+      "reason": "Tese de doutorado sobre saneamento, racismo ambiental e mobilização comunitária na favela Nova Holanda (Maré, Rio de Janeiro). O recorte empírico foi explicitamente restringido a Nova Holanda (p. 13). Decisão anterior: apenas pending_individual_screening em pending_candidates.json; a leitura do PDF integral do repositório resolve a pendência.",
+      "metadata_source": "https://api.crossref.org/works/10.17771/pucrio.acad.66906",
+      "source_text_sha256": "852076b887a41369fbca6708524812eeefa75d7db51938eecfe8fde969ad0d80",
+      "curation_round": "curadoria-claude-lotes01-02-20261205",
+      "checked_at": "2026-12-05",
+      "candidate_id": "e334515e058d35e359789f56",
+      "batch_id": "2026-12-05_195146_lote01",
+      "title": "Remando a favor da Maré: o racismo ambiental e a luta pelo acesso ao saneamento na favela Nova Holanda",
+      "fcu_ids": [
+        "33045570061"
+      ],
+      "reading_level": "secoes_selecionadas",
+      "pending_questions_resolved_with_current_proposal": []
+    },
+    {
+      "doi": "10.17771/pucrio.acad.56553",
+      "decision": "include",
+      "outcome": "ready",
+      "reason": "Tese de doutorado em Serviço Social sobre a trajetória de resistência à remoção da Favela dos Guararapes (Cosme Velho, Rio de Janeiro), com história oral e pesquisa documental. Decisão anterior: apenas pending_individual_screening; a leitura do PDF do repositório resolve a pendência.",
+      "metadata_source": "https://api.crossref.org/works/10.17771/pucrio.acad.56553",
+      "source_text_sha256": "f2bb0dc60755216dac01a77f4bb7d3b4421ac02529f8f240dabed382d38dc08f",
+      "curation_round": "curadoria-claude-lotes01-02-20261205",
+      "checked_at": "2026-12-05",
+      "candidate_id": "89dc23bd842797d87787cd23",
+      "batch_id": "2026-12-05_195146_lote01",
+      "title": "Favela dos Guararapes: uma narrativa de resistência e luta pela permanência",
+      "fcu_ids": [
+        "33045570736"
+      ],
+      "reading_level": "secoes_selecionadas",
+      "pending_questions_resolved_with_current_proposal": [
+        "Confirmar com o Codex se a convenção do acervo prefere vincular também Vila Cândido quando a fonte trata Guararapes e Vila Cândido como uma só associação de moradores; proposta atual: não vincular."
+      ]
+    },
+    {
+      "doi": "10.17771/pucrio.acad.68750",
+      "decision": "include",
+      "outcome": "ready",
+      "reason": "Tese de doutorado em Serviço Social sobre formação, expansão e lutas por moradia da favela Vila do Vintém (Realengo/Padre Miguel, Rio de Janeiro), 1943-1965. Decisão anterior: apenas pending_individual_screening; a leitura do PDF do repositório resolve a pendência.",
+      "metadata_source": "https://api.crossref.org/works/10.17771/pucrio.acad.68750",
+      "source_text_sha256": "19a24389388821a0ccc4ad7c40c8b52fb91a0edace462d126ba955a29267b15b",
+      "curation_round": "curadoria-claude-lotes01-02-20261205",
+      "checked_at": "2026-12-05",
+      "candidate_id": "8ed0dad1858c4f647a034135",
+      "batch_id": "2026-12-05_195146_lote01",
+      "title": "Terra que não vale um vintém? Luta por moradia, formação e urbanização da favela Vila do Vintém (1943-1965)",
+      "fcu_ids": [
+        "33045570294"
+      ],
+      "reading_level": "secoes_selecionadas",
+      "pending_questions_resolved_with_current_proposal": []
+    },
+    {
+      "doi": "10.71256/19847203.14.3.263.2026",
+      "decision": "include",
+      "outcome": "ready",
+      "reason": "Artigo publicado na Coleção Estudos Cariocas sobre a ação política de Vicente Correia da Silva na defesa da Vila do Vintém contra a remoção (1948-1955). É publicação distinta da tese do mesmo autor (candidato 8ed0dad1858c4f647a034135): periódico, recorte temporal e foco biográfico próprios. Proposta: incluir como obra própria e registrar related_versions com a tese, sem contar como estudo empírico independente na análise de cobertura. Decisão anterior: pending_individual_screening.",
+      "metadata_source": "https://api.crossref.org/works/10.71256/19847203.14.3.263.2026",
+      "source_text_sha256": "ce2bb09faa82487b2117149f95b9f576b8ed7e03f530e90532912994b66d9617",
+      "curation_round": "curadoria-claude-lotes01-02-20261205",
+      "checked_at": "2026-12-05",
+      "candidate_id": "7b9e846a6a55e5d748fc6db5",
+      "batch_id": "2026-12-05_195146_lote01",
+      "title": "Vicente Correia da Silva e a Vila do Vintém: da ameaça de remoção a desapropriação (1948-1955)",
+      "fcu_ids": [
+        "33045570294"
+      ],
+      "reading_level": "secoes_selecionadas",
+      "pending_questions_resolved_with_current_proposal": [
+        "Confirmar no OJS se '263' é número de artigo ou página inicial antes de preencher páginas."
+      ]
+    },
+    {
+      "doi": "10.34019/1980-8518.2018.v18.18572",
+      "decision": "include",
+      "outcome": "ready",
+      "reason": "Relato de pesquisa sobre a resistência de moradores à remoção em quatro favelas do Rio de Janeiro assistidas pelo Núcleo de Terras e Habitação da Defensoria Pública (Nuth/DPERJ), 2009-2016. Estudo de múltiplas favelas com casos nomeados. Decisão anterior: pending_individual_screening.",
+      "metadata_source": "https://api.crossref.org/works/10.34019/1980-8518.2018.v18.18572",
+      "source_text_sha256": "30976a2f49569f4c9af0def1b68d1805e987f6bfec18fcbeac043c7577bdf87f",
+      "curation_round": "curadoria-claude-lotes01-02-20261205",
+      "checked_at": "2026-12-05",
+      "candidate_id": "31b42b400fe9c40157a1c8d4",
+      "batch_id": "2026-12-05_195146_lote01",
+      "title": "Experiências de resistência à remoção em territórios ocupados pela população pobre nas periferias da cidade do Rio de Janeiro",
+      "fcu_ids": [
+        "33045570056",
+        "33045570105",
+        "33045570149"
+      ],
+      "reading_level": "secoes_selecionadas",
+      "pending_questions_resolved_with_current_proposal": [
+        "Conferência espacial se a Estradinha (Tabajaras Botafogo) está contida no polígono FCU Ladeira dos Tabajaras (33045570027)."
+      ]
+    },
+    {
+      "doi": "10.17771/pucrio.acad.68739",
+      "decision": "include",
+      "outcome": "ready",
+      "reason": "Dissertação de mestrado em Serviço Social que propõe a categoria 'favela suburbana' a partir do estudo de caso da favela do Jacarezinho (Rio de Janeiro), com questionário a moradores e entrevista com liderança local. Decisão anterior: pending_individual_screening.",
+      "metadata_source": "https://api.crossref.org/works/10.17771/pucrio.acad.68739",
+      "source_text_sha256": "276d2f435a3dd241ea03af9d41e44d96ae3264f87e32cf67390157dd432141ea",
+      "curation_round": "curadoria-claude-lotes01-02-20261205",
+      "checked_at": "2026-12-05",
+      "candidate_id": "601cfbffe6bec80962f2e1be",
+      "batch_id": "2026-12-05_195146_lote01",
+      "title": "Favela não é tudo igual: definindo a categoria de estudo \"favelas suburbanas\" através da história e vivência da Favela do Jacarezinho",
+      "fcu_ids": [
+        "33045570382"
+      ],
+      "reading_level": "secoes_selecionadas",
+      "pending_questions_resolved_with_current_proposal": []
+    },
+    {
+      "doi": "10.51924/revthesis.2025.v10.589",
+      "decision": "include",
+      "outcome": "ready",
+      "reason": "Ensaio publicado na Revista Thésis sobre o chão aterrado do conjunto de favelas da Maré, comparado ao aterro do Parque do Flamengo, com pesquisa em acervos e visitas de campo. A Maré é objeto central, não menção incidental. Decisão anterior: pending_individual_screening.",
+      "metadata_source": "https://api.crossref.org/works/10.51924/revthesis.2025.v10.589",
+      "source_text_sha256": "ffe544aa1b2526cb70fd51bc39077c7165ba423c62f8cc5951bca32b323c5037",
+      "curation_round": "curadoria-claude-lotes01-02-20261205",
+      "checked_at": "2026-12-05",
+      "candidate_id": "0179bb5b907d89730bed6720",
+      "batch_id": "2026-12-05_195146_lote01",
+      "title": "Maré, um complexo de aterros",
+      "fcu_ids": [],
+      "reading_level": "secoes_selecionadas",
+      "pending_questions_resolved_with_current_proposal": [
+        "Confirmar volume (9 no PDF; 10 na Crossref e no DOI)."
+      ]
+    },
+    {
+      "doi": "10.17771/pucrio.acad.49410",
+      "decision": "include",
+      "outcome": "ready",
+      "reason": "Dissertação de mestrado em Relações Internacionais com estudo de caso do Complexo da Maré: levantamento e análise discursiva de intervenções estatais de infraestrutura e segurança (2010-2018) e de intervenções de resistência dos moradores. Decisão anterior: pending_individual_screening.",
+      "metadata_source": "https://api.crossref.org/works/10.17771/pucrio.acad.49410",
+      "source_text_sha256": "d87db089043d5e79d26b2d8f2029ca86f74d63c04cca478fc22ce152b0c34847",
+      "curation_round": "curadoria-claude-lotes01-02-20261205",
+      "checked_at": "2026-12-05",
+      "candidate_id": "6e438a43933ae15bafdcf470",
+      "batch_id": "2026-12-05_195146_lote01",
+      "title": "\"Estado falido\", \"cidade frágil\", \"problema favela\": narrativas de intervenções de infraestrutura e segurança na Maré",
+      "fcu_ids": [],
+      "reading_level": "secoes_selecionadas",
+      "pending_questions_resolved_with_current_proposal": []
+    },
+    {
+      "doi": "10.17771/pucrio.acad.34882",
+      "decision": "include",
+      "outcome": "ready",
+      "reason": "Dissertação de mestrado em Serviço Social que compara programas de regularização fundiária em três campos de favela do Rio de Janeiro (Rocinha, Cantagalo e Acari: Vila Rica e Vila Esperança), com entrevistas a lideranças, gestores e representante do poder público. Estudo de múltiplas favelas nomeadas. Decisão anterior: pending_individual_screening.",
+      "metadata_source": "https://api.crossref.org/works/10.17771/pucrio.acad.34882",
+      "source_text_sha256": "8368e873196d17e4f31994a7bb6a304d9854f1dfe54d53bf340ff2f3a22e8c74",
+      "curation_round": "curadoria-claude-lotes01-02-20261205",
+      "checked_at": "2026-12-05",
+      "candidate_id": "eb73537cb351b57f70ba8ac3",
+      "batch_id": "2026-12-05_195146_lote01",
+      "title": "Formalizar o solo? Análise dos impactos dos Programas de Regularização Fundiária nas favelas cariocas e sua interface com a Informalidade Urbana",
+      "fcu_ids": [
+        "33045570028",
+        "33045570053",
+        "33045570234",
+        "33045571097"
+      ],
+      "reading_level": "secoes_selecionadas",
+      "pending_questions_resolved_with_current_proposal": [
+        "Conferir visualmente a figura 6 (p. 105-106) para confirmar a escolha do polígono Vila Esperança (RA - Pavuna)."
+      ]
+    },
+    {
+      "doi": "10.11606/003050150",
+      "decision": "include",
+      "outcome": "ready",
+      "reason": "Trabalho de Graduação Individual (TGI) em Geografia (USP) sobre segregação socioespacial vista pelos moradores da favela do Mangue Seco, nas palafitas do Dique Vila Gilda (Santos-SP), com história oral e documentos. Elegível pelo objeto; a inclusão depende da política do acervo para trabalhos de graduação (o acervo já tem 4 registros 'Monografia'). Decisão anterior: pending_individual_screening.",
+      "metadata_source": "https://api.crossref.org/works/10.11606/003050150",
+      "source_text_sha256": "278586338de52d5b11122fc49a691a5c9b583da5a39c741973abc8f0a5dbafb8",
+      "curation_round": "curadoria-claude-lotes01-02-20261205",
+      "checked_at": "2026-12-05",
+      "candidate_id": "5b3d6f3b7dee3a79ba967e08",
+      "batch_id": "2026-12-05_195146_lote01",
+      "title": "Em cima da maré, expulsos da cidade: o processo de segregação socioespacial e a desigualdade na cidade Santos",
+      "fcu_ids": [
+        "35485000002"
+      ],
+      "reading_level": "secoes_selecionadas",
+      "pending_questions_resolved_with_current_proposal": [
+        "Política do acervo para trabalhos de graduação (TGI/TCC) com DOI.",
+        "Conferência espacial de que o Mangue Seco está contido no polígono Dique Vila Gilda (35485000002)."
+      ]
+    },
+    {
+      "doi": "10.14393/rcg2610475230",
+      "decision": "include",
+      "outcome": "ready",
+      "reason": "Artigo com experimento microclimático de campo na favela Tito Silva (Miramar, João Pessoa-PB): medições horárias de temperatura e umidade em quatro pontos nos lotes externos da favela e um ponto de referência fora dela, em duas estações. Amplia a cobertura do acervo fora do eixo Rio-São Paulo. Decisão anterior: pending_individual_screening.",
+      "metadata_source": "https://api.crossref.org/works/10.14393/rcg2610475230",
+      "source_text_sha256": "344258b61edbc0525db7a5e52815a267c56530ab87cc96862db44f7adff5e699",
+      "curation_round": "curadoria-claude-lotes01-02-20261205",
+      "checked_at": "2026-12-05",
+      "candidate_id": "987478430b4da359e9950438",
+      "batch_id": "2026-12-05_195146_lote01",
+      "title": "Microclimas em ambiente de favela na cidade de João Pessoa (PB)",
+      "fcu_ids": [
+        "25075070044"
+      ],
+      "reading_level": "secoes_selecionadas",
+      "pending_questions_resolved_with_current_proposal": []
+    },
+    {
+      "doi": "10.18764/2446-6549.e22590",
+      "decision": "include",
+      "outcome": "ready",
+      "reason": "Artigo sobre cidadania e precariedade do esgotamento sanitário em três assentamentos precários de São José dos Campos-SP (Banhado/Jardim Nova Esperança, Sapê/Sol Nascente e Rio Comprido), todos com polígono FCU 2022. Atenção: o acervo já tem artigo de 2025 dos mesmos autores principais sobre os mesmos três assentamentos (doi-2c2f93303a13bc7e88ee). São publicações distintas (periódico, título, ano e coautoria diferentes), mas com objeto e corpus sobrepostos: proposta de inclusão como obra própria com related_versions, sem contar como evidência empírica independente. Decisão anterior: pending_individual_screening.",
+      "metadata_source": "https://api.crossref.org/works/10.18764/2446-6549.e22590",
+      "source_text_sha256": "9a0758f447aec20176fe91166a7eae35c5f1bd4fc998c7f80f70d803d347a0ec",
+      "curation_round": "curadoria-claude-lotes01-02-20261205",
+      "checked_at": "2026-12-05",
+      "candidate_id": "32dd3f9f158be929cfc9ea13",
+      "batch_id": "2026-12-05_195146_lote01",
+      "title": "Cidadania e saneamento: análise de assentamentos precários em São José dos Campos-SP",
+      "fcu_ids": [
+        "35499040016",
+        "35499040024",
+        "35499040027"
+      ],
+      "reading_level": "secoes_selecionadas",
+      "pending_questions_resolved_with_current_proposal": [
+        "Decidir se o acervo sinaliza publicações sobrepostas do mesmo grupo (mesmo corpus em artigos diferentes) para evitar dupla contagem em indicadores de cobertura."
+      ]
+    },
+    {
+      "doi": "10.33360/geonordeste.v36i.19283",
+      "decision": "include",
+      "outcome": "ready",
+      "reason": "Artigo de geografia urbana que mapeia 11 aglomerações de favelas da região Leste de Goiânia (51 segmentos, cerca de 150 ha) e aprofunda o caso das favelas no leito da antiga RFFSA, em conflito com a conclusão da Avenida Leste-Oeste. Decisão anterior: apenas pending_individual_screening; a leitura do PDF integral resolve a pendência. Nenhum estudo do acervo com o mesmo autor ou recorte.",
+      "metadata_source": "https://api.crossref.org/works/10.33360/geonordeste.v36i.19283",
+      "source_text_sha256": "a3e224238203d5e521da3690c27625ec4fd0ba6ada3a4c82a56f85e7c3c059fc",
+      "curation_round": "curadoria-claude-lotes01-02-20261205",
+      "checked_at": "2026-12-05",
+      "candidate_id": "16684b0a6d9d71ff88a83ef5",
+      "batch_id": "2026-12-05_195146_lote01",
+      "title": "Os conflitos entre mobilidade e moradia: o caso da favela da Rede Ferroviária Federal em Goiânia e a instalação da Avenida Leste-Oeste",
+      "fcu_ids": [
+        "52087070090",
+        "52087070129",
+        "52087070184"
+      ],
+      "reading_level": "integral",
+      "pending_questions_resolved_with_current_proposal": [
+        "Conferir espacialmente (Figuras 4 e 6) se 'Ferrovia-Negrão de Lima' corresponde ao polígono 'Ocupação Setor Negrão de Lima' (52087070093); se sim, vincular também.",
+        "Decidir o título canônico: registro DOI ('Os conflitos entre mobilidade e moradia...') ou PDF ('Os conflitos da moradia em Goiânia...'). Proposta: manter o do DOI e registrar a variante.",
+        "A abordagem não é declarada pelo autor; 'Métodos mistos' foi atribuída pela combinação de análise documental e de campo com quantificação de áreas e edificações. Alternativa conservadora: 'Qualitativa'."
+      ]
+    },
+    {
+      "doi": "10.17771/pucrio.acad.64562",
+      "decision": "include",
+      "outcome": "ready",
+      "reason": "Tese de doutorado em Educação sobre a atuação do Museu de Favela (MUF) no território das favelas do Cantagalo, Pavão e Pavãozinho, com entrevistas, conversas informais e observação participante no território. Decisão anterior: apenas pending_individual_screening; a leitura do PDF do repositório resolve a pendência.",
+      "metadata_source": "https://api.crossref.org/works/10.17771/pucrio.acad.64562",
+      "source_text_sha256": "8a4feeeaa4ac9e585f8ab4ed2ec5b70ceb1ee18eb3c5487f449c08db3535d4fc",
+      "curation_round": "curadoria-claude-lotes01-02-20261205",
+      "checked_at": "2026-12-05",
+      "candidate_id": "a633d90fa73537c39b7b8761",
+      "batch_id": "2026-12-05_195146_lote01",
+      "title": "O Museu de Favela (MUF-RJ) e o seu território - O Cantagalo, Pavão e Pavãozinho: um trajeto de educação da atenção",
+      "fcu_ids": [
+        "33045570028",
+        "33045570076"
+      ],
+      "reading_level": "secoes_selecionadas",
+      "pending_questions_resolved_with_current_proposal": []
+    },
+    {
+      "doi": "10.24220/2318-0919v22e2025a14888",
+      "decision": "include",
+      "outcome": "ready",
+      "reason": "Artigo sobre a difusão de favelas em Bauru (SP) e as ações municipais de remoção, urbanização e regularização fundiária entre 1966 e 2024, com tabelas que nomeiam todas as favelas documentadas no PLHIS (2011) e as surgidas até 2019. Decisão anterior: apenas pending_individual_screening; a leitura do PDF integral resolve a pendência.",
+      "metadata_source": "https://api.crossref.org/works/10.24220/2318-0919v22e2025a14888",
+      "source_text_sha256": "caf68a91423166ad1afd9896b7a821b5123d82564ba3e9d8065886ed5de407fc",
+      "curation_round": "curadoria-claude-lotes01-02-20261205",
+      "checked_at": "2026-12-05",
+      "candidate_id": "6d8a707279855a827078826f",
+      "batch_id": "2026-12-05_201542_lote02",
+      "title": "Difusão de favelas e as ações do poder público em Bauru (SP)",
+      "fcu_ids": [
+        "35060030001",
+        "35060030008",
+        "35060030010",
+        "35060030013",
+        "35060030014",
+        "35060030017",
+        "35060030018",
+        "35060030019",
+        "35060030020",
+        "35060030021",
+        "35060030022",
+        "35060030023"
+      ],
+      "reading_level": "integral",
+      "pending_questions_resolved_with_current_proposal": [
+        "Conferir espacialmente se o polígono 'São Manuel' (35060030002) corresponde à favela Vila São Manuel, que o artigo dá como erradicada em 2017; se sim, vincular.",
+        "Abordagem 'Métodos mistos' atribuída pela combinação de dados quantitativos institucionais com diagnóstico e análise de políticas; alternativa conservadora: 'Qualitativa'."
+      ]
+    },
+    {
+      "doi": "10.24220/2318-0919v20e2023a5573",
+      "decision": "include",
+      "outcome": "ready",
+      "reason": "Artigo sobre três décadas (1989-2020) de urbanização da favela Tamarutaca, em Santo André (SP), baseado em pesquisa documental e entrevistas com técnicos municipais e lideranças comunitárias. Decisão anterior: apenas pending_individual_screening; a leitura do PDF integral resolve a pendência.",
+      "metadata_source": "https://api.crossref.org/works/10.24220/2318-0919v20e2023a5573",
+      "source_text_sha256": "466c05e1c564476ed1fa809b4ab95937c398eb51b0e52dcded9f9cb8dcc17f52",
+      "curation_round": "curadoria-claude-lotes01-02-20261205",
+      "checked_at": "2026-12-05",
+      "candidate_id": "f0ab9413aa9bf08c9f55d034",
+      "batch_id": "2026-12-05_201542_lote02",
+      "title": "A política de urbanização de favelas no município de Santo André e as intervenções na favela Tamarutaca",
+      "fcu_ids": [
+        "35478090002"
+      ],
+      "reading_level": "secoes_selecionadas",
+      "pending_questions_resolved_with_current_proposal": []
+    },
+    {
+      "doi": "10.1590/2236-9996.2022-5315",
+      "decision": "exclude",
+      "outcome": "exclude",
+      "reason": "Original em português do estudo já publicado 10.1590/2236-9996.2022-5315.e; registrado como versão relacionada da ficha existente, sem nova ficha.",
+      "metadata_source": "https://api.crossref.org/works/10.1590/2236-9996.2022-5315",
+      "source_text_sha256": "b62b57dade138ad095dc947f9c9621d1e2602967b9396699433b550b7a804ce6",
+      "curation_round": "curadoria-claude-lotes01-02-20261205",
+      "checked_at": "2026-12-05",
+      "related_versions": [
+        "10.1590/2236-9996.2022-5315.e"
+      ],
+      "candidate_id": "fc8570734f3343f9ebb03043",
+      "batch_id": "2026-12-05_201542_lote02",
+      "title": "Favela olímpica e pós-olímpica: dinâmicas demográficas e no mercado imobiliário do Vidigal",
+      "fcu_ids": [],
+      "reading_level": "secoes_selecionadas",
+      "pending_questions_resolved_with_current_proposal": [
+        "Decidir se o registro do acervo deve passar a usar o DOI do original em português como principal, mantendo a tradução como versão; proposta atual: manter o DOI publicado e só acrescentar o original."
+      ]
+    },
+    {
+      "doi": "10.5585/cpg.v18n2.14878",
+      "decision": "include",
+      "outcome": "ready",
+      "reason": "Relato de experiência de ensino de Geografia com turmas do 8º ano de uma escola situada na favela do Vidigal, em que os alunos recriam a tela 'Operários' de Tarsila do Amaral a partir das transformações socioespaciais do próprio Vidigal. A favela é o conteúdo e o lugar da experiência. Decisão anterior: apenas pending_individual_screening.",
+      "metadata_source": "https://api.crossref.org/works/10.5585/cpg.v18n2.14878",
+      "source_text_sha256": "852132704220243c344f2d7dc902d6d0c9a51415f6a0710021dc60a44267f2c5",
+      "curation_round": "curadoria-claude-lotes01-02-20261205",
+      "checked_at": "2026-12-05",
+      "candidate_id": "4e1354ed52449be7e9852cbe",
+      "batch_id": "2026-12-05_201542_lote02",
+      "title": "O Vidigal no contexto das transformações socioespaciais contemporâneas: uma experiência interdisciplinar entre geografia e artes",
+      "fcu_ids": [
+        "33045570077"
+      ],
+      "reading_level": "secoes_selecionadas",
+      "pending_questions_resolved_with_current_proposal": [
+        "Relato de experiência sem procedimento de pesquisa declarado: confirmar se o acervo usa 'Qualitativa' ou 'Não se aplica' para esse gênero."
+      ]
+    },
+    {
+      "doi": "10.37916/arq.urb.vi24.54",
+      "decision": "include",
+      "outcome": "ready",
+      "reason": "Artigo que analisa a urbanização de quatro favelas de Jundiaí (SP) entre 2010 e 2017 com recursos do PAC e do PMCMV, com dados de projeto e obra, visitas de campo e entrevista com técnicos da FUMAS. Estudo de várias comunidades nomeadas. Decisão anterior: apenas pending_individual_screening.",
+      "metadata_source": "https://api.crossref.org/works/10.37916/arq.urb.vi24.54",
+      "source_text_sha256": "bbace856918636c8f14d46a513b591954abf5983d8a41f3eb69187fc649a6a69",
+      "curation_round": "curadoria-claude-lotes01-02-20261205",
+      "checked_at": "2026-12-05",
+      "candidate_id": "f212549a631cd40b6a786c17",
+      "batch_id": "2026-12-05_201542_lote02",
+      "title": "Urbanização de favelas em Jundiaí - SP: os casos do Jardim São Camilo, Jardim Novo Horizonte, Parque Centenário e Vila Ana",
+      "fcu_ids": [
+        "35259040005",
+        "35259040022",
+        "35259040029"
+      ],
+      "reading_level": "integral",
+      "pending_questions_resolved_with_current_proposal": []
+    },
+    {
+      "doi": "10.24220/2318-0919v14n3a3774",
+      "decision": "include",
+      "outcome": "ready",
+      "reason": "Artigo de história da arquitetura sobre o Centro Cultural Vila Prudente (1990-2008), conjunto de seis edifícios comunitários construídos dentro da favela de Vila Prudente (São Paulo), com levantamento de campo, redesenho e entrevistas. A favela é o lugar e o contexto da intervenção analisada. Decisão anterior: apenas pending_individual_screening.",
+      "metadata_source": "https://api.crossref.org/works/10.24220/2318-0919v14n3a3774",
+      "source_text_sha256": "02d27c04e9c5b8abbcf89a643b098142abd270a9a1b54208cf8ef461c3107e2b",
+      "curation_round": "curadoria-claude-lotes01-02-20261205",
+      "checked_at": "2026-12-05",
+      "candidate_id": "fa02d4f0a290361b37db82ed",
+      "batch_id": "2026-12-05_201542_lote02",
+      "title": "O Centro Cultural da favela de Vila Prudente",
+      "fcu_ids": [
+        "35503080203"
+      ],
+      "reading_level": "secoes_selecionadas",
+      "pending_questions_resolved_with_current_proposal": []
+    },
+    {
+      "doi": "10.20396/rua.v29i1.8673959",
+      "decision": "include",
+      "outcome": "ready",
+      "reason": "Artigo de urbanismo que analisa, por cartografia e imagens de satélite, os espaços residuais deixados pelos pilares do teleférico do Complexo do Alemão, com estudo detalhado do trecho entre as estações Palmeiras e Itararé. Decisão anterior: apenas pending_individual_screening.",
+      "metadata_source": "https://api.crossref.org/works/10.20396/rua.v29i1.8673959",
+      "source_text_sha256": "7d8535ecddf51ff309c32d3deedb29ae68578bb5dceaa56f4d6962fc60bfd08a",
+      "curation_round": "curadoria-claude-lotes01-02-20261205",
+      "checked_at": "2026-12-05",
+      "candidate_id": "c8ca0e6b5bab4433d56a1f78",
+      "batch_id": "2026-12-05_201542_lote02",
+      "title": "Espaços residuais do Complexo do Alemão (RJ): da estigmatização socioespacial ao potencial de apropriação",
+      "fcu_ids": [
+        "33045570242",
+        "33045570604"
+      ],
+      "reading_level": "secoes_selecionadas",
+      "pending_questions_resolved_with_current_proposal": [
+        "Conferir nos mapas (Figuras 3 e 13) se os sete espaços residuais do trecho caem nos polígonos Itararé e Morro das Palmeiras ou em polígonos vizinhos (Parque Alvorada, Joaquim de Queiróz, Nova Brasília)."
+      ]
+    },
+    {
+      "doi": "10.34019/2236-837x.2025.v15.45550",
+      "decision": "include",
+      "outcome": "ready",
+      "reason": "Artigo de geografia sobre a favela Barreira do Vasco (Rio de Janeiro) como contraespaço junto ao estádio de São Januário, a perseguição do Ministério Público em 2023 e as obras de modernização do estádio aprovadas em 2024, com trabalho de campo e entrevista com a associação de moradores. Decisão anterior: apenas pending_individual_screening.",
+      "metadata_source": "https://api.crossref.org/works/10.34019/2236-837x.2025.v15.45550",
+      "source_text_sha256": "38e873e558fbf1cf074589a08dc80a987313b0abd112c53e1530d22592ccf984",
+      "curation_round": "curadoria-claude-lotes01-02-20261205",
+      "checked_at": "2026-12-05",
+      "candidate_id": "f5ba7cca249423460a10eff1",
+      "batch_id": "2026-12-05_201542_lote02",
+      "title": "A Barreira do Vasco: contraespaço e luta pelo uso do território na metrópole fluminense",
+      "fcu_ids": [
+        "33045570004"
+      ],
+      "reading_level": "secoes_selecionadas",
+      "pending_questions_resolved_with_current_proposal": []
+    },
+    {
+      "doi": "10.34019/2359-4489.2025.v12.50251",
+      "decision": "include",
+      "outcome": "ready",
+      "reason": "Artigo de geografia que analisa a segregação socioespacial e o direito à paisagem na Zona Sul do Rio de Janeiro a partir das 28 favelas da região (Quadro 01, Censo 2022), com mapas temáticos e trabalho de campo, e discussão detalhada de Chácara do Céu, Vidigal, Pavão-Pavãozinho e Rocinha. Decisão anterior: apenas pending_individual_screening; a leitura do PDF resolve a pendência.",
+      "metadata_source": "https://api.crossref.org/works/10.34019/2359-4489.2025.v12.50251",
+      "source_text_sha256": "135fe375952fdf7a99254d143bff4a213373a6f01e7fda66112dc3d23a877c50",
+      "curation_round": "curadoria-claude-lotes01-02-20261205",
+      "checked_at": "2026-12-05",
+      "candidate_id": "1f4df170c98d92a2f26f2dbf",
+      "batch_id": "2026-12-05_201542_lote02",
+      "title": "Segregação socioespacial e direito à paisagem na Zona Sul do Rio de Janeiro (RJ)",
+      "fcu_ids": [
+        "33045570002",
+        "33045570003",
+        "33045570026",
+        "33045570027",
+        "33045570028",
+        "33045570051",
+        "33045570052",
+        "33045570053",
+        "33045570055",
+        "33045570075",
+        "33045570076",
+        "33045570077",
+        "33045570099",
+        "33045570100",
+        "33045570101",
+        "33045570124",
+        "33045570146",
+        "33045570167",
+        "33045570397",
+        "33045570399",
+        "33045570515",
+        "33045570655",
+        "33045570699",
+        "33045570736",
+        "33045570763",
+        "33045570764",
+        "33045571154"
+      ],
+      "reading_level": "integral",
+      "pending_questions_resolved_with_current_proposal": [
+        "Fazenda Catete (FCU 33045570515): o bbox no catálogo vai de -43,42 a -43,18 de longitude, extensão incompatível com uma favela do Catete; conferir a geometria do catálogo antes de exibir o vínculo no mapa.",
+        "Ano: fascículo 2025 x publicação online 2026-02-04 (Crossref); proposta 2025."
+      ]
+    },
+    {
+      "doi": "10.54399/rbgdr.v22i4.8651",
+      "decision": "include",
+      "outcome": "ready",
+      "reason": "Artigo que analisa, com dados do Censo 2022 por setor censitário, as mulheres responsáveis por domicílio na Grande Tijuca e conclui que as maiores proporções, sobretudo de mulheres negras e de menor renda, se concentram nas favelas e seus entornos. A favela é categoria central dos resultados, mas não é analisada caso a caso. Decisão anterior: apenas pending_individual_screening; ver pending_questions sobre o escopo.",
+      "metadata_source": "https://api.crossref.org/works/10.54399/rbgdr.v22i4.8651",
+      "source_text_sha256": "dc20eb22cd7e6c7977132b6dd2e902457d06b1b51e980346e1c0ca1f29143559",
+      "curation_round": "curadoria-claude-lotes01-02-20261205",
+      "checked_at": "2026-12-05",
+      "candidate_id": "2d0e078b1804fcec887958fa",
+      "batch_id": "2026-12-05_201542_lote02",
+      "title": "Protagonismo feminino e desigualdades: uma análise sobre as mulheres responsáveis por domicílios na Grande Tijuca, Rio de Janeiro (RJ)",
+      "fcu_ids": [
+        "33045570130",
+        "33045570171",
+        "33045570190",
+        "33045570238",
+        "33045570635",
+        "33045570636",
+        "33045570670",
+        "33045570688"
+      ],
+      "reading_level": "integral",
+      "pending_questions_resolved_with_current_proposal": [
+        "Escopo: as favelas são categoria central dos resultados, mas a análise é por setor censitário de uma região de bairros; confirmar se o acervo inclui estudos regionais desse tipo e se os 8 vínculos devem ser exibidos como 'citados no diagnóstico'.",
+        "Abordagem: a autora declara 'quali-quantitativa', mas não há etapa qualitativa empírica (só revisão bibliográfica e dados censitários); proposta 'Quantitativa'."
+      ]
+    },
+    {
+      "doi": "10.46551/rvg2675239520242627654",
+      "decision": "include",
+      "outcome": "ready",
+      "reason": "Artigo sobre os obstáculos à universalização do esgotamento sanitário em três favelas de São José dos Campos (Banhado/Jardim Nova Esperança, Sapê/Sol Nascente e Rio Comprido), com dados secundários e análise de conteúdo de reportagens da prefeitura. Decisão anterior: apenas pending_individual_screening; o PDF integral resolve a pendência. Mesmo grupo de autores e mesmos territórios do 32dd3f9f (lote 01), mas é obra distinta, com outro periódico, outro ano e outro método.",
+      "metadata_source": "https://api.crossref.org/works/10.46551/rvg2675239520242627654",
+      "source_text_sha256": "cbcbf65385152c221aca0b94e9c4aca6cb1e2c254909c0afd67d00e879ea5e63",
+      "curation_round": "curadoria-claude-lotes01-02-20261205",
+      "checked_at": "2026-12-05",
+      "candidate_id": "de36b7b6621524293dc5a6aa",
+      "batch_id": "2026-12-05_201542_lote02",
+      "title": "A complexa universalização dos serviços de esgotamento sanitário em favelas e comunidades urbanas: um estudo em São José dos Campos-SP",
+      "fcu_ids": [
+        "35499040016",
+        "35499040024",
+        "35499040027"
+      ],
+      "reading_level": "secoes_selecionadas",
+      "pending_questions_resolved_with_current_proposal": []
+    },
+    {
+      "doi": "10.21527/2237-6453.2018.43.422-452",
+      "decision": "include",
+      "outcome": "ready",
+      "reason": "Artigo que analisa as atividades turísticas no Morro do Cantagalo (Rio de Janeiro), comunidade com UPP, pelas dimensões de sustentabilidade de Sachs, com dois grupos de discussão com moradores. Decisão anterior: apenas pending_individual_screening; o PDF integral resolve a pendência.",
+      "metadata_source": "https://api.crossref.org/works/10.21527/2237-6453.2018.43.422-452",
+      "source_text_sha256": "a5501e2cd10f16ec66f5c16eff8a58a0ae969add50a2a9815beae72116f50f17",
+      "curation_round": "curadoria-claude-lotes01-02-20261205",
+      "checked_at": "2026-12-05",
+      "candidate_id": "a6d81b331f1055dbab7d5373",
+      "batch_id": "2026-12-05_201542_lote02",
+      "title": "Turismo e desenvolvimento sustentável: uma análise das atividades turísticas em uma comunidade pacificada do Rio de Janeiro",
+      "fcu_ids": [
+        "33045570028"
+      ],
+      "reading_level": "secoes_selecionadas",
+      "pending_questions_resolved_with_current_proposal": []
+    },
+    {
+      "doi": "10.33360/geonordeste.v37i.18909",
+      "decision": "include",
+      "outcome": "ready",
+      "reason": "Artigo que relaciona as comunidades e favelas urbanas da Ilha do Maranhão (179 áreas em São Luís, São José de Ribamar, Paço do Lumiar e Raposa) à incidência de Crimes Violentos Letais Intencionais entre 2014 e 2019, com rankings por favela e perfil das vítimas. Decisão anterior: apenas pending_individual_screening; o PDF integral resolve a pendência.",
+      "metadata_source": "https://api.crossref.org/works/10.33360/geonordeste.v37i.18909",
+      "source_text_sha256": "9d7b17a85e8371cdb3f87a1269d7ae064acab145f6b2d9143925b2f9d8e6f38c",
+      "curation_round": "curadoria-claude-lotes01-02-20261205",
+      "checked_at": "2026-12-05",
+      "candidate_id": "5fe0e0d18a991c14e75eb5e9",
+      "batch_id": "2026-12-05_201542_lote02",
+      "title": "Comunidades e favelas urbanas e os territórios do crime: um estudo de caso nos municípios da Ilha do Maranhão, Brasil",
+      "fcu_ids": [
+        "21112010041",
+        "21113000013",
+        "21113000015",
+        "21113000018",
+        "21113000040",
+        "21113000041",
+        "21113000043",
+        "21113000045",
+        "21113000046",
+        "21113000047",
+        "21113000050",
+        "21113000074"
+      ],
+      "reading_level": "integral",
+      "pending_questions_resolved_with_current_proposal": [
+        "Vila São Luís: homônimo em São Luís (21113000030) e em São José de Ribamar (21112010037); a fonte (IBGE 2010) não informa o município. Decidir se vale conferir no mapa da Figura 2 ou na base IBGE 2010.",
+        "Os nomes das Tabelas 2 e 3 seguem o recorte de aglomerados subnormais do IBGE 2010; os vínculos foram feitos por nome idêntico no catálogo FCU 2022, sem verificar se os limites coincidem."
+      ]
+    },
+    {
+      "doi": "10.32813/rchv11n12018artigo11",
+      "decision": "include",
+      "outcome": "ready",
+      "reason": "Artigo de criminologia crítica sobre a ocupação do Complexo de Favelas da Maré pelas Forças Armadas (Operação São Francisco, 2014-2015), escrito por um ex-integrante da força de pacificação, com seção de 'análise contextual… a partir da observação participante'. Decisão anterior: apenas pending_individual_screening; o PDF integral resolve a pendência.",
+      "metadata_source": "https://api.crossref.org/works/10.32813/rchv11n12018artigo11",
+      "source_text_sha256": "be111077fac538500dc6838a8a73d6da9ae9d3ebfce08df8680ce136a5131109",
+      "curation_round": "curadoria-claude-lotes01-02-20261205",
+      "checked_at": "2026-12-05",
+      "candidate_id": "4903020d04bbda5d2cb78840",
+      "batch_id": "2026-12-05_201542_lote02",
+      "title": "Braço forte na ocupação da Maré e a \"mão amiga\" a serviço do capital: o paradigma da segurança pública na cidade do Rio de Janeiro",
+      "fcu_ids": [],
+      "reading_level": "secoes_selecionadas",
+      "pending_questions_resolved_with_current_proposal": [
+        "O autor usa sua experiência como militar como 'observação participante' sem descrever protocolo; proposta 'Qualitativa' com essa ressalva, mas o Codex pode preferir 'Não identificada' para ensaios."
+      ]
+    },
+    {
+      "doi": "10.17771/pucrio.acad.47008",
+      "decision": "include",
+      "outcome": "ready",
+      "reason": "Dissertação de mestrado em Serviço Social sobre o protagonismo de mulheres faveladas no controle social da política urbana, a partir do Conselho Popular, com observação participante e entrevistas com moradoras da Rocinha (Laboriaux), da Barrinha e de Rio das Pedras. Decisão anterior: apenas pending_individual_screening; o PDF do repositório resolve a pendência.",
+      "metadata_source": "https://api.crossref.org/works/10.17771/pucrio.acad.47008",
+      "source_text_sha256": "d25a7a9f9e725314f469fb7236787b72586e40a415b63cf18222f66a8efe8579",
+      "curation_round": "curadoria-claude-lotes01-02-20261205",
+      "checked_at": "2026-12-05",
+      "candidate_id": "003e8035cc502c71adf9bf39",
+      "batch_id": "2026-12-05_201542_lote02",
+      "title": "A resistência é feminina: o protagonismo das mulheres no controle social da política urbana destinada às favelas cariocas à partir da experiência do Conselho Popular",
+      "fcu_ids": [
+        "33045570014",
+        "33045570053",
+        "33045570763"
+      ],
+      "reading_level": "secoes_selecionadas",
+      "pending_questions_resolved_with_current_proposal": []
+    },
+    {
+      "doi": "10.17771/pucrio.acad.52647",
+      "decision": "include",
+      "outcome": "ready",
+      "reason": "Tese de doutorado em Design: pesquisa-intervenção com o Museu de Favela (MUF) e artesãs do Cantagalo e do Pavão-Pavãozinho para conceituar e criar suvenires do Circuito Casas-Tela, com oficinas de conceituação e de criação feitas em campo nessas favelas. Decisão anterior: apenas pending_individual_screening; o PDF do repositório resolve a pendência.",
+      "metadata_source": "https://api.crossref.org/works/10.17771/pucrio.acad.52647",
+      "source_text_sha256": "1e10f114d319ecb09acde188c29b5f18b753fd6d5942438c0389e8eb8c67b726",
+      "curation_round": "curadoria-claude-lotes01-02-20261205",
+      "checked_at": "2026-12-05",
+      "candidate_id": "e59952008f213bb3db5951b9",
+      "batch_id": "2026-12-05_201542_lote02",
+      "title": "Os suvenires do percurso: a identidade singular do Circuito Casas-Tela",
+      "fcu_ids": [
+        "33045570028",
+        "33045570076"
+      ],
+      "reading_level": "secoes_selecionadas",
+      "pending_questions_resolved_with_current_proposal": []
+    },
+    {
+      "doi": "10.17771/pucrio.acad.63884",
+      "decision": "include",
+      "outcome": "ready",
+      "reason": "Dissertação de mestrado em Geografia, em pesquisa-ação com o Coletivo COE, sobre a produção do espaço da Favela do Final Feliz (Anchieta, Rio de Janeiro), com cartografia da ação da Festa Literária do Complexo do Chapadão e do projeto agroecológico Quintal Escola Chico Mendes. Decisão anterior: apenas pending_individual_screening; o PDF do repositório resolve a pendência.",
+      "metadata_source": "https://api.crossref.org/works/10.17771/pucrio.acad.63884",
+      "source_text_sha256": "bd848d7335a184e298f039352fffbe3389bf94b6fcf80c7ca7e3050b548b14a1",
+      "curation_round": "curadoria-claude-lotes01-02-20261205",
+      "checked_at": "2026-12-05",
+      "candidate_id": "8cbb454e5a64e44a3f117bac",
+      "batch_id": "2026-12-05_201542_lote02",
+      "title": "Geografar a partir da ação: contribuições das insurgências para a produção do espaço",
+      "fcu_ids": [
+        "33045570657"
+      ],
+      "reading_level": "secoes_selecionadas",
+      "pending_questions_resolved_with_current_proposal": [
+        "Confirmar se o Codex quer vincular também 'Parque Criança Esperança' (33045570677), conjunto do IPP que inclui o Final Feliz segundo a autora; proposta atual: não vincular."
+      ]
+    },
+    {
+      "doi": "10.22456/1984-1191.118992",
+      "decision": "include",
+      "outcome": "ready",
+      "reason": "Artigo de antropologia com relato etnográfico sobre o jornal comunitário 'A notícia por quem vive', da Cidade de Deus (Rio de Janeiro), e a ruptura, em 2016, entre seus comunicadores e a equipe de extensão da UFRJ. A autora fez a etnografia como pesquisadora-extensionista para a sua dissertação de mestrado. Decisão anterior: apenas pending_individual_screening; o PDF integral resolve a pendência.",
+      "metadata_source": "https://api.crossref.org/works/10.22456/1984-1191.118992",
+      "source_text_sha256": "9c97702e07fd0888d33cbd893e816441729b0e7ef7a6091093eac992d64d2fb5",
+      "curation_round": "curadoria-claude-lotes01-02-20261205",
+      "checked_at": "2026-12-05",
+      "candidate_id": "04e8b52f690c8038cb2abd5c",
+      "batch_id": "2026-12-05_201542_lote02",
+      "title": "Da Garganta do Diabo à Cidade de Deus: trajetos de uma etnografia entre a antropologia e a pesquisa-ação",
+      "fcu_ids": [],
+      "reading_level": "secoes_selecionadas",
+      "pending_questions_resolved_with_current_proposal": []
+    }
+  ],
+  "pending_questions_policy": "As 24 pendências registradas nos lotes foram resolvidas pela proposta atual de cada ficha, por decisão do responsável do acervo em 05/12/2026.",
+  "limitations": [
+    "Conferência assistida por IA (Claude); sem segundo revisor humano independente.",
+    "Leitura integral em 6 trabalhos e de seções selecionadas nos demais; PDFs conferidos por hash, mantidos apenas localmente.",
+    "Nomes ambíguos, homônimos e listas incompletas permanecem sem polígono; universo declarado preservado em communities e reported_scope.",
+    "Geometria da FCU Fazenda Catete (33045570515) com extensão anômala no catálogo; vínculo mantido pela evidência textual."
+  ]
+}
