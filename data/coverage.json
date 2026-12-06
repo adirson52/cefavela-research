@@ -1,52 +1,52 @@
 {
   "checked_at": "2026-12-06",
-  "validated_studies": 1502,
-  "municipalities_linked": 87,
-  "fcus_linked": 402,
-  "study_fcu_links": 1135,
-  "studies_with_fcu": 607,
+  "validated_studies": 2004,
+  "municipalities_linked": 94,
+  "fcus_linked": 418,
+  "study_fcu_links": 1219,
+  "studies_with_fcu": 680,
   "themes": {
-    "Ambiente e riscos": 76,
-    "Cartografia e métodos": 93,
-    "Educação e juventude": 88,
-    "Mobilidade e acessibilidade": 19,
-    "Participação e cultura": 294,
-    "Políticas públicas e direitos": 225,
-    "Saneamento e infraestrutura": 80,
-    "Saúde e bem-estar": 192,
-    "Território e sociedade": 134,
-    "Trabalho e economia": 86,
-    "Urbanização e habitação": 215
+    "Ambiente e riscos": 101,
+    "Cartografia e métodos": 109,
+    "Educação e juventude": 141,
+    "Mobilidade e acessibilidade": 23,
+    "Participação e cultura": 429,
+    "Políticas públicas e direitos": 301,
+    "Saneamento e infraestrutura": 88,
+    "Saúde e bem-estar": 249,
+    "Território e sociedade": 169,
+    "Trabalho e economia": 108,
+    "Urbanização e habitação": 286
   },
   "scopes": {
-    "Abrangência indeterminada": 115,
-    "Estadual": 31,
-    "FCU específica": 350,
-    "Metropolitana": 22,
-    "Municipal": 772,
-    "Múltiplas FCUs": 81,
-    "Nacional": 119,
-    "Regional": 12
+    "Abrangência indeterminada": 274,
+    "Estadual": 38,
+    "FCU específica": 413,
+    "Metropolitana": 25,
+    "Municipal": 1024,
+    "Múltiplas FCUs": 91,
+    "Nacional": 122,
+    "Regional": 17
   },
   "publication_types": {
-    "Artigo científico": 1239,
+    "Artigo científico": 1606,
     "Artigo de dados": 1,
-    "Capítulo de livro": 65,
-    "Dissertação": 32,
+    "Capítulo de livro": 119,
+    "Dissertação": 38,
     "Ensaio": 1,
     "Entrevista": 1,
     "Livro": 4,
-    "Monografia": 5,
+    "Monografia": 7,
     "Nota de pesquisa": 1,
-    "Preprint": 23,
+    "Preprint": 26,
     "Protocolo de estudo": 1,
-    "Publicação científica": 7,
+    "Publicação científica": 10,
     "Relato de experiência": 2,
-    "Relatório": 1,
+    "Relatório": 3,
     "Revisão": 3,
     "Tese": 14,
-    "Tese ou dissertação": 25,
-    "Trabalho em anais": 76,
+    "Tese ou dissertação": 76,
+    "Trabalho em anais": 90,
     "Verbete": 1
   },
   "cartography": {
@@ -55,24 +55,24 @@
     "fcus": 14511,
     "reference_year": 2022
   },
-  "studies_sha256": "72840b79a82b403deaa0bf2a64267e78ca0fff0927c6c050879707584b2f7efb",
+  "studies_sha256": "e51432617eb197bd9b2bfd1303afd36a9fbdee5fe5e602e1d2004c10613c0283",
   "limitations": [
     "Acervo exploratório, sem pretensão de revisão sistemática exaustiva.",
     "Associações nominais sem correspondência oficial inequívoca ficam no nível territorial comprovado.",
     "Polígono de referência 2022 não é delimitação da amostra ou garantia de estabilidade histórica."
   ],
   "research_approaches": {
-    "Métodos mistos": 51,
-    "Não identificada": 459,
+    "Métodos mistos": 66,
+    "Não identificada": 786,
     "Não se aplica": 68,
-    "Qualitativa": 708,
-    "Quantitativa": 216
+    "Qualitativa": 844,
+    "Quantitativa": 240
   },
   "review_window": {
     "from_year": 2017,
     "through_year": 2026,
     "current_year_partial": true,
-    "studies": 1475
+    "studies": 1969
   },
   "cefavela_confirmed": 1
 }
