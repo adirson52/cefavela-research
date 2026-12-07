@@ -1,0 +1,2659 @@
+{
+  "round": "curadoria-claude-pendentes-20261206",
+  "checked_at": "2026-12-06",
+  "previous_round": "curadoria-claude-triagem-final-20261206",
+  "candidates_examined": 94,
+  "new_inclusions": 55,
+  "exclusions": 39,
+  "pending": 0,
+  "remaining_in_batch": 0,
+  "revisited_expansion_decisions": 94,
+  "bibliographic_corrections_existing": [],
+  "new_study_fcu_links": 10,
+  "new_fcu_ids": [
+    "35503081031"
+  ],
+  "studies_before": 2650,
+  "studies_after": 2705,
+  "studies_with_multiple_fcus": 179,
+  "coverage": {
+    "checked_at": "2026-12-06",
+    "validated_studies": 2705,
+    "municipalities_linked": 115,
+    "fcus_linked": 430,
+    "study_fcu_links": 1298,
+    "studies_with_fcu": 747,
+    "themes": {
+      "Ambiente e riscos": 156,
+      "Cartografia e métodos": 140,
+      "Educação e juventude": 206,
+      "Mobilidade e acessibilidade": 29,
+      "Participação e cultura": 532,
+      "Políticas públicas e direitos": 394,
+      "Saneamento e infraestrutura": 121,
+      "Saúde e bem-estar": 390,
+      "Território e sociedade": 197,
+      "Trabalho e economia": 133,
+      "Urbanização e habitação": 407
+    },
+    "scopes": {
+      "Abrangência indeterminada": 388,
+      "Estadual": 56,
+      "FCU específica": 471,
+      "Metropolitana": 27,
+      "Municipal": 1486,
+      "Múltiplas FCUs": 99,
+      "Nacional": 158,
+      "Regional": 20
+    },
+    "publication_types": {
+      "Artigo científico": 2112,
+      "Artigo de dados": 1,
+      "Capítulo de livro": 188,
+      "Dissertação": 46,
+      "Ensaio": 1,
+      "Entrevista": 1,
+      "Livro": 6,
+      "Monografia": 15,
+      "Nota de pesquisa": 1,
+      "Preprint": 33,
+      "Protocolo de estudo": 5,
+      "Publicação científica": 14,
+      "Relato de experiência": 2,
+      "Relatório": 3,
+      "Revisão": 3,
+      "Tese": 20,
+      "Tese ou dissertação": 105,
+      "Trabalho em anais": 148,
+      "Verbete": 1
+    },
+    "cartography": {
+      "states": 27,
+      "municipalities": 5570,
+      "fcus": 14511,
+      "reference_year": 2022
+    },
+    "studies_sha256": "9b3f9d93591a1a46a2d1280602755c0cb3e98172c88b666c3cbbc243ce52b2a3",
+    "limitations": [
+      "Acervo exploratório, sem pretensão de revisão sistemática exaustiva.",
+      "Associações nominais sem correspondência oficial inequívoca ficam no nível territorial comprovado.",
+      "Polígono de referência 2022 não é delimitação da amostra ou garantia de estabilidade histórica."
+    ],
+    "research_approaches": {
+      "Métodos mistos": 85,
+      "Não identificada": 1147,
+      "Não se aplica": 68,
+      "Qualitativa": 1070,
+      "Quantitativa": 335
+    },
+    "review_window": {
+      "from_year": 2017,
+      "through_year": 2026,
+      "current_year_partial": true,
+      "studies": 2609
+    },
+    "cefavela_confirmed": 1
+  },
+  "discovery": {
+    "checked_at": "2026-12-06",
+    "operational_candidates": 15739,
+    "prior_screening_unique": 205,
+    "expansion_decisions": 13296,
+    "overlapping_decisions": 3,
+    "overlap_keys": [
+      "10.22478/ufpb.1981-0695.2017v12n1.34516",
+      "10.33448/rsd-v12i14.44488",
+      "10.33675/amst/2022/2/7"
+    ],
+    "individually_screened_unique": 13498,
+    "not_individually_screened": 2241,
+    "screened_percent": 85.76,
+    "latest_outcomes": {
+      "included": 2705,
+      "pending_source_or_identifier": 562,
+      "excluded": 10045,
+      "held_validation": 186
+    },
+    "published_studies": 2705,
+    "formal_review_complete": false,
+    "note": "Decisões incluem fichas ainda pendentes. Extração automática não equivale a leitura individual nem validação científica; não se afirma exaustividade.",
+    "source_files": [
+      {
+        "path": "dados/atlas_v2/candidate_pool.json",
+        "sha256": "f96c7f3a54c88febe6275b34ee5259713f9a3db8c3ed93b926ef14cd3913c77f"
+      },
+      {
+        "path": "dados/atlas_v2/screening_decisions.json",
+        "sha256": "8988f8192f00264173d67867102dc5d00f3613d2bcca7dba1c5346f4af0d9abb"
+      },
+      {
+        "path": "dados/atlas_v2/pending_candidates.json",
+        "sha256": "f176f77913d3bc3055fc88b441b2934077c0890710bfa608497e8d90d44864dd"
+      },
+      {
+        "path": "dashboard/data/expansion-decisions.json",
+        "sha256": "9855ffede2fc6a62fb3b1f3fa7d0d448cc8483993e67de6d108dce068e4cd6ce"
+      }
+    ]
+  },
+  "decisions": [
+    {
+      "doi": "10.5935/2238-1279.20210137",
+      "decision": "include",
+      "outcome": "ready",
+      "reason": "Analisa, a partir do documentário 'Deixa na Régua', as barbearias das favelas cariocas como espaços de sociabilidade, estética e afirmação da identidade negra de jovens.",
+      "metadata_source": "https://api.crossref.org/works/10.5935/2238-1279.20210137",
+      "curation_round": "curadoria-claude-pendentes-20261206",
+      "checked_at": "2026-12-06",
+      "reading_level": "title_abstract",
+      "source_text_sha256": "1baf75c347c333522d745cfbb5bb8077edfa6c8e2851464ecb78c9cffada45ae",
+      "review_history": [
+        {
+          "doi": "10.5935/2238-1279.20210137",
+          "decision": "pending",
+          "outcome": "pending",
+          "reason": "Resumo ausente no registro (só título traduzido); elegibilidade não avaliável.",
+          "metadata_source": "https://api.crossref.org/works/10.5935/2238-1279.20210137",
+          "curation_round": "curadoria-claude-triagem-marco2000-20261206",
+          "checked_at": "2026-12-06",
+          "reading_level": "title_abstract"
+        }
+      ],
+      "title": "Estética, Sociabilidade e Identidade Negra: olhares para experiências juvenis nas barbearias das favelas cariocas a partir do filme \"Deixa na Régua\"",
+      "fcu_ids": [],
+      "municipality_ids": [
+        "3304557"
+      ]
+    },
+    {
+      "doi": "10.1016/j.habitatint.2018.07.010",
+      "decision": "include",
+      "outcome": "ready",
+      "reason": "Investiga os mecanismos informais ('instituições negociadas') que permitiram estender o abastecimento de água a favelas de São Paulo e seus efeitos sobre a segurança da posse, de fato e percebida.",
+      "metadata_source": "https://api.crossref.org/works/10.1016/j.habitatint.2018.07.010",
+      "curation_round": "curadoria-claude-pendentes-20261206",
+      "checked_at": "2026-12-06",
+      "reading_level": "title_abstract",
+      "source_text_sha256": "82f0a4b8157ae5d5f3ae3e043c0a6aff5ce2679534b5bf1d2f19e4ded408cf13",
+      "review_history": [
+        {
+          "doi": "10.1016/j.habitatint.2018.07.010",
+          "decision": "pending",
+          "outcome": "pending",
+          "reason": "Sem resumo disponível; elegibilidade e síntese não avaliáveis por título e resumo.",
+          "metadata_source": "https://api.crossref.org/works/10.1016/j.habitatint.2018.07.010",
+          "curation_round": "curadoria-claude-triagem-marco2500-20261206",
+          "checked_at": "2026-12-06",
+          "reading_level": "title_abstract"
+        }
+      ],
+      "title": "Informal mechanisms to regularize informal settlements: Water services in São Paulo's favelas",
+      "fcu_ids": [],
+      "municipality_ids": [
+        "3550308"
+      ]
+    },
+    {
+      "doi": "10.1016/j.puhe.2020.04.042",
+      "decision": "include",
+      "outcome": "ready",
+      "reason": "Carta que discute o risco de transmissão da covid-19 nas favelas brasileiras e a falta de estratégias diferenciadas de enfrentamento para essas comunidades.",
+      "metadata_source": "https://api.crossref.org/works/10.1016/j.puhe.2020.04.042",
+      "curation_round": "curadoria-claude-pendentes-20261206",
+      "checked_at": "2026-12-06",
+      "reading_level": "title_abstract",
+      "source_text_sha256": "60539274f18c534b9e6b62c5d2d1adc83d9355e6c23e91805bb331a8a4ab70be",
+      "review_history": [
+        {
+          "doi": "10.1016/j.puhe.2020.04.042",
+          "decision": "pending",
+          "outcome": "pending",
+          "reason": "Sem resumo disponível; elegibilidade e síntese não avaliáveis por título e resumo.",
+          "metadata_source": "https://api.crossref.org/works/10.1016/j.puhe.2020.04.042",
+          "curation_round": "curadoria-claude-triagem-marco2500-20261206",
+          "checked_at": "2026-12-06",
+          "reading_level": "title_abstract"
+        }
+      ],
+      "title": "The risk of COVID-19 transmission in favelas and slums in Brazil",
+      "fcu_ids": [],
+      "municipality_ids": []
+    },
+    {
+      "doi": "10.1016/j.ufug.2018.10.004",
+      "decision": "include",
+      "outcome": "ready",
+      "reason": "Caracteriza, por censo das árvores, a arborização da favela Morro da Formiga, no Rio de Janeiro, e suas funções ecológicas e sociais, com predominância de espécies plantadas pelos moradores para alimentação.",
+      "metadata_source": "https://api.crossref.org/works/10.1016/j.ufug.2018.10.004",
+      "curation_round": "curadoria-claude-pendentes-20261206",
+      "checked_at": "2026-12-06",
+      "reading_level": "title_abstract",
+      "source_text_sha256": "6e18d41f169604223db5e973724fb97408ca1c6529f71dc422fcd101bf95871d",
+      "review_history": [
+        {
+          "doi": "10.1016/j.ufug.2018.10.004",
+          "decision": "pending",
+          "outcome": "pending",
+          "reason": "Sem resumo disponível; elegibilidade e síntese não avaliáveis por título e resumo.",
+          "metadata_source": "https://api.crossref.org/works/10.1016/j.ufug.2018.10.004",
+          "curation_round": "curadoria-claude-triagem-marco2500-20261206",
+          "checked_at": "2026-12-06",
+          "reading_level": "title_abstract"
+        }
+      ],
+      "title": "Urban afforestation and favela: A study in A community of Rio de Janeiro, Brazil",
+      "fcu_ids": [
+        "33045570190"
+      ],
+      "municipality_ids": [
+        "3304557"
+      ]
+    },
+    {
+      "doi": "10.37702/2175-957x.cobenge.2026.0395",
+      "decision": "exclude",
+      "outcome": "exclude",
+      "reason": "Favela como contexto ou variável; não é objeto do estudo.",
+      "metadata_source": "https://api.crossref.org/works/10.37702/2175-957x.cobenge.2026.0395",
+      "curation_round": "curadoria-claude-pendentes-20261206",
+      "checked_at": "2026-12-06",
+      "reading_level": "title_abstract",
+      "review_history": [
+        {
+          "doi": "10.37702/2175-957x.cobenge.2026.0395",
+          "decision": "pending",
+          "outcome": "pending",
+          "reason": "Sem resumo disponível; elegibilidade e síntese não avaliáveis por título e resumo.",
+          "metadata_source": "https://api.crossref.org/works/10.37702/2175-957x.cobenge.2026.0395",
+          "curation_round": "curadoria-claude-triagem-marco2500-20261206",
+          "checked_at": "2026-12-06",
+          "reading_level": "title_abstract"
+        }
+      ],
+      "title": "DESIGUALDADE RACIAL NA INFRAESTRUTURA URBANA BRASILEIRA: FAVELAS, SANEAMENTO E O LEGADO DE CAROLINA MARIA DE JESUS",
+      "fcu_ids": [],
+      "municipality_ids": []
+    },
+    {
+      "doi": "10.1007/s11116-025-10695-6",
+      "decision": "include",
+      "outcome": "ready",
+      "reason": "Usa registros de telefonia móvel de 77 dias para analisar a variabilidade da mobilidade de moradores de favelas de São Paulo, que se mostra menor do que a de outros grupos apesar da precariedade econômica.",
+      "metadata_source": "https://api.crossref.org/works/10.1007/s11116-025-10695-6",
+      "curation_round": "curadoria-claude-pendentes-20261206",
+      "checked_at": "2026-12-06",
+      "reading_level": "title_abstract",
+      "source_text_sha256": "fde3418e94e685aa5d735f9afe08096aed37700780e805bbe0bd0a190424d330",
+      "review_history": [
+        {
+          "doi": "10.1007/s11116-025-10695-6",
+          "decision": "pending",
+          "outcome": "pending",
+          "reason": "Sem resumo disponível; elegibilidade e síntese não avaliáveis por título e resumo.",
+          "metadata_source": "https://api.crossref.org/works/10.1007/s11116-025-10695-6",
+          "curation_round": "curadoria-claude-triagem-marco2500-20261206",
+          "checked_at": "2026-12-06",
+          "reading_level": "title_abstract"
+        }
+      ],
+      "title": "Mobility variability of favela residents of São Paulo based on mobile phone data",
+      "fcu_ids": [],
+      "municipality_ids": [
+        "3550308"
+      ]
+    },
+    {
+      "doi": "10.1007/978-3-031-56619-6_2",
+      "decision": "include",
+      "outcome": "ready",
+      "reason": "Discute o racismo climático nas favelas brasileiras, cujas populações enfrentam de forma desproporcional os impactos das mudanças climáticas.",
+      "metadata_source": "https://api.crossref.org/works/10.1007/978-3-031-56619-6_2",
+      "curation_round": "curadoria-claude-pendentes-20261206",
+      "checked_at": "2026-12-06",
+      "reading_level": "title_abstract",
+      "source_text_sha256": "e22938d16b6f3f52215ffecc292c381db97c8a7877cacead9d3be830f24982b1",
+      "review_history": [
+        {
+          "doi": "10.1007/978-3-031-56619-6_2",
+          "decision": "pending",
+          "outcome": "pending",
+          "reason": "Sem resumo disponível; elegibilidade e síntese não avaliáveis por título e resumo.",
+          "metadata_source": "https://api.crossref.org/works/10.1007/978-3-031-56619-6_2",
+          "curation_round": "curadoria-claude-triagem-marco2500-20261206",
+          "checked_at": "2026-12-06",
+          "reading_level": "title_abstract"
+        }
+      ],
+      "title": "Climate Racism in Brazil’s Favelas: A Sustainable Discussion",
+      "fcu_ids": [],
+      "municipality_ids": []
+    },
+    {
+      "doi": "10.1007/s12571-023-01425-w",
+      "decision": "include",
+      "outcome": "ready",
+      "reason": "Caracteriza o acesso físico a estabelecimentos de alimentos e a equipamentos públicos de segurança alimentar nas favelas de Belo Horizonte.",
+      "metadata_source": "https://api.crossref.org/works/10.1007/s12571-023-01425-w",
+      "curation_round": "curadoria-claude-pendentes-20261206",
+      "checked_at": "2026-12-06",
+      "reading_level": "title_abstract",
+      "source_text_sha256": "099bef1433c186560f6c02d2f76ec3879dab5631103bf8dbe105c01d33c03606",
+      "review_history": [
+        {
+          "doi": "10.1007/s12571-023-01425-w",
+          "decision": "pending",
+          "outcome": "pending",
+          "reason": "Sem resumo disponível; elegibilidade e síntese não avaliáveis por título e resumo.",
+          "metadata_source": "https://api.crossref.org/works/10.1007/s12571-023-01425-w",
+          "curation_round": "curadoria-claude-triagem-marco2500-20261206",
+          "checked_at": "2026-12-06",
+          "reading_level": "title_abstract"
+        }
+      ],
+      "title": "Food retail in favelas of a Brazilian metropolis",
+      "fcu_ids": [],
+      "municipality_ids": [
+        "3106200"
+      ]
+    },
+    {
+      "doi": "10.51952/9781447359364.ch007",
+      "decision": "exclude",
+      "outcome": "exclude",
+      "reason": "Foco em segurança pública, policiamento ou crime organizado; favela não é o objeto.",
+      "metadata_source": "https://api.crossref.org/works/10.51952/9781447359364.ch007",
+      "curation_round": "curadoria-claude-pendentes-20261206",
+      "checked_at": "2026-12-06",
+      "reading_level": "title_abstract",
+      "review_history": [
+        {
+          "doi": "10.51952/9781447359364.ch007",
+          "decision": "pending",
+          "outcome": "pending",
+          "reason": "Sem resumo disponível; elegibilidade e síntese não avaliáveis por título e resumo.",
+          "metadata_source": "https://api.crossref.org/works/10.51952/9781447359364.ch007",
+          "curation_round": "curadoria-claude-triagem-marco2500-20261206",
+          "checked_at": "2026-12-06",
+          "reading_level": "title_abstract"
+        }
+      ],
+      "title": "Brazil: public security as a human right in the favelas",
+      "fcu_ids": [],
+      "municipality_ids": []
+    },
+    {
+      "doi": "10.1016/b978-0-12-817821-8.00002-3",
+      "decision": "include",
+      "outcome": "ready",
+      "reason": "Resume o projeto PolimiparaRocinha e o papel do design de alimentos na regeneração urbana e na sustentabilidade da Rocinha, no Rio de Janeiro.",
+      "metadata_source": "https://api.crossref.org/works/10.1016/b978-0-12-817821-8.00002-3",
+      "curation_round": "curadoria-claude-pendentes-20261206",
+      "checked_at": "2026-12-06",
+      "reading_level": "title_abstract",
+      "source_text_sha256": "224acbab1d962f83291e9ca2f5520bdfadf76bada5d64054225506dc34dd22b0",
+      "review_history": [
+        {
+          "doi": "10.1016/b978-0-12-817821-8.00002-3",
+          "decision": "pending",
+          "outcome": "pending",
+          "reason": "Sem resumo disponível; elegibilidade e síntese não avaliáveis por título e resumo.",
+          "metadata_source": "https://api.crossref.org/works/10.1016/b978-0-12-817821-8.00002-3",
+          "curation_round": "curadoria-claude-triagem-marco2500-20261206",
+          "checked_at": "2026-12-06",
+          "reading_level": "title_abstract"
+        }
+      ],
+      "title": "PolimiparaRocinha urban regeneration process: The role of “food design” for the sustainability of the Rocinha Favela in Rio de Janeiro",
+      "fcu_ids": [
+        "33045570053"
+      ],
+      "municipality_ids": [
+        "3304557"
+      ]
+    },
+    {
+      "doi": "10.1016/b978-0-12-819078-4.00010-1",
+      "decision": "include",
+      "outcome": "ready",
+      "reason": "Discute, a partir de experiências no Rio de Janeiro e na região metropolitana de São Paulo, as ambiguidades organizacionais dos projetos de desenho urbano voltados à redução do risco de desastres em favelas.",
+      "metadata_source": "https://api.crossref.org/works/10.1016/b978-0-12-819078-4.00010-1",
+      "curation_round": "curadoria-claude-pendentes-20261206",
+      "checked_at": "2026-12-06",
+      "reading_level": "title_abstract",
+      "source_text_sha256": "ffa8a11c3355725534d2f05332a1a8096be381536b9a341cc2d4e211497ce610",
+      "review_history": [
+        {
+          "doi": "10.1016/b978-0-12-819078-4.00010-1",
+          "decision": "pending",
+          "outcome": "pending",
+          "reason": "Sem resumo disponível; elegibilidade e síntese não avaliáveis por título e resumo.",
+          "metadata_source": "https://api.crossref.org/works/10.1016/b978-0-12-819078-4.00010-1",
+          "curation_round": "curadoria-claude-triagem-marco2500-20261206",
+          "checked_at": "2026-12-06",
+          "reading_level": "title_abstract"
+        }
+      ],
+      "title": "Risk and urban design in Brazilian favelas: Linking participation, collective spaces, and territorial management",
+      "fcu_ids": [],
+      "municipality_ids": [
+        "3304557"
+      ]
+    },
+    {
+      "doi": "10.1007/978-3-030-14625-2_138",
+      "decision": "exclude",
+      "outcome": "exclude",
+      "reason": "Estuda a representação do Brasil em videogames; favela não é o objeto territorial.",
+      "metadata_source": "https://api.crossref.org/works/10.1007/978-3-030-14625-2_138",
+      "curation_round": "curadoria-claude-pendentes-20261206",
+      "checked_at": "2026-12-06",
+      "reading_level": "title_abstract",
+      "review_history": [
+        {
+          "doi": "10.1007/978-3-030-14625-2_138",
+          "decision": "pending",
+          "outcome": "pending",
+          "reason": "Sem resumo disponível; elegibilidade e síntese não avaliáveis por título e resumo.",
+          "metadata_source": "https://api.crossref.org/works/10.1007/978-3-030-14625-2_138",
+          "curation_round": "curadoria-claude-triagem-marco2500-20261206",
+          "checked_at": "2026-12-06",
+          "reading_level": "title_abstract"
+        }
+      ],
+      "title": "Using Cultural Representations in Video Games to Confront Stereotypes and Misconceptions About Brazil: Favelas, Futebol, and Brasilidade",
+      "fcu_ids": [],
+      "municipality_ids": []
+    },
+    {
+      "doi": "10.1016/j.oooo.2019.06.705",
+      "decision": "include",
+      "outcome": "ready",
+      "reason": "Levantamento retrospectivo de 84 lesões orais biopsiadas em moradores de uma das maiores favelas do Brasil, com proporção relevante de carcinoma espinocelular.",
+      "metadata_source": "https://api.crossref.org/works/10.1016/j.oooo.2019.06.705",
+      "curation_round": "curadoria-claude-pendentes-20261206",
+      "checked_at": "2026-12-06",
+      "reading_level": "title_abstract",
+      "source_text_sha256": "e969d2d2867d642c0a29dfd06684e50d3b2a68c98635e5ba823e17cafabd8875",
+      "review_history": [
+        {
+          "doi": "10.1016/j.oooo.2019.06.705",
+          "decision": "pending",
+          "outcome": "pending",
+          "reason": "Sem resumo disponível; elegibilidade e síntese não avaliáveis por título e resumo.",
+          "metadata_source": "https://api.crossref.org/works/10.1016/j.oooo.2019.06.705",
+          "curation_round": "curadoria-claude-triagem-marco2500-20261206",
+          "checked_at": "2026-12-06",
+          "reading_level": "title_abstract"
+        }
+      ],
+      "title": "A RETROSPECTIVE STUDY OF BIOPSIED ORAL LESIONS IN A POPULATION FROM A BRAZILIAN FAVELA",
+      "fcu_ids": [],
+      "municipality_ids": []
+    },
+    {
+      "doi": "10.1007/978-3-319-58427-0_6",
+      "decision": "include",
+      "outcome": "ready",
+      "reason": "Examina como filmes brasileiros ambientados em favelas moldam identidades nacionais e de gênero.",
+      "metadata_source": "https://api.crossref.org/works/10.1007/978-3-319-58427-0_6",
+      "curation_round": "curadoria-claude-pendentes-20261206",
+      "checked_at": "2026-12-06",
+      "reading_level": "title_abstract",
+      "source_text_sha256": "e51ddc8b93901698c60078dc1d726a7179c9d621aed13cf5043a2aca1afc39b7",
+      "review_history": [
+        {
+          "doi": "10.1007/978-3-319-58427-0_6",
+          "decision": "pending",
+          "outcome": "pending",
+          "reason": "Sem resumo disponível; elegibilidade e síntese não avaliáveis por título e resumo.",
+          "metadata_source": "https://api.crossref.org/works/10.1007/978-3-319-58427-0_6",
+          "curation_round": "curadoria-claude-triagem-marco2500-20261206",
+          "checked_at": "2026-12-06",
+          "reading_level": "title_abstract"
+        }
+      ],
+      "title": "Gendering the Favela: Brazilian National Identities on Screen",
+      "fcu_ids": [],
+      "municipality_ids": []
+    },
+    {
+      "doi": "10.1007/978-3-032-28894-3",
+      "decision": "exclude",
+      "outcome": "exclude",
+      "reason": "Outro capítulo de livro já incluído no acervo (10.1007/978-3-032-28894-3_4).",
+      "metadata_source": "https://api.crossref.org/works/10.1007/978-3-032-28894-3",
+      "curation_round": "curadoria-claude-pendentes-20261206",
+      "checked_at": "2026-12-06",
+      "reading_level": "title_abstract",
+      "review_history": [
+        {
+          "doi": "10.1007/978-3-032-28894-3",
+          "decision": "pending",
+          "outcome": "pending",
+          "reason": "Sem resumo disponível; elegibilidade e síntese não avaliáveis por título e resumo.",
+          "metadata_source": "https://api.crossref.org/works/10.1007/978-3-032-28894-3",
+          "curation_round": "curadoria-claude-triagem-marco2500-20261206",
+          "checked_at": "2026-12-06",
+          "reading_level": "title_abstract"
+        }
+      ],
+      "title": "Rethinking Peace in Urban Violence: Favela Peace Formation in Rio de Janeiro",
+      "fcu_ids": [],
+      "municipality_ids": []
+    },
+    {
+      "doi": "10.1007/978-3-032-28894-3_5",
+      "decision": "exclude",
+      "outcome": "exclude",
+      "reason": "Outro capítulo de livro já incluído no acervo (10.1007/978-3-032-28894-3_4).",
+      "metadata_source": "https://api.crossref.org/works/10.1007/978-3-032-28894-3_5",
+      "curation_round": "curadoria-claude-pendentes-20261206",
+      "checked_at": "2026-12-06",
+      "reading_level": "title_abstract",
+      "review_history": [
+        {
+          "doi": "10.1007/978-3-032-28894-3_5",
+          "decision": "pending",
+          "outcome": "pending",
+          "reason": "Sem resumo disponível; elegibilidade e síntese não avaliáveis por título e resumo.",
+          "metadata_source": "https://api.crossref.org/works/10.1007/978-3-032-28894-3_5",
+          "curation_round": "curadoria-claude-triagem-marco2500-20261206",
+          "checked_at": "2026-12-06",
+          "reading_level": "title_abstract"
+        }
+      ],
+      "title": "Whose Peace? Public Security and the Favelas in Rio de Janeiro",
+      "fcu_ids": [],
+      "municipality_ids": []
+    },
+    {
+      "doi": "10.1080/14649365.2021.2010760",
+      "decision": "include",
+      "outcome": "ready",
+      "reason": "Discute as dimensões afetivas do teleférico do Complexo do Alemão, no Rio de Janeiro, a partir do cotidiano dos moradores com a infraestrutura.",
+      "metadata_source": "https://api.crossref.org/works/10.1080/14649365.2021.2010760",
+      "curation_round": "curadoria-claude-pendentes-20261206",
+      "checked_at": "2026-12-06",
+      "reading_level": "title_abstract",
+      "source_text_sha256": "9edea7b84060984f76fcec66eb53bff3b77cfa3db5525f2d585ccdbf01e6b4a2",
+      "review_history": [
+        {
+          "doi": "10.1080/14649365.2021.2010760",
+          "decision": "pending",
+          "outcome": "pending",
+          "reason": "Sem resumo disponível; elegibilidade e síntese não avaliáveis por título e resumo.",
+          "metadata_source": "https://api.crossref.org/works/10.1080/14649365.2021.2010760",
+          "curation_round": "curadoria-claude-triagem-marco2500-20261206",
+          "checked_at": "2026-12-06",
+          "reading_level": "title_abstract"
+        }
+      ],
+      "title": "Affective registers of favela infrastructure in Rio de Janeiro",
+      "fcu_ids": [],
+      "municipality_ids": [
+        "3304557"
+      ]
+    },
+    {
+      "doi": "10.1007/978-3-030-79209-1_7",
+      "decision": "include",
+      "outcome": "ready",
+      "reason": "Analisa, a partir de oito meses de campo, as respostas pacíficas de atores sociais de base à violência nas favelas do Rio de Janeiro.",
+      "metadata_source": "https://api.crossref.org/works/10.1007/978-3-030-79209-1_7",
+      "curation_round": "curadoria-claude-pendentes-20261206",
+      "checked_at": "2026-12-06",
+      "reading_level": "title_abstract",
+      "source_text_sha256": "803bf4e1d8312df55bf1df503367aa267cd39eb2b191cbf6d1c59b0ae7735b39",
+      "review_history": [
+        {
+          "doi": "10.1007/978-3-030-79209-1_7",
+          "decision": "pending",
+          "outcome": "pending",
+          "reason": "Sem resumo disponível; elegibilidade e síntese não avaliáveis por título e resumo.",
+          "metadata_source": "https://api.crossref.org/works/10.1007/978-3-030-79209-1_7",
+          "curation_round": "curadoria-claude-triagem-marco2500-20261206",
+          "checked_at": "2026-12-06",
+          "reading_level": "title_abstract"
+        }
+      ],
+      "title": "Favela Peace Formation in a Violent State: Perspectives from Favelas in Rio de Janeiro",
+      "fcu_ids": [],
+      "municipality_ids": [
+        "3304557"
+      ]
+    },
+    {
+      "doi": "10.1007/978-3-030-64586-1_8",
+      "decision": "include",
+      "outcome": "ready",
+      "reason": "Analisa empiricamente o lugar e a representação da favela no Rio de Janeiro, entre localidades e translocalidades.",
+      "metadata_source": "https://api.crossref.org/works/10.1007/978-3-030-64586-1_8",
+      "curation_round": "curadoria-claude-pendentes-20261206",
+      "checked_at": "2026-12-06",
+      "reading_level": "title_abstract",
+      "source_text_sha256": "bbee5e1adff976c371791379e6c73e9de3458ea807a28eeb4d99af88fd3109bb",
+      "review_history": [
+        {
+          "doi": "10.1007/978-3-030-64586-1_8",
+          "decision": "pending",
+          "outcome": "pending",
+          "reason": "Sem resumo disponível; elegibilidade e síntese não avaliáveis por título e resumo.",
+          "metadata_source": "https://api.crossref.org/works/10.1007/978-3-030-64586-1_8",
+          "curation_round": "curadoria-claude-triagem-marco2500-20261206",
+          "checked_at": "2026-12-06",
+          "reading_level": "title_abstract"
+        }
+      ],
+      "title": "Locating the Favela: Place and Representation in the Marvelous City of Rio de Janeiro",
+      "fcu_ids": [],
+      "municipality_ids": [
+        "3304557"
+      ]
+    },
+    {
+      "doi": "10.1007/978-3-030-65181-7_21",
+      "decision": "include",
+      "outcome": "ready",
+      "reason": "Aplica a teoria da difusão de inovações para examinar a adoção e a disseminação de hortas comunitárias em dez favelas do Rio de Janeiro.",
+      "metadata_source": "https://api.crossref.org/works/10.1007/978-3-030-65181-7_21",
+      "curation_round": "curadoria-claude-pendentes-20261206",
+      "checked_at": "2026-12-06",
+      "reading_level": "title_abstract",
+      "source_text_sha256": "dedc8aacc52a9dd872bcd68115aee75accb0d7c1682c78570f5241ae150cb00a",
+      "review_history": [
+        {
+          "doi": "10.1007/978-3-030-65181-7_21",
+          "decision": "pending",
+          "outcome": "pending",
+          "reason": "Sem resumo disponível; elegibilidade e síntese não avaliáveis por título e resumo.",
+          "metadata_source": "https://api.crossref.org/works/10.1007/978-3-030-65181-7_21",
+          "curation_round": "curadoria-claude-triagem-marco2500-20261206",
+          "checked_at": "2026-12-06",
+          "reading_level": "title_abstract"
+        }
+      ],
+      "title": "Hortas Comunitárias in the Favelas of Rio de Janeiro: How New Ideas Are Adopted and Spread Across Communities",
+      "fcu_ids": [],
+      "municipality_ids": [
+        "3304557"
+      ]
+    },
+    {
+      "doi": "10.1007/978-3-030-47178-1_19",
+      "decision": "include",
+      "outcome": "ready",
+      "reason": "Analisa o regime de remoções de favelas consolidado no Rio de Janeiro entre 2007 e 2016, associado aos megaeventos, que deslocou dezenas de milhares de famílias.",
+      "metadata_source": "https://api.crossref.org/works/10.1007/978-3-030-47178-1_19",
+      "curation_round": "curadoria-claude-pendentes-20261206",
+      "checked_at": "2026-12-06",
+      "reading_level": "title_abstract",
+      "source_text_sha256": "2d23b110ab6d9ebff33c3c7401eb9ff6f8addcc0d20e023ddf4acdbb6903acbb",
+      "review_history": [
+        {
+          "doi": "10.1007/978-3-030-47178-1_19",
+          "decision": "pending",
+          "outcome": "pending",
+          "reason": "Sem resumo disponível; elegibilidade e síntese não avaliáveis por título e resumo.",
+          "metadata_source": "https://api.crossref.org/works/10.1007/978-3-030-47178-1_19",
+          "curation_round": "curadoria-claude-triagem-marco2500-20261206",
+          "checked_at": "2026-12-06",
+          "reading_level": "title_abstract"
+        }
+      ],
+      "title": "Olympic Favela Evictions in Rio de Janeiro: The Consolidation of a Neoliberal Displacement Regime",
+      "fcu_ids": [],
+      "municipality_ids": [
+        "3304557"
+      ]
+    },
+    {
+      "doi": "10.36229/978-65-86127-92-8.cap.01",
+      "decision": "include",
+      "outcome": "ready",
+      "reason": "Discute, por revisão bibliográfica e documental, o turismo de favelas no Rio de Janeiro e a construção de valor entre turistas e moradores.",
+      "metadata_source": "https://api.crossref.org/works/10.36229/978-65-86127-92-8.cap.01",
+      "curation_round": "curadoria-claude-pendentes-20261206",
+      "checked_at": "2026-12-06",
+      "reading_level": "title_abstract",
+      "source_text_sha256": "fe4ac50ba6c1a78c710ca83b3fce8605d1d7a2b033228d2dc42fd50031c4ce23",
+      "review_history": [
+        {
+          "doi": "10.36229/978-65-86127-92-8.cap.01",
+          "decision": "pending",
+          "outcome": "pending",
+          "reason": "Sem resumo disponível; elegibilidade e síntese não avaliáveis por título e resumo.",
+          "metadata_source": "https://api.crossref.org/works/10.36229/978-65-86127-92-8.cap.01",
+          "curation_round": "curadoria-claude-triagem-marco2500-20261206",
+          "checked_at": "2026-12-06",
+          "reading_level": "title_abstract"
+        }
+      ],
+      "title": "O consumo no turismo de favelas da cidade do Rio de Janeiro: Uma análise da percepção e construção de valor entre o observador e o observado",
+      "fcu_ids": [],
+      "municipality_ids": [
+        "3304557"
+      ]
+    },
+    {
+      "doi": "10.1007/978-3-030-13686-4_8",
+      "decision": "include",
+      "outcome": "ready",
+      "reason": "Discute o impacto público das igrejas evangélicas nas favelas do Rio de Janeiro e o papel do pentecostalismo diante da violência recorrente.",
+      "metadata_source": "https://api.crossref.org/works/10.1007/978-3-030-13686-4_8",
+      "curation_round": "curadoria-claude-pendentes-20261206",
+      "checked_at": "2026-12-06",
+      "reading_level": "title_abstract",
+      "source_text_sha256": "5260d472a9f858fa585a85e072414e59c5d17bf739461ce8c51b8597a3fec5ef",
+      "review_history": [
+        {
+          "doi": "10.1007/978-3-030-13686-4_8",
+          "decision": "pending",
+          "outcome": "pending",
+          "reason": "Sem resumo disponível; elegibilidade e síntese não avaliáveis por título e resumo.",
+          "metadata_source": "https://api.crossref.org/works/10.1007/978-3-030-13686-4_8",
+          "curation_round": "curadoria-claude-triagem-marco2500-20261206",
+          "checked_at": "2026-12-06",
+          "reading_level": "title_abstract"
+        }
+      ],
+      "title": "“This Precarious Life”: The Public Impact of Evangelical Churches in the Favelas of Rio de Janeiro",
+      "fcu_ids": [],
+      "municipality_ids": [
+        "3304557"
+      ]
+    },
+    {
+      "doi": "10.1007/978-3-319-61988-0_6",
+      "decision": "exclude",
+      "outcome": "exclude",
+      "reason": "Foco em segurança pública, policiamento ou crime organizado; favela não é o objeto.",
+      "metadata_source": "https://api.crossref.org/works/10.1007/978-3-319-61988-0_6",
+      "curation_round": "curadoria-claude-pendentes-20261206",
+      "checked_at": "2026-12-06",
+      "reading_level": "title_abstract",
+      "review_history": [
+        {
+          "doi": "10.1007/978-3-319-61988-0_6",
+          "decision": "pending",
+          "outcome": "pending",
+          "reason": "Sem resumo disponível; elegibilidade e síntese não avaliáveis por título e resumo.",
+          "metadata_source": "https://api.crossref.org/works/10.1007/978-3-319-61988-0_6",
+          "curation_round": "curadoria-claude-triagem-marco2500-20261206",
+          "checked_at": "2026-12-06",
+          "reading_level": "title_abstract"
+        }
+      ],
+      "title": "Pacification of Favelas, Mega Events, and the Creation of New Inequalities in the Global South: The Case of Rio de Janeiro",
+      "fcu_ids": [],
+      "municipality_ids": []
+    },
+    {
+      "doi": "10.1007/978-3-319-75987-6_14",
+      "decision": "include",
+      "outcome": "ready",
+      "reason": "Combina etnografia e análise de textos para discutir como as favelas do Rio de Janeiro são retratadas e as fronteiras simbólicas entre seus moradores e o resto da cidade.",
+      "metadata_source": "https://api.crossref.org/works/10.1007/978-3-319-75987-6_14",
+      "curation_round": "curadoria-claude-pendentes-20261206",
+      "checked_at": "2026-12-06",
+      "reading_level": "title_abstract",
+      "source_text_sha256": "3dc6a123a887cf1490eefdaa58a62f5383af30a671b847c635c003568df8dd69",
+      "review_history": [
+        {
+          "doi": "10.1007/978-3-319-75987-6_14",
+          "decision": "pending",
+          "outcome": "pending",
+          "reason": "Sem resumo disponível; elegibilidade e síntese não avaliáveis por título e resumo.",
+          "metadata_source": "https://api.crossref.org/works/10.1007/978-3-319-75987-6_14",
+          "curation_round": "curadoria-claude-triagem-marco2500-20261206",
+          "checked_at": "2026-12-06",
+          "reading_level": "title_abstract"
+        }
+      ],
+      "title": "Contested Visualities: Courage and Fear in the Portrayal of Rio de Janeiro’s Favelas",
+      "fcu_ids": [],
+      "municipality_ids": [
+        "3304557"
+      ]
+    },
+    {
+      "doi": "10.1007/978-3-031-31590-9_12",
+      "decision": "include",
+      "outcome": "ready",
+      "reason": "Examina se o jornalismo produzido nas favelas do Complexo do Alemão consegue disputar narrativas sobre segurança e ordem pública diante do discurso e da violência do Estado.",
+      "metadata_source": "https://api.crossref.org/works/10.1007/978-3-031-31590-9_12",
+      "curation_round": "curadoria-claude-pendentes-20261206",
+      "checked_at": "2026-12-06",
+      "reading_level": "title_abstract",
+      "source_text_sha256": "2b590aacaaffeed84e7468fef3315c1bc964c5bb74c79740af48db17da839a6e",
+      "review_history": [
+        {
+          "doi": "10.1007/978-3-031-31590-9_12",
+          "decision": "pending",
+          "outcome": "pending",
+          "reason": "Sem resumo disponível; elegibilidade e síntese não avaliáveis por título e resumo.",
+          "metadata_source": "https://api.crossref.org/works/10.1007/978-3-031-31590-9_12",
+          "curation_round": "curadoria-claude-triagem-marco2500-20261206",
+          "checked_at": "2026-12-06",
+          "reading_level": "title_abstract"
+        }
+      ],
+      "title": "News of Peace and War: Survival Communication Modes in the Favelas of Complexo do Alemão",
+      "fcu_ids": [],
+      "municipality_ids": []
+    },
+    {
+      "doi": "10.1007/978-3-031-34698-9_3",
+      "decision": "exclude",
+      "outcome": "exclude",
+      "reason": "Analisa a representação cinematográfica da violência policial; favela não é o objeto territorial.",
+      "metadata_source": "https://api.crossref.org/works/10.1007/978-3-031-34698-9_3",
+      "curation_round": "curadoria-claude-pendentes-20261206",
+      "checked_at": "2026-12-06",
+      "reading_level": "title_abstract",
+      "review_history": [
+        {
+          "doi": "10.1007/978-3-031-34698-9_3",
+          "decision": "pending",
+          "outcome": "pending",
+          "reason": "Sem resumo disponível; elegibilidade e síntese não avaliáveis por título e resumo.",
+          "metadata_source": "https://api.crossref.org/works/10.1007/978-3-031-34698-9_3",
+          "curation_round": "curadoria-claude-triagem-marco2500-20261206",
+          "checked_at": "2026-12-06",
+          "reading_level": "title_abstract"
+        }
+      ],
+      "title": "Embodied Violation in Tropa de Elite and A Divisão: The Spectacle of Torture and Violence in Rio’s favelas",
+      "fcu_ids": [],
+      "municipality_ids": []
+    },
+    {
+      "doi": "10.1080/13574809.2013.824363",
+      "decision": "include",
+      "outcome": "ready",
+      "reason": "Compara modelos de contratação de projetos de urbanização de favelas no Rio de Janeiro, em São Paulo e em Belo Horizonte, defendendo o modelo baseado em participação popular.",
+      "metadata_source": "https://api.crossref.org/works/10.1080/13574809.2013.824363",
+      "curation_round": "curadoria-claude-pendentes-20261206",
+      "checked_at": "2026-12-06",
+      "reading_level": "title_abstract",
+      "source_text_sha256": "e8365ed5b98eea57f7e22632834078a57385ba3bd8f69e4ed1e21507718a2a91",
+      "review_history": [
+        {
+          "doi": "10.1080/13574809.2013.824363",
+          "decision": "pending",
+          "outcome": "pending",
+          "reason": "Sem resumo disponível; elegibilidade e síntese não avaliáveis por título e resumo.",
+          "metadata_source": "https://api.crossref.org/works/10.1080/13574809.2013.824363",
+          "curation_round": "curadoria-claude-triagem-marco2500-20261206",
+          "checked_at": "2026-12-06",
+          "reading_level": "title_abstract"
+        }
+      ],
+      "title": "Favela Upgrade in Brazil: A Reverse of Participatory Processes",
+      "fcu_ids": [],
+      "municipality_ids": [
+        "3106200",
+        "3304557",
+        "3550308"
+      ]
+    },
+    {
+      "doi": "10.12957/cdf.2014.11533",
+      "decision": "include",
+      "outcome": "ready",
+      "reason": "Investiga como a mobilidade urbana foi tratada nos programas Favela-Bairro e PAC na Rocinha, no Pavão-Pavãozinho/Cantagalo e no Complexo do Alemão, no Rio de Janeiro.",
+      "metadata_source": "https://api.crossref.org/works/10.12957/cdf.2014.11533",
+      "curation_round": "curadoria-claude-pendentes-20261206",
+      "checked_at": "2026-12-06",
+      "reading_level": "title_abstract",
+      "source_text_sha256": "9f60ae55e2c913f675fbb52dfffc515af847e6387d461ad6bf6847d350df6d7f",
+      "review_history": [
+        {
+          "doi": "10.12957/cdf.2014.11533",
+          "decision": "pending",
+          "outcome": "pending",
+          "reason": "Sem resumo disponível; elegibilidade e síntese não avaliáveis por título e resumo.",
+          "metadata_source": "https://api.crossref.org/works/10.12957/cdf.2014.11533",
+          "curation_round": "curadoria-claude-triagem-marco2500-20261206",
+          "checked_at": "2026-12-06",
+          "reading_level": "title_abstract"
+        }
+      ],
+      "title": "A mobilidade urbana na urbanização das favelas no Rio de Janeiro",
+      "fcu_ids": [
+        "33045570053"
+      ],
+      "municipality_ids": [
+        "3304557"
+      ]
+    },
+    {
+      "doi": "10.12957/rfd.2013.4092",
+      "decision": "include",
+      "outcome": "ready",
+      "reason": "Reflete sobre a experiência de pesquisa empírica em direito em duas favelas do Rio de Janeiro, voltada às instituições jurídicas que regulam a propriedade e o direito de construir.",
+      "metadata_source": "https://api.crossref.org/works/10.12957/rfd.2013.4092",
+      "curation_round": "curadoria-claude-pendentes-20261206",
+      "checked_at": "2026-12-06",
+      "reading_level": "title_abstract",
+      "source_text_sha256": "a65f92e0063227e602c66b8aa8517255ff6a07540d24b40b5f36d72b5137a6c1",
+      "review_history": [
+        {
+          "doi": "10.12957/rfd.2013.4092",
+          "decision": "pending",
+          "outcome": "pending",
+          "reason": "Sem resumo disponível; elegibilidade e síntese não avaliáveis por título e resumo.",
+          "metadata_source": "https://api.crossref.org/works/10.12957/rfd.2013.4092",
+          "curation_round": "curadoria-claude-triagem-marco2500-20261206",
+          "checked_at": "2026-12-06",
+          "reading_level": "title_abstract"
+        }
+      ],
+      "title": "PESQUISA EMPÍRICA EM DIREITO: MEMÓRIAS DE TRABALHO DE CAMPO EM FAVELAS DO RIO DE JANEIRO",
+      "fcu_ids": [],
+      "municipality_ids": [
+        "3304557"
+      ]
+    },
+    {
+      "doi": "10.1093/acprof:oso/9780199590148.003.0004",
+      "decision": "include",
+      "outcome": "ready",
+      "reason": "Descreve a metodologia de um estudo longitudinal multigeracional nas favelas do Rio de Janeiro entre 1968 e 2008, atravessando mudanças políticas, econômicas e de políticas de remoção e urbanização.",
+      "metadata_source": "https://api.crossref.org/works/10.1093/acprof:oso/9780199590148.003.0004",
+      "curation_round": "curadoria-claude-pendentes-20261206",
+      "checked_at": "2026-12-06",
+      "reading_level": "title_abstract",
+      "source_text_sha256": "4468d3fabd5e8d4b21a5bc769a909dc437260773966d7535200c8dd565bee7fa",
+      "review_history": [
+        {
+          "doi": "10.1093/acprof:oso/9780199590148.003.0004",
+          "decision": "pending",
+          "outcome": "pending",
+          "reason": "Sem resumo disponível; elegibilidade e síntese não avaliáveis por título e resumo.",
+          "metadata_source": "https://api.crossref.org/works/10.1093/acprof:oso/9780199590148.003.0004",
+          "curation_round": "curadoria-claude-triagem-marco2500-20261206",
+          "checked_at": "2026-12-06",
+          "reading_level": "title_abstract"
+        }
+      ],
+      "title": "Parsing the Urban Poverty Puzzle: A Multi‐Generational Panel Study in Rio de Janeiro's Favelas, 1968–2008*",
+      "fcu_ids": [],
+      "municipality_ids": [
+        "3304557"
+      ]
+    },
+    {
+      "doi": "10.11606/t.16.2000.tde-07022024-164609",
+      "decision": "include",
+      "outcome": "ready",
+      "reason": "Tese que propõe uma metodologia para projetos e obras de urbanização de favelas no Brasil, a partir das políticas oficiais e da origem e crescimento das favelas.",
+      "metadata_source": "https://api.crossref.org/works/10.11606/t.16.2000.tde-07022024-164609",
+      "curation_round": "curadoria-claude-pendentes-20261206",
+      "checked_at": "2026-12-06",
+      "reading_level": "title_abstract",
+      "source_text_sha256": "a16c5a8752128a8d5816a857272ce7bd1b3464c75c4614e12181bb4673492db7",
+      "review_history": [
+        {
+          "doi": "10.11606/t.16.2000.tde-07022024-164609",
+          "decision": "pending",
+          "outcome": "pending",
+          "reason": "Sem resumo disponível; elegibilidade e síntese não avaliáveis por título e resumo.",
+          "metadata_source": "https://api.crossref.org/works/10.11606/t.16.2000.tde-07022024-164609",
+          "curation_round": "curadoria-claude-triagem-marco2500-20261206",
+          "checked_at": "2026-12-06",
+          "reading_level": "title_abstract"
+        }
+      ],
+      "title": "Projeto e favela: metodologia para projetos de urbanização",
+      "fcu_ids": [],
+      "municipality_ids": []
+    },
+    {
+      "doi": "10.1007/978-3-032-19108-3_22",
+      "decision": "exclude",
+      "outcome": "exclude",
+      "reason": "Não trata de favela ou comunidade urbana brasileira como objeto.",
+      "metadata_source": "https://api.crossref.org/works/10.1007/978-3-032-19108-3_22",
+      "curation_round": "curadoria-claude-pendentes-20261206",
+      "checked_at": "2026-12-06",
+      "reading_level": "title_abstract",
+      "review_history": [
+        {
+          "doi": "10.1007/978-3-032-19108-3_22",
+          "decision": "pending",
+          "outcome": "pending",
+          "reason": "Sem resumo disponível; elegibilidade e local de estudo não avaliáveis.",
+          "metadata_source": "https://api.crossref.org/works/10.1007/978-3-032-19108-3_22",
+          "curation_round": "curadoria-claude-triagem-marco2500-20261206",
+          "checked_at": "2026-12-06",
+          "reading_level": "title_abstract"
+        }
+      ],
+      "title": "Neighbor-Aware Informal Settlement Mapping with Graph Convolutional Networks",
+      "fcu_ids": [],
+      "municipality_ids": []
+    },
+    {
+      "doi": "10.1016/j.geoforum.2019.06.011",
+      "decision": "exclude",
+      "outcome": "exclude",
+      "reason": "Foco em segurança pública, policiamento ou crime organizado; favela não é o objeto.",
+      "metadata_source": "https://api.crossref.org/works/10.1016/j.geoforum.2019.06.011",
+      "curation_round": "curadoria-claude-pendentes-20261206",
+      "checked_at": "2026-12-06",
+      "reading_level": "title_abstract",
+      "review_history": [
+        {
+          "doi": "10.1016/j.geoforum.2019.06.011",
+          "decision": "pending",
+          "outcome": "pending",
+          "reason": "Sem resumo disponível; elegibilidade e síntese não avaliáveis por título e resumo.",
+          "metadata_source": "https://api.crossref.org/works/10.1016/j.geoforum.2019.06.011",
+          "curation_round": "curadoria-claude-triagem-marco2500-20261206",
+          "checked_at": "2026-12-06",
+          "reading_level": "title_abstract"
+        }
+      ],
+      "title": "“Hostages to both sides”: Favela pacification as dual security assemblage",
+      "fcu_ids": [],
+      "municipality_ids": []
+    },
+    {
+      "doi": "10.5151/sigradi2018-1475",
+      "decision": "include",
+      "outcome": "ready",
+      "reason": "Modela a favela Santa Marta, no Rio de Janeiro, com modelos digital, imersivo e computacional para compreender a gênese da forma e orientar soluções habitacionais.",
+      "metadata_source": "https://api.crossref.org/works/10.5151/sigradi2018-1475",
+      "curation_round": "curadoria-claude-pendentes-20261206",
+      "checked_at": "2026-12-06",
+      "reading_level": "title_abstract",
+      "source_text_sha256": "4b2d86058f992d71222178579aab72a95711afc1afc2847ca507a373a6237389",
+      "review_history": [
+        {
+          "doi": "10.5151/sigradi2018-1475",
+          "decision": "pending",
+          "outcome": "pending",
+          "reason": "Resumo insuficiente (fragmento do título); aguarda leitura da fonte.",
+          "metadata_source": "https://api.crossref.org/works/10.5151/sigradi2018-1475",
+          "curation_round": "curadoria-claude-triagem-marco2500-20261206",
+          "checked_at": "2026-12-06",
+          "reading_level": "title_abstract"
+        }
+      ],
+      "title": "Understanding the genesis of form in Brazilian informal settlements: modelling the environment as a preliminary approach to design",
+      "fcu_ids": [
+        "33045570075"
+      ],
+      "municipality_ids": [
+        "3304557"
+      ]
+    },
+    {
+      "doi": "10.1007/978-3-030-99926-1_13",
+      "decision": "include",
+      "outcome": "ready",
+      "reason": "Discute os limites do desenho urbano nos programas de urbanização de favelas no Brasil a partir do caso do Parque Fernanda I, em São Paulo.",
+      "metadata_source": "https://api.crossref.org/works/10.1007/978-3-030-99926-1_13",
+      "curation_round": "curadoria-claude-pendentes-20261206",
+      "checked_at": "2026-12-06",
+      "reading_level": "title_abstract",
+      "source_text_sha256": "6f2fff6395bf72658a0932f94bcf3d76f39e41b87a15263009daace1aed7d3df",
+      "review_history": [
+        {
+          "doi": "10.1007/978-3-030-99926-1_13",
+          "decision": "pending",
+          "outcome": "pending",
+          "reason": "Sem resumo disponível; elegibilidade e síntese não avaliáveis por título e resumo.",
+          "metadata_source": "https://api.crossref.org/works/10.1007/978-3-030-99926-1_13",
+          "curation_round": "curadoria-claude-triagem-marco2500-20261206",
+          "checked_at": "2026-12-06",
+          "reading_level": "title_abstract"
+        }
+      ],
+      "title": "The Limits of Urban Design in Slum Upgrading Process: The Case of Parque Fernanda I, São Paulo, Brazil",
+      "fcu_ids": [
+        "35503081031"
+      ],
+      "municipality_ids": [
+        "3550308"
+      ]
+    },
+    {
+      "doi": "10.11159/icepr22.141",
+      "decision": "exclude",
+      "outcome": "exclude",
+      "reason": "Ocupações urbanas organizadas e população em situação de rua; não é favela.",
+      "metadata_source": "https://api.crossref.org/works/10.11159/icepr22.141",
+      "curation_round": "curadoria-claude-pendentes-20261206",
+      "checked_at": "2026-12-06",
+      "reading_level": "title_abstract",
+      "review_history": [
+        {
+          "doi": "10.11159/icepr22.141",
+          "decision": "pending",
+          "outcome": "pending",
+          "reason": "Sem resumo disponível; elegibilidade e síntese não avaliáveis por título e resumo.",
+          "metadata_source": "https://api.crossref.org/works/10.11159/icepr22.141",
+          "curation_round": "curadoria-claude-triagem-marco2500-20261206",
+          "checked_at": "2026-12-06",
+          "reading_level": "title_abstract"
+        }
+      ],
+      "title": "Environmental Impact Of An Informal Settlement On A Headwater Area At High-Risk Of Erosion In Brazil",
+      "fcu_ids": [],
+      "municipality_ids": []
+    },
+    {
+      "doi": "10.2139/ssrn.5309012",
+      "decision": "exclude",
+      "outcome": "exclude",
+      "reason": "Preprint com versão publicada já no acervo (10.1016/j.ijdrr.2026.106102).",
+      "metadata_source": "https://api.crossref.org/works/10.2139/ssrn.5309012",
+      "curation_round": "curadoria-claude-pendentes-20261206",
+      "checked_at": "2026-12-06",
+      "reading_level": "title_abstract",
+      "review_history": [
+        {
+          "doi": "10.2139/ssrn.5309012",
+          "decision": "pending",
+          "outcome": "pending",
+          "reason": "Sem resumo disponível; elegibilidade e síntese não avaliáveis por título e resumo.",
+          "metadata_source": "https://api.crossref.org/works/10.2139/ssrn.5309012",
+          "curation_round": "curadoria-claude-triagem-marco2500-20261206",
+          "checked_at": "2026-12-06",
+          "reading_level": "title_abstract"
+        }
+      ],
+      "title": "Nature-Based Solutions for Landslide Risk Reduction in Informal Settlements of Salvador Da Bahia, Brazil",
+      "fcu_ids": [],
+      "municipality_ids": []
+    },
+    {
+      "doi": "10.1007/s10694-023-01462-z",
+      "decision": "include",
+      "outcome": "ready",
+      "reason": "Discute o problema dos incêndios em assentamentos informais no Brasil e a falta de estatísticas, com estudo de caso da vulnerabilidade a incêndios em Porto Alegre.",
+      "metadata_source": "https://api.crossref.org/works/10.1007/s10694-023-01462-z",
+      "curation_round": "curadoria-claude-pendentes-20261206",
+      "checked_at": "2026-12-06",
+      "reading_level": "title_abstract",
+      "source_text_sha256": "cf43d2802eebe89efc6c85fb2b362ff7bbb3968b715e1113a76d453b53614fc8",
+      "review_history": [
+        {
+          "doi": "10.1007/s10694-023-01462-z",
+          "decision": "pending",
+          "outcome": "pending",
+          "reason": "Sem resumo disponível; elegibilidade e síntese não avaliáveis por título e resumo.",
+          "metadata_source": "https://api.crossref.org/works/10.1007/s10694-023-01462-z",
+          "curation_round": "curadoria-claude-triagem-marco2500-20261206",
+          "checked_at": "2026-12-06",
+          "reading_level": "title_abstract"
+        }
+      ],
+      "title": "Fire Vulnerability of Informal Settlements: A Case Study For Porto Alegre City (Brazil)",
+      "fcu_ids": [],
+      "municipality_ids": [
+        "4314902"
+      ]
+    },
+    {
+      "doi": "10.1007/s10624-021-09635-4",
+      "decision": "include",
+      "outcome": "ready",
+      "reason": "Analisa a ambivalência da política das favelas no Recife, entre a negociação e a recusa, da governança participativa nascida das ocupações à conjuntura reacionária recente.",
+      "metadata_source": "https://api.crossref.org/works/10.1007/s10624-021-09635-4",
+      "curation_round": "curadoria-claude-pendentes-20261206",
+      "checked_at": "2026-12-06",
+      "reading_level": "title_abstract",
+      "source_text_sha256": "3f748117bf1063889acd8a43c53b717ce6c26dcf0a76329f3659402533631811",
+      "review_history": [
+        {
+          "doi": "10.1007/s10624-021-09635-4",
+          "decision": "pending",
+          "outcome": "pending",
+          "reason": "Sem resumo disponível; elegibilidade e síntese não avaliáveis por título e resumo.",
+          "metadata_source": "https://api.crossref.org/works/10.1007/s10624-021-09635-4",
+          "curation_round": "curadoria-claude-triagem-marco2500-20261206",
+          "checked_at": "2026-12-06",
+          "reading_level": "title_abstract"
+        }
+      ],
+      "title": "The ambivalence of slum politics in reactionary times in Recife, Brazil",
+      "fcu_ids": [],
+      "municipality_ids": [
+        "2611606"
+      ]
+    },
+    {
+      "doi": "10.18231/j.sajhp.29060.1767955012",
+      "decision": "exclude",
+      "outcome": "exclude",
+      "reason": "Não trata de favela brasileira: estudo de outro país ou sem recorte brasileiro.",
+      "metadata_source": "https://api.crossref.org/works/10.18231/j.sajhp.29060.1767955012",
+      "curation_round": "curadoria-claude-pendentes-20261206",
+      "checked_at": "2026-12-06",
+      "reading_level": "title_abstract",
+      "review_history": [
+        {
+          "doi": "10.18231/j.sajhp.29060.1767955012",
+          "decision": "pending",
+          "outcome": "pending",
+          "reason": "Sem resumo disponível; elegibilidade e síntese não avaliáveis por título e resumo.",
+          "metadata_source": "https://api.crossref.org/works/10.18231/j.sajhp.29060.1767955012",
+          "curation_round": "curadoria-claude-triagem-final-20261206",
+          "checked_at": "2026-12-06",
+          "reading_level": "title_abstract"
+        }
+      ],
+      "title": "Moving beyond disrespect and abuse: A mixed method study to explore the prevalence and experiences of post-natal mothers on disrespect and abuse during childbirth in selected urban slums of Udaipur city (Rajasthan)",
+      "fcu_ids": [],
+      "municipality_ids": []
+    },
+    {
+      "doi": "10.1007/978-3-031-49183-2_10",
+      "decision": "include",
+      "outcome": "ready",
+      "reason": "Reconstrói 36 anos de dinâmica espaço-temporal das favelas brasileiras integrando observação da Terra e dados censitários.",
+      "metadata_source": "https://api.crossref.org/works/10.1007/978-3-031-49183-2_10",
+      "curation_round": "curadoria-claude-pendentes-20261206",
+      "checked_at": "2026-12-06",
+      "reading_level": "title_abstract",
+      "source_text_sha256": "754217baa0ca59ab0f75ee9f566680c21e8c5b7e4d4fe2fd4a925217e7d51cb6",
+      "review_history": [
+        {
+          "doi": "10.1007/978-3-031-49183-2_10",
+          "decision": "pending",
+          "outcome": "pending",
+          "reason": "Sem resumo disponível; elegibilidade e síntese não avaliáveis por título e resumo.",
+          "metadata_source": "https://api.crossref.org/works/10.1007/978-3-031-49183-2_10",
+          "curation_round": "curadoria-claude-triagem-final-20261206",
+          "checked_at": "2026-12-06",
+          "reading_level": "title_abstract"
+        }
+      ],
+      "title": "Reconstructing 36 Years of Spatiotemporal Dynamics of Slums in Brazil by Integrating EO and Census Data",
+      "fcu_ids": [],
+      "municipality_ids": []
+    },
+    {
+      "doi": "10.1007/978-3-030-68824-0_28",
+      "decision": "include",
+      "outcome": "ready",
+      "reason": "Demonstra o uso de uma plataforma web de geodesign para cocriar ideias e apoiar decisões coletivas sobre uma favela em Minas Gerais.",
+      "metadata_source": "https://api.crossref.org/works/10.1007/978-3-030-68824-0_28",
+      "curation_round": "curadoria-claude-pendentes-20261206",
+      "checked_at": "2026-12-06",
+      "reading_level": "title_abstract",
+      "source_text_sha256": "94fb3026ad15f400b39ff12e75b4c2a15d1447a6e279ccc211f09c20b48d2d33",
+      "review_history": [
+        {
+          "doi": "10.1007/978-3-030-68824-0_28",
+          "decision": "pending",
+          "outcome": "pending",
+          "reason": "Sem resumo disponível; elegibilidade e síntese não avaliáveis por título e resumo.",
+          "metadata_source": "https://api.crossref.org/works/10.1007/978-3-030-68824-0_28",
+          "curation_round": "curadoria-claude-triagem-final-20261206",
+          "checked_at": "2026-12-06",
+          "reading_level": "title_abstract"
+        }
+      ],
+      "title": "Co-creation of Ideas in Geodesign Process to Support Opinion and Decision Making: Case Study of a Slum in Minas Gerais, Brazil",
+      "fcu_ids": [],
+      "municipality_ids": []
+    },
+    {
+      "doi": "10.34117/bjdv6n4-321",
+      "decision": "exclude",
+      "outcome": "exclude",
+      "reason": "Comunidade ribeirinha de várzea; não é favela urbana.",
+      "metadata_source": "https://api.crossref.org/works/10.34117/bjdv6n4-321",
+      "curation_round": "curadoria-claude-pendentes-20261206",
+      "checked_at": "2026-12-06",
+      "reading_level": "title_abstract",
+      "review_history": [
+        {
+          "doi": "10.34117/bjdv6n4-321",
+          "decision": "pending",
+          "outcome": "pending",
+          "reason": "Sem resumo disponível; elegibilidade e síntese não avaliáveis por título e resumo.",
+          "metadata_source": "https://api.crossref.org/works/10.34117/bjdv6n4-321",
+          "curation_round": "curadoria-claude-triagem-final-20261206",
+          "checked_at": "2026-12-06",
+          "reading_level": "title_abstract"
+        }
+      ],
+      "title": "Uso de Recursos Naturais nas Palafitas Amazônicas :Estudo de caso na Comunidade Nossa Senhora das Graças (Manacapuru-Amazonas)",
+      "fcu_ids": [],
+      "municipality_ids": []
+    },
+    {
+      "doi": "10.51189/vi-coninters/64226",
+      "decision": "include",
+      "outcome": "ready",
+      "reason": "Analisa a expansão da favelização e o risco de incêndio nos assentamentos urbanos informais da cidade de São Paulo.",
+      "metadata_source": "https://api.crossref.org/works/10.51189/vi-coninters/64226",
+      "curation_round": "curadoria-claude-pendentes-20261206",
+      "checked_at": "2026-12-06",
+      "reading_level": "title_abstract",
+      "source_text_sha256": "9367d00bb394aac2cefe13e9b538fb6f9b65c902f10abc4fb8f28ecf9af92023",
+      "review_history": [
+        {
+          "doi": "10.51189/vi-coninters/64226",
+          "decision": "pending",
+          "outcome": "pending",
+          "reason": "Sem resumo disponível; elegibilidade e síntese não avaliáveis por título e resumo.",
+          "metadata_source": "https://api.crossref.org/works/10.51189/vi-coninters/64226",
+          "curation_round": "curadoria-claude-triagem-final-20261206",
+          "checked_at": "2026-12-06",
+          "reading_level": "title_abstract"
+        }
+      ],
+      "title": "EXPANSÃO DA FAVELIZAÇÃO E ANÁLISE DO RISCO DE INCÊNDIO EM ASSENTAMENTOS URBANOS INFORMAIS, NA CIDADE DE SÃO PAULO",
+      "fcu_ids": [],
+      "municipality_ids": [
+        "3550308"
+      ]
+    },
+    {
+      "doi": "10.1007/978-3-030-18500-8_43",
+      "decision": "include",
+      "outcome": "ready",
+      "reason": "Aplica programação inteira mista para projetar redes ótimas de abastecimento de água para favelas do Rio de Janeiro.",
+      "metadata_source": "https://api.crossref.org/works/10.1007/978-3-030-18500-8_43",
+      "curation_round": "curadoria-claude-pendentes-20261206",
+      "checked_at": "2026-12-06",
+      "reading_level": "title_abstract",
+      "source_text_sha256": "1cf356638817590157ea6717477f9613c89b764d47978b721de9d6f9a07d6c4c",
+      "review_history": [
+        {
+          "doi": "10.1007/978-3-030-18500-8_43",
+          "decision": "pending",
+          "outcome": "pending",
+          "reason": "Sem resumo disponível; elegibilidade e síntese não avaliáveis por título e resumo.",
+          "metadata_source": "https://api.crossref.org/works/10.1007/978-3-030-18500-8_43",
+          "curation_round": "curadoria-claude-triagem-final-20261206",
+          "checked_at": "2026-12-06",
+          "reading_level": "title_abstract"
+        }
+      ],
+      "title": "Designing a Water Supply Network for Slums in Rio de Janeiro Using Mixed-Integer Programming",
+      "fcu_ids": [],
+      "municipality_ids": [
+        "3304557"
+      ]
+    },
+    {
+      "doi": "10.3102/2285523",
+      "decision": "include",
+      "outcome": "ready",
+      "reason": "Apresenta uma abordagem de aprendizagem libertadora para inclusão digital, construída em cinco anos de pesquisa participativa com uma organização comunitária do Complexo da Vila Norma, na Baixada Fluminense.",
+      "metadata_source": "https://api.crossref.org/works/10.3102/2285523",
+      "curation_round": "curadoria-claude-pendentes-20261206",
+      "checked_at": "2026-12-06",
+      "reading_level": "title_abstract",
+      "source_text_sha256": "7e9f0a5f82504452e09925420e7c2f8c49c15291d3edf4f4c9520b3e93426f22",
+      "review_history": [
+        {
+          "doi": "10.3102/2285523",
+          "decision": "pending",
+          "outcome": "pending",
+          "reason": "Sem resumo disponível; elegibilidade e síntese não avaliáveis por título e resumo.",
+          "metadata_source": "https://api.crossref.org/works/10.3102/2285523",
+          "curation_round": "curadoria-claude-triagem-final-20261206",
+          "checked_at": "2026-12-06",
+          "reading_level": "title_abstract"
+        }
+      ],
+      "title": "A Liberatory Learning Approach for Digital Transformation in Baixada Fluminense Favelas",
+      "fcu_ids": [],
+      "municipality_ids": []
+    },
+    {
+      "doi": "10.1007/978-981-95-0211-0_47",
+      "decision": "include",
+      "outcome": "ready",
+      "reason": "Examina as racionalidades da atividade empreendedora sob incerteza radical na Rocinha, no Rio de Janeiro, a partir do caso do Carteiro Amigo.",
+      "metadata_source": "https://api.crossref.org/works/10.1007/978-981-95-0211-0_47",
+      "curation_round": "curadoria-claude-pendentes-20261206",
+      "checked_at": "2026-12-06",
+      "reading_level": "title_abstract",
+      "source_text_sha256": "bc0924757aebaca7875bcd4422646477742368233238ee7e0ba6975385540ecc",
+      "review_history": [
+        {
+          "doi": "10.1007/978-981-95-0211-0_47",
+          "decision": "pending",
+          "outcome": "pending",
+          "reason": "Sem resumo disponível; elegibilidade e síntese não avaliáveis por título e resumo.",
+          "metadata_source": "https://api.crossref.org/works/10.1007/978-981-95-0211-0_47",
+          "curation_round": "curadoria-claude-triagem-final-20261206",
+          "checked_at": "2026-12-06",
+          "reading_level": "title_abstract"
+        }
+      ],
+      "title": "In Uncertainty We Trust: The Entrepreneurial Activity in the Favela of Rocinha, An Experience of Design and Control",
+      "fcu_ids": [
+        "33045570053"
+      ],
+      "municipality_ids": [
+        "3304557"
+      ]
+    },
+    {
+      "doi": "10.1007/978-3-030-74602-5_36",
+      "decision": "include",
+      "outcome": "ready",
+      "reason": "Estudo qualitativo de quatro casos de empreendedorismo na Rocinha, interpretados pela abordagem da effectuation, com foco nas redes relacionais situadas.",
+      "metadata_source": "https://api.crossref.org/works/10.1007/978-3-030-74602-5_36",
+      "curation_round": "curadoria-claude-pendentes-20261206",
+      "checked_at": "2026-12-06",
+      "reading_level": "title_abstract",
+      "source_text_sha256": "d0e3b88876abdcc15d45480b143660dab669128cb491b44a6b7b27a265cf091f",
+      "review_history": [
+        {
+          "doi": "10.1007/978-3-030-74602-5_36",
+          "decision": "pending",
+          "outcome": "pending",
+          "reason": "Sem resumo disponível; elegibilidade e síntese não avaliáveis por título e resumo.",
+          "metadata_source": "https://api.crossref.org/works/10.1007/978-3-030-74602-5_36",
+          "curation_round": "curadoria-claude-triagem-final-20261206",
+          "checked_at": "2026-12-06",
+          "reading_level": "title_abstract"
+        }
+      ],
+      "title": "Situated Relational Networks: Empowerment and Entrepreneurship in the Rocinha Slum",
+      "fcu_ids": [
+        "33045570053"
+      ],
+      "municipality_ids": [
+        "3304557"
+      ]
+    },
+    {
+      "doi": "10.3368/wplj.39.2.31",
+      "decision": "exclude",
+      "outcome": "exclude",
+      "reason": "Favela como contexto ou variável; não é objeto do estudo.",
+      "metadata_source": "https://api.crossref.org/works/10.3368/wplj.39.2.31",
+      "curation_round": "curadoria-claude-pendentes-20261206",
+      "checked_at": "2026-12-06",
+      "reading_level": "title_abstract",
+      "review_history": [
+        {
+          "doi": "10.3368/wplj.39.2.31",
+          "decision": "pending",
+          "outcome": "pending",
+          "reason": "Sem resumo disponível; elegibilidade e síntese não avaliáveis por título e resumo.",
+          "metadata_source": "https://api.crossref.org/works/10.3368/wplj.39.2.31",
+          "curation_round": "curadoria-claude-triagem-final-20261206",
+          "checked_at": "2026-12-06",
+          "reading_level": "title_abstract"
+        }
+      ],
+      "title": "Conceptualizing the Remote Site Experience through Immersive Technology: Unraveling the Santa Marta Favela from Students’ Perspectives",
+      "fcu_ids": [],
+      "municipality_ids": []
+    },
+    {
+      "doi": "10.1007/978-3-030-44352-8_1",
+      "decision": "include",
+      "outcome": "ready",
+      "reason": "Apresenta a Rocinha, no Rio de Janeiro, como caso paradigmático de assentamento informal em grande cidade, sua situação atual e os programas anteriores de urbanização.",
+      "metadata_source": "https://api.crossref.org/works/10.1007/978-3-030-44352-8_1",
+      "curation_round": "curadoria-claude-pendentes-20261206",
+      "checked_at": "2026-12-06",
+      "reading_level": "title_abstract",
+      "source_text_sha256": "26e19f42dbf9de5b667b37bfd3e2f481b4dadfc5712394964ff4c48fcd388be7",
+      "review_history": [
+        {
+          "doi": "10.1007/978-3-030-44352-8_1",
+          "decision": "pending",
+          "outcome": "pending",
+          "reason": "Sem resumo disponível; elegibilidade e síntese não avaliáveis por título e resumo.",
+          "metadata_source": "https://api.crossref.org/works/10.1007/978-3-030-44352-8_1",
+          "curation_round": "curadoria-claude-triagem-final-20261206",
+          "checked_at": "2026-12-06",
+          "reading_level": "title_abstract"
+        }
+      ],
+      "title": "The Rocinha Favela as a Paradigmatic Case Study of Informal Settlements in Large Cities: Current Situation and Past Slum-Upgrading Programmes",
+      "fcu_ids": [
+        "33045570053"
+      ],
+      "municipality_ids": [
+        "3304557"
+      ]
+    },
+    {
+      "doi": "10.1007/978-3-030-44352-8_3",
+      "decision": "exclude",
+      "outcome": "exclude",
+      "reason": "Outro capítulo do mesmo livro já incluído no acervo (10.1007/978-3-030-44352-8_1).",
+      "metadata_source": "https://api.crossref.org/works/10.1007/978-3-030-44352-8_3",
+      "curation_round": "curadoria-claude-pendentes-20261206",
+      "checked_at": "2026-12-06",
+      "reading_level": "title_abstract",
+      "review_history": [
+        {
+          "doi": "10.1007/978-3-030-44352-8_3",
+          "decision": "pending",
+          "outcome": "pending",
+          "reason": "Sem resumo disponível; elegibilidade e síntese não avaliáveis por título e resumo.",
+          "metadata_source": "https://api.crossref.org/works/10.1007/978-3-030-44352-8_3",
+          "curation_round": "curadoria-claude-triagem-final-20261206",
+          "checked_at": "2026-12-06",
+          "reading_level": "title_abstract"
+        }
+      ],
+      "title": "Analysis of the Systemic Arrangements of the Built Environment in the Rocinha Favela with the Integrated Modification Methodology’s Diagnostic Phase",
+      "fcu_ids": [],
+      "municipality_ids": []
+    },
+    {
+      "doi": "10.1007/978-3-030-44352-8_4",
+      "decision": "exclude",
+      "outcome": "exclude",
+      "reason": "Outro capítulo do mesmo livro já incluído no acervo (10.1007/978-3-030-44352-8_1).",
+      "metadata_source": "https://api.crossref.org/works/10.1007/978-3-030-44352-8_4",
+      "curation_round": "curadoria-claude-pendentes-20261206",
+      "checked_at": "2026-12-06",
+      "reading_level": "title_abstract",
+      "review_history": [
+        {
+          "doi": "10.1007/978-3-030-44352-8_4",
+          "decision": "pending",
+          "outcome": "pending",
+          "reason": "Sem resumo disponível; elegibilidade e síntese não avaliáveis por título e resumo.",
+          "metadata_source": "https://api.crossref.org/works/10.1007/978-3-030-44352-8_4",
+          "curation_round": "curadoria-claude-triagem-final-20261206",
+          "checked_at": "2026-12-06",
+          "reading_level": "title_abstract"
+        }
+      ],
+      "title": "Solar Technologies as a Driver to Limit Energy Poverty in the Rocinha Favela",
+      "fcu_ids": [],
+      "municipality_ids": []
+    },
+    {
+      "doi": "10.1007/978-3-030-44352-8_6",
+      "decision": "exclude",
+      "outcome": "exclude",
+      "reason": "Outro capítulo do mesmo livro já incluído no acervo (10.1007/978-3-030-44352-8_1).",
+      "metadata_source": "https://api.crossref.org/works/10.1007/978-3-030-44352-8_6",
+      "curation_round": "curadoria-claude-pendentes-20261206",
+      "checked_at": "2026-12-06",
+      "reading_level": "title_abstract",
+      "review_history": [
+        {
+          "doi": "10.1007/978-3-030-44352-8_6",
+          "decision": "pending",
+          "outcome": "pending",
+          "reason": "Sem resumo disponível; elegibilidade e síntese não avaliáveis por título e resumo.",
+          "metadata_source": "https://api.crossref.org/works/10.1007/978-3-030-44352-8_6",
+          "curation_round": "curadoria-claude-triagem-final-20261206",
+          "checked_at": "2026-12-06",
+          "reading_level": "title_abstract"
+        }
+      ],
+      "title": "Challenges and Proposals to Improve Waste Management in the Rocinha Favela",
+      "fcu_ids": [],
+      "municipality_ids": []
+    },
+    {
+      "doi": "10.1007/978-3-030-44352-8_8",
+      "decision": "exclude",
+      "outcome": "exclude",
+      "reason": "Outro capítulo do mesmo livro já incluído no acervo (10.1007/978-3-030-44352-8_1).",
+      "metadata_source": "https://api.crossref.org/works/10.1007/978-3-030-44352-8_8",
+      "curation_round": "curadoria-claude-pendentes-20261206",
+      "checked_at": "2026-12-06",
+      "reading_level": "title_abstract",
+      "review_history": [
+        {
+          "doi": "10.1007/978-3-030-44352-8_8",
+          "decision": "pending",
+          "outcome": "pending",
+          "reason": "Sem resumo disponível; elegibilidade e síntese não avaliáveis por título e resumo.",
+          "metadata_source": "https://api.crossref.org/works/10.1007/978-3-030-44352-8_8",
+          "curation_round": "curadoria-claude-triagem-final-20261206",
+          "checked_at": "2026-12-06",
+          "reading_level": "title_abstract"
+        }
+      ],
+      "title": "Food as Strategic Driver in the Sustainable Regeneration Process of the Rocinha Favela",
+      "fcu_ids": [],
+      "municipality_ids": []
+    },
+    {
+      "doi": "10.1007/978-3-031-96173-1_22",
+      "decision": "include",
+      "outcome": "ready",
+      "reason": "Investiga o cotidiano de crianças da favela Morro da Kibon, em Santo André (SP), no pós-pandemia, e como as condições precárias afetam seu desenvolvimento, apontando para políticas intersetoriais.",
+      "metadata_source": "https://api.crossref.org/works/10.1007/978-3-031-96173-1_22",
+      "curation_round": "curadoria-claude-pendentes-20261206",
+      "checked_at": "2026-12-06",
+      "reading_level": "title_abstract",
+      "source_text_sha256": "33b781338113fab5e3dcb37525cc1a65efce049892254bd6a3082428845c21ee",
+      "review_history": [
+        {
+          "doi": "10.1007/978-3-031-96173-1_22",
+          "decision": "pending",
+          "outcome": "pending",
+          "reason": "Sem resumo disponível; elegibilidade e síntese não avaliáveis por título e resumo.",
+          "metadata_source": "https://api.crossref.org/works/10.1007/978-3-031-96173-1_22",
+          "curation_round": "curadoria-claude-triagem-final-20261206",
+          "checked_at": "2026-12-06",
+          "reading_level": "title_abstract"
+        }
+      ],
+      "title": "Intersectoral Public Policies for Children’s Well-Being: Insights from Morro Da Kibon Favela in the ABC Region",
+      "fcu_ids": [],
+      "municipality_ids": [
+        "3547809"
+      ]
+    },
+    {
+      "doi": "10.1007/978-3-032-28894-3_4",
+      "decision": "include",
+      "outcome": "ready",
+      "reason": "Analisa a marginalização estrutural das favelas do Rio de Janeiro, o abandono estatal em serviços públicos e a desconexão política entre favela e Estado.",
+      "metadata_source": "https://api.crossref.org/works/10.1007/978-3-032-28894-3_4",
+      "curation_round": "curadoria-claude-pendentes-20261206",
+      "checked_at": "2026-12-06",
+      "reading_level": "title_abstract",
+      "source_text_sha256": "b471bb89d51222de5ec33b937057e25e791aa889b03da94efa604b645d5a4fb8",
+      "review_history": [
+        {
+          "doi": "10.1007/978-3-032-28894-3_4",
+          "decision": "pending",
+          "outcome": "pending",
+          "reason": "Sem resumo disponível; elegibilidade e síntese não avaliáveis por título e resumo.",
+          "metadata_source": "https://api.crossref.org/works/10.1007/978-3-032-28894-3_4",
+          "curation_round": "curadoria-claude-triagem-final-20261206",
+          "checked_at": "2026-12-06",
+          "reading_level": "title_abstract"
+        }
+      ],
+      "title": "Favela Governance",
+      "fcu_ids": [],
+      "municipality_ids": [
+        "3304557"
+      ]
+    },
+    {
+      "doi": "10.1007/978-3-032-28894-3_6",
+      "decision": "exclude",
+      "outcome": "exclude",
+      "reason": "Outro capítulo de livro já incluído no acervo (10.1007/978-3-032-28894-3_4).",
+      "metadata_source": "https://api.crossref.org/works/10.1007/978-3-032-28894-3_6",
+      "curation_round": "curadoria-claude-pendentes-20261206",
+      "checked_at": "2026-12-06",
+      "reading_level": "title_abstract",
+      "review_history": [
+        {
+          "doi": "10.1007/978-3-032-28894-3_6",
+          "decision": "pending",
+          "outcome": "pending",
+          "reason": "Sem resumo disponível; elegibilidade e síntese não avaliáveis por título e resumo.",
+          "metadata_source": "https://api.crossref.org/works/10.1007/978-3-032-28894-3_6",
+          "curation_round": "curadoria-claude-triagem-final-20261206",
+          "checked_at": "2026-12-06",
+          "reading_level": "title_abstract"
+        }
+      ],
+      "title": "Favela Peace Formation: A Conceptual Framework",
+      "fcu_ids": [],
+      "municipality_ids": []
+    },
+    {
+      "doi": "10.1007/978-3-032-28894-3_7",
+      "decision": "exclude",
+      "outcome": "exclude",
+      "reason": "Outro capítulo de livro já incluído no acervo (10.1007/978-3-032-28894-3_4).",
+      "metadata_source": "https://api.crossref.org/works/10.1007/978-3-032-28894-3_7",
+      "curation_round": "curadoria-claude-pendentes-20261206",
+      "checked_at": "2026-12-06",
+      "reading_level": "title_abstract",
+      "review_history": [
+        {
+          "doi": "10.1007/978-3-032-28894-3_7",
+          "decision": "pending",
+          "outcome": "pending",
+          "reason": "Sem resumo disponível; elegibilidade e síntese não avaliáveis por título e resumo.",
+          "metadata_source": "https://api.crossref.org/works/10.1007/978-3-032-28894-3_7",
+          "curation_round": "curadoria-claude-triagem-final-20261206",
+          "checked_at": "2026-12-06",
+          "reading_level": "title_abstract"
+        }
+      ],
+      "title": "Three Ways of Favela Peace Formation",
+      "fcu_ids": [],
+      "municipality_ids": []
+    },
+    {
+      "doi": "10.1007/978-3-032-28894-3_8",
+      "decision": "exclude",
+      "outcome": "exclude",
+      "reason": "Outro capítulo de livro já incluído no acervo (10.1007/978-3-032-28894-3_4).",
+      "metadata_source": "https://api.crossref.org/works/10.1007/978-3-032-28894-3_8",
+      "curation_round": "curadoria-claude-pendentes-20261206",
+      "checked_at": "2026-12-06",
+      "reading_level": "title_abstract",
+      "review_history": [
+        {
+          "doi": "10.1007/978-3-032-28894-3_8",
+          "decision": "pending",
+          "outcome": "pending",
+          "reason": "Sem resumo disponível; elegibilidade e síntese não avaliáveis por título e resumo.",
+          "metadata_source": "https://api.crossref.org/works/10.1007/978-3-032-28894-3_8",
+          "curation_round": "curadoria-claude-triagem-final-20261206",
+          "checked_at": "2026-12-06",
+          "reading_level": "title_abstract"
+        }
+      ],
+      "title": "Challenges to Favela Peace Formation and Everyday Revolutions",
+      "fcu_ids": [],
+      "municipality_ids": []
+    },
+    {
+      "doi": "10.1007/s10706-024-03011-z",
+      "decision": "include",
+      "outcome": "ready",
+      "reason": "Analisa a estabilidade de encostas urbanas ocupadas por assentamentos informais em Nova Descoberta, no Recife, sob chuvas extremas e intervenções humanas.",
+      "metadata_source": "https://api.crossref.org/works/10.1007/s10706-024-03011-z",
+      "curation_round": "curadoria-claude-pendentes-20261206",
+      "checked_at": "2026-12-06",
+      "reading_level": "title_abstract",
+      "source_text_sha256": "c7ba046e8c97903482e361de189698c8cdb19953ef61b00852cb7d2657a4dd57",
+      "review_history": [
+        {
+          "doi": "10.1007/s10706-024-03011-z",
+          "decision": "pending",
+          "outcome": "pending",
+          "reason": "Sem resumo disponível; elegibilidade e síntese não avaliáveis por título e resumo.",
+          "metadata_source": "https://api.crossref.org/works/10.1007/s10706-024-03011-z",
+          "curation_round": "curadoria-claude-triagem-final-20261206",
+          "checked_at": "2026-12-06",
+          "reading_level": "title_abstract"
+        }
+      ],
+      "title": "Stability Analysis of an Urban Slope Under Human Activities and Critical Rainfall: Case Study of Recife, Brazil",
+      "fcu_ids": [],
+      "municipality_ids": [
+        "2611606"
+      ]
+    },
+    {
+      "doi": "10.1007/978-3-031-16182-7_10",
+      "decision": "include",
+      "outcome": "ready",
+      "reason": "Analisa a ação coletiva de movimentos e coletivos de favelas e periferias brasileiras durante a pandemia, sintetizada no lema 'Nós por Nós'.",
+      "metadata_source": "https://api.crossref.org/works/10.1007/978-3-031-16182-7_10",
+      "curation_round": "curadoria-claude-pendentes-20261206",
+      "checked_at": "2026-12-06",
+      "reading_level": "title_abstract",
+      "source_text_sha256": "7f887cbb4a18bb57dde7906cece02a3c079b3e4c646cf2e592d937d6369e7873",
+      "review_history": [
+        {
+          "doi": "10.1007/978-3-031-16182-7_10",
+          "decision": "pending",
+          "outcome": "pending",
+          "reason": "Sem resumo disponível; elegibilidade e síntese não avaliáveis por título e resumo.",
+          "metadata_source": "https://api.crossref.org/works/10.1007/978-3-031-16182-7_10",
+          "curation_round": "curadoria-claude-triagem-final-20261206",
+          "checked_at": "2026-12-06",
+          "reading_level": "title_abstract"
+        }
+      ],
+      "title": "We for Us: Collective Action in the Favelas During the Pandemic",
+      "fcu_ids": [],
+      "municipality_ids": []
+    },
+    {
+      "doi": "10.1007/978-3-031-36302-3_42",
+      "decision": "include",
+      "outcome": "ready",
+      "reason": "Discute a autogestão socioambiental dos resíduos sólidos em favelas brasileiras diante da insuficiência das políticas públicas.",
+      "metadata_source": "https://api.crossref.org/works/10.1007/978-3-031-36302-3_42",
+      "curation_round": "curadoria-claude-pendentes-20261206",
+      "checked_at": "2026-12-06",
+      "reading_level": "title_abstract",
+      "source_text_sha256": "09483a00dbfc34fb7dd42bd641c92b0a411e75258ddb211a806d58ed9f4a8543",
+      "review_history": [
+        {
+          "doi": "10.1007/978-3-031-36302-3_42",
+          "decision": "pending",
+          "outcome": "pending",
+          "reason": "Sem resumo disponível; elegibilidade e síntese não avaliáveis por título e resumo.",
+          "metadata_source": "https://api.crossref.org/works/10.1007/978-3-031-36302-3_42",
+          "curation_round": "curadoria-claude-triagem-final-20261206",
+          "checked_at": "2026-12-06",
+          "reading_level": "title_abstract"
+        }
+      ],
+      "title": "+Favela −Trash: Socio-Environmental Self-Management of Waste in Favelas",
+      "fcu_ids": [],
+      "municipality_ids": []
+    },
+    {
+      "doi": "10.1007/978-3-031-37861-4_10",
+      "decision": "include",
+      "outcome": "ready",
+      "reason": "Apresenta o FoodRoof, telhado produtivo que permite aos moradores das favelas do Rio de Janeiro cultivar alimentos ricos em vitaminas e minerais.",
+      "metadata_source": "https://api.crossref.org/works/10.1007/978-3-031-37861-4_10",
+      "curation_round": "curadoria-claude-pendentes-20261206",
+      "checked_at": "2026-12-06",
+      "reading_level": "title_abstract",
+      "source_text_sha256": "ef6f4e362b631189393f4907d175fc7552a2eba6eff91aa32d938d9deaefb919",
+      "review_history": [
+        {
+          "doi": "10.1007/978-3-031-37861-4_10",
+          "decision": "pending",
+          "outcome": "pending",
+          "reason": "Sem resumo disponível; elegibilidade e síntese não avaliáveis por título e resumo.",
+          "metadata_source": "https://api.crossref.org/works/10.1007/978-3-031-37861-4_10",
+          "curation_round": "curadoria-claude-triagem-final-20261206",
+          "checked_at": "2026-12-06",
+          "reading_level": "title_abstract"
+        }
+      ],
+      "title": "The FoodRoof: Growing Food in Favelas",
+      "fcu_ids": [],
+      "municipality_ids": [
+        "3304557"
+      ]
+    },
+    {
+      "doi": "10.1007/s10708-020-10283-4",
+      "decision": "include",
+      "outcome": "ready",
+      "reason": "Relaciona justiça espacial e segurança da posse a partir dos programas inclusivos de reurbanização do Recife, que integraram as favelas à cidade com participação dos moradores.",
+      "metadata_source": "https://api.crossref.org/works/10.1007/s10708-020-10283-4",
+      "curation_round": "curadoria-claude-pendentes-20261206",
+      "checked_at": "2026-12-06",
+      "reading_level": "title_abstract",
+      "source_text_sha256": "f16ebf5706b988103d18210dc4e31015da59940667311a4d7130761f1a7f1639",
+      "review_history": [
+        {
+          "doi": "10.1007/s10708-020-10283-4",
+          "decision": "pending",
+          "outcome": "pending",
+          "reason": "Sem resumo disponível; elegibilidade e síntese não avaliáveis por título e resumo.",
+          "metadata_source": "https://api.crossref.org/works/10.1007/s10708-020-10283-4",
+          "curation_round": "curadoria-claude-triagem-final-20261206",
+          "checked_at": "2026-12-06",
+          "reading_level": "title_abstract"
+        }
+      ],
+      "title": "Exploring the connection between spatial justice and land tenure security: insights from inclusive urban (re)development schemes in Recife, Brazil",
+      "fcu_ids": [],
+      "municipality_ids": [
+        "2611606"
+      ]
+    },
+    {
+      "doi": "10.1007/978-3-030-44352-8_5",
+      "decision": "exclude",
+      "outcome": "exclude",
+      "reason": "Outro capítulo do mesmo livro já incluído no acervo (10.1007/978-3-030-44352-8_1).",
+      "metadata_source": "https://api.crossref.org/works/10.1007/978-3-030-44352-8_5",
+      "curation_round": "curadoria-claude-pendentes-20261206",
+      "checked_at": "2026-12-06",
+      "reading_level": "title_abstract",
+      "review_history": [
+        {
+          "doi": "10.1007/978-3-030-44352-8_5",
+          "decision": "exclude",
+          "outcome": "exclude",
+          "reason": "Não trata de favela brasileira: estudo de outro país ou sem recorte brasileiro.",
+          "metadata_source": "https://api.crossref.org/works/10.1007/978-3-030-44352-8_5",
+          "curation_round": "curadoria-claude-triagem-final-20261206",
+          "checked_at": "2026-12-06",
+          "reading_level": "title_abstract"
+        }
+      ],
+      "title": "Improving the Environmental Performances of Informal Settlements Using an Ecosystem Services-Based Approach",
+      "fcu_ids": [],
+      "municipality_ids": []
+    },
+    {
+      "doi": "10.1007/978-3-030-44352-8_7",
+      "decision": "exclude",
+      "outcome": "exclude",
+      "reason": "Outro capítulo do mesmo livro já incluído no acervo (10.1007/978-3-030-44352-8_1).",
+      "metadata_source": "https://api.crossref.org/works/10.1007/978-3-030-44352-8_7",
+      "curation_round": "curadoria-claude-pendentes-20261206",
+      "checked_at": "2026-12-06",
+      "reading_level": "title_abstract",
+      "review_history": [
+        {
+          "doi": "10.1007/978-3-030-44352-8_7",
+          "decision": "exclude",
+          "outcome": "exclude",
+          "reason": "Não trata de favela brasileira: estudo de outro país ou sem recorte brasileiro.",
+          "metadata_source": "https://api.crossref.org/works/10.1007/978-3-030-44352-8_7",
+          "curation_round": "curadoria-claude-triagem-final-20261206",
+          "checked_at": "2026-12-06",
+          "reading_level": "title_abstract"
+        }
+      ],
+      "title": "Water and Wastewater Management in Informal Settlements: A Case Study",
+      "fcu_ids": [],
+      "municipality_ids": []
+    },
+    {
+      "doi": "10.1007/s10551-020-04467-8",
+      "decision": "include",
+      "outcome": "ready",
+      "reason": "Aplica a ideia de ética espacial a organizações em favelas brasileiras para superar a dicotomia Norte–Sul na ética empresarial.",
+      "metadata_source": "https://api.crossref.org/works/10.1007/s10551-020-04467-8",
+      "curation_round": "curadoria-claude-pendentes-20261206",
+      "checked_at": "2026-12-06",
+      "reading_level": "title_abstract",
+      "source_text_sha256": "d3838ac7d0f936e8273e6e42fed70685e62fca75ac61da974579bd9e051b18fa",
+      "review_history": [
+        {
+          "doi": "10.1007/s10551-020-04467-8",
+          "decision": "pending",
+          "outcome": "pending",
+          "reason": "Sem resumo disponível; elegibilidade e síntese não avaliáveis por título e resumo.",
+          "metadata_source": "https://api.crossref.org/works/10.1007/s10551-020-04467-8",
+          "curation_round": "curadoria-claude-triagem-final-20261206",
+          "checked_at": "2026-12-06",
+          "reading_level": "title_abstract"
+        }
+      ],
+      "title": "Spatial Ethics Beyond the North–South Dichotomy: Moral Dilemmas in Favelas",
+      "fcu_ids": [],
+      "municipality_ids": []
+    },
+    {
+      "doi": "10.5040/9781350162488.ch-017",
+      "decision": "exclude",
+      "outcome": "exclude",
+      "reason": "Não trata de favela ou comunidade urbana brasileira como objeto.",
+      "metadata_source": "https://api.crossref.org/works/10.5040/9781350162488.ch-017",
+      "curation_round": "curadoria-claude-pendentes-20261206",
+      "checked_at": "2026-12-06",
+      "reading_level": "title_abstract",
+      "review_history": [
+        {
+          "doi": "10.5040/9781350162488.ch-017",
+          "decision": "pending",
+          "outcome": "pending",
+          "reason": "Sem resumo disponível; elegibilidade e síntese não avaliáveis por título e resumo.",
+          "metadata_source": "https://api.crossref.org/works/10.5040/9781350162488.ch-017",
+          "curation_round": "curadoria-claude-triagem-final-20261206",
+          "checked_at": "2026-12-06",
+          "reading_level": "title_abstract"
+        }
+      ],
+      "title": "Between Favela Chic and Autonomy",
+      "fcu_ids": [],
+      "municipality_ids": []
+    },
+    {
+      "doi": "10.1007/978-3-030-44352-8",
+      "decision": "exclude",
+      "outcome": "exclude",
+      "reason": "Outro capítulo do mesmo livro já incluído no acervo (10.1007/978-3-030-44352-8_1).",
+      "metadata_source": "https://api.crossref.org/works/10.1007/978-3-030-44352-8",
+      "curation_round": "curadoria-claude-pendentes-20261206",
+      "checked_at": "2026-12-06",
+      "reading_level": "title_abstract",
+      "review_history": [
+        {
+          "doi": "10.1007/978-3-030-44352-8",
+          "decision": "pending",
+          "outcome": "pending",
+          "reason": "Sem resumo disponível; elegibilidade e síntese não avaliáveis por título e resumo.",
+          "metadata_source": "https://api.crossref.org/works/10.1007/978-3-030-44352-8",
+          "curation_round": "curadoria-claude-triagem-final-20261206",
+          "checked_at": "2026-12-06",
+          "reading_level": "title_abstract"
+        }
+      ],
+      "title": "Environmental Performance and Social Inclusion in Informal Settlements: A Favela Project Based on the IMM Integrated Modification Methodology",
+      "fcu_ids": [],
+      "municipality_ids": []
+    },
+    {
+      "doi": "10.1007/978-3-319-74253-3_8",
+      "decision": "include",
+      "outcome": "ready",
+      "reason": "Discute como as favelas, centenárias e incorporadas à paisagem do Rio de Janeiro, participam da 'reinvenção' da cidade.",
+      "metadata_source": "https://api.crossref.org/works/10.1007/978-3-319-74253-3_8",
+      "curation_round": "curadoria-claude-pendentes-20261206",
+      "checked_at": "2026-12-06",
+      "reading_level": "title_abstract",
+      "source_text_sha256": "13ae5b19abf7bd295cbcb3b0429fd692688e9d9f35aabc12aa26cf842c28176d",
+      "review_history": [
+        {
+          "doi": "10.1007/978-3-319-74253-3_8",
+          "decision": "pending",
+          "outcome": "pending",
+          "reason": "Sem resumo disponível; elegibilidade e síntese não avaliáveis por título e resumo.",
+          "metadata_source": "https://api.crossref.org/works/10.1007/978-3-319-74253-3_8",
+          "curation_round": "curadoria-claude-triagem-final-20261206",
+          "checked_at": "2026-12-06",
+          "reading_level": "title_abstract"
+        }
+      ],
+      "title": "The “Reinvention” of the City Through the Favelas",
+      "fcu_ids": [],
+      "municipality_ids": [
+        "3304557"
+      ]
+    },
+    {
+      "doi": "10.1007/978-3-319-51899-2_12",
+      "decision": "include",
+      "outcome": "ready",
+      "reason": "Desconstrói a favela como questão social, discutindo o campo discursivo que a apresenta como problema na cidade-mercadoria.",
+      "metadata_source": "https://api.crossref.org/works/10.1007/978-3-319-51899-2_12",
+      "curation_round": "curadoria-claude-pendentes-20261206",
+      "checked_at": "2026-12-06",
+      "reading_level": "title_abstract",
+      "source_text_sha256": "59e28d740cdb634b2fa8c553af22519883ca416b6cf18cf2fbac4e2c1becf446",
+      "review_history": [
+        {
+          "doi": "10.1007/978-3-319-51899-2_12",
+          "decision": "pending",
+          "outcome": "pending",
+          "reason": "Sem resumo disponível; elegibilidade e síntese não avaliáveis por título e resumo.",
+          "metadata_source": "https://api.crossref.org/works/10.1007/978-3-319-51899-2_12",
+          "curation_round": "curadoria-claude-triagem-final-20261206",
+          "checked_at": "2026-12-06",
+          "reading_level": "title_abstract"
+        }
+      ],
+      "title": "The Favela in the City-Commodity: Deconstruction of a Social Question",
+      "fcu_ids": [],
+      "municipality_ids": []
+    },
+    {
+      "doi": "10.1007/s10113-017-1269-3",
+      "decision": "exclude",
+      "outcome": "exclude",
+      "reason": "Favela como contexto ou variável; não é objeto do estudo.",
+      "metadata_source": "https://api.crossref.org/works/10.1007/s10113-017-1269-3",
+      "curation_round": "curadoria-claude-pendentes-20261206",
+      "checked_at": "2026-12-06",
+      "reading_level": "title_abstract",
+      "review_history": [
+        {
+          "doi": "10.1007/s10113-017-1269-3",
+          "decision": "pending",
+          "outcome": "pending",
+          "reason": "Sem resumo disponível; elegibilidade e síntese não avaliáveis por título e resumo.",
+          "metadata_source": "https://api.crossref.org/works/10.1007/s10113-017-1269-3",
+          "curation_round": "curadoria-claude-triagem-final-20261206",
+          "checked_at": "2026-12-06",
+          "reading_level": "title_abstract"
+        }
+      ],
+      "title": "Adapting to urban challenges in the Amazon: flood risk and infrastructure deficiencies in Belém, Brazil",
+      "fcu_ids": [],
+      "municipality_ids": []
+    },
+    {
+      "doi": "10.12957/tamoios.2017.25599",
+      "decision": "exclude",
+      "outcome": "exclude",
+      "reason": "Estuda o uso e a cobertura da terra de todo o município; favela não é o objeto.",
+      "metadata_source": "https://api.crossref.org/works/10.12957/tamoios.2017.25599",
+      "curation_round": "curadoria-claude-pendentes-20261206",
+      "checked_at": "2026-12-06",
+      "reading_level": "title_abstract",
+      "review_history": [
+        {
+          "doi": "10.12957/tamoios.2017.25599",
+          "decision": "pending",
+          "outcome": "pending",
+          "reason": "Sem resumo disponível; elegibilidade e síntese não avaliáveis por título e resumo.",
+          "metadata_source": "https://api.crossref.org/works/10.12957/tamoios.2017.25599",
+          "curation_round": "curadoria-claude-triagem-final-20261206",
+          "checked_at": "2026-12-06",
+          "reading_level": "title_abstract"
+        }
+      ],
+      "title": "EVOLUÇÃO DO USO E COBERTURA DA TERRA E A FORMAÇÃO DE ASSENTAMENTOS HUMANOS EM ECOSSISTEMAS FRÁGEIS, ÁREAS PROTEGIDAS, COM RISCO OU DEGRADADAS: O CASO DA CIDADE DE MACAÉ (RJ-BRASIL)",
+      "fcu_ids": [],
+      "municipality_ids": []
+    },
+    {
+      "doi": "10.1007/s11524-019-00351-7",
+      "decision": "include",
+      "outcome": "ready",
+      "reason": "Adapta uma auditoria de rua por celular para caracterizar o ambiente físico de Rio das Pedras, no Rio de Janeiro, e sua relação com saúde e segurança.",
+      "metadata_source": "https://api.crossref.org/works/10.1007/s11524-019-00351-7",
+      "curation_round": "curadoria-claude-pendentes-20261206",
+      "checked_at": "2026-12-06",
+      "reading_level": "title_abstract",
+      "source_text_sha256": "818148b1127c765817cfd51c2aa3aa89f7ebc915a7839d2c084bc924184642e6",
+      "review_history": [
+        {
+          "doi": "10.1007/s11524-019-00351-7",
+          "decision": "pending",
+          "outcome": "pending",
+          "reason": "Sem resumo disponível; elegibilidade e síntese não avaliáveis por título e resumo.",
+          "metadata_source": "https://api.crossref.org/works/10.1007/s11524-019-00351-7",
+          "curation_round": "curadoria-claude-triagem-final-20261206",
+          "checked_at": "2026-12-06",
+          "reading_level": "title_abstract"
+        }
+      ],
+      "title": "A Local View of Informal Urban Environments: a Mobile Phone-Based Neighborhood Audit of Street-Level Factors in a Brazilian Informal Community",
+      "fcu_ids": [
+        "33045570014"
+      ],
+      "municipality_ids": [
+        "3304557"
+      ]
+    },
+    {
+      "doi": "10.1007/978-3-319-61988-0_8",
+      "decision": "include",
+      "outcome": "ready",
+      "reason": "Propõe uma metodologia de análise e intervenção baseada nas práticas urbanas autoproduzidas pelos moradores, a partir do caso de Paraisópolis, em São Paulo.",
+      "metadata_source": "https://api.crossref.org/works/10.1007/978-3-319-61988-0_8",
+      "curation_round": "curadoria-claude-pendentes-20261206",
+      "checked_at": "2026-12-06",
+      "reading_level": "title_abstract",
+      "source_text_sha256": "a977edc08e28e6bfb03fb67a75e1a7d2e97f358f249cc42566450dc6f5e42676",
+      "review_history": [
+        {
+          "doi": "10.1007/978-3-319-61988-0_8",
+          "decision": "pending",
+          "outcome": "pending",
+          "reason": "Sem resumo disponível; elegibilidade e síntese não avaliáveis por título e resumo.",
+          "metadata_source": "https://api.crossref.org/works/10.1007/978-3-319-61988-0_8",
+          "curation_round": "curadoria-claude-triagem-final-20261206",
+          "checked_at": "2026-12-06",
+          "reading_level": "title_abstract"
+        }
+      ],
+      "title": "Undergrowth Urbanism: The Role of User-Generated Practices in the Informal City. A Methodology for Analysis and Intervention Based on the Case Study of Paraisópolis in São Paulo",
+      "fcu_ids": [
+        "35503080492"
+      ],
+      "municipality_ids": [
+        "3550308"
+      ]
+    },
+    {
+      "doi": "10.21577/1984-6835.20200071",
+      "decision": "include",
+      "outcome": "ready",
+      "reason": "Avalia a contaminação do solo superficial de Manguinhos, no Rio de Janeiro, por hidrocarbonetos policíclicos aromáticos e suas consequências para a saúde humana e ambiental.",
+      "metadata_source": "https://api.crossref.org/works/10.21577/1984-6835.20200071",
+      "curation_round": "curadoria-claude-pendentes-20261206",
+      "checked_at": "2026-12-06",
+      "reading_level": "title_abstract",
+      "source_text_sha256": "327b51170e37ae9c23ce88724044bacc40444b2a2832feacbd7faabd7e9cf406",
+      "review_history": [
+        {
+          "doi": "10.21577/1984-6835.20200071",
+          "decision": "pending",
+          "outcome": "pending",
+          "reason": "Sem resumo disponível; elegibilidade e síntese não avaliáveis por título e resumo.",
+          "metadata_source": "https://api.crossref.org/works/10.21577/1984-6835.20200071",
+          "curation_round": "curadoria-claude-triagem-final-20261206",
+          "checked_at": "2026-12-06",
+          "reading_level": "title_abstract"
+        }
+      ],
+      "title": "Polycyclic Aromatic Hydrocarbons: An Assessment of Contamination in Superficial Soil of Manguinhos, Rio de Janeiro (RJ)",
+      "fcu_ids": [],
+      "municipality_ids": [
+        "3304557"
+      ]
+    },
+    {
+      "doi": "10.1007/978-3-032-28894-3_1",
+      "decision": "exclude",
+      "outcome": "exclude",
+      "reason": "Outro capítulo de livro já incluído no acervo (10.1007/978-3-032-28894-3_4).",
+      "metadata_source": "https://api.crossref.org/works/10.1007/978-3-032-28894-3_1",
+      "curation_round": "curadoria-claude-pendentes-20261206",
+      "checked_at": "2026-12-06",
+      "reading_level": "title_abstract",
+      "review_history": [
+        {
+          "doi": "10.1007/978-3-032-28894-3_1",
+          "decision": "exclude",
+          "outcome": "exclude",
+          "reason": "Não trata de favela brasileira: estudo de outro país ou sem recorte brasileiro.",
+          "metadata_source": "https://api.crossref.org/works/10.1007/978-3-032-28894-3_1",
+          "curation_round": "curadoria-claude-triagem-final-20261206",
+          "checked_at": "2026-12-06",
+          "reading_level": "title_abstract"
+        }
+      ],
+      "title": "Introduction",
+      "fcu_ids": [],
+      "municipality_ids": []
+    },
+    {
+      "doi": "10.1007/978-3-032-28894-3_2",
+      "decision": "exclude",
+      "outcome": "exclude",
+      "reason": "Outro capítulo de livro já incluído no acervo (10.1007/978-3-032-28894-3_4).",
+      "metadata_source": "https://api.crossref.org/works/10.1007/978-3-032-28894-3_2",
+      "curation_round": "curadoria-claude-pendentes-20261206",
+      "checked_at": "2026-12-06",
+      "reading_level": "title_abstract",
+      "review_history": [
+        {
+          "doi": "10.1007/978-3-032-28894-3_2",
+          "decision": "exclude",
+          "outcome": "exclude",
+          "reason": "Não trata de favela brasileira: estudo de outro país ou sem recorte brasileiro.",
+          "metadata_source": "https://api.crossref.org/works/10.1007/978-3-032-28894-3_2",
+          "curation_round": "curadoria-claude-triagem-final-20261206",
+          "checked_at": "2026-12-06",
+          "reading_level": "title_abstract"
+        }
+      ],
+      "title": "Case Study and Methodology",
+      "fcu_ids": [],
+      "municipality_ids": []
+    },
+    {
+      "doi": "10.1007/978-3-032-28894-3_3",
+      "decision": "exclude",
+      "outcome": "exclude",
+      "reason": "Outro capítulo de livro já incluído no acervo (10.1007/978-3-032-28894-3_4).",
+      "metadata_source": "https://api.crossref.org/works/10.1007/978-3-032-28894-3_3",
+      "curation_round": "curadoria-claude-pendentes-20261206",
+      "checked_at": "2026-12-06",
+      "reading_level": "title_abstract",
+      "review_history": [
+        {
+          "doi": "10.1007/978-3-032-28894-3_3",
+          "decision": "exclude",
+          "outcome": "exclude",
+          "reason": "Não trata de favela brasileira: estudo de outro país ou sem recorte brasileiro.",
+          "metadata_source": "https://api.crossref.org/works/10.1007/978-3-032-28894-3_3",
+          "curation_round": "curadoria-claude-triagem-final-20261206",
+          "checked_at": "2026-12-06",
+          "reading_level": "title_abstract"
+        }
+      ],
+      "title": "The Value of Life and Death in the (Post)Colonial City",
+      "fcu_ids": [],
+      "municipality_ids": []
+    },
+    {
+      "doi": "10.1007/978-3-032-28894-3_9",
+      "decision": "exclude",
+      "outcome": "exclude",
+      "reason": "Outro capítulo de livro já incluído no acervo (10.1007/978-3-032-28894-3_4).",
+      "metadata_source": "https://api.crossref.org/works/10.1007/978-3-032-28894-3_9",
+      "curation_round": "curadoria-claude-pendentes-20261206",
+      "checked_at": "2026-12-06",
+      "reading_level": "title_abstract",
+      "review_history": [
+        {
+          "doi": "10.1007/978-3-032-28894-3_9",
+          "decision": "exclude",
+          "outcome": "exclude",
+          "reason": "Não trata de favela brasileira: estudo de outro país ou sem recorte brasileiro.",
+          "metadata_source": "https://api.crossref.org/works/10.1007/978-3-032-28894-3_9",
+          "curation_round": "curadoria-claude-triagem-final-20261206",
+          "checked_at": "2026-12-06",
+          "reading_level": "title_abstract"
+        }
+      ],
+      "title": "Conclusion",
+      "fcu_ids": [],
+      "municipality_ids": []
+    },
+    {
+      "doi": "10.1007/978-3-030-44352-8_9",
+      "decision": "exclude",
+      "outcome": "exclude",
+      "reason": "Outro capítulo do mesmo livro já incluído no acervo (10.1007/978-3-030-44352-8_1).",
+      "metadata_source": "https://api.crossref.org/works/10.1007/978-3-030-44352-8_9",
+      "curation_round": "curadoria-claude-pendentes-20261206",
+      "checked_at": "2026-12-06",
+      "reading_level": "title_abstract",
+      "review_history": [
+        {
+          "doi": "10.1007/978-3-030-44352-8_9",
+          "decision": "exclude",
+          "outcome": "exclude",
+          "reason": "Não trata de favela brasileira: estudo de outro país ou sem recorte brasileiro.",
+          "metadata_source": "https://api.crossref.org/works/10.1007/978-3-030-44352-8_9",
+          "curation_round": "curadoria-claude-triagem-final-20261206",
+          "checked_at": "2026-12-06",
+          "reading_level": "title_abstract"
+        }
+      ],
+      "title": "From Local Modifications in Selected Pilot Areas to System-Wide Improvements: Transformation Strategies and Retrofitting Procedures According to the Integrated Modification Methodology",
+      "fcu_ids": [],
+      "municipality_ids": []
+    },
+    {
+      "doi": "10.1007/978-3-319-56739-6_11",
+      "decision": "include",
+      "outcome": "ready",
+      "reason": "Conclui o livro sobre o FoodRoof, telhado produtivo de alimentos implantado no Cantagalo, no Rio de Janeiro, e discute seus limites e desdobramentos para o acesso a alimentos.",
+      "metadata_source": "https://api.crossref.org/works/10.1007/978-3-319-56739-6_11",
+      "curation_round": "curadoria-claude-pendentes-20261206",
+      "checked_at": "2026-12-06",
+      "reading_level": "title_abstract",
+      "source_text_sha256": "fc4604c82a96cf691590f6c4550e348bf1129e408cca199c2315d31eee968913",
+      "review_history": [
+        {
+          "doi": "10.1007/978-3-319-56739-6_11",
+          "decision": "pending",
+          "outcome": "pending",
+          "reason": "Sem resumo disponível; elegibilidade e síntese não avaliáveis por título e resumo.",
+          "metadata_source": "https://api.crossref.org/works/10.1007/978-3-319-56739-6_11",
+          "curation_round": "curadoria-claude-triagem-final-20261206",
+          "checked_at": "2026-12-06",
+          "reading_level": "title_abstract"
+        }
+      ],
+      "title": "Conclusions and Outlook",
+      "fcu_ids": [],
+      "municipality_ids": [
+        "3304557"
+      ]
+    },
+    {
+      "doi": "10.1007/978-3-319-56739-6_5",
+      "decision": "exclude",
+      "outcome": "exclude",
+      "reason": "Outro capítulo do mesmo livro já incluído no acervo (10.1007/978-3-319-56739-6_11).",
+      "metadata_source": "https://api.crossref.org/works/10.1007/978-3-319-56739-6_5",
+      "curation_round": "curadoria-claude-pendentes-20261206",
+      "checked_at": "2026-12-06",
+      "reading_level": "title_abstract",
+      "review_history": [
+        {
+          "doi": "10.1007/978-3-319-56739-6_5",
+          "decision": "pending",
+          "outcome": "pending",
+          "reason": "Sem resumo disponível; elegibilidade e síntese não avaliáveis por título e resumo.",
+          "metadata_source": "https://api.crossref.org/works/10.1007/978-3-319-56739-6_5",
+          "curation_round": "curadoria-claude-triagem-final-20261206",
+          "checked_at": "2026-12-06",
+          "reading_level": "title_abstract"
+        }
+      ],
+      "title": "Involvement of Residents",
+      "fcu_ids": [],
+      "municipality_ids": []
+    },
+    {
+      "doi": "10.1007/978-3-319-56739-6_6",
+      "decision": "exclude",
+      "outcome": "exclude",
+      "reason": "Outro capítulo do mesmo livro já incluído no acervo (10.1007/978-3-319-56739-6_11).",
+      "metadata_source": "https://api.crossref.org/works/10.1007/978-3-319-56739-6_6",
+      "curation_round": "curadoria-claude-pendentes-20261206",
+      "checked_at": "2026-12-06",
+      "reading_level": "title_abstract",
+      "review_history": [
+        {
+          "doi": "10.1007/978-3-319-56739-6_6",
+          "decision": "pending",
+          "outcome": "pending",
+          "reason": "Sem resumo disponível; elegibilidade e síntese não avaliáveis por título e resumo.",
+          "metadata_source": "https://api.crossref.org/works/10.1007/978-3-319-56739-6_6",
+          "curation_round": "curadoria-claude-triagem-final-20261206",
+          "checked_at": "2026-12-06",
+          "reading_level": "title_abstract"
+        }
+      ],
+      "title": "Development of an Overall Design Strategy",
+      "fcu_ids": [],
+      "municipality_ids": []
+    },
+    {
+      "doi": "10.1007/978-3-319-56739-6_9",
+      "decision": "exclude",
+      "outcome": "exclude",
+      "reason": "Outro capítulo do mesmo livro já incluído no acervo (10.1007/978-3-319-56739-6_11).",
+      "metadata_source": "https://api.crossref.org/works/10.1007/978-3-319-56739-6_9",
+      "curation_round": "curadoria-claude-pendentes-20261206",
+      "checked_at": "2026-12-06",
+      "reading_level": "title_abstract",
+      "review_history": [
+        {
+          "doi": "10.1007/978-3-319-56739-6_9",
+          "decision": "pending",
+          "outcome": "pending",
+          "reason": "Sem resumo disponível; elegibilidade e síntese não avaliáveis por título e resumo.",
+          "metadata_source": "https://api.crossref.org/works/10.1007/978-3-319-56739-6_9",
+          "curation_round": "curadoria-claude-triagem-final-20261206",
+          "checked_at": "2026-12-06",
+          "reading_level": "title_abstract"
+        }
+      ],
+      "title": "Building a FoodRoof in One Week",
+      "fcu_ids": [],
+      "municipality_ids": []
+    },
+    {
+      "doi": "10.5151/singeurb2019-80",
+      "decision": "exclude",
+      "outcome": "exclude",
+      "reason": "Estuda loteamentos irregulares; não identifica favela como objeto.",
+      "metadata_source": "https://api.crossref.org/works/10.5151/singeurb2019-80",
+      "curation_round": "curadoria-claude-pendentes-20261206",
+      "checked_at": "2026-12-06",
+      "reading_level": "title_abstract",
+      "review_history": [
+        {
+          "doi": "10.5151/singeurb2019-80",
+          "decision": "pending",
+          "outcome": "pending",
+          "reason": "Sem resumo disponível; elegibilidade e síntese não avaliáveis por título e resumo.",
+          "metadata_source": "https://api.crossref.org/works/10.5151/singeurb2019-80",
+          "curation_round": "curadoria-claude-triagem-final-20261206",
+          "checked_at": "2026-12-06",
+          "reading_level": "title_abstract"
+        }
+      ],
+      "title": "Saneamento descentralizado em assentamentos urbanos precários: alternativa para a universalização. Estudo de caso do Parque das Laranjeiras em Mogi Mirim, SP",
+      "fcu_ids": [],
+      "municipality_ids": []
+    },
+    {
+      "doi": "10.1007/978-3-319-56739-6",
+      "decision": "exclude",
+      "outcome": "exclude",
+      "reason": "Outro capítulo do mesmo livro já incluído no acervo (10.1007/978-3-319-56739-6_11).",
+      "metadata_source": "https://api.crossref.org/works/10.1007/978-3-319-56739-6",
+      "curation_round": "curadoria-claude-pendentes-20261206",
+      "checked_at": "2026-12-06",
+      "reading_level": "title_abstract",
+      "review_history": [
+        {
+          "doi": "10.1007/978-3-319-56739-6",
+          "decision": "pending",
+          "outcome": "pending",
+          "reason": "Sem resumo disponível; elegibilidade e síntese não avaliáveis por título e resumo.",
+          "metadata_source": "https://api.crossref.org/works/10.1007/978-3-319-56739-6",
+          "curation_round": "curadoria-claude-triagem-final-20261206",
+          "checked_at": "2026-12-06",
+          "reading_level": "title_abstract"
+        }
+      ],
+      "title": "Food Roofs of Rio de Janeiro",
+      "fcu_ids": [],
+      "municipality_ids": []
+    },
+    {
+      "doi": "10.1007/978-3-319-56739-6_10",
+      "decision": "exclude",
+      "outcome": "exclude",
+      "reason": "Outro capítulo do mesmo livro já incluído no acervo (10.1007/978-3-319-56739-6_11).",
+      "metadata_source": "https://api.crossref.org/works/10.1007/978-3-319-56739-6_10",
+      "curation_round": "curadoria-claude-pendentes-20261206",
+      "checked_at": "2026-12-06",
+      "reading_level": "title_abstract",
+      "review_history": [
+        {
+          "doi": "10.1007/978-3-319-56739-6_10",
+          "decision": "pending",
+          "outcome": "pending",
+          "reason": "Sem resumo disponível; elegibilidade e síntese não avaliáveis por título e resumo.",
+          "metadata_source": "https://api.crossref.org/works/10.1007/978-3-319-56739-6_10",
+          "curation_round": "curadoria-claude-triagem-final-20261206",
+          "checked_at": "2026-12-06",
+          "reading_level": "title_abstract"
+        }
+      ],
+      "title": "Interview with Marcelo Assunçao, Owner of the First FoodRoof",
+      "fcu_ids": [],
+      "municipality_ids": []
+    },
+    {
+      "doi": "10.1007/s11069-017-3023-z",
+      "decision": "include",
+      "outcome": "ready",
+      "reason": "Investiga a percepção de líderes comunitários sobre o sistema de alerta por sirenes Alerta Rio, instalado em favelas sob risco de deslizamento, e os motivos da baixa adesão.",
+      "metadata_source": "https://api.crossref.org/works/10.1007/s11069-017-3023-z",
+      "curation_round": "curadoria-claude-pendentes-20261206",
+      "checked_at": "2026-12-06",
+      "reading_level": "title_abstract",
+      "source_text_sha256": "5032f023389bff307a81c47cb93a1b234edab1b2db4791d1a309777e2eb9577c",
+      "review_history": [
+        {
+          "doi": "10.1007/s11069-017-3023-z",
+          "decision": "pending",
+          "outcome": "pending",
+          "reason": "Sem resumo disponível; elegibilidade e síntese não avaliáveis por título e resumo.",
+          "metadata_source": "https://api.crossref.org/works/10.1007/s11069-017-3023-z",
+          "curation_round": "curadoria-claude-triagem-final-20261206",
+          "checked_at": "2026-12-06",
+          "reading_level": "title_abstract"
+        }
+      ],
+      "title": "Evaluation of community leaders’ perception regarding Alerta Rio, the warning system for landslides caused by heavy rains in Rio de Janeiro",
+      "fcu_ids": [],
+      "municipality_ids": [
+        "3304557"
+      ]
+    },
+    {
+      "doi": "10.1057/udi.2008.2",
+      "decision": "include",
+      "outcome": "ready",
+      "reason": "Reúne três estudos sobre a evolução de uma comunidade de ocupação informal no extremo sul de São Paulo, suas condições socioambientais e os limites do abastecimento de água.",
+      "metadata_source": "https://api.crossref.org/works/10.1057/udi.2008.2",
+      "curation_round": "curadoria-claude-pendentes-20261206",
+      "checked_at": "2026-12-06",
+      "reading_level": "title_abstract",
+      "source_text_sha256": "cec056ffdf2fc5f9430e6b4bf9bb41d9df9bd3c42e8ad0ddf98ad3657d87e570",
+      "review_history": [
+        {
+          "doi": "10.1057/udi.2008.2",
+          "decision": "pending",
+          "outcome": "pending",
+          "reason": "Sem resumo disponível; elegibilidade e síntese não avaliáveis por título e resumo.",
+          "metadata_source": "https://api.crossref.org/works/10.1057/udi.2008.2",
+          "curation_round": "curadoria-claude-triagem-final-20261206",
+          "checked_at": "2026-12-06",
+          "reading_level": "title_abstract"
+        }
+      ],
+      "title": "Social and environmental exclusion at the edge of São Paulo, Brazil",
+      "fcu_ids": [],
+      "municipality_ids": [
+        "3550308"
+      ]
+    },
+    {
+      "doi": "10.1007/978-981-96-2583-3_19",
+      "decision": "include",
+      "outcome": "ready",
+      "reason": "Analisa, sob a perspectiva dos desastres, a remoção da Vila Autódromo associada aos Jogos Olímpicos Rio 2016.",
+      "metadata_source": "https://api.crossref.org/works/10.1007/978-981-96-2583-3_19",
+      "curation_round": "curadoria-claude-pendentes-20261206",
+      "checked_at": "2026-12-06",
+      "reading_level": "title_abstract",
+      "source_text_sha256": "5c77b0c6377ef185b758b6119cb913e6aeabe33bb58e9a25973f90d74eabbd42",
+      "review_history": [
+        {
+          "doi": "10.1007/978-981-96-2583-3_19",
+          "decision": "pending",
+          "outcome": "pending",
+          "reason": "Sem resumo disponível; elegibilidade e síntese não avaliáveis por título e resumo.",
+          "metadata_source": "https://api.crossref.org/works/10.1007/978-981-96-2583-3_19",
+          "curation_round": "curadoria-claude-triagem-final-20261206",
+          "checked_at": "2026-12-06",
+          "reading_level": "title_abstract"
+        }
+      ],
+      "title": "Disasters by Design: Analyzing the Rio 2016 Olympic Games and the Eviction of Vila Autódromo from a Disaster Perspective",
+      "fcu_ids": [],
+      "municipality_ids": [
+        "3304557"
+      ]
+    },
+    {
+      "doi": "10.5151/singeurb2019-91",
+      "decision": "include",
+      "outcome": "ready",
+      "reason": "Propõe princípios de sustentabilidade e padrões de desenho urbano para reabilitar a Área de Regularização de Interesse Social do Pôr do Sol, na Ceilândia (DF).",
+      "metadata_source": "https://api.crossref.org/works/10.5151/singeurb2019-91",
+      "curation_round": "curadoria-claude-pendentes-20261206",
+      "checked_at": "2026-12-06",
+      "reading_level": "title_abstract",
+      "source_text_sha256": "7c258dc25dab186cc9fe81ce95928e4ed1cbc580d915e021c7019da3ffa81205",
+      "review_history": [
+        {
+          "doi": "10.5151/singeurb2019-91",
+          "decision": "pending",
+          "outcome": "pending",
+          "reason": "Sem resumo disponível; elegibilidade e síntese não avaliáveis por título e resumo.",
+          "metadata_source": "https://api.crossref.org/works/10.5151/singeurb2019-91",
+          "curation_round": "curadoria-claude-triagem-final-20261206",
+          "checked_at": "2026-12-06",
+          "reading_level": "title_abstract"
+        }
+      ],
+      "title": "Princípios de Sustentabilidade para Reabilitação de Assentamentos Urbanos: o caso da ARIS Pôr do Sol - Ceilândia/DF",
+      "fcu_ids": [],
+      "municipality_ids": [
+        "5300108"
+      ]
+    },
+    {
+      "doi": "10.33025/irdemcp2.v3i4.1555",
+      "decision": "exclude",
+      "outcome": "exclude",
+      "reason": "Favela como contexto ou variável; não é objeto do estudo.",
+      "metadata_source": "https://api.crossref.org/works/10.33025/irdemcp2.v3i4.1555",
+      "curation_round": "curadoria-claude-pendentes-20261206",
+      "checked_at": "2026-12-06",
+      "reading_level": "title_abstract",
+      "review_history": [
+        {
+          "doi": "10.33025/irdemcp2.v3i4.1555",
+          "decision": "pending",
+          "outcome": "pending",
+          "reason": "Sem resumo disponível; elegibilidade e síntese não avaliáveis por título e resumo.",
+          "metadata_source": "https://api.crossref.org/works/10.33025/irdemcp2.v3i4.1555",
+          "curation_round": "curadoria-claude-triagem-final-20261206",
+          "checked_at": "2026-12-06",
+          "reading_level": "title_abstract"
+        }
+      ],
+      "title": "Escola de Música de Manguinhos: refletindo sobre o ensino não formal e informal e suas possíveis contribuições para o ensino formal",
+      "fcu_ids": [],
+      "municipality_ids": []
+    }
+  ],
+  "limitations": [
+    "Triagem por título e resumo assistida por IA (Claude); texto integral não lido; sem segundo revisor humano independente.",
+    "Território vinculado apenas quando o trecho literal do título ou resumo nomeia a favela e o município; homônimos, nomes parciais e favelas sem município citado ficam preservados em communities, sem polígono.",
+    "Abordagem e desenho de pesquisa registrados só quando o resumo traz frase literal de método; caso contrário, \"Não identificada\".",
+    "Tipo \"Tese ou dissertação\" mantido quando o resumo não distingue o grau.",
+    "Rodada dos pendentes: para os registros pendentes por falta de resumo, o resumo foi buscado no OpenAlex, no Semantic Scholar e na página da editora; só textos que funcionam como resumo foram aceitos (agradecimentos, sumários e trechos do corpo do texto foram descartados). Em parte das fichas a editora publica apenas o trecho inicial do resumo."
+  ]
+}
