@@ -13,12 +13,12 @@
   "not_individually_screened": 2241,
   "screened_percent": 85.76,
   "latest_outcomes": {
-    "included": 2650,
-    "pending_source_or_identifier": 649,
-    "excluded": 10013,
+    "included": 2705,
+    "pending_source_or_identifier": 562,
+    "excluded": 10045,
     "held_validation": 186
   },
-  "published_studies": 2650,
+  "published_studies": 2705,
   "formal_review_complete": false,
   "note": "Decisões incluem fichas ainda pendentes. Extração automática não equivale a leitura individual nem validação científica; não se afirma exaustividade.",
   "source_files": [
@@ -36,7 +36,7 @@
     },
     {
       "path": "dashboard/data/expansion-decisions.json",
-      "sha256": "6b178c03d2a52ba8ba0e3d319039639231210ee7c38f3fa892762601d69df256"
+      "sha256": "9855ffede2fc6a62fb3b1f3fa7d0d448cc8483993e67de6d108dce068e4cd6ce"
     }
   ]
 }
