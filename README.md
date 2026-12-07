@@ -46,6 +46,7 @@ python -m unittest discover -s tests -p 'test_*.py'
 
 ## Documentação
 
+- [Como funciona, em linguagem simples](docs/como-funciona.html)
 - [Metodologia, fontes e limites científicos](docs/METODOLOGIA.md)
 - [Curadoria no marco de 1.000 candidatos processados](docs/CURADORIA_MARCO1000_20261205.md)
 - [Leitura dos textos e melhorias para celular](docs/MOBILE_CURADORIA_20261205.md)
