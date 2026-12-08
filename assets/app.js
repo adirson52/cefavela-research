@@ -8,7 +8,7 @@ const asList = value => Array.isArray(value) ? value : [];
 const PAGE_SIZE = 12;
 const scientificNames = ['q', 'theme', 'year', 'type', 'scope', 'approach', 'period', 'cefavelaOnly'];
 const filterNames = [...scientificNames, 'uf', 'municipality', 'fcu'];
-const defaultFilters = () => ({ ...Object.fromEntries(filterNames.map(key => [key, ''])), period: 'recent', cefavelaOnly: false });
+const defaultFilters = () => ({ ...Object.fromEntries(filterNames.map(key => [key, ''])), period: 'all', cefavelaOnly: false });
 const control = key => $(key === 'cefavelaOnly' ? 'cefavela-only' : key);
 const state = {
   status: 'loading', studies: [], catalog: { states: [], municipalities: [], fcus: [] },
@@ -681,7 +681,7 @@ async function init() {
     state.catalog.municipalities.sort((a, b) => a.name.localeCompare(b.name, 'pt-BR'));
     state.catalog.fcus.sort((a, b) => a.name.localeCompare(b.name, 'pt-BR'));
     buildIndexes();
-    $('period').options[0].textContent = `${REVIEW_LABEL} · recorte principal`;
+    $('period').querySelector('option[value="recent"]').textContent = `Só ${REVIEW_LABEL}`;
     for (const [id, field, label] of [['theme', 'theme', 'Todos os temas'], ['year', 'year', 'Todos os anos'], ['type', 'publication_type', 'Todos os tipos'], ['scope', 'scope', 'Todas as escalas']]) {
       const values = uniqueValues(field); if (id === 'year') values.sort((a, b) => b - a);
       fillSelect(id, values.map(value => [value, value]), label);

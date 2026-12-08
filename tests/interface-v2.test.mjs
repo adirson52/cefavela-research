@@ -47,11 +47,11 @@ test('interface v2: busca, mapa da publicação, retorno ao recorte, falhas e mo
     page.on('pageerror', error => errors.push(error.message));
     await page.goto(base); await waitReady(page);
     assert.equal(await page.locator('#advanced-filters').getAttribute('open'), null);
-    assert.equal((await current(page)).filters.period, 'recent');
+    assert.equal((await current(page)).filters.period, 'all');
     assert.equal(await page.locator('#q').isVisible(), true);
     assert.equal(await page.locator('#uf').isVisible(), false);
     await page.screenshot({ path: output + '/desktop-public.png', fullPage: true });
-    checks.push('Dados públicos: busca principal visível, avançados recolhidos, janela recente inicial.');
+    checks.push('Dados públicos: busca principal visível, avançados recolhidos, acervo todo na abertura.');
 
     await useFixture(page); await page.reload(); await waitReady(page);
     assert.equal((await current(page)).filteredCount, fixture.filter(study => inReviewWindow(study)).length);
@@ -111,7 +111,7 @@ test('interface v2: busca, mapa da publicação, retorno ao recorte, falhas e mo
     for await (const chunk of stream) buffers.push(chunk);
     assert.deepEqual(JSON.parse(Buffer.concat(buffers).toString('utf8')),fixture);
     await page.locator('#clear-all').click(); await waitReady(page);
-    assert.equal((await current(page)).filters.period,'recent');
+    assert.equal((await current(page)).filters.period,'all');
     await openByQuery(page, 'qa-nominal', 'Três comunidades');
     assert.equal((await current(page)).geometry.partial,true);
     assert.equal((await current(page)).geometry.mappedCount,1);
