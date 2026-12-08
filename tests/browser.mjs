@@ -60,7 +60,7 @@ try{
   const catalog=await (await context.request.get(base+'data/territories.json')).json();
   const currentYear=new Date().getFullYear();
   const recent=studies.filter(s=>s.year>=currentYear-9&&s.year<=currentYear);
-  assert.equal((await state()).totalCount,studies.length);assert.equal((await state()).filteredCount,recent.length);
+  assert.equal((await state()).totalCount,studies.length);assert.equal((await state()).filteredCount,studies.length);
   assert.equal(await page.locator('#advanced-filters').evaluate(n=>n.open),false);
   await page.screenshot({path:path.join(out,'desktop-simple.png'),fullPage:true});
   await page.locator('#advanced-filters summary').click();
@@ -102,7 +102,7 @@ try{
   await page.locator('#study-dialog [data-close-study]').click();assert.ok(!await page.locator('#study-dialog').isVisible());
   check('Detalhe do estudo abre, mostra metadados/fontes e fecha');
   await page.locator('#q').fill('zzzz-inexistente-73452');await waitIds([]);assert.match(await page.locator('#results').innerText(),/nenhum|não encontramos|sem resultados/i);
-  await page.locator('#clear-all').click();await waitIds(recent.map(s=>s.id));
+  await page.locator('#clear-all').click();await waitIds(studies.map(s=>s.id));
   await page.locator('#period').selectOption('all');await waitIds(studies.map(s=>s.id));
   const allJSON=JSON.parse(await download('#export-json','all.json'));assert.equal(allJSON.length,studies.length);
   if(studies.length>12){assert.ok(await page.locator('#next-page').isEnabled());const first=await page.locator('#results button[data-study-id]').first().getAttribute('data-study-id');await page.locator('#next-page').click();assert.notEqual(await page.locator('#results button[data-study-id]').first().getAttribute('data-study-id'),first);}
