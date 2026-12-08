@@ -216,7 +216,7 @@ test('seguimento municipal preserva a revisão anterior e publica somente víncu
 
 test('busca e triagem distinguem candidatos únicos, decisões sobrepostas e acervo publicado',()=>{
   const d=read('data/discovery-status.json');
-  assert.equal(d.operational_candidates,15739);
+  assert.equal(d.operational_candidates,19382);
   assert.equal(d.individually_screened_unique,d.prior_screening_unique+d.expansion_decisions-d.overlapping_decisions);
   assert.equal(d.not_individually_screened+d.individually_screened_unique,d.operational_candidates);
   assert.equal(Object.values(d.latest_outcomes).reduce((a,b)=>a+b,0),d.individually_screened_unique);

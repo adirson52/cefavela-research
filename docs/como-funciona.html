@@ -26,7 +26,7 @@
     <ol class="passos">
       <li class="passo">
         <h2><span class="n">1</span>Buscar</h2>
-        <p>Procuramos em grandes catálogos abertos de pesquisa científica os trabalhos publicados de 2017 a 2026 que tratam de favelas brasileiras: artigos, livros, teses e trabalhos de congresso.</p>
+        <p>Procuramos em grandes catálogos abertos de pesquisa científica os trabalhos que tratam de favelas brasileiras, sobretudo os publicados de 2017 a 2026: artigos, livros, teses e trabalhos de congresso.</p>
         <p class="detalhe">De cada trabalho guardamos título, autores, ano, resumo e o link para o original. Não guardamos o texto completo.</p>
       </li>
 
@@ -35,10 +35,11 @@
         <p>Cada trabalho é lido por uma inteligência artificial, pelo título e pelo resumo. Ela recebe um comando com regras escritas: conferir se a pesquisa é sobre uma favela brasileira, decidir se o trabalho entra ou não e anotar o motivo de cada decisão.</p>
         <p>Entra no acervo quando a favela brasileira é o assunto da pesquisa. Fica de fora quando é de outro país, quando a favela aparece só de passagem ou quando é repetido.</p>
         <div class="funil" aria-label="Do que foi encontrado ao acervo">
-          <div><b data-num="pool">15.739</b><span>trabalhos encontrados</span></div>
-          <div><b data-num="screened">13.498</b><span>lidos um a um</span></div>
-          <div class="destaque"><b data-num="studies">2.705</b><span>entraram no acervo</span></div>
+          <div><b data-num="pool">19.382</b><span>trabalhos encontrados</span></div>
+          <div><b data-num="screened">15.875</b><span>lidos um a um</span></div>
+          <div class="destaque"><b data-num="studies">3.099</b><span>entraram no acervo</span></div>
         </div>
+        <p class="detalhe">Ao abrir, o portal mostra os <b data-num="windowStudies">3.003</b> publicados de <span data-num="windowFrom">2017</span> a <span data-num="windowTo">2026</span>. Os outros <b data-num="olderStudies">96</b>, mais antigos, aparecem ao escolher "Todo o acervo".</p>
       </li>
 
       <li class="passo">
@@ -54,9 +55,10 @@
         <h2><span class="n">4</span>Publicar</h2>
         <p>Tudo vai para um portal aberto e gratuito. Nele é possível buscar por assunto ou lugar, filtrar, navegar pelo mapa e abrir o trabalho original.</p>
         <div class="numeros" aria-label="O acervo no mapa">
-          <div><b data-num="municipalities">115</b><span>municípios</span></div>
-          <div><b data-num="fcus">430</b><span>favelas no mapa</span></div>
+          <div><b data-num="municipalities">156</b><span>municípios</span></div>
+          <div><b data-num="fcus">543</b><span>favelas no mapa</span></div>
         </div>
+        <p class="detalhe">Contando todo o acervo. Só com os trabalhos de <span data-num="windowFrom">2017</span> a <span data-num="windowTo">2026</span>, como o portal abre, são <b data-num="windowMunicipalities">156</b> municípios e <b data-num="windowFcus">538</b> favelas.</p>
         <p><a class="botao" href="../">Explorar o acervo</a></p>
       </li>
     </ol>
@@ -64,7 +66,7 @@
     <section class="limites" aria-labelledby="limites">
       <h2 id="limites">Bom saber</h2>
       <ul>
-        <li><b>Feito por IA.</b> A leitura, a escolha e as fichas foram feitas por inteligência artificial, seguindo regras escritas. A publicação foi autorizada pelo responsável do acervo, mas ainda não houve um segundo leitor humano validando as decisões.</li>
+        <li><b>Feito por IA.</b> A leitura, a escolha e as fichas foram feitas por inteligência artificial, seguindo regras escritas. Não houve um segundo leitor humano validando as decisões. <a href="../contribuir.html">Ajude-nos a melhorar aqui</a>.</li>
         <li><b>Só trabalhos com DOI,</b> o registro oficial da publicação. Muitas teses e revistas brasileiras ainda ficam de fora.</li>
         <li><b>Não é tudo o que existe.</b> Uma favela fora do mapa não quer dizer que ninguém a estudou.</li>
       </ul>
@@ -82,8 +84,15 @@
         fetch('../data/coverage.json').then(r => r.json()),
         fetch('../data/discovery-status.json').then(r => r.json())
       ]);
-      const nums = { studies: cov.validated_studies, screened: status.individually_screened_unique, pool: status.operational_candidates, municipalities: cov.municipalities_linked, fcus: cov.fcus_linked };
-      for (const el of document.querySelectorAll('[data-num]')) if (nums[el.dataset.num]) el.textContent = fmt(nums[el.dataset.num]);
+      const w = cov.review_window || {};
+      const nums = { studies: cov.validated_studies, screened: status.individually_screened_unique, pool: status.operational_candidates, municipalities: cov.municipalities_linked, fcus: cov.fcus_linked,
+        windowStudies: w.studies, olderStudies: w.studies != null ? cov.validated_studies - w.studies : null, windowMunicipalities: w.municipalities_linked, windowFcus: w.fcus_linked };
+      const years = { windowFrom: w.from_year, windowTo: w.through_year };
+      for (const el of document.querySelectorAll('[data-num]')) {
+        const k = el.dataset.num;
+        if (years[k]) el.textContent = String(years[k]);
+        else if (nums[k] != null) el.textContent = fmt(nums[k]);
+      }
       const d = status.checked_at && status.checked_at.split('-').reverse().join('/');
       if (d) document.getElementById('updated').textContent = 'Números atualizados com o acervo. Última conferência: ' + d + '.';
     } catch (e) { /* mantém os números escritos na página */ }
