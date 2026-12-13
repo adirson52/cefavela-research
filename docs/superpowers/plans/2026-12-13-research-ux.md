@@ -4,7 +4,7 @@
 
 **Goal:** Publicar Research móvel simplificado, PT/EN/ES, modos visuais e acessos privados na Master CEFAVELA.
 
-**Architecture:** Portal estático com módulos JS pequenos e arquivos de sínteses por idioma sob demanda. Coletor dedicado na Master reaproveita armazenamento e relatórios existentes com produto próprio. Alterações de banco estritamente aditivas e revisadas antes de aplicar.
+**Architecture:** Portal estático com módulos JS pequenos e arquivos de sínteses por idioma sob demanda. Coletor dedicado na Master usa tabela privada e RPCs somente service_role no Supabase existente; produto virtual Research no painel, sem alterar catálogo de login, views ou rotinas legadas. Alterações de banco estritamente aditivas e revisadas antes de aplicar.
 
 **Tech Stack:** JS ES modules, CSS, HTML, Python de preparação, Node tests, Playwright/Edge, Vercel e Supabase existentes.
 
@@ -52,7 +52,7 @@
 - [ ] Conferir base e fluxo atual, preservando demais produtos; capturar apenas metadados de esquema necessários, não dados pessoais.
 - [ ] Criar testes que provem origem/caminho, privacidade, schema, duplicidade, testes/robôs e isolamento das métricas por produto.
 - [ ] Implementar coletor e relatórios do produto research na Master, com link direto ?site=research e painel de uso útil (sessões, fichas, ações, fontes, territórios, idioma/dispositivo).
-- [ ] Preparar migration aditiva usando schema real vigente; não aplicá-la nem publicar (o controlador fará isso após revisão). Não ler valores de secrets.
+- [ ] Preparar migration aditiva com tabela privada e RPCs service_role próprias; não inserir Research em fcu_products nem alterar views/rotinas legadas, pois o catálogo existente participa de CORS/permissões. Não aplicar nem publicar (o controlador fará isso após revisão). Não ler valores de secrets.
 - [ ] Rodar npm test e npm run build, registrar diferenças preexistentes da baseline sem atribuir sucesso ao que falhar.
 - [ ] Commit da tarefa, self-review e relatório com interfaces e arquivo SQL exato.
 
