@@ -221,7 +221,9 @@ body{background:var(--page)}
   .intro .period-note { margin-top: 3px; }
   .workspace { gap: 10px; }
   .filter-panel form { padding-inline: 0; }
+  /* Anchor suggestions below the entire row, including the stacked Clear button. */
   .search-row { position: relative; }
+  .search-row > .main-search { position: static; }
   .search-row > .text-button { margin-top: -1px; }
   .filter-panel[data-has-filters="false"] #clear-all,
   .filter-panel .filter-chip[data-default="true"] { display: none; }

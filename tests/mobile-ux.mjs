@@ -33,6 +33,31 @@ async function swipe(x, y, dx, dy) {
 }
 try {
   assert.equal((await page.goto(base)).status(), 200); await ready();
+  const search = page.locator('#q');
+  const suggestions = page.locator('#search-suggestions');
+  const clear = page.locator('#clear-all');
+  for (const width of [390, 360]) {
+    await page.setViewportSize({ width, height: 844 });
+    for (const { query, hasMatches } of [
+      { query: 'zzzxxyy-sem-resultado', hasMatches: false },
+      { query: 'Rocinha', hasMatches: true },
+    ]) {
+      await search.fill(query);
+      assert.equal(await suggestions.isVisible(), true);
+      const suggestionCount = await suggestions.locator('button').count();
+      assert.equal(suggestionCount > 0, hasMatches);
+      await clear.tap({ timeout: 2500 });
+      await ready();
+      assert.equal(await search.inputValue(), '');
+      assert.equal(await suggestions.isVisible(), false);
+      assert.equal(await page.evaluate(() => {
+        const { filteredCount, totalCount } = window.CefavelaResearch.getState();
+        return filteredCount === totalCount;
+      }), true);
+      check('Limpar tudo recebe toque com sugestões abertas', { width, suggestionCount });
+    }
+  }
+  await page.setViewportSize({ width: 390, height: 844 });
   let box = await showMap(), before = await position();
   await swipe(box.x + box.width / 2, box.y + box.height * .5, 0, 150);
   let after = await position();
