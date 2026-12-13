@@ -1,26 +1,26 @@
 {
-  "checked_at": "2026-12-08",
-  "operational_candidates": 19382,
+  "checked_at": "2026-12-13",
+  "operational_candidates": 23222,
   "prior_screening_unique": 205,
-  "expansion_decisions": 15673,
+  "expansion_decisions": 18135,
   "overlapping_decisions": 3,
   "overlap_keys": [
     "10.22478/ufpb.1981-0695.2017v12n1.34516",
     "10.33448/rsd-v12i14.44488",
     "10.33675/amst/2022/2/7"
   ],
-  "individually_screened_unique": 15875,
-  "not_individually_screened": 3507,
-  "screened_percent": 81.91,
+  "individually_screened_unique": 18337,
+  "not_individually_screened": 4885,
+  "screened_percent": 78.96,
   "latest_outcomes": {
-    "included": 3099,
+    "included": 3194,
     "pending_source_or_identifier": 631,
-    "excluded": 11959,
-    "held_validation": 186
+    "excluded": 13956,
+    "held_validation": 556
   },
-  "published_studies": 3099,
+  "published_studies": 3194,
   "formal_review_complete": false,
-  "note": "Decisões incluem fichas ainda pendentes. Desde 08/12/2026 o universo inclui os candidatos da busca por termos gerais (OpenAlex, Crossref e Europe PMC); os candidatos sem DOI dessa busca ainda não foram triados. Extração automática não equivale a leitura individual nem validação científica; não se afirma exaustividade.",
+  "note": "Universo operacional reconciliado com as filas da coleta encerrada em 11/12/2026. Triagem de 2.462 novos DOI em 13/12: 95 incluídos, 1.997 excluídos e 370 pendentes. Registros sem DOI continuam sem triagem nesta rodada. Curadoria por IA não equivale a revisão formal independente ou busca exaustiva.",
   "source_files": [
     {
       "path": "dados/atlas_v2/candidate_pool.json",
@@ -35,12 +35,20 @@
       "sha256": "f176f77913d3bc3055fc88b441b2934077c0890710bfa608497e8d90d44864dd"
     },
     {
-      "path": "dashboard/data/expansion-decisions.json",
-      "sha256": "f82ff15fc031cac7ac3e0e6bd536c7e23a23e4b6653bbcbe3d05be4294c879b0"
-    },
-    {
       "path": "resultados/curadoria_claude/triagem_20261206/busca_geral/dados/candidatos_bg.json",
       "sha256": "bdbaf80a4507949c145b5589e68c44d35d325f2fe02b8d8a0f8758b1e08e0c9b"
+    },
+    {
+      "path": "resultados/fechamento_busca_geral_20261212/fila_com_doi_sem_decisao_busca_geral.json",
+      "sha256": "343a7c8029e4a866a1f0bbf211e57af23770b058e778311ec840759c582db50b"
+    },
+    {
+      "path": "resultados/fechamento_busca_geral_20261212/sem_doi_aguardando_decisao.json",
+      "sha256": "1a7c8256e1c47ca8f60a9a44a145157851de0848073a7109cfe4e003e5cef0e3"
+    },
+    {
+      "path": "dashboard/data/expansion-decisions.json",
+      "sha256": "4ca98d30e714442563e958a3dc1bb41f7a889d00d78eebb9fa9382f94b2df0f1"
     }
   ]
 }

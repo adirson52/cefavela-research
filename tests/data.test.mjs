@@ -216,11 +216,25 @@ test('seguimento municipal preserva a revisão anterior e publica somente víncu
 
 test('busca e triagem distinguem candidatos únicos, decisões sobrepostas e acervo publicado',()=>{
   const d=read('data/discovery-status.json');
-  assert.equal(d.operational_candidates,19382);
+  assert.equal(d.operational_candidates,23222);
   assert.equal(d.individually_screened_unique,d.prior_screening_unique+d.expansion_decisions-d.overlapping_decisions);
   assert.equal(d.not_individually_screened+d.individually_screened_unique,d.operational_candidates);
   assert.equal(Object.values(d.latest_outcomes).reduce((a,b)=>a+b,0),d.individually_screened_unique);
   assert.equal(d.latest_outcomes.included,studies.length);
   assert.equal(d.published_studies,studies.length);
   assert.equal(d.formal_review_complete,false);
+});
+
+test('rodada de dezembro conserva ano editorial, autoria e homônimos territoriais conferidos',()=>{
+  const get=doi=>{const s=studies.find(s=>s.doi===doi);assert.ok(s,doi);return s;};
+  assert.equal(get('10.11606/d.3.2017.tde-29032017-081243').year,2010);
+  const compost=get('10.5281/zenodo.18235116');
+  assert.equal(compost.year,2025);
+  assert.deepEqual(compost.authors_full,['Sicilia Maria Pereira de Sousa','Ozângela de Arruda Silva']);
+  const natal=get('10.21680/978-65-5569-712-4');
+  assert.deepEqual(natal.municipality_ids,['2408102']);
+  assert.deepEqual(new Set(natal.fcu_ids),new Set(['24081020044','24081020045']));
+  assert.deepEqual(get('10.11606/d.8.2024.tde-14052024-140955').fcu_ids,[]);
+  assert.equal(get('10.11606/003327599').publication_type,'Trabalho de conclusão de curso');
+  assert.ok(!studies.some(s=>s.doi==='10.19179/2319-0868.800'));
 });

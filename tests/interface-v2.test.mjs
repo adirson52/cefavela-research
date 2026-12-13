@@ -2,7 +2,6 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile, mkdir, writeFile } from 'node:fs/promises';
 import { fileURLToPath, pathToFileURL } from 'node:url';
-import { inReviewWindow } from '../assets/core.js';
 
 const base = process.env.CEFAVELA_TEST_URL || 'http://127.0.0.1:8798';
 const output = fileURLToPath(new URL('../../resultados/testes/interface_v2/', import.meta.url));
@@ -54,9 +53,9 @@ test('interface v2: busca, mapa da publicação, retorno ao recorte, falhas e mo
     checks.push('Dados públicos: busca principal visível, avançados recolhidos, acervo todo na abertura.');
 
     await useFixture(page); await page.reload(); await waitReady(page);
-    assert.equal((await current(page)).filteredCount, fixture.filter(study => inReviewWindow(study)).length);
+    assert.equal((await current(page)).filteredCount, fixture.length);
     await page.locator('#q').fill('saúde em Paraisópolis');
-    assert.equal((await current(page)).filteredCount, 2);
+    assert.equal((await current(page)).filteredCount, 3); // includes the historical municipality homonym
     const suggestions = await page.locator('#search-suggestions').innerText();
     assert.match(suggestions, /Município · MG/); assert.match(suggestions, /FCU · São Paulo · SP/);
     await page.locator(`#search-suggestions [data-place-id="${sp.id}"]`).click();
