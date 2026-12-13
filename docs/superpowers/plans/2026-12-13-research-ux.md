@@ -30,7 +30,7 @@
 
 ## Task 1: Interface, navegação móvel e preferências
 
-**Files:** index.html, assets/app.css, assets/app.js, assets/core.js, assets/search.js, assets/mobile.js; novos assets/i18n*.js, assets/preferences.js, assets/study-locales.js; indicar.html, docs/como-funciona.html; tests de UI/preferências.
+**Files:** index.html, assets/app.css, assets/app.js, assets/core.js, assets/search.js, assets/mobile.js; novos assets/i18n*.js, assets/preferences.js, assets/study-locales.js; contribuir.html, assets/contribuir.js, docs/como-funciona.html; tests de UI/preferências.
 
 **Interfaces:** Idioma atual exposto por módulo i18n e document.documentElement.lang; alteração emite CustomEvent('research:language', {detail:{language:'pt'|'en'|'es'}}). Aparência emite research:theme com detail.theme ('auto'|'light'|'dark'). Sínteses em data/locales/{en,es}/summaries.json, objeto {language,method,source_sha256,summaries:{[study_id]:translated_string}} preparado pelo controlador. Não editar esses JSON, scripts de build ou assets/telemetry.js. Incluir script module assets/telemetry.js na página inicial; o controlador implementará a coleta.
 
@@ -45,7 +45,7 @@
 
 **Repo:** D:/02_arquivos_agentes/codex/worktrees/master-research20261213/preditor-fcu-master, base 3bee05613e8c0eae76e7df40f780e042b56c82d9.
 
-**Files:** api/collect-research.js ou coletor equivalente isolado; lib/research-collector.js; módulos HTML/JS/CSS da Master; migration aditiva Supabase; testes de coletor e relatório. Não editar arquivos do Research.
+**Files:** api/collect.js delega a lib/research-collector.js; vercel.json expõe /api/collect-research por rewrite, sem acrescentar função Vercel; módulos HTML/JS/CSS da Master; migration aditiva Supabase; testes de coletor e relatório. Não editar arquivos do Research. Usar a cópia conferida do deployment vigente, que foi preservada pelo controlador na mesma branch antes da tarefa; main estava desatualizada.
 
 **Interfaces:** endpoint público https://preditor-fcu-master.vercel.app/api/collect-research aceita eventos estruturados {event_id,visitor_id,session_id,event_name,path,occurred_at,language,screen_width,screen_height,active_seconds,properties}. Origem https://adirson52.github.io, path /cefavela-research/ ou descendente; evento definido no servidor como produto research. Eventos: session_start,page_view,search,filter,study_open,outbound_click,export,map_select,language_change,theme_change,heartbeat. properties em whitelist incluindo study_id,territory_id,territory_level,filter,format,result_count,has_query,language,theme,destination_host,destination_path,referral_host. Sem query textual ou identidade pessoal. GPC/DNT retorna 202 accepted:false, sem armazenamento. OPTIONS autorizado 204; demais origens 403. Não habilitar outra origem por fallback.
 

@@ -19,6 +19,7 @@ def is_public(name: str) -> bool:
     return (len(p.parts) > 1 and p.parts[0] in PUBLIC_DIRS
             and not any(x.startswith(".") for x in p.parts)
             and p.parts[:2] != ("assets", "brand")
+            and p.parts[:2] != ("docs", "superpowers")
             and (p.name == "LICENSE" or p.suffix.lower() in {".html", ".css", ".js", ".json", ".geojson", ".md", ".png", ".svg", ".woff2", ".txt"}))
 
 def build(root: Path, destination: Path) -> dict:
