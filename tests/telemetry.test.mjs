@@ -134,6 +134,24 @@ test('opt-out cancels deferred searches, ignores disabled actions and syncs the 
   assert.notEqual(packets.at(-1).session_id,packets[0].session_id);
 });
 
+test('filter shortcuts count once, discard query chips and never transmit their labels or values',async()=>{
+  const {document,drain,packets}=usagePage();
+  const secret='typed-private@example.invalid';
+  const click=(selector,dataset={})=>{
+    const target={tagName:'BUTTON',dataset,textContent:secret,value:secret,
+      closest:()=>target,matches:query=>query.split(',').some(part=>part.trim()===selector)};
+    document.emit('click',{target});
+  };
+  click('[data-suggestion-kind="theme"]',{suggestionKind:'theme'});
+  click('.theme-tag');
+  for(const filter of ['theme','period','cefavelaOnly','q',secret])click('.filter-chip[data-filter]',{filter});
+  document.emit('change',{target:{id:'cefavela-only',value:secret}});
+  await drain();
+  assert.deepEqual(packets.filter(p=>p.event_name==='filter').map(p=>p.properties),
+    ['theme','theme','theme','period','collection','collection'].map(filter=>({filter})));
+  assert.ok(!JSON.stringify(packets).includes(secret));
+});
+
 test('heartbeat counts visible time only and resumes once after a history-cache restore',async()=>{
   const {env,document,intervals,packets,drain,toggle,tick}=usagePage();
   const visible=value=>{document.visibilityState=value?'visible':'hidden';document.emit('visibilitychange');};

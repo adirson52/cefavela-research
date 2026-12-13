@@ -182,15 +182,17 @@ export function bindPage(env) {
       tracker.track('search',{has_query,result_count:view.filteredCount ?? view.resultIds?.length ?? view.totalCount ?? 0});
     },1100);
   });
-  doc.addEventListener('change',event=>{
-    const filter=event.target?.id==='cefavela-only' ? 'collection' : event.target?.id;
+  function trackFilter(key) {
+    const filter=key==='cefavela-only' || key==='cefavelaOnly' ? 'collection' : key;
     if (FILTERS.has(filter)) tracker.track('filter',{filter});
-  });
+  }
+  doc.addEventListener('change',event=>trackFilter(event.target?.id));
   doc.addEventListener('click',event=>{
     const target=event.target?.closest?.('button,a');
     if (!target) return;
     if (target.dataset?.studyId) tracker.track('study_open',{study_id:target.dataset.studyId});
-    if (target.matches('.theme-tag')) tracker.track('filter',{filter:'theme'});
+    if (target.matches('.theme-tag,[data-suggestion-kind="theme"]')) trackFilter('theme');
+    else if (target.matches('.filter-chip[data-filter]')) trackFilter(target.dataset.filter);
     if (/^export-(json|csv)$/.test(target.id)) tracker.track('export',{format:target.id.slice(7)});
     if (target.tagName==='A' && target.closest('.study-actions,#study-content')) {
       const study_id=target.closest('.study-card')?.dataset.studyId || state().selectedStudy?.id || '';

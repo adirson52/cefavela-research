@@ -100,6 +100,18 @@ try {
     ['fcu:33045570053','fcu:33045570053','state:SP','state:SP','state:SP','state:RJ','municipality:3304557','fcu:33045570053']);
   assert.deepEqual(events('filter').map(p=>p.filter),['uf','municipality','fcu','collection']);
   report.checks.push('Dedicated and main search, cleared reselection, polygon Enter/Space/click and territory/collection controls counted exactly once');
+  await map.locator('.filter-chip[data-filter="cefavelaOnly"]').click();
+  await map.locator('.filter-chip[data-filter="period"]').click();
+  await map.locator('#q').fill('saúde');
+  await map.locator('#search-suggestions [data-suggestion-kind="theme"] strong').first().click();
+  await map.locator('.filter-chip[data-filter="theme"]').click();
+  await map.locator('#q').fill(secret);
+  await map.locator('.filter-chip[data-filter="q"]').press('Enter');
+  assert.equal(await map.locator('#q').inputValue(),'');
+  await map.waitForTimeout(250);
+  assert.deepEqual(events('filter').slice(4),['collection','period','theme','theme'].map(filter=>({filter})));
+  assert.ok(!JSON.stringify(desktop.packets).includes(secret));
+  report.checks.push('Theme suggestion, period, theme and collection chips count once. Query chips emit no filters or typed text');
   const tab=await desktop.ctx.newPage();
   await tab.goto(base);await tab.waitForFunction(()=>document.body.dataset.state==='ready');
   await tab.locator('#preferences-menu>summary').click();
