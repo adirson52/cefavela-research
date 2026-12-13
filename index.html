@@ -4,87 +4,116 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#264263">
-  <meta name="description" content="Explore a produção científica sobre favelas e comunidades urbanas brasileiras por tema, período e território. Consulte fontes e evidências de cada estudo.">
-  <title>CEFAVELA Research | Pesquisa e território</title>
+  <meta name="description" content="Explore a produção científica sobre favelas e comunidades urbanas brasileiras por tema, período e território. Consulte fontes e evidências de cada estudo." data-i18n-content="homeDescription">
+  <title data-i18n="homeTitle">CEFAVELA Research | Pesquisa e território</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="assets/vendor/leaflet/leaflet.css">
-  <link rel="stylesheet" href="assets/app.css">
+  <link rel="stylesheet" href="assets/preferences.css">
+  <link rel="stylesheet" href="assets/app.css?v=20261213">
   <script src="assets/vendor/leaflet/leaflet.js" defer></script>
-  <script src="assets/app.js?v=20261208" type="module"></script>
+  <script src="assets/app.js?v=20261213" type="module"></script>
+  <script src="assets/telemetry.js" type="module"></script>
 </head>
 <body data-state="loading">
-  <a class="skip-link" href="#main">Ir ao conteúdo</a>
+  <a class="skip-link" href="#main" data-i18n="skip">Ir ao conteúdo</a>
   <header class="site-header">
-    <a class="brand" href="./" aria-label="CEFAVELA Research, início">
-      <span class="research-word">CEFAVELA <em>Research</em><span>Pesquisa e território</span></span>
+    <a class="brand" href="./" aria-label="CEFAVELA Research, início" data-i18n-aria-label="brandHome">
+      <span class="research-word">CEFAVELA <em>Research</em><span data-i18n="tagline">Pesquisa e território</span></span>
     </a>
-    <nav aria-label="Navegação principal">
-      <a class="nav-active" href="#main" aria-current="page">Explorar acervo</a>
-      <a href="docs/como-funciona.html">Como funciona</a>
-      <a href="contribuir.html">Indicar trabalho</a>
-      <button class="nav-link" data-open-methodology>Sobre o acervo</button>
+    <nav aria-label="Navegação principal" data-i18n-aria-label="nav">
+      <a class="nav-active" href="#main" aria-current="page" data-i18n="explore">Explorar acervo</a>
+      <a href="docs/como-funciona.html" data-i18n="how">Como funciona</a>
+      <a href="contribuir.html" data-i18n="submit">Indicar trabalho</a>
+      <button class="nav-link" data-open-methodology data-i18n="about">Sobre o acervo</button>
     </nav>
+    <details class="preferences-menu" id="preferences-menu">
+      <summary><span data-i18n="menu">Menu</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+      <div class="preferences-popover">
+        <nav class="mobile-navigation" aria-label="Navegação principal" data-i18n-aria-label="nav">
+          <a href="docs/como-funciona.html" data-i18n="how">Como funciona</a>
+          <a href="contribuir.html" data-i18n="submit">Indicar trabalho</a>
+          <button type="button" data-open-methodology data-i18n="about">Sobre o acervo</button>
+        </nav>
+        <label for="language-preference" data-i18n="language">Idioma</label>
+        <select id="language-preference">
+          <option value="pt" lang="pt-BR">Português</option>
+          <option value="en" lang="en">English</option>
+          <option value="es" lang="es">Español</option>
+        </select>
+        <label for="theme-preference" data-i18n="themePreference">Aparência</label>
+        <select id="theme-preference">
+          <option value="auto" data-i18n="auto">Automático</option>
+          <option value="light" data-i18n="light">Claro</option>
+          <option value="dark" data-i18n="dark">Escuro</option>
+        </select>
+        <label class="preferences-check"><input id="usage-consent" type="checkbox" checked aria-describedby="usage-help"><span data-i18n="usageConsent">Compartilhar estatísticas de uso</span></label>
+        <small id="usage-help" data-i18n="usageHelp">Contagens de uso sem registrar o texto das buscas.</small>
+      </div>
+    </details>
   </header>
   <main id="main">
     <section class="intro" aria-labelledby="page-title">
-      <div><h1 id="page-title">Pesquisa encontra território.</h1><p>Estudos sobre as favelas e comunidades urbanas do Brasil.</p><p id="coverage-period" class="period-note">Todo o acervo</p></div>
-      <dl class="overview" aria-label="Cobertura do período selecionado">
-        <div><dt>Estudos no período</dt><dd id="total-studies">—</dd></div>
-        <div><dt>Municípios vinculados</dt><dd id="total-municipalities">—</dd></div>
-        <div><dt>FCUs vinculadas</dt><dd id="total-fcus">—</dd></div>
+      <div><h1 id="page-title" data-i18n="introTitle">Pesquisa encontra território.</h1><p data-i18n="introText">Estudos sobre as favelas e comunidades urbanas do Brasil.</p><p id="coverage-period" class="period-note" data-i18n="allCollection">Todo o acervo</p></div>
+      <dl class="overview" aria-label="Cobertura do período selecionado" data-i18n-aria-label="periodCoverage">
+        <div><dt data-i18n="periodStudies">Estudos no período</dt><dd id="total-studies">—</dd></div>
+        <div><dt data-i18n="linkedMunicipalities">Municípios vinculados</dt><dd id="total-municipalities">—</dd></div>
+        <div><dt data-i18n="linkedFcus">FCUs vinculadas</dt><dd id="total-fcus">—</dd></div>
       </dl>
     </section>
-    <div id="app-status" class="app-status" role="status" aria-live="polite"><span class="spinner" aria-hidden="true"></span>Carregando o acervo e os territórios…</div>
+    <div id="app-status" class="app-status" role="status" aria-live="polite"><span class="spinner" aria-hidden="true"></span><span data-i18n="loadingCatalog">Carregando o acervo e os territórios…</span></div>
     <div class="workspace">
-      <section class="filter-panel panel" aria-label="Pesquisa e filtros">
+      <section class="filter-panel panel" aria-label="Pesquisa e filtros" data-i18n-aria-label="searchFilters">
         <form id="filters" autocomplete="off">
-          <div class="search-row"><div class="field search-field main-search"><label for="q">O que você quer pesquisar?</label><div class="input-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.3"/><path d="m16 16 4.2 4.2"/></svg><input id="q" type="search" placeholder="Título, autor, tema ou lugar. Ex.: saúde em Paraisópolis" aria-describedby="search-hint" aria-controls="search-suggestions" aria-expanded="false" disabled></div><small id="search-hint">Combine assuntos e lugares ou escolha uma sugestão.</small><div id="search-suggestions" class="place-results" aria-label="Sugestões de pesquisa" hidden></div></div><button id="clear-all" class="text-button" type="button" disabled>Limpar tudo</button></div>
-          <div id="active-filters" class="active-filters" aria-label="Filtros ativos"></div>
-          <details id="advanced-filters" class="advanced-filters"><summary>Filtros avançados <span>território, período e pesquisa</span></summary><div class="advanced-grid">
-          <fieldset><legend>Território</legend>
-            <div class="field search-field"><label for="territory-search">Lugar ou código IBGE</label><div class="input-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.3"/><path d="m16 16 4.2 4.2"/></svg><input id="territory-search" type="search" placeholder="Estado, município ou FCU" aria-describedby="territory-search-hint" aria-controls="territory-search-results" aria-expanded="false" disabled></div><small id="territory-search-hint">Confira o município e a UF dos homônimos.</small><div id="territory-search-results" class="place-results" hidden></div></div>
-            <div class="field"><label for="uf">Estado</label><select id="uf" disabled><option value="">Todo o Brasil</option></select></div>
-            <div class="field"><label for="municipality">Município</label><select id="municipality" disabled><option value="">Selecione um estado</option></select></div>
-            <div class="field"><label for="fcu">Favela ou comunidade urbana</label><select id="fcu" disabled><option value="">Selecione um município</option></select></div>
-            <p class="field-note">Contagens de estudos nos filtros atuais.</p>
+          <div class="search-row"><div class="field search-field main-search"><label for="q" data-i18n="searchQuestion">O que você quer pesquisar?</label><div class="input-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.3"/><path d="m16 16 4.2 4.2"/></svg><input id="q" type="search" placeholder="Título, autor, tema ou lugar. Ex.: saúde em Paraisópolis" data-i18n-placeholder="searchPlaceholder" aria-describedby="search-hint" aria-controls="search-suggestions" aria-expanded="false" disabled></div><small id="search-hint" data-i18n="searchHint">Combine assuntos e lugares ou escolha uma sugestão.</small><div id="search-suggestions" class="place-results" aria-label="Sugestões de pesquisa" data-i18n-aria-label="searchSuggestions" hidden></div></div><button id="clear-all" class="text-button" type="button" disabled data-i18n="clearAll">Limpar tudo</button></div>
+          <div id="active-filters" class="active-filters" aria-label="Filtros ativos" data-i18n-aria-label="activeFilters"></div>
+          <details id="advanced-filters" class="advanced-filters"><summary><span class="advanced-title" data-i18n="advanced">Filtros avançados</span> <span class="advanced-hint" data-i18n="advancedHint">território, período e pesquisa</span></summary><div class="advanced-grid">
+          <fieldset><legend data-i18n="territory">Território</legend>
+            <div class="field search-field"><label for="territory-search" data-i18n="placeOrCode">Lugar ou código IBGE</label><div class="input-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.3"/><path d="m16 16 4.2 4.2"/></svg><input id="territory-search" type="search" placeholder="Estado, município ou FCU" data-i18n-placeholder="stateCityFcu" aria-describedby="territory-search-hint" aria-controls="territory-search-results" aria-expanded="false" disabled></div><small id="territory-search-hint" data-i18n="placeHint">Confira o município e a UF dos homônimos.</small><div id="territory-search-results" class="place-results" hidden></div></div>
+            <div class="field"><label for="uf" data-i18n="state">Estado</label><select id="uf" disabled><option value="" data-i18n="allBrazil">Todo o Brasil</option></select></div>
+            <div class="field"><label for="municipality" data-i18n="municipality">Município</label><select id="municipality" disabled><option value="" data-i18n="selectState">Selecione um estado</option></select></div>
+            <div class="field"><label for="fcu" data-i18n="fcuFull">Favela ou comunidade urbana</label><select id="fcu" disabled><option value="" data-i18n="selectMunicipality">Selecione um município</option></select></div>
+            <p class="field-note" data-i18n="countNote">Contagens de estudos nos filtros atuais.</p>
           </fieldset>
-          <fieldset class="scientific-filters"><legend>Pesquisa</legend>
-            <div class="field"><label for="theme">Tema</label><select id="theme" disabled><option value="">Todos os temas</option></select></div>
-            <div class="field"><label for="type">Tipo de publicação</label><select id="type" disabled><option value="">Todos os tipos</option></select></div>
-            <div class="field"><label for="approach">Abordagem da pesquisa</label><select id="approach" disabled><option value="">Todas as abordagens</option></select></div>
-            <div class="field"><label for="scope">Abrangência</label><select id="scope" disabled><option value="">Todas as escalas</option></select></div>
+          <fieldset class="scientific-filters"><legend data-i18n="research">Pesquisa</legend>
+            <div class="field"><label for="theme" data-i18n="topic">Tema</label><select id="theme" disabled><option value="" data-i18n="allTopics">Todos os temas</option></select></div>
+            <div class="field"><label for="type" data-i18n="type">Tipo de publicação</label><select id="type" disabled><option value="" data-i18n="allTypes">Todos os tipos</option></select></div>
+            <div class="field"><label for="approach" data-i18n="approachFull">Abordagem da pesquisa</label><select id="approach" disabled><option value="" data-i18n="allApproaches">Todas as abordagens</option></select></div>
+            <div class="field"><label for="scope" data-i18n="scope">Abrangência</label><select id="scope" disabled><option value="" data-i18n="allScopes">Todas as escalas</option></select></div>
           </fieldset>
-          <fieldset><legend>Período e coleção</legend>
-            <div class="field"><label for="period">Acervo</label><select id="period" disabled><option value="all">Todo o acervo</option><option value="recent">Só os últimos dez anos</option></select></div>
-            <div class="field"><label for="year">Ano de publicação</label><select id="year" disabled><option value="">Todos os anos do período</option></select></div>
-            <label class="collection-toggle" for="cefavela-only"><input id="cefavela-only" type="checkbox" disabled><span>Coleção CEFAVELA · piloto</span></label><p class="field-note">Somente vínculos confirmados com fonte.</p>
+          <fieldset><legend data-i18n="periodCollection">Período e coleção</legend>
+            <div class="field"><label for="period" data-i18n="collection">Acervo</label><select id="period" disabled><option value="all" data-i18n="allCollection">Todo o acervo</option><option value="recent" data-i18n="lastDecade">Só os últimos dez anos</option></select></div>
+            <div class="field"><label for="year" data-i18n="yearFull">Ano de publicação</label><select id="year" disabled><option value="" data-i18n="allYearsWindow">Todos os anos do período</option></select></div>
+            <label class="collection-toggle" for="cefavela-only"><input id="cefavela-only" type="checkbox" disabled><span data-i18n="pilotFull">Coleção CEFAVELA · piloto</span></label><p class="field-note" data-i18n="confirmedOnly">Somente vínculos confirmados com fonte.</p>
           </fieldset>
-          </div><button id="mobile-show-results" class="button primary mobile-only" type="button">Ver resultados</button></details>
+          </div><button id="mobile-show-results" class="button primary mobile-only" type="button" data-i18n="showResults">Ver resultados</button></details>
         </form>
       </section>
-      <nav class="mobile-jumps mobile-only" aria-label="Atalhos da consulta"><a id="mobile-map-link" href="#map-title">Ver mapa</a><a id="mobile-results-link" href="#results-title">Ver estudos</a></nav>
-      <section class="map-panel panel" aria-labelledby="map-title">
-        <div class="map-heading"><div><p class="eyebrow">EXPLORAÇÃO TERRITORIAL</p><h2 id="map-title" tabindex="-1">Brasil</h2></div><button id="reset-map" class="icon-button" title="Voltar ao Brasil" aria-label="Voltar ao Brasil" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 8 5v8l-8 5-8-5V8zM12 3v18M4 8l8 5 8-5"/></svg></button></div>
-        <nav id="breadcrumbs" class="breadcrumbs" aria-label="Território selecionado"><span aria-current="location">Brasil</span></nav>
-        <div class="mobile-map-control mobile-only"><button id="map-interaction" type="button" class="button" aria-controls="map" aria-pressed="false" aria-describedby="map-touch-hint" disabled>Navegar no mapa</button><span id="map-touch-hint" role="status">Role a página sobre o mapa.</span></div>
-        <div class="map-stage"><div id="map" tabindex="0" role="region" aria-label="Mapa interativo do Brasil. Selecione territórios pelo mapa ou pelos campos de filtro."></div><div id="map-status" class="map-status" role="status" aria-live="polite"><span class="spinner" aria-hidden="true"></span>Preparando o mapa…</div><button id="retry-map" class="retry-map button" hidden>Tentar mapa novamente</button><div class="map-tools"><button id="fit-map" class="icon-button" aria-label="Enquadrar território selecionado" title="Enquadrar território selecionado"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5M9 9h6v6H9z"/></svg></button><label class="tiles-toggle"><input id="show-tiles" type="checkbox"><span>Mapa de ruas</span></label></div></div>
-        <div class="map-legend"><div><span class="legend-swatch no-data"></span>Sem estudos no recorte</div><div><span class="legend-swatch with-data"></span>Com estudos</div><div><span class="legend-outline"></span>Seleção</div></div>
-        <div class="map-context"><p id="map-instruction">Selecione um estado para explorar os municípios.</p><p id="cartographic-note" class="cartographic-note" hidden></p><p id="map-source">Limites territoriais oficiais do IBGE. A cobertura científica corresponde ao acervo reunido.</p></div>
+      <div class="mobile-jumps mobile-only" role="tablist" aria-label="Visualização da consulta" data-i18n-aria-label="workspaceTabs">
+        <button id="mobile-results-link" type="button" role="tab" aria-controls="results-panel" aria-selected="true" data-i18n="results">Resultados</button>
+        <button id="mobile-map-link" type="button" role="tab" aria-controls="map-panel" aria-selected="false" tabindex="-1" data-i18n="map">Mapa</button>
+      </div>
+      <section id="map-panel" class="map-panel panel" aria-labelledby="map-title">
+        <div class="map-heading"><div><p class="eyebrow" data-i18n="mapEyebrow">EXPLORAÇÃO TERRITORIAL</p><h2 id="map-title" tabindex="-1">Brasil</h2></div><button id="reset-map" class="icon-button" title="Voltar ao Brasil" data-i18n-title="resetMap" aria-label="Voltar ao Brasil" data-i18n-aria-label="resetMap" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 8 5v8l-8 5-8-5V8zM12 3v18M4 8l8 5 8-5"/></svg></button></div>
+        <nav id="breadcrumbs" class="breadcrumbs" aria-label="Território selecionado" data-i18n-aria-label="selectedTerritory"><span aria-current="location">Brasil</span></nav>
+        <div class="mobile-map-control mobile-only"><button id="map-interaction" type="button" class="button" aria-controls="map" aria-pressed="false" aria-describedby="map-touch-hint" disabled data-i18n="mapNavigate">Navegar no mapa</button><span id="map-touch-hint" role="status" data-i18n="mapTouchHint">Role a página sobre o mapa.</span></div>
+        <div class="map-stage"><div id="map" tabindex="0" role="region" aria-label="Mapa interativo do Brasil. Selecione territórios pelo mapa ou pelos campos de filtro." data-i18n-aria-label="mapRegion"></div><div id="map-status" class="map-status" role="status" aria-live="polite"><span class="spinner" aria-hidden="true"></span><span data-i18n="mapPreparing">Preparando o mapa…</span></div><button id="retry-map" class="retry-map button" hidden data-i18n="mapRetry">Tentar mapa novamente</button><div class="map-tools"><button id="fit-map" class="icon-button" aria-label="Enquadrar território selecionado" data-i18n-aria-label="mapFit" title="Enquadrar território selecionado" data-i18n-title="mapFit"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5M9 9h6v6H9z"/></svg></button><label class="tiles-toggle"><input id="show-tiles" type="checkbox"><span data-i18n="streetMap">Mapa de ruas</span></label></div></div>
+        <div class="map-legend"><div><span class="legend-swatch no-data"></span><span data-i18n="noneInRange">Sem estudos no recorte</span></div><div><span class="legend-swatch with-data"></span><span data-i18n="hasStudies">Com estudos</span></div><div><span class="legend-outline"></span><span data-i18n="selection">Seleção</span></div></div>
+        <div class="map-context"><p id="map-instruction" data-i18n="mapStatePrompt">Selecione um estado para explorar os municípios.</p><p id="cartographic-note" class="cartographic-note" hidden></p><p id="map-source" data-i18n="mapSource">Limites territoriais oficiais do IBGE. A cobertura científica corresponde ao acervo reunido.</p></div>
       </section>
-      <section class="results-panel panel" aria-labelledby="results-title">
+      <section id="results-panel" class="results-panel panel" aria-labelledby="results-title">
         <div id="result-view">
-        <div class="results-heading"><div><p class="eyebrow">PRODUÇÃO CIENTÍFICA</p><h2 id="results-title" tabindex="-1"><span id="result-count">—</span> <span id="result-word">estudos</span></h2></div><details class="export-menu"><summary class="icon-button" aria-label="Exportar resultados" title="Exportar resultados"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v11m-4-4 4 4 4-4M4 16v4h16v-4"/></svg></summary><div><p>Resultados filtrados completos</p><button id="export-csv" disabled>Baixar CSV</button><button id="export-json" disabled>Baixar JSON</button></div></details></div>
-        <div class="result-tools"><p id="result-context">Todo o Brasil</p><label for="sort" class="visually-hidden">Ordenar estudos</label><select id="sort" disabled><option value="newest">Mais recentes</option><option value="oldest">Mais antigos</option><option value="title">Título A–Z</option></select></div>
+        <div class="results-heading"><div><p class="eyebrow" data-i18n="resultsEyebrow">PRODUÇÃO CIENTÍFICA</p><h2 id="results-title" tabindex="-1"><span id="result-count">—</span> <span id="result-word" data-i18n="studies">estudos</span></h2></div><details class="export-menu"><summary class="icon-button" aria-label="Exportar resultados" data-i18n-aria-label="export" title="Exportar resultados" data-i18n-title="export"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v11m-4-4 4 4 4-4M4 16v4h16v-4"/></svg></summary><div><p data-i18n="completeResults">Resultados filtrados completos</p><button id="export-csv" disabled data-i18n="downloadCsv">Baixar CSV</button><button id="export-json" disabled data-i18n="downloadJson">Baixar JSON</button></div></details></div>
+        <div class="result-tools"><p id="result-context" data-i18n="allBrazil">Todo o Brasil</p><label for="sort" class="visually-hidden" data-i18n="sort">Ordenar estudos</label><select id="sort" disabled><option value="newest" data-i18n="newest">Mais recentes</option><option value="oldest" data-i18n="oldest">Mais antigos</option><option value="title" data-i18n="alphabetical">Título A–Z</option></select></div>
         <div id="results" class="results-list" aria-live="polite" aria-busy="true"><div class="loading-card"><span></span><span></span><span></span></div><div class="loading-card"><span></span><span></span><span></span></div></div>
-        <div id="pagination" class="pagination" hidden><button id="previous-page" class="text-button">Anterior</button><span id="page-label"></span><button id="next-page" class="text-button">Próxima</button></div>
-        <p class="coverage-note">Ausência de registros neste acervo não significa ausência de pesquisa no território.</p>
+        <div id="pagination" class="pagination" hidden><button id="previous-page" class="text-button" data-i18n="previous">Anterior</button><span id="page-label"></span><button id="next-page" class="text-button" data-i18n="next">Próxima</button></div>
+        <p class="coverage-note" data-i18n="coverageNote">Ausência de registros neste acervo não significa ausência de pesquisa no território.</p>
         </div>
-        <div id="study-dialog" class="study-dialog" role="region" aria-labelledby="study-title" hidden><div class="dialog-top"><span class="eyebrow">FICHA DO ESTUDO</span><button class="icon-button" data-close-study aria-label="Fechar ficha"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M6 18 18 6"/></svg></button></div><div id="study-content"></div></div>
+        <div id="study-dialog" class="study-dialog" role="region" aria-labelledby="study-title" hidden><div class="dialog-top"><span class="eyebrow" data-i18n="detailEyebrow">FICHA DO ESTUDO</span><button class="icon-button" data-close-study aria-label="Fechar ficha" data-i18n-aria-label="closeStudy"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M6 18 18 6"/></svg></button></div><div id="study-content"></div></div>
       </section>
     </div>
-    <footer><p><strong>CEFAVELA Research</strong><span>Conhecimento situado. Fontes abertas à consulta.</span></p><div><button class="text-button" data-open-methodology>Critérios e limites</button><a href="docs/como-funciona.html">Como funciona</a><a href="docs/METODOLOGIA.md">Documentação</a><a href="https://cefavela.ufabc.edu.br/" target="_blank" rel="noopener noreferrer">Centro de Estudos da Favela</a></div></footer>
+    <footer><p><strong>CEFAVELA Research</strong><span data-i18n="footerTagline">Conhecimento situado. Fontes abertas à consulta.</span></p><div><button class="text-button" data-open-methodology data-i18n="criteria">Critérios e limites</button><a href="docs/como-funciona.html" data-i18n="how">Como funciona</a><a href="docs/METODOLOGIA.md" data-i18n="documentation">Documentação</a><a href="https://cefavela.ufabc.edu.br/" target="_blank" rel="noopener noreferrer" data-i18n="center">Centro de Estudos da Favela</a></div></footer>
   </main>
-  <dialog id="methodology-dialog" class="methodology-dialog" aria-labelledby="methodology-title"><div class="dialog-top"><span class="eyebrow">SOBRE O ACERVO</span><button class="icon-button" data-close-dialog aria-label="Fechar metodologia"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M6 18 18 6"/></svg></button></div><div class="dialog-body"><h2 id="methodology-title">Uma entrada para a pesquisa<br>sobre favelas brasileiras.</h2><p>O CEFAVELA Research reúne referências científicas e documenta os territórios que cada estudo aborda. O portal abre com todo o acervo; o filtro de período permite ver só os últimos dez anos civis, com o ano corrente parcial. Trabalhos anteriores aparecem marcados como acervo histórico. A aplicação indica publicações nas fontes originais e não hospeda artigos ou PDFs. O acervo permite consultar pesquisas, verificar suas fontes e explorar a distribuição dos registros no mapa.</p><h3>O que os números mostram</h3><p>Os totais representam os estudos incluídos no acervo. Cada publicação conta uma vez no resultado; uma pesquisa realizada em vários lugares pode aparecer na contagem de cada território. Essas contagens não são medidas de qualidade científica nem um censo da produção existente.</p><h3>Como um estudo entra no mapa</h3><p>A localização depende de evidência no título, resumo ou texto da publicação. O endereço da instituição de um autor não define o território estudado. Estudos nacionais, regionais e metropolitanos mantêm sua abrangência; não são atribuídos automaticamente a todas as favelas ou municípios.</p><p>Um vínculo com uma FCU exige correspondência documentada com seu identificador oficial. Nomes de comunidades citados na literatura podem diferir dos limites e nomes da base cartográfica.</p><h3>Fontes e atualização</h3><p>As fichas apresentam autoria, síntese, fonte bibliográfica, classificação metodológica quando sustentada por evidência e vínculos territoriais. A inclusão no acervo não equivale à seleção ou à avaliação da qualidade em uma revisão formal. Uma publicação pode abordar vários territórios: sua ficha destaca o conjunto no mapa, preservando os filtros da busca. A cartografia usa limites do IBGE, com simplificação para navegação. Os documentos abaixo descrevem a curadoria, as versões dos dados e seus limites.</p><div class="document-links"><a class="button primary" href="docs/como-funciona.html">Como funciona, em linguagem simples</a><a href="docs/METODOLOGIA.md">Ler a metodologia completa</a><a href="docs/FONTES_CARTOGRAFICAS.md">Fontes cartográficas</a><a href="docs/ATUALIZACAO.md">Atualização do acervo</a></div><div class="methodology-credit"><p>Esta aplicação demonstra a consulta científica por território. A MetaFavela é uma das fontes consultadas para a cartografia e seus metadados; não há uso de logotipos institucionais nesta versão.</p><a href="https://metafavela.pesquisa.ufabc.edu.br/" target="_blank" rel="noopener noreferrer">Conhecer a MetaFavela</a></div></div></dialog>
+  <dialog id="methodology-dialog" class="methodology-dialog" aria-labelledby="methodology-title"><div class="dialog-top"><span class="eyebrow" data-i18n="aboutUpper">SOBRE O ACERVO</span><button class="icon-button" data-close-dialog aria-label="Fechar metodologia" data-i18n-aria-label="closeMethod"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M6 18 18 6"/></svg></button></div><div class="dialog-body"><h2 id="methodology-title" data-i18n="aboutTitle">Uma entrada para a pesquisa sobre favelas brasileiras.</h2><p data-i18n="aboutIntro">O CEFAVELA Research reúne referências científicas e documenta os territórios que cada estudo aborda. O portal abre com todo o acervo; o filtro de período permite ver só os últimos dez anos civis, com o ano corrente parcial. Trabalhos anteriores aparecem marcados como acervo histórico. A aplicação indica publicações nas fontes originais e não hospeda artigos ou PDFs. O acervo permite consultar pesquisas, verificar suas fontes e explorar a distribuição dos registros no mapa.</p><h3 data-i18n="aboutNumbers">O que os números mostram</h3><p data-i18n="aboutNumbersText">Os totais representam os estudos incluídos no acervo. Cada publicação conta uma vez no resultado; uma pesquisa realizada em vários lugares pode aparecer na contagem de cada território. Essas contagens não são medidas de qualidade científica nem um censo da produção existente.</p><h3 data-i18n="aboutMap">Como um estudo entra no mapa</h3><p data-i18n="aboutMapText">A localização depende de evidência no título, resumo ou texto da publicação. O endereço da instituição de um autor não define o território estudado. Estudos nacionais, regionais e metropolitanos mantêm sua abrangência; não são atribuídos automaticamente a todas as favelas ou municípios.</p><p data-i18n="aboutFcu">Um vínculo com uma FCU exige correspondência documentada com seu identificador oficial. Nomes de comunidades citados na literatura podem diferir dos limites e nomes da base cartográfica.</p><h3 data-i18n="aboutSources">Fontes e atualização</h3><p data-i18n="aboutSourcesText">As fichas apresentam autoria, síntese, fonte bibliográfica, classificação metodológica quando sustentada por evidência e vínculos territoriais. A inclusão no acervo não equivale à seleção ou à avaliação da qualidade em uma revisão formal. Uma publicação pode abordar vários territórios: sua ficha destaca o conjunto no mapa, preservando os filtros da busca. A cartografia usa limites do IBGE, com simplificação para navegação. Os documentos abaixo descrevem a curadoria, as versões dos dados e seus limites.</p><div class="document-links"><a class="button primary" href="docs/como-funciona.html" data-i18n="simpleHelp">Como funciona, em linguagem simples</a><a href="docs/METODOLOGIA.md" data-i18n="readMethod">Ler a metodologia completa</a><a href="docs/FONTES_CARTOGRAFICAS.md" data-i18n="cartographySources">Fontes cartográficas</a><a href="docs/ATUALIZACAO.md" data-i18n="collectionUpdates">Atualização do acervo</a></div><div class="methodology-credit"><p data-i18n="aboutCredit">Esta aplicação demonstra a consulta científica por território. A MetaFavela é uma das fontes consultadas para a cartografia e seus metadados; não há uso de logotipos institucionais nesta versão.</p><a href="https://metafavela.pesquisa.ufabc.edu.br/" target="_blank" rel="noopener noreferrer" data-i18n="seeMetafavela">Conhecer a MetaFavela</a></div></div></dialog>
   <p id="announcement" class="visually-hidden" role="status" aria-live="polite"></p>
   <noscript><div class="noscript">Ative o JavaScript para pesquisar e explorar o mapa. Você também pode <a href="studies.json">baixar o acervo em JSON</a> ou <a href="docs/METODOLOGIA.md">ler a metodologia</a>.</div></noscript>
 </body>

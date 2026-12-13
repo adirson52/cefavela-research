@@ -24,15 +24,15 @@ async function record(page) {
   return JSON.parse(body.match(/```json\n([\s\S]*?)\n```/)[1]);
 }
 try {
-  const context = await browser.newContext({viewport: {width: 1280, height: 900}});
+  const context = await browser.newContext({locale:'pt-BR',viewport: {width: 1280, height: 900}});
   const page = await context.newPage(); track(page);
   let territorialRequests = 0, apiRequests = 0;
   page.on('request', request => { if (request.url().includes('territories.json')) territorialRequests++; });
   await page.route('**/api.crossref.org/works/**', route => { apiRequests++; return route.fulfill({json: meta}); });
   await page.route('**/studies.json', route => route.fulfill({json: []}));
   await page.goto(base + 'contribuir.html');
-  assert.equal(await page.locator('input, textarea, select').count(), 2);
-  assert.equal(await page.locator('input[required], textarea[required], select[required]').count(), 1);
+  assert.equal(await page.locator('#submission-form :is(input, textarea, select)').count(), 2);
+  assert.equal(await page.locator('#submission-form :is(input, textarea, select)[required]').count(), 1);
   assert.equal(territorialRequests, 0);
   mark('Somente referência e observação opcional; sem carregar catálogo territorial');
   for (const invalid of ['um texto qualquer', 'https://localhost/paper', 'https://doi.org/not-a-doi']) {
@@ -78,7 +78,7 @@ try {
   mark('DOI divergente não reaproveita metadados');
   await context.close();
 
-  const delayed = await browser.newContext(); let releaseStudies;
+  const delayed = await browser.newContext({locale:'pt-BR'}); let releaseStudies;
   await delayed.route('**/studies.json', async route => { await new Promise(resolve => releaseStudies = resolve); await route.fulfill({json: [{doi}]}); });
   await delayed.route('**/api.crossref.org/works/**', route => route.fulfill({json: meta}));
   const race = await delayed.newPage(); track(race); await race.goto(base + 'contribuir.html', {waitUntil: 'domcontentloaded'});
@@ -88,7 +88,7 @@ try {
   mark('Acervo atrasado atualiza a indicação para correção');
   await delayed.close();
 
-  const unavailable = await browser.newContext();
+  const unavailable = await browser.newContext({locale:'pt-BR'});
   await unavailable.route('**/studies.json', route => route.fulfill({status: 503, body: 'unavailable'}));
   await unavailable.route('**/api.crossref.org/works/**', route => route.fulfill({json: meta}));
   const offline = await unavailable.newPage(); track(offline); await offline.goto(base + 'contribuir.html');
@@ -97,7 +97,7 @@ try {
   mark('Falha do acervo não impede enviar uma sugestão');
   await unavailable.close();
 
-  const inFlight = await browser.newContext(); let releaseLookup, started;
+  const inFlight = await browser.newContext({locale:'pt-BR'}); let releaseLookup, started;
   const waiting = new Promise(resolve => started = resolve);
   await inFlight.route('**/api.crossref.org/works/**', async route => { started(); await new Promise(resolve => releaseLookup = resolve); await route.fulfill({json: meta}).catch(() => {}); });
   const editing = await inFlight.newPage(); track(editing); await editing.goto(base + 'contribuir.html');
@@ -108,7 +108,7 @@ try {
   mark('Troca durante consulta preserva a última referência');
   await inFlight.close();
 
-  const actual = await browser.newContext(); const live = await actual.newPage(); track(live);
+  const actual = await browser.newContext({locale:'pt-BR'}); const live = await actual.newPage(); track(live);
   live.on('console', message => { if (message.type() === 'error') report.liveConsoleErrors.push(message.text()); });
   live.on('response', response => { if (response.url().startsWith(base) && response.status() >= 400) report.liveResourceErrors.push({url: response.url(), status: response.status()}); });
   await live.goto(base + 'contribuir.html'); await live.locator('#reference').fill(doi); await live.locator('#prepare').click(); await prepared(live);

@@ -1,3 +1,5 @@
+import { topicSearchTerms } from './i18n-catalog.js';
+
 /** Accent-insensitive text search; geographic identifiers remain exact strings. */
 export function normalize(value) {
   return String(value ?? '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().trim().replace(/\s+/g, ' ');
@@ -8,11 +10,11 @@ const list = value => Array.isArray(value) ? value : [];
 export const REVIEW_END_YEAR = new Date().getFullYear();
 export const REVIEW_START_YEAR = REVIEW_END_YEAR - 9;
 export const REVIEW_LABEL = `${REVIEW_START_YEAR}–${REVIEW_END_YEAR}`;
-const queryStopwords = new Set(['a', 'as', 'o', 'os', 'e', 'em', 'no', 'na', 'nos', 'nas', 'de', 'do', 'da', 'dos', 'das', 'sobre', 'para', 'por', 'com']);
+const queryStopwords = new Set(['a', 'as', 'o', 'os', 'e', 'em', 'no', 'na', 'nos', 'nas', 'de', 'do', 'da', 'dos', 'das', 'sobre', 'para', 'por', 'com', 'and', 'the', 'in', 'of', 'on', 'with', 'at', 'for', 'about', 'en', 'el', 'la', 'los', 'las', 'del', 'y', 'con']);
 export function queryTokens(query) {
   const original = String(query ?? '').normalize('NFC').toLowerCase().replace(/[^\p{L}\p{N}./_-]+/gu, ' ').split(/\s+/).filter(Boolean);
   const all = original.map(normalize);
-  const tokens = all.filter((token, i) => !queryStopwords.has(token) || original[i] === 'pará' || (token === 'para' && ['no', 'em', 'do'].includes(all[i - 1])));
+  const tokens = all.filter((token, i) => !queryStopwords.has(token) || original[i] === 'pará' || (token === 'para' && ['no', 'em', 'do', 'in', 'en', 'de'].includes(all[i - 1])));
   // A geographic name such as Pará must remain searchable even without accents.
   return tokens.length ? tokens : all;
 }
@@ -41,7 +43,7 @@ export function studySearchText(study, catalog = {}) {
     const { fcuIds, cityIds, ufs } = studyTerritories(study, catalog);
     index.search.set(study, normalize([
       study.title, ...list(study.alternative_titles), study.authors, ...list(study.authors_full), study.summary,
-      study.theme, ...list(study.themes), study.subtheme, ...list(study.keywords), ...list(study.communities),
+      ...[study.theme, ...list(study.themes)].filter(Boolean).map(topicSearchTerms), study.subtheme, ...list(study.keywords), ...list(study.communities),
       ...list(study.territories).map(item => item.name), study.doi,
       ...[...fcuIds].flatMap(id => [id, index.fcus.get(id)?.name]),
       ...[...cityIds].flatMap(id => [id, index.municipalities.get(id)?.name]),

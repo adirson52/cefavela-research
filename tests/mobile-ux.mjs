@@ -9,7 +9,7 @@ const output = path.resolve(process.env.CEFAVELA_QA_OUTPUT || 'test-results/mobi
 await fs.mkdir(output, { recursive: true });
 const browser = await chromium.launch({ headless: true, ...(process.platform === 'win32' ? { channel: 'msedge' } : {}) });
 const report = { base, checkedAt: new Date().toISOString(), checks: [], errors: [], ok: false };
-const context = await browser.newContext({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true });
+const context = await browser.newContext({ locale: 'pt-BR', viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true });
 const page = await context.newPage();
 page.on('pageerror', e => report.errors.push(e.message));
 page.on('console', e => { if (e.type() === 'error') report.errors.push(e.text()); });
@@ -18,6 +18,7 @@ const ready = () => page.waitForFunction(() => document.body.dataset.state === '
 const check = (name, data = {}) => { report.checks.push({ name, ...data }); console.log('PASS ' + name); };
 const position = () => page.evaluate(() => ({ y: scrollY, center: window.CefavelaResearch.map.getCenter(), zoom: window.CefavelaResearch.map.getZoom() }));
 async function showMap() {
+  if (!await page.locator('#map').isVisible()) await page.locator('#mobile-map-link').tap();
   await page.locator('#map').evaluate(el => window.scrollTo(0, el.getBoundingClientRect().top + scrollY - 120));
   return page.locator('#map').boundingBox();
 }
@@ -33,12 +34,12 @@ async function swipe(x, y, dx, dy) {
 try {
   assert.equal((await page.goto(base)).status(), 200); await ready();
   let box = await showMap(), before = await position();
-  await swipe(box.x + box.width / 2, box.y + box.height * .75, 0, -150);
+  await swipe(box.x + box.width / 2, box.y + box.height * .5, 0, 150);
   let after = await position();
   report.initialGesture = { before, after };
-  assert.ok(after.y - before.y > 75, 'Um dedo sobre o mapa deve rolar a página por padrão');
+  assert.ok(before.y - after.y > 75, 'Um dedo sobre o mapa deve rolar a página por padrão');
   assert.deepEqual(after.center, before.center, 'A rolagem não deve mover o mapa');
-  check('Um dedo rola a página sobre o mapa sem deslocar o território', { scrollDelta: after.y - before.y });
+  check('Um dedo rola a página sobre o mapa sem deslocar o território', { scrollDelta: before.y - after.y });
 
   await showMap();
   assert.equal(await page.locator('#map-interaction').getAttribute('aria-pressed'), 'false');
@@ -51,9 +52,9 @@ try {
   assert.notDeepEqual(after.center, before.center);
   await page.locator('#map-interaction').tap();
   box = await showMap(); before = await position();
-  await swipe(box.x + box.width / 2, box.y + box.height * .75, 0, -150);
+  await swipe(box.x + box.width / 2, box.y + box.height * .5, 0, 150);
   after = await position();
-  assert.ok(after.y - before.y > 75);
+  assert.ok(before.y - after.y > 75);
   check('Botão ativa o arrasto cartográfico e devolve a rolagem');
 
   await page.locator('#advanced-filters>summary').click();
@@ -115,7 +116,7 @@ try {
       overflow: document.documentElement.scrollWidth - innerWidth,
       text: parseFloat(getComputedStyle(document.querySelector('.study-summary')).fontSize),
       input: parseFloat(getComputedStyle(document.querySelector('#q')).fontSize),
-      button: document.querySelector('#map-interaction').getBoundingClientRect().height,
+      button: document.querySelector('#mobile-map-link').getBoundingClientRect().height,
       closed: !document.querySelector('#advanced-filters').open
     }));
     assert.ok(size.overflow <= 1, 'Sem rolagem horizontal');
@@ -130,6 +131,7 @@ try {
   assert.equal(await page.evaluate(() => window.CefavelaResearch.map.dragging.enabled()), true);
   await page.setViewportSize({ width: 390, height: 844 });
   assert.equal(await page.locator('#map-interaction').getAttribute('aria-pressed'), 'false');
+  await page.locator('#mobile-map-link').tap();
   await page.locator('#map-interaction').focus(); await page.keyboard.press('Enter');
   assert.equal(await page.locator('#map-interaction').getAttribute('aria-pressed'), 'true');
   await page.keyboard.press('Escape');

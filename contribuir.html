@@ -3,41 +3,63 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Indique um trabalho para o CEFAVELA Research com o DOI ou o link da publicação.">
-  <title>Indicar trabalho · CEFAVELA Research</title>
+  <meta name="description" content="Indique um trabalho para o CEFAVELA Research com o DOI ou o link da publicação." data-i18n-content="contributeDescription">
+  <title data-i18n="contributeTitle">Indicar trabalho · CEFAVELA Research</title>
   <link rel="icon" href="data:,">
-  <link rel="stylesheet" href="assets/contribuir.css?v=20261204-simple">
-  <script type="module" src="assets/contribuir.js?v=20261204-simple"></script>
+  <link rel="stylesheet" href="assets/preferences.css">
+  <link rel="stylesheet" href="assets/contribuir.css?v=20261213">
+  <script type="module" src="assets/contribuir.js?v=20261213"></script>
 </head>
 <body>
-  <a class="skip" href="#main">Ir para o formulário</a>
-  <header><a class="wordmark" href="./">CEFAVELA <span>Research</span></a><a href="./">Voltar à pesquisa</a></header>
+  <a class="skip" href="#main" data-i18n="skipForm">Ir para o formulário</a>
+  <header><a class="wordmark" href="./">CEFAVELA <span>Research</span></a><a href="./" data-i18n="backToResearch">Voltar à pesquisa</a>
+  <details class="preferences-menu" id="preferences-menu">
+  <summary><span data-i18n="menu">Menu</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+  <div class="preferences-popover">
+    <label for="language-preference" data-i18n="language">Idioma</label>
+    <select id="language-preference">
+      <option value="pt" lang="pt-BR">Português</option>
+      <option value="en" lang="en">English</option>
+      <option value="es" lang="es">Español</option>
+    </select>
+    <label for="theme-preference" data-i18n="themePreference">Aparência</label>
+    <select id="theme-preference">
+      <option value="auto" data-i18n="auto">Automático</option>
+      <option value="light" data-i18n="light">Claro</option>
+      <option value="dark" data-i18n="dark">Escuro</option>
+    </select>
+    <label class="preferences-check"><input id="usage-consent" type="checkbox" checked aria-describedby="usage-help"><span data-i18n="usageConsent">Compartilhar estatísticas de uso</span></label>
+    <small id="usage-help" data-i18n="usageHelp">Contagens de uso sem registrar o texto das buscas.</small>
+  </div>
+</details>
+  </header>
   <main id="main">
-    <h1>Indicar trabalho</h1>
-    <p class="intro">Cole o DOI ou o link da publicação. Nós conferimos a referência e os locais estudados.</p>
+    <h1 data-i18n="submit">Indicar trabalho</h1>
+    <p class="intro" data-i18n="contributeIntro">Cole o DOI ou o link da publicação. Nós conferimos a referência e os locais estudados.</p>
     <noscript><p>Você pode <a href="https://github.com/adirson52/cefavela-research/issues/new?template=indicar.yml">indicar diretamente no GitHub</a>.</p></noscript>
     <form id="submission-form" class="panel">
-      <label for="reference">DOI ou link do trabalho</label>
-      <input id="reference" name="reference" placeholder="https://doi.org/… ou link da publicação" autocomplete="off" autocapitalize="off" spellcheck="false" maxlength="2000" required aria-describedby="reference-help">
-      <p class="hint" id="reference-help">Não precisa enviar o artigo ou preencher dados da pesquisa.</p>
-      <label for="note">Quer acrescentar algo? <span>opcional</span></label>
-      <textarea id="note" name="note" rows="3" maxlength="600" placeholder="Por exemplo, a favela estudada ou por que vale incluir o trabalho."></textarea>
-      <button type="submit" id="prepare">Continuar</button>
+      <label for="reference" data-i18n="referenceLabel">DOI ou link do trabalho</label>
+      <input id="reference" name="reference" placeholder="https://doi.org/… ou link da publicação" data-i18n-placeholder="referencePlaceholder" autocomplete="off" autocapitalize="off" spellcheck="false" maxlength="2000" required aria-describedby="reference-help">
+      <p class="hint" id="reference-help" data-i18n="referenceHelp">Não precisa enviar o artigo ou preencher dados da pesquisa.</p>
+      <label for="note"><span class="note-label" data-i18n="noteLabel">Quer acrescentar algo?</span> <span data-i18n="optional">opcional</span></label>
+      <textarea id="note" name="note" rows="3" maxlength="600" placeholder="Por exemplo, a favela estudada ou por que vale incluir o trabalho." data-i18n-placeholder="notePlaceholder"></textarea>
+      <button type="submit" id="prepare" data-i18n="continue">Continuar</button>
       <p id="submit-status" role="status" aria-live="polite"></p>
-      <p class="hint privacy">A indicação é pública. Não inclua dados pessoais.</p>
+      <p class="hint privacy" data-i18n="publicSubmission">A indicação é pública. Não inclua dados pessoais.</p>
     </form>
     <section id="preview" class="panel preview" aria-labelledby="preview-title" hidden>
-      <h2 id="preview-title">Confira a indicação</h2>
+      <h2 id="preview-title" data-i18n="checkSubmission">Confira a indicação</h2>
       <p id="metadata-title" class="reference-title"></p>
       <p id="metadata-authors" class="reference-authors" hidden></p>
       <p id="metadata-year" class="reference-year" hidden></p>
-      <a id="original-link" target="_blank" rel="noopener noreferrer">Abrir publicação original</a>
+      <a id="original-link" target="_blank" rel="noopener noreferrer" data-i18n="openPublication">Abrir publicação original</a>
       <p id="duplicate-notice" class="notice" hidden></p>
       <p id="preview-note" hidden></p>
-      <a id="send-link" class="button" target="_blank" rel="noopener noreferrer">Enviar indicação pelo GitHub</a>
-      <p class="hint">Você precisa de uma conta GitHub. A indicação só é salva quando você confirmar o envio lá.</p>
+      <a id="send-link" class="button" target="_blank" rel="noopener noreferrer" data-i18n="sendViaGithub">Enviar indicação pelo GitHub</a>
+      <p class="hint" data-i18n="githubHelp">Você precisa de uma conta GitHub. A indicação só é salva quando você confirmar o envio lá.</p>
     </section>
-    <footer><a href="./">Explorar pesquisas</a><a href="https://github.com/adirson52/cefavela-research/issues/new?template=indicar.yml">Indicar diretamente no GitHub</a></footer>
+    <footer><a href="./" data-i18n="exploreStudies">Explorar pesquisas</a><a href="https://github.com/adirson52/cefavela-research/issues/new?template=indicar.yml" data-i18n="directGithub">Indicar diretamente no GitHub</a></footer>
   </main>
+  <script type="module" src="assets/telemetry.js"></script>
 </body>
 </html>

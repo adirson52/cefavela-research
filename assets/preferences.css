@@ -1,0 +1,86 @@
+:root {
+  color-scheme: light;
+  --surface: #fff;
+  --surface-muted: #f4f7fa;
+  --page: #f7f6f3;
+  --surface-hover: #eaf2f7;
+  --header: #264263;
+  --text: #213448;
+  --secondary: #53677a;
+  --border: #dbe2e8;
+  --action: #0b3d5c;
+  --focus: #137f91;
+  --selection-border: #a32c00;
+  --warning-surface: #fff3ed;
+  --warning-border: #e8c7b6;
+  --warning-text: #853900;
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --surface: #182635;
+  --surface-muted: #213344;
+  --page: #111c28;
+  --surface-hover: #2b4055;
+  --header: #172d43;
+  --text: #e8f0f7;
+  --secondary: #b0c2d2;
+  --border: #465d71;
+  --action: #a8d9ff;
+  --focus: #81dae7;
+  --selection-border: #ffb48d;
+  --warning-surface: #422b25;
+  --warning-border: #91523a;
+  --warning-text: #ffd0b7;
+}
+.preferences-menu {
+  position: relative;
+  flex: 0 0 auto;
+  z-index: 1400;
+  font-size: .875rem;
+  color: var(--text);
+}
+.preferences-menu summary {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 44px;
+  padding: 7px 10px;
+  border: 1px solid #ffffff63;
+  border-radius: 8px;
+  color: #fff;
+  cursor: pointer;
+  list-style: none;
+}
+.preferences-menu summary::-webkit-details-marker { display: none; }
+.preferences-menu summary svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.8; }
+.preferences-menu[open] summary { background: #ffffff20; }
+.preferences-popover {
+  position: absolute;
+  inset-inline-end: 0;
+  top: calc(100% + 9px);
+  width: min(260px, calc(100vw - 32px));
+  max-height: 70dvh;
+  overflow: auto;
+  padding: 14px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--surface);
+  box-shadow: 0 12px 35px #0004;
+}
+.preferences-popover label { display: block; margin: 0 0 5px; font-size: .875em; font-weight: 650; }
+.preferences-popover select {
+  width: 100%;
+  min-height: 44px;
+  appearance: auto;
+  background: var(--surface);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 7px;
+  font: inherit;
+  padding: 6px 8px;
+  margin: 0 0 12px;
+}
+.preferences-popover .preferences-check { display: flex; align-items: center; gap: 8px; min-height: 44px; cursor: pointer; }
+.preferences-popover input[type="checkbox"] { width: 18px; min-height: 18px; height: 18px; margin: 0; flex: 0 0 18px; accent-color: var(--header); }
+.preferences-popover small { display: block; color: var(--secondary); line-height: 1.4; }
+.preferences-menu :focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }

@@ -4,97 +4,97 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#264263">
-  <meta name="description" content="Em quatro passos: como o CEFAVELA Research reúne, lê, resume e coloca no mapa a pesquisa científica sobre favelas brasileiras.">
-  <title>Como funciona · CEFAVELA Research</title>
+  <meta name="description" content="Em quatro passos: como o CEFAVELA Research reúne, lê, resume e coloca no mapa a pesquisa científica sobre favelas brasileiras." data-i18n-content="howDescription">
+  <title data-i18n="howTitle">Como funciona · CEFAVELA Research</title>
   <link rel="icon" href="data:,">
-  <link rel="stylesheet" href="../assets/como-funciona.css?v=20261207">
+  <link rel="stylesheet" href="../assets/preferences.css">
+  <link rel="stylesheet" href="../assets/como-funciona.css?v=20261213">
 </head>
 <body>
-  <a class="skip" href="#main">Ir ao conteúdo</a>
+  <a class="skip" href="#main" data-i18n="skip">Ir ao conteúdo</a>
   <header>
     <a class="wordmark" href="../">CEFAVELA <span>Research</span></a>
-    <nav aria-label="Navegação principal"><a href="../">Explorar acervo</a><a href="../contribuir.html">Indicar trabalho</a></nav>
+    <nav aria-label="Navegação principal" data-i18n-aria-label="nav"><a href="../" data-i18n="explore">Explorar acervo</a><a href="../contribuir.html" data-i18n="submit">Indicar trabalho</a></nav>
+    <details class="preferences-menu" id="preferences-menu">
+  <summary><span data-i18n="menu">Menu</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+  <div class="preferences-popover">
+    <label for="language-preference" data-i18n="language">Idioma</label>
+    <select id="language-preference">
+      <option value="pt" lang="pt-BR">Português</option>
+      <option value="en" lang="en">English</option>
+      <option value="es" lang="es">Español</option>
+    </select>
+    <label for="theme-preference" data-i18n="themePreference">Aparência</label>
+    <select id="theme-preference">
+      <option value="auto" data-i18n="auto">Automático</option>
+      <option value="light" data-i18n="light">Claro</option>
+      <option value="dark" data-i18n="dark">Escuro</option>
+    </select>
+    <label class="preferences-check"><input id="usage-consent" type="checkbox" checked aria-describedby="usage-help"><span data-i18n="usageConsent">Compartilhar estatísticas de uso</span></label>
+    <small id="usage-help" data-i18n="usageHelp">Contagens de uso sem registrar o texto das buscas.</small>
+  </div>
+</details>
   </header>
   <main id="main">
 
     <section class="hero" aria-labelledby="titulo">
-      <p class="eyebrow">Como funciona</p>
-      <h1 id="titulo">O que a ciência já estudou sobre as favelas do Brasil, em um só lugar.</h1>
-      <p class="lead">Reunimos as pesquisas sobre favelas brasileiras, explicamos cada uma em poucas linhas e mostramos no mapa onde ela foi feita. São quatro passos.</p>
+      <p class="eyebrow" data-i18n="how">Como funciona</p>
+      <h1 id="titulo" data-i18n="howHeader">O que a ciência já estudou sobre as favelas do Brasil, em um só lugar.</h1>
+      <p class="lead" data-i18n="howLead">Reunimos as pesquisas sobre favelas brasileiras, explicamos cada uma em poucas linhas e mostramos no mapa onde ela foi feita. São quatro passos.</p>
     </section>
 
     <ol class="passos">
       <li class="passo">
-        <h2><span class="n">1</span>Buscar</h2>
-        <p>Procuramos em grandes catálogos abertos de pesquisa científica os trabalhos que tratam de favelas brasileiras, sobretudo os publicados de 2017 a 2026: artigos, livros, teses e trabalhos de congresso.</p>
-        <p class="detalhe">De cada trabalho guardamos título, autores, ano, resumo e o link para o original. Não guardamos o texto completo.</p>
+        <h2><span class="n">1</span><span data-i18n="stepSearch">Buscar</span></h2>
+        <p data-i18n="stepSearchText">Procuramos em grandes catálogos abertos de pesquisa científica os trabalhos que tratam de favelas brasileiras, sobretudo os publicados de 2017 a 2026: artigos, livros, teses e trabalhos de congresso.</p>
+        <p class="detalhe" data-i18n="stepSearchDetail">De cada trabalho guardamos título, autores, ano, resumo e o link para o original. Não guardamos o texto completo.</p>
       </li>
 
       <li class="passo">
-        <h2><span class="n">2</span>Ler e escolher</h2>
-        <p>Cada trabalho é lido por uma inteligência artificial, pelo título e pelo resumo. Ela recebe um comando com regras escritas: conferir se a pesquisa é sobre uma favela brasileira, decidir se o trabalho entra ou não e anotar o motivo de cada decisão.</p>
-        <p>Entra no acervo quando a favela brasileira é o assunto da pesquisa. Fica de fora quando é de outro país, quando a favela aparece só de passagem ou quando é repetido.</p>
-        <div class="funil" aria-label="Do que foi encontrado ao acervo">
-          <div><b data-num="pool">23.222</b><span>trabalhos encontrados</span></div>
-          <div><b data-num="screened">18.337</b><span>triados um a um</span></div>
-          <div class="destaque"><b data-num="studies">3.194</b><span>entraram no acervo</span></div>
+        <h2><span class="n">2</span><span data-i18n="stepRead">Ler e escolher</span></h2>
+        <p data-i18n="stepReadText">Cada trabalho é lido por uma inteligência artificial, pelo título e pelo resumo. Ela recebe um comando com regras escritas: conferir se a pesquisa é sobre uma favela brasileira, decidir se o trabalho entra ou não e anotar o motivo de cada decisão.</p>
+        <p data-i18n="stepReadDetail">Entra no acervo quando a favela brasileira é o assunto da pesquisa. Fica de fora quando é de outro país, quando a favela aparece só de passagem ou quando é repetido.</p>
+        <div class="funil" aria-label="Do que foi encontrado ao acervo" data-i18n-aria-label="funnel">
+          <div><b data-num="pool">23.222</b><span data-i18n="foundWorks">trabalhos encontrados</span></div>
+          <div><b data-num="screened">18.337</b><span data-i18n="screenedWorks">triados um a um</span></div>
+          <div class="destaque"><b data-num="studies">3.194</b><span data-i18n="includedWorks">entraram no acervo</span></div>
         </div>
       </li>
 
       <li class="passo">
-        <h2><span class="n">3</span>Resumir e pôr no mapa</h2>
-        <p>A IA escreve uma ficha curta para cada pesquisa, usando só o que o resumo diz: do que trata, os temas e onde foi feita. O lugar só vai para o mapa quando o próprio texto diz a cidade e a favela, que é então ligada ao cadastro de favelas do IBGE.</p>
-        <p class="detalhe">Temas:</p>
-        <ul class="chips" aria-label="Temas do acervo">
-          <li>Participação e cultura</li><li>Urbanização e habitação</li><li>Políticas públicas e direitos</li><li>Saúde e bem-estar</li><li>Educação e juventude</li><li>Território e sociedade</li><li>Ambiente e riscos</li><li>Cartografia e métodos</li><li>Trabalho e economia</li><li>Saneamento e infraestrutura</li><li>Mobilidade e acessibilidade</li>
+        <h2><span class="n">3</span><span data-i18n="stepMap">Resumir e pôr no mapa</span></h2>
+        <p data-i18n="stepMapText">A IA escreve uma ficha curta para cada pesquisa, usando só o que o resumo diz: do que trata, os temas e onde foi feita. O lugar só vai para o mapa quando o próprio texto diz a cidade e a favela, que é então ligada ao cadastro de favelas do IBGE.</p>
+        <p class="detalhe" data-i18n="topicsTitle">Temas:</p>
+        <ul class="chips" aria-label="Temas do acervo" data-i18n-aria-label="collectionTopics">
+          <li data-category>Participação e cultura</li><li data-category>Urbanização e habitação</li><li data-category>Políticas públicas e direitos</li><li data-category>Saúde e bem-estar</li><li data-category>Educação e juventude</li><li data-category>Território e sociedade</li><li data-category>Ambiente e riscos</li><li data-category>Cartografia e métodos</li><li data-category>Trabalho e economia</li><li data-category>Saneamento e infraestrutura</li><li data-category>Mobilidade e acessibilidade</li>
         </ul>
       </li>
 
       <li class="passo">
-        <h2><span class="n">4</span>Publicar</h2>
-        <p>Tudo vai para um portal aberto e gratuito. Nele é possível buscar por assunto ou lugar, filtrar, navegar pelo mapa e abrir o trabalho original.</p>
-        <div class="numeros" aria-label="O acervo no mapa">
-          <div><b data-num="municipalities">157</b><span>municípios</span></div>
-          <div><b data-num="fcus">550</b><span>favelas no mapa</span></div>
+        <h2><span class="n">4</span><span data-i18n="stepPublish">Publicar</span></h2>
+        <p data-i18n="stepPublishText">Tudo vai para um portal aberto e gratuito. Nele é possível buscar por assunto ou lugar, filtrar, navegar pelo mapa e abrir o trabalho original.</p>
+        <div class="numeros" aria-label="O acervo no mapa" data-i18n-aria-label="mappedCollection">
+          <div><b data-num="municipalities">157</b><span data-i18n="municipalities">municípios</span></div>
+          <div><b data-num="fcus">550</b><span data-i18n="mappedFavelas">favelas no mapa</span></div>
         </div>
-        <p><a class="botao" href="../">Explorar o acervo</a></p>
+        <p><a class="botao" href="../" data-i18n="exploreFull">Explorar o acervo</a></p>
       </li>
     </ol>
 
     <section class="limites" aria-labelledby="limites">
-      <h2 id="limites">Bom saber</h2>
+      <h2 id="limites" data-i18n="howLimits">Bom saber</h2>
       <ul>
-        <li><b>Feito por IA.</b> A leitura, a escolha e as fichas foram feitas por inteligência artificial, seguindo regras escritas. Não houve um segundo leitor humano validando as decisões. <a href="../contribuir.html">Ajude-nos a melhorar aqui</a>.</li>
-        <li><b>Só trabalhos com DOI,</b> o registro oficial da publicação. Muitas teses e revistas brasileiras ainda ficam de fora.</li>
-        <li><b>Não é tudo o que existe.</b> Uma favela fora do mapa não quer dizer que ninguém a estudou.</li>
+        <li><b data-i18n="madeWithAi">Feito por IA.</b> <span data-i18n="madeWithAiText">A leitura, a escolha e as fichas foram feitas por inteligência artificial, seguindo regras escritas. Não houve um segundo leitor humano validando as decisões.</span> <a href="../contribuir.html" data-i18n="helpImprove">Ajude-nos a melhorar aqui</a>.</li>
+        <li><b data-i18n="doiOnly">Só trabalhos com DOI,</b> <span data-i18n="doiOnlyText">o registro oficial da publicação. Muitas teses e revistas brasileiras ainda ficam de fora.</span></li>
+        <li><b data-i18n="limitsScope">Não é tudo o que existe.</b> <span data-i18n="limitsScopeText">Uma favela fora do mapa não quer dizer que ninguém a estudou.</span></li>
       </ul>
-      <p class="detalhe">Os detalhes técnicos estão na <a href="METODOLOGIA.md">metodologia completa</a>: palavras buscadas, regras de escolha e registros de cada rodada.</p>
-      <p class="updated" id="updated">Números da edição de 13/12/2026.</p>
+      <p class="detalhe"><span data-i18n="technicalDetails">Os detalhes técnicos estão na</span> <a href="METODOLOGIA.md" data-i18n="fullMethodLower">metodologia completa</a>. <span data-i18n="technicalDetailsEnd">Ela registra as palavras buscadas, as regras de seleção e cada rodada de triagem.</span></p>
+      <p class="updated" id="updated" data-i18n="editionDate">Números da edição de 13/12/2026.</p>
     </section>
 
-    <footer><a href="../">Explorar o acervo</a><a href="../contribuir.html">Indicar trabalho</a><a href="METODOLOGIA.md">Metodologia completa</a><a href="https://cefavela.ufabc.edu.br/" target="_blank" rel="noopener noreferrer">Centro de Estudos da Favela</a></footer>
+    <footer><a href="../" data-i18n="exploreFull">Explorar o acervo</a><a href="../contribuir.html" data-i18n="submit">Indicar trabalho</a><a href="METODOLOGIA.md" data-i18n="fullMethod">Metodologia completa</a><a href="https://cefavela.ufabc.edu.br/" target="_blank" rel="noopener noreferrer" data-i18n="center">Centro de Estudos da Favela</a></footer>
   </main>
-  <script>
-  (async () => {
-    const fmt = n => n.toLocaleString('pt-BR');
-    try {
-      const [cov, status] = await Promise.all([
-        fetch('../data/coverage.json').then(r => r.json()),
-        fetch('../data/discovery-status.json').then(r => r.json())
-      ]);
-      const w = cov.review_window || {};
-      const nums = { studies: cov.validated_studies, screened: status.individually_screened_unique, pool: status.operational_candidates, municipalities: cov.municipalities_linked, fcus: cov.fcus_linked,
-        windowStudies: w.studies, olderStudies: w.studies != null ? cov.validated_studies - w.studies : null, windowMunicipalities: w.municipalities_linked, windowFcus: w.fcus_linked };
-      const years = { windowFrom: w.from_year, windowTo: w.through_year };
-      for (const el of document.querySelectorAll('[data-num]')) {
-        const k = el.dataset.num;
-        if (years[k]) el.textContent = String(years[k]);
-        else if (nums[k] != null) el.textContent = fmt(nums[k]);
-      }
-      const d = status.checked_at && status.checked_at.split('-').reverse().join('/');
-      if (d) document.getElementById('updated').textContent = 'Números atualizados com o acervo. Última conferência: ' + d + '.';
-    } catch (e) { /* mantém os números escritos na página */ }
-  })();
-  </script>
+  <script type="module" src="../assets/como-funciona.js"></script>
+  <script type="module" src="../assets/telemetry.js"></script>
 </body>
 </html>

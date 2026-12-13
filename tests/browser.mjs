@@ -48,7 +48,7 @@ async function download(button,filename){
   const target=path.join(out,filename);await item.saveAs(target);return fs.readFile(target,'utf8');
 }
 try{
-  context=await browser.newContext({viewport:{width:1440,height:1000},acceptDownloads:true});
+  context=await browser.newContext({locale:'pt-BR',viewport:{width:1440,height:1000},acceptDownloads:true});
   page=await context.newPage();
   page.on('pageerror',error=>report.pageErrors.push(error.message));
   page.on('console',message=>{if(message.type()==='error')report.consoleErrors.push(message.text());});
@@ -161,10 +161,12 @@ try{
   check('Busca territorial por nome seleciona a FCU oficial no mapa');
 
   for(const width of [1920,1024,768,390,360]){
-    await page.setViewportSize({width,height:width<=390?844:1000});await page.locator('#map').scrollIntoViewIfNeeded();
+    await page.setViewportSize({width,height:width<=390?844:1000});
     await page.waitForFunction(()=>document.documentElement.scrollWidth<=innerWidth+2);
+    if (width <= 900) await page.locator('#mobile-map-link').click();
     const box=await page.locator('#map').boundingBox();assert.ok(box.width>200&&box.height>200,`mapa inutilizável ${width}`);
     assert.ok(await page.locator('#q').isVisible());
+    if (width <= 900) await page.locator('#mobile-results-link').click();
     await page.screenshot({path:path.join(out,`responsive-${width}.png`),fullPage:true});
   }
   check('Resoluções 1920, 1440, 1024, 768, 390 e 360 sem transbordamento horizontal');
@@ -172,23 +174,24 @@ try{
   assert.deepEqual(report.pageErrors,[],'Erros JavaScript no navegador');assert.deepEqual(report.consoleErrors,[],'Erros no console do navegador');assert.deepEqual(report.failedLocalResponses,[],'Recursos da aplicação com falha HTTP');
   check('Console de execução sem exceções JavaScript e todos os recursos próprios com sucesso HTTP');
 
-  const degraded=await browser.newContext({viewport:{width:390,height:844},isMobile:true,hasTouch:true});
+  const degraded=await browser.newContext({locale:'pt-BR',viewport:{width:390,height:844},isMobile:true,hasTouch:true});
   await degraded.route('**/tile.openstreetmap.org/**',route=>route.abort());
   const dp=await degraded.newPage();await dp.goto(base,{waitUntil:'domcontentloaded'});await dp.waitForFunction(()=>document.body.dataset.state==='ready');
+  await dp.locator('#mobile-map-link').click();
   await dp.locator('#show-tiles').check();
   assert.equal(await dp.evaluate(()=>CefavelaResearch.getState().totalCount),studies.length);
   assert.equal(await dp.evaluate(()=>CefavelaResearch.getState().geometry.featureCount),27);
   await dp.locator('#q').fill(sample.title);await dp.waitForFunction(id=>CefavelaResearch.getState().resultIds.includes(id),sample.id);
   check('Consulta e polígonos continuam disponíveis sem tiles externos em contexto móvel com toque');await degraded.close();
 
-  const failed=await browser.newContext();let fail=true;
+  const failed=await browser.newContext({locale:'pt-BR'});let fail=true;
   await failed.route('**/studies.json',route=>fail?route.fulfill({status:503,body:'indisponível'}):route.continue());
   const ep=await failed.newPage();await ep.goto(base,{waitUntil:'domcontentloaded'});await ep.waitForFunction(()=>document.body.dataset.state==='error');
   assert.ok(await ep.getByRole('button',{name:/tentar novamente/i}).isVisible());
   fail=false;await ep.getByRole('button',{name:/tentar novamente/i}).click();await ep.waitForFunction(()=>document.body.dataset.state==='ready');
   check('Falha de carregamento mostra estado de erro e nova tentativa recupera o acervo');await failed.close();
 
-  const racing=await browser.newContext();
+  const racing=await browser.newContext({locale:'pt-BR'});
   await racing.route('**/data/municipalities/RJ.geojson',async route=>{await new Promise(resolve=>setTimeout(resolve,600));await route.continue().catch(()=>{});});
   const rp=await racing.newPage();await rp.goto(base,{waitUntil:'domcontentloaded'});await rp.waitForFunction(()=>document.body.dataset.state==='ready');
   await rp.locator('#advanced-filters summary').click();

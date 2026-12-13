@@ -4,7 +4,7 @@ import { readFile, mkdir, writeFile } from 'node:fs/promises';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 
 const base = process.env.CEFAVELA_TEST_URL || 'http://127.0.0.1:8798';
-const output = fileURLToPath(new URL('../../resultados/testes/interface_v2/', import.meta.url));
+const output = process.env.CEFAVELA_QA_OUTPUT || fileURLToPath(new URL('../../resultados/testes/interface_v2/', import.meta.url));
 const playwrightModule = process.env.CEFAVELA_PLAYWRIGHT || 'playwright';
 const playwright = /^(?:[A-Za-z]:[\\/]|\/)/.test(playwrightModule) ? pathToFileURL(playwrightModule).href : playwrightModule;
 const waitReady = page => page.waitForFunction(() => window.CefavelaResearch?.getState().status === 'ready' && window.CefavelaResearch.getState().geometry.status === 'ready');
@@ -42,7 +42,7 @@ test('interface v2: busca, mapa da publicação, retorno ao recorte, falhas e mo
     await waitReady(page);
   };
   try {
-    const page = await browser.newPage({ viewport: { width: 1440, height: 1000 } });
+    const page = await browser.newPage({ locale: 'pt-BR', viewport: { width: 1440, height: 1000 } });
     page.on('pageerror', error => errors.push(error.message));
     await page.goto(base); await waitReady(page);
     assert.equal(await page.locator('#advanced-filters').getAttribute('open'), null);
@@ -132,7 +132,7 @@ test('interface v2: busca, mapa da publicação, retorno ao recorte, falhas e mo
     await close(page);
     checks.push('Coleção confirmed, candidato excluído, abordagem, histórico, cartografia parcial, nacional e indeterminado sem vínculos fictícios.');
 
-    const failure = await browser.newPage({ viewport: { width: 1440, height: 1000 } });
+    const failure = await browser.newPage({ locale: 'pt-BR', viewport: { width: 1440, height: 1000 } });
     failure.on('pageerror', error => errors.push(error.message));
     await useFixture(failure);
     let failOnce = true;
@@ -148,7 +148,7 @@ test('interface v2: busca, mapa da publicação, retorno ao recorte, falhas e mo
     await failure.locator('#retry-map').click(); await waitReady(failure);
     assert.equal((await current(failure)).geometry.mappedCount,2);
     assert.equal((await current(failure)).geometry.partial,false);
-    const race = await browser.newPage();
+    const race = await browser.newPage({ locale: 'pt-BR' });
     race.on('pageerror', error => errors.push(error.message));
     await useFixture(race);
     await race.route('**/data/fcus/*.geojson', async route => { await new Promise(resolve=>setTimeout(resolve,350)); await route.continue().catch(()=>{}); });
@@ -162,18 +162,22 @@ test('interface v2: busca, mapa da publicação, retorno ao recorte, falhas e mo
     assert.equal((await current(race)).geometry.level,'state');
     checks.push('Falha parcial mantém o restante do mapa; nova tentativa recupera; fechar a ficha prevalece sobre carregamento anterior.');
 
-    const mobile = await browser.newPage({ viewport: { width: 390, height: 844 }, isMobile: true, deviceScaleFactor: 1 });
+    const mobile = await browser.newPage({ locale: 'pt-BR', viewport: { width: 390, height: 844 }, isMobile: true, deviceScaleFactor: 1 });
     mobile.on('pageerror', error => errors.push(error.message));
     await mobile.goto(base); await waitReady(mobile);
     assert.equal(await mobile.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth),true);
     await mobile.screenshot({ path: output + '/mobile-public.png', fullPage:true });
     await useFixture(mobile); await mobile.reload(); await waitReady(mobile);
     await openByQuery(mobile,'qa-multi','Pesquisa comparada');
-    assert.equal(await mobile.locator('#map').isVisible(),true);
+    assert.equal(await mobile.locator('#map').isVisible(), false);
+    assert.equal(await mobile.locator('#mobile-results-link').getAttribute('aria-selected'), 'true');
     assert.equal(await mobile.locator('#study-dialog').isVisible(),true);
     assert.equal(await mobile.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth),true);
-    const positions = await mobile.evaluate(()=>({map:document.querySelector('.map-panel').getBoundingClientRect().toJSON(),ficha:document.querySelector('#study-dialog').getBoundingClientRect().toJSON()}));
-    assert.ok(positions.ficha.top>=positions.map.bottom-2,'A ficha começa abaixo do mapa, sem título oculto pelo sticky.');
+    await mobile.locator('#view-study-territories').click();
+    assert.equal(await mobile.locator('#map').isVisible(), true);
+    assert.equal(await mobile.locator('#study-dialog').isVisible(), false);
+    await mobile.locator('#mobile-results-link').click();
+    assert.equal(await mobile.locator('#study-title').evaluate(node => node === document.activeElement), true);
     await mobile.screenshot({ path: output + '/mobile-multiple-fixture.png' });
     await close(mobile);
     await mobile.locator('#q').fill('Paraisópolis');
@@ -184,7 +188,7 @@ test('interface v2: busca, mapa da publicação, retorno ao recorte, falhas e mo
     assert.equal(await mobile.locator('#q').evaluate(node=>node===document.activeElement),true);
     await mobile.locator('#q').fill('Rocinha'); await mobile.locator('#clear-all').focus();
     assert.equal(await mobile.locator('#search-suggestions').isVisible(),false);
-    checks.push('Mobile sem overflow: mapa e ficha acessíveis juntos, sugestões por teclado, Escape e blur.');
+    checks.push('Mobile sem overflow: mapa e ficha acessíveis por abas, sugestões por teclado, Escape e blur.');
     assert.deepEqual(errors,[]);
     await writeFile(output + '/certificate.json', JSON.stringify({ checked_at:new Date().toISOString(),base,checks,pageerrors:errors,fixture:'Somente interceptação local de studies.json; dados públicos preservados.' },null,2));
   } finally { await browser.close(); }

@@ -1,9 +1,15 @@
+import { t } from './i18n.js';
+import { initPagePreferences } from './i18n-pages.js';
+
+initPagePreferences();
 const $ = id => document.getElementById(id);
 const repository = 'https://github.com/adirson52/cefavela-research';
 const state = {reference: null, metadata: null, studies: [], ready: false, request: 0, controller: null};
 const plain = value => String(value ?? '').replace(/<[^>]*>/g, '').replace(/\s+/g, ' ').trim();
-function message(text, error = false) {
-  $('submit-status').textContent = text;
+let statusKey = '';
+function message(key, error = false) {
+  statusKey = key;
+  $('submit-status').textContent = key ? t(key) : '';
   $('submit-status').dataset.error = String(error);
 }
 function normalizeDoi(value) {
@@ -24,7 +30,7 @@ function reference(value) {
         /[\s\\<>]/.test(value) || !url.hostname.includes('.') || /(^|\.)doi\.org$/i.test(url.hostname) ||
         /^(localhost|127\.|10\.|192\.168\.|169\.254\.)/i.test(url.hostname) || /\.(local|internal|localhost)$/i.test(url.hostname)) throw Error();
     return {doi: '', original_url: url.href};
-  } catch { throw Error('Cole um DOI válido ou um link HTTPS da publicação.'); }
+  } catch { throw Error('invalidReference'); }
 }
 function isDuplicate() {
   return Boolean(state.reference?.doi) && state.studies.some(study => {
@@ -57,21 +63,21 @@ function renderPreview() {
   url.searchParams.set('template', 'blank.md');
   url.searchParams.set('title', `[${duplicate ? 'Correção' : 'Indicação'}] ${record.doi || new URL(record.original_url).hostname}`);
   url.searchParams.set('body', body);
-  $('metadata-title').textContent = state.metadata?.title || 'Referência para conferência';
+  $('metadata-title').textContent = state.metadata?.title || t('referenceToReview');
   $('metadata-authors').textContent = state.metadata?.authors.join('; ') || '';
   $('metadata-authors').hidden = !state.metadata;
   $('metadata-year').textContent = state.metadata ? `${state.metadata.year} · DOI ${record.doi}` : '';
   $('metadata-year').hidden = !state.metadata;
   $('original-link').href = record.original_url;
   $('duplicate-notice').hidden = !duplicate;
-  $('duplicate-notice').textContent = 'Esse trabalho já está no acervo. Sua indicação será recebida como correção ou informação adicional.';
+  $('duplicate-notice').textContent = t('alreadyInCollection');
   $('preview-note').textContent = record.submitter_note;
   $('preview-note').hidden = !record.submitter_note;
   $('preview').hidden = false;
   $('send-link').hidden = url.href.length > 12000;
   if (url.href.length > 12000) {
     $('send-link').removeAttribute('href');
-    message('O link ficou muito longo. Encurte a observação ou use a indicação direta no GitHub.', true);
+    message('longLink', true);
     return;
   }
   $('send-link').href = url.href;
@@ -93,7 +99,7 @@ $('submission-form').addEventListener('submit', async event => {
   let unavailable = false;
   try {
     if (parsed.doi) {
-      message('Buscando a referência…');
+      message('lookingUpReference');
       const response = await fetch('https://api.crossref.org/works/' + encodeURIComponent(parsed.doi), {
         signal: controller.signal, credentials: 'omit', referrerPolicy: 'no-referrer'
       });
@@ -114,7 +120,11 @@ $('submission-form').addEventListener('submit', async event => {
   if (request !== state.request) return;
   state.ready = true;
   $('prepare').disabled = false;
-  message(unavailable ? 'Não conseguimos consultar o DOI agora. Você pode enviar a indicação para conferência.' : 'Confira abaixo e continue para o GitHub.');
+  message(unavailable ? 'lookupUnavailable' : 'continueToGithub');
+  renderPreview();
+});
+document.addEventListener('research:language', () => {
+  message(statusKey, $('submit-status').dataset.error === 'true');
   renderPreview();
 });
 // Duplicate detection is helpful, but a catalog outage must not prevent a suggestion.
