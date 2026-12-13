@@ -1,6 +1,6 @@
-import { normalize, filterStudies, territorialMatches, studyTerritories, studyMapTargets, inReviewWindow, REVIEW_LABEL, deduplicateStudies, toCSV } from './core.js';
-import { createSearchIndex, searchSuggestions, remainingQuery, suggestionText } from './search.js';
-import { initMobileNavigation } from './mobile.js';
+import { normalize, filterStudies, territorialMatches, studyTerritories, studyMapTargets, inReviewWindow, REVIEW_LABEL, deduplicateStudies, toCSV } from './core.js?v=20261213';
+import { createSearchIndex, searchSuggestions, remainingQuery, suggestionText } from './search.js?v=20261213';
+import { initMobileNavigation } from './mobile.js?v=20261213';
 import { initLanguage, language, locale, number, t } from './i18n.js';
 import { categoryLabel } from './i18n-catalog.js';
 import { initAppearance, initPreferencesMenu } from './preferences.js';

@@ -1,6 +1,6 @@
 import { language, t } from './i18n.js';
 import { categoryLabel, topicSearchTerms } from './i18n-catalog.js';
-import { normalize, queryTokens, studySearchText } from './core.js';
+import { normalize, queryTokens, studySearchText } from './core.js?v=20261213';
 
 /** Deterministic local suggestions. An ambiguous name stays a list of choices. */
 export function createSearchIndex(studies, catalog) {
