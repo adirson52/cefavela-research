@@ -87,7 +87,9 @@ export function createUsageTracker(env, transport = env.fetch?.bind(env)) {
         method:'POST',headers:{'Content-Type':'application/json'},credentials:'omit',
         body:JSON.stringify(item.packet),keepalive:true,signal:activeRequest.signal
       });
-      if (response.ok || (response.status >= 400 && response.status < 500 && response.status !== 429)) queue.shift();
+      if (response.ok || (response.status >= 400 && response.status < 500 && response.status !== 429)) {
+        if (queue[0]===item) queue.shift();
+      }
       else item.attempts++;
     } catch { item.attempts++; }
     finally { busy=false; activeRequest=null; }

@@ -46,3 +46,16 @@ test('blocked preference storage and failed requests preserve consultation and b
   for(let i=0;i<100;i++)tracker.track('search',{has_query:true,result_count:i});
   assert.ok(tracker.queued()<=40);assert.equal(tracker.setEnabled(false),false);assert.equal(tracker.track('page_view'),false);tracker.stop();
 });
+
+test('a response from before opt-out cannot discard a new session after re-enabling',async()=>{
+  const env=environment(),calls=[];let completeOld;
+  const tracker=createUsageTracker(env,(url,options)=>{
+    calls.push(JSON.parse(options.body));
+    return calls.length===1 ? new Promise(resolve=>{completeOld=()=>resolve({ok:true});}) : Promise.resolve({ok:true});
+  });
+  tracker.track('page_view');tracker.setEnabled(false);tracker.setEnabled(true);tracker.track('page_view');
+  assert.equal(tracker.queued(),2);
+  completeOld();await new Promise(resolve=>setTimeout(resolve,30));
+  assert.equal(calls.length,3);assert.deepEqual(calls.slice(1).map(p=>p.event_name),['session_start','page_view']);
+  assert.notEqual(calls[0].session_id,calls[1].session_id);assert.equal(tracker.queued(),0);tracker.stop();
+});
