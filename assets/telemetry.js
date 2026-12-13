@@ -78,7 +78,7 @@ export function createUsageTracker(env, transport = env.fetch?.bind(env)) {
     };
   }
   async function flush() {
-    if (busy || stopped || !enabled() || !transport || !queue.length) return;
+    if (busy || retry !== null || stopped || !enabled() || !transport || !queue.length) return;
     busy = true;
     const item = queue[0];
     activeRequest = new AbortController();
@@ -95,7 +95,8 @@ export function createUsageTracker(env, transport = env.fetch?.bind(env)) {
     finally { busy=false; activeRequest=null; }
     if (item.attempts >= 3 && queue[0] === item) queue.shift();
     if (enabled() && queue.length && !stopped) {
-      retry = env.setTimeout(flush,item.attempts ? Math.min(30000,1000*2**item.attempts) : 0);
+      const wait = queue[0] === item ? 1000 * 2 ** item.attempts : 0;
+      retry = env.setTimeout(() => { retry = null; return flush(); },wait);
     }
   }
   function enqueue(name, properties = {}, activeSeconds = 0) {
@@ -109,50 +110,81 @@ export function createUsageTracker(env, transport = env.fetch?.bind(env)) {
     queue.push({packet:packet(name,properties,activeSeconds),attempts:0});
     void flush();return true;
   }
+  function discard() {
+    queue.length=0;
+    env.clearTimeout(retry);retry=null;
+    activeRequest?.abort();
+    visitor='';visit='';sessionStarted=false;remove(session,SESSION_KEY);
+  }
   function setEnabled(value) {
     memoryEnabled = Boolean(value);
+    if (!memoryEnabled) { discard();remove(local,VISITOR_KEY); }
     write(local,CONSENT_KEY,memoryEnabled ? 'on' : 'off');
-    if (!memoryEnabled) {
-      queue.length=0;env.clearTimeout(retry);activeRequest?.abort();
-      visitor='';visit='';remove(local,VISITOR_KEY);remove(session,SESSION_KEY);
-    }
+    return enabled();
+  }
+  function syncConsent(sawOptOut) {
+    // A delayed notification must never overwrite a newer choice or visitor ID.
+    memoryEnabled = read(local,CONSENT_KEY) !== 'off';
+    if (sawOptOut || !memoryEnabled) discard();
     return enabled();
   }
   function stop() { stopped=true;queue.length=0;env.clearTimeout(retry);activeRequest?.abort(); }
-  return {track:enqueue,enabled,setEnabled,flush,stop,privacy,queued:()=>queue.length};
+  return {track:enqueue,enabled,setEnabled,syncConsent,flush,stop,privacy,queued:()=>queue.length};
 }
 
-function bindPage(env) {
+export function bindPage(env) {
   if (!isResearchLocation(env.location)) return;
   const doc=env.document,tracker=createUsageTracker(env);
   const state=()=>env.CefavelaResearch?.getState?.() || {};
   const preference=doc.getElementById('usage-consent');
+  const now=()=>env.performance?.now?.() ?? env.Date?.now?.() ?? Date.now();
+  let searchTimer, epoch=0, visibleSince=null, visibleMs=0, heartbeat=null;
+  function cancelSearch() {
+    epoch++;
+    env.clearTimeout(searchTimer);
+  }
+  function updateVisibility() {
+    const time=now();
+    if (visibleSince!==null) visibleMs+=Math.max(0,time-visibleSince);
+    visibleSince=doc.visibilityState==='visible' && tracker.enabled() ? time : null;
+  }
   function syncPreference() {
+    cancelSearch();
+    visibleSince=null;visibleMs=0;
+    updateVisibility();
     if (!preference) return;
     preference.checked=tracker.enabled();preference.disabled=tracker.privacy();
-    preference.addEventListener('change',()=>{tracker.setEnabled(preference.checked);preference.checked=tracker.enabled();});
   }
+  preference?.addEventListener('change',()=>{
+    tracker.setEnabled(preference.checked);
+    syncPreference();
+  });
+  env.addEventListener('storage',event=>{
+    if (event.key!==CONSENT_KEY && event.key!==null) return;
+    tracker.syncConsent(event.newValue==='off');
+    syncPreference();
+  });
   syncPreference();
   let referral='';try { referral=new URL(doc.referrer).hostname; } catch { /* direct visit */ }
   tracker.track('page_view',{referral_host:referral});
-  let searchTimer, territoryKey='';
-  function territory() {
-    const selected=state().selected || {};
-    const level=selected.fcu ? 'fcu' : selected.municipality ? 'municipality' : selected.uf ? 'state' : '';
-    const territoryId=selected.fcu || selected.municipality || selected.uf || '';
-    const next=level+':'+territoryId;
-    if (!level || next===territoryKey) return;
-    territoryKey=next;tracker.track('map_select',{territory_id:String(territoryId),territory_level:level});
-  }
+  doc.addEventListener('research:territory',event=>{
+    const {territory_level,territory_id}=event.detail || {};
+    if (territory_level && territory_id) tracker.track('map_select',{territory_level,territory_id});
+  });
   doc.addEventListener('input',event=>{
     if (event.target?.id!=='q') return;
-    env.clearTimeout(searchTimer);
-    searchTimer=env.setTimeout(()=>tracker.track('search',{has_query:Boolean(event.target.value?.trim()),result_count:state().resultIds?.length ?? state().totalCount ?? 0}),1100);
+    cancelSearch();
+    if (!tracker.enabled()) return;
+    const atInput=epoch, has_query=Boolean(event.target.value?.trim());
+    searchTimer=env.setTimeout(()=>{
+      if (epoch!==atInput || !tracker.enabled()) return;
+      const view=state();
+      tracker.track('search',{has_query,result_count:view.filteredCount ?? view.resultIds?.length ?? view.totalCount ?? 0});
+    },1100);
   });
   doc.addEventListener('change',event=>{
-    if (FILTERS.has(event.target?.id)) {
-      tracker.track('filter',{filter:event.target.id});env.setTimeout(territory,100);
-    }
+    const filter=event.target?.id==='cefavela-only' ? 'collection' : event.target?.id;
+    if (FILTERS.has(filter)) tracker.track('filter',{filter});
   });
   doc.addEventListener('click',event=>{
     const target=event.target?.closest?.('button,a');
@@ -161,21 +193,32 @@ function bindPage(env) {
     if (target.matches('.theme-tag')) tracker.track('filter',{filter:'theme'});
     if (/^export-(json|csv)$/.test(target.id)) tracker.track('export',{format:target.id.slice(7)});
     if (target.tagName==='A' && target.closest('.study-actions,#study-content')) {
-      try { const url=new URL(target.href);if (url.protocol==='https:' || url.protocol==='http:') tracker.track('outbound_click',{study_id:state().selectedStudy?.id || '',destination_host:url.hostname,destination_path:url.pathname}); } catch { /* no URL */ }
+      const study_id=target.closest('.study-card')?.dataset.studyId || state().selectedStudy?.id || '';
+      try { const url=new URL(target.href);if (url.protocol==='https:' || url.protocol==='http:') tracker.track('outbound_click',{study_id,destination_host:url.hostname,destination_path:url.pathname}); } catch { /* no URL */ }
     }
-    if (target.closest('.map-panel,#search-suggestions')) env.setTimeout(territory,120);
   });
   doc.addEventListener('research:language',event=>tracker.track('language_change',{language:event.detail?.language}));
   doc.addEventListener('research:theme',event=>tracker.track('theme_change',{theme:event.detail?.theme}));
-  // Leaflet polygon targets are SVG paths rather than buttons.
-  doc.getElementById('map')?.addEventListener('click',()=>env.setTimeout(territory,120));
-  let lastActive=Date.now();
-  const heartbeat=env.setInterval(()=>{
-    const elapsed=Math.min(30,Math.round((Date.now()-lastActive)/1000));lastActive=Date.now();
-    if (doc.visibilityState==='visible') tracker.track('heartbeat',{},elapsed);
-  },30000);
-  env.addEventListener('pagehide',()=>{env.clearInterval(heartbeat);env.clearTimeout(searchTimer);void tracker.flush();},{once:true});
-  env.addEventListener('storage',event=>{if (event.key===CONSENT_KEY && event.newValue==='off') {tracker.setEnabled(false);if(preference)preference.checked=false;}});
+  function startHeartbeat() {
+    if (heartbeat!==null) return;
+    updateVisibility();
+    heartbeat=env.setInterval(()=>{
+      updateVisibility();
+      const seconds=Math.floor(visibleMs/1000);
+      if (visibleSince!==null && seconds) {
+        tracker.track('heartbeat',{},seconds);
+        visibleMs%=1000;
+      }
+    },30000);
+  }
+  doc.addEventListener('visibilitychange',()=>{if (heartbeat!==null) updateVisibility();});
+  startHeartbeat();
+  env.addEventListener('pagehide',()=>{
+    updateVisibility();visibleSince=null;
+    env.clearInterval(heartbeat);heartbeat=null;
+    cancelSearch();void tracker.flush();
+  });
+  env.addEventListener('pageshow',event=>{if (event.persisted) startHeartbeat();});
 }
 
 if (typeof window!=='undefined' && typeof document!=='undefined') {

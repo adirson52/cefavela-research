@@ -24,6 +24,7 @@ const state = {
 };
 const geometryCache = new Map();
 let municipalities = new Map(), fcus = new Map(), states = new Map(), searchIndex = null;
+let studiesById = new Map();
 let activeStudyTrigger = null;
 let mobileNavigation;
 let originalSummary = false;
@@ -87,6 +88,7 @@ function uniqueValues(field) {
   return [...new Set(state.studies.flatMap(study => field === 'theme' ? [study.theme, ...asList(study.themes)] : [study[field]]).filter(Boolean))].sort((a, b) => String(a).localeCompare(String(b), 'pt-BR'));
 }
 function buildIndexes() {
+  studiesById = new Map(state.studies.map(study => [String(study.id), study]));
   municipalities = new Map(state.catalog.municipalities.map(item => [String(item.id), item]));
   fcus = new Map(state.catalog.fcus.map(item => [String(item.id), item]));
   states = new Map(state.catalog.states.map(item => [item.uf, item]));
@@ -261,7 +263,13 @@ function selectTerritory(selection) {
   let { uf = '', municipality = '', fcu = '' } = selection;
   if (fcu) { const found = fcus.get(String(fcu)); if (found) { municipality = String(found.municipality_id); uf = found.uf; } }
   if (municipality) { const found = municipalities.get(String(municipality)); if (found) uf = found.uf; }
+  const changed = uf !== state.filters.uf || String(municipality) !== state.filters.municipality || String(fcu) !== state.filters.fcu;
   state.filters.uf = uf; state.filters.municipality = String(municipality); state.filters.fcu = String(fcu);
+  if (changed && uf) {
+    const territory_level = fcu ? 'fcu' : municipality ? 'municipality' : 'state';
+    const territory_id = String(fcu || municipality || uf);
+    document.dispatchEvent(new CustomEvent('research:territory', { detail: { territory_level, territory_id } }));
+  }
   state.page = 1; $('territory-search').value = ''; hideSuggestions();
   render(); loadGeometry();
 }
@@ -691,13 +699,13 @@ function updateDetailSummary() {
   if (restoreFocus) focusTarget?.focus();
 }
 function loadSummaries() {
-  studyLocales.select(language(), () => {
-    const byId = new Map(state.rows.map(study => [String(study.id), study]));
+  studyLocales.select(language(), updatedId => {
     for (const card of $('results').querySelectorAll('.study-card')) {
-      const study = byId.get(card.dataset.studyId);
+      if (updatedId !== undefined && String(updatedId) !== card.dataset.studyId) continue;
+      const study = studiesById.get(card.dataset.studyId);
       if (study) updateCardSummary(card, study);
     }
-    updateDetailSummary();
+    if (updatedId === undefined || updatedId === state.selectedStudy?.id) updateDetailSummary();
   });
 }
 function closeStudy(reload = true) {

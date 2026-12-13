@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {sanitizeProperties,hasPrivacySignal,isResearchLocation,createUsageTracker} from '../assets/telemetry.js';
+import {sanitizeProperties,hasPrivacySignal,isResearchLocation,createUsageTracker,bindPage} from '../assets/telemetry.js';
 
 function environment(extra={}) {
   const storage=()=>{const data=new Map();return {getItem:k=>data.get(k)||null,setItem:(k,v)=>data.set(k,v),removeItem:k=>data.delete(k)};};
@@ -58,4 +58,90 @@ test('a response from before opt-out cannot discard a new session after re-enabl
   completeOld();await new Promise(resolve=>setTimeout(resolve,30));
   assert.equal(calls.length,3);assert.deepEqual(calls.slice(1).map(p=>p.event_name),['session_start','page_view']);
   assert.notEqual(calls[0].session_id,calls[1].session_id);assert.equal(tracker.queued(),0);tracker.stop();
+});
+
+test('a pending HTTP 429 backoff also applies to new events and explicit flushes',async()=>{
+  const timers=[],calls=[];
+  const env=environment({setTimeout:(fn,delay)=>timers.push({fn,delay})});
+  const tracker=createUsageTracker(env,async(url,{body})=>{
+    calls.push(JSON.parse(body).event_id);
+    return {status:429,ok:false};
+  });
+  tracker.track('page_view'); await Promise.resolve();
+  tracker.track('search'); await tracker.flush();
+  assert.equal(calls.length,1);
+  assert.equal(timers[0].delay,2000);
+  await timers.shift().fn();
+  assert.deepEqual(calls,[calls[0],calls[0]]);
+  assert.equal(timers[0].delay,4000);
+  tracker.stop();
+});
+
+// Deterministic browser lifecycle and local-only transport. Keep cancelled callbacks
+// reachable to simulate a queued task that already left the browser's timer list.
+function usagePage() {
+  const events=()=>{
+    const handlers=new Map();
+    return {
+      addEventListener(name,fn){handlers.set(name,fn);},
+      emit(name,event={}){handlers.get(name)?.(event);}
+    };
+  };
+  let clock=0;
+  const timers=new Map(),intervals=new Set(),packets=[],preference=events();
+  const document={...events(),visibilityState:'visible',getElementById:id=>id==='usage-consent'?preference:null};
+  const env=environment({...events(),document,Date:{now:()=>clock},
+    setTimeout(fn,delay){timers.set(fn,delay);return fn;},clearTimeout:fn=>timers.delete(fn),
+    setInterval(fn){intervals.add(fn);return fn;},clearInterval:fn=>intervals.delete(fn),
+    fetch:async(url,{body})=>{packets.push(JSON.parse(body));return {ok:true};}
+  });
+  const drain=async()=>{
+    await Promise.resolve();
+    for(const [fn,delay] of timers) if(!delay){timers.delete(fn);await fn();await Promise.resolve();}
+  };
+  bindPage(env);
+  return {env,document,preference,timers,intervals,packets,drain,
+    tick:ms=>{clock+=ms;},
+    toggle:checked=>{preference.checked=checked;preference.emit('change');},
+    input:()=>document.emit('input',{target:{id:'q',value:'ineligible'}})};
+}
+
+test('opt-out cancels deferred searches, ignores disabled actions and syncs the latest stored preference without echo',async()=>{
+  const {env,document,preference,timers,packets,drain,toggle,input}=usagePage();
+  const key='cefavela.research.usage.v1';
+  await drain();
+  const initial=packets.length;
+  input();const [pending]=timers.keys();
+  toggle(false);assert.equal(timers.size,0);
+  input();document.emit('research:territory',{detail:{territory_level:'state',territory_id:'SP'}});
+  assert.equal(timers.size,0);
+  toggle(true);pending();await drain();
+  assert.equal(packets.length,initial);
+  input();const [remotePending]=timers.keys();
+  const persist=env.localStorage.setItem;
+  const writes=[];
+  env.localStorage.setItem=(k,v)=>{writes.push(k);persist(k,v);};
+  persist(key,'off');env.emit('storage',{key,newValue:'off'});
+  assert.equal(preference.checked,false);assert.equal(timers.size,0);
+  input();assert.equal(timers.size,0);
+  persist(key,'on');env.emit('storage',{key,newValue:'off'}); // stale notification
+  assert.equal(preference.checked,true);assert.equal(env.localStorage.getItem(key),'on');
+  env.emit('storage',{key,newValue:'on'});
+  assert.equal(preference.checked,true);assert.deepEqual(writes,[]);
+  remotePending();await drain();assert.equal(packets.length,initial);
+  document.emit('change',{target:{id:'cefavela-only'}});await drain();
+  assert.equal(packets.at(-1).properties.filter,'collection');
+  assert.notEqual(packets.at(-1).session_id,packets[0].session_id);
+});
+
+test('heartbeat counts visible time only and resumes once after a history-cache restore',async()=>{
+  const {env,document,intervals,packets,drain,toggle,tick}=usagePage();
+  const visible=value=>{document.visibilityState=value?'visible':'hidden';document.emit('visibilitychange');};
+  const beat=async()=>{assert.equal(intervals.size,1);[...intervals][0]();await drain();};
+  await drain();
+  visible(false);tick(29000);visible(true);tick(1000);await beat();
+  toggle(false);tick(28000);toggle(true);tick(2000);await beat();
+  tick(1000);env.emit('pagehide',{persisted:true});assert.equal(intervals.size,0);
+  tick(51000);env.emit('pageshow',{persisted:true});tick(2000);await beat();
+  assert.deepEqual(packets.filter(p=>p.event_name==='heartbeat').map(p=>p.active_seconds),[1,2,3]);
 });

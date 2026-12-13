@@ -4,7 +4,9 @@ O menu do Research permite escolher Português, English ou Español e aparência
 
 No celular, a busca e os resultados aparecem primeiro. A aba Mapa abre a exploração territorial, e os filtros avançados podem ser expandidos quando necessários. O botão Navegar no mapa habilita os gestos cartográficos; antes disso, o toque sobre o mapa permite rolar a página normalmente. Navegação por teclado e seleção acessível dos territórios permanecem disponíveis.
 
-As sínteses em inglês e espanhol são traduções automáticas de apoio. A ficha permite ler o original em português. Títulos, autores, nomes de lugares, DOI, evidências e os dados exportados permanecem como cadastrados. Falha no carregamento de um idioma conserva a síntese original. Cada arquivo de idioma registra o hash do catálogo de origem, e a integração contínua confere a correspondência e a cobertura de todos os estudos.
+As sínteses em inglês e espanhol são traduções automáticas de apoio. A ficha permite ler o original em português. Títulos, autores, nomes de lugares, DOI, evidências e os dados exportados permanecem como cadastrados.
+
+Quando a curadoria inclui um trabalho ou revisa sua síntese, o portal mostra o texto em português até que haja uma tradução da versão atual. Antes de exibir a tradução, o navegador confere o identificador do estudo e o SHA-256 do texto original em UTF-8. Se a tradução ou a verificação estiver indisponível, o original continua visível. O arquivo de cada idioma também registra o SHA-256 do catálogo usado na preparação. Uma atualização em outra ficha preserva as traduções que continuam válidas.
 
 A preparação das traduções desta versão usou o Google Translate nos resumos públicos do acervo e correções pontuais do Codex. Não houve revisão humana independente das traduções. Os arquivos por idioma são estáticos: a consulta no portal não envia o texto da ficha a um serviço de tradução.
 

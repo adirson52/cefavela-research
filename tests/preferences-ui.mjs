@@ -37,7 +37,8 @@ try {
   assert.deepEqual(await root(page), { language: 'en', theme: 'dark', mode: 'auto' });
   assert.deepEqual(requested, ['en']);
   assert.equal(await page.locator('#page-title').innerText(), 'Research meets territory.');
-  assert.match(await page.locator('#result-count').innerText(), /^3,194$/);
+  const catalogue = await (await page.request.get(base + 'studies.json')).json();
+  assert.equal(await page.locator('#result-count').innerText(), catalogue.length.toLocaleString('en-GB'));
   assert.equal(await page.locator('.leaflet-control-zoom-in').getAttribute('aria-label'), 'Zoom in');
   assert.ok(await page.locator('#usage-consent').count());
   assert.ok(await noOverflow(page));
@@ -45,7 +46,7 @@ try {
   const mapDark = await page.locator('#map path').first().evaluate(node => getComputedStyle(node).fill);
   const card = page.locator('.study-card').first();
   const studyId = await card.getAttribute('data-study-id');
-  const source = (await (await page.request.get(base + 'studies.json')).json()).find(study => study.id === studyId);
+  const source = catalogue.find(study => study.id === studyId);
   const enSidecar = await (await page.request.get(base + 'data/locales/en/summaries.json')).json();
   await card.getByRole('button', { name: source.title, exact: true }).click(); await ready(page);
   await page.waitForFunction(value => document.getElementById('study-summary-text')?.textContent === value, enSidecar.summaries[studyId]);
@@ -87,7 +88,7 @@ try {
   assert.equal((await root(page)).language, 'es');
   assert.match(await page.locator('h1').innerText(), /^La investigación científica/);
   assert.match(await page.locator('.chips').innerText(), /Salud y bienestar/);
-  assert.equal(await page.locator('b[data-num="studies"]').innerText(), '3194');
+  assert.equal(await page.locator('b[data-num="studies"]').innerText(), String(catalogue.length));
   await page.goto(base + 'contribuir.html');
   assert.equal((await root(page)).theme, 'light');
   assert.equal(await page.locator('h1').innerText(), 'Sugerir una publicación');
@@ -98,6 +99,27 @@ try {
   assert.match(await page.locator('#submit-status').innerText(), /Cole um DOI válido/);
   mark('Ajuda e formulário traduzidos em navegação direta, com tema persistido e erro de validação reativo.');
   await page.close();
+
+  const curated = await prepare({ locale: 'en-GB', viewport: { width: 1440, height: 900 } });
+  const revised = { ...source, summary: 'Síntese revisada após a tradução.' };
+  const added = { ...source, id: 'qa-added', doi: '10.1000/qa-added', title: 'Nova pesquisa', summary: 'Nova síntese em português.' };
+  const unchanged = catalogue.find(row => row.id !== studyId && enSidecar.summaries[row.id]);
+  await curated.route('**/studies.json', route => route.fulfill({ json: [revised, added, unchanged] }));
+  await curated.goto(base); await ready(curated);
+  await curated.waitForFunction(() => document.querySelectorAll('.study-card .summary-caption').length === 3 &&
+    [...document.querySelectorAll('.study-card .summary-caption')].filter(el => el.textContent === 'Original summary').length === 2);
+  const cardById = id => curated.locator('.study-card[data-study-id="' + id + '"]');
+  assert.equal(await cardById(unchanged.id).locator('.study-summary').textContent(), enSidecar.summaries[unchanged.id]);
+  for (const row of [revised, added]) {
+    assert.equal(await cardById(row.id).locator('.study-summary').textContent(), row.summary);
+    await cardById(row.id).locator('.study-title button').click();
+    assert.equal(await curated.locator('#study-summary-text').textContent(), row.summary);
+    assert.equal(await curated.locator('#study-summary-text').getAttribute('lang'), 'pt-BR');
+    assert.match(await curated.locator('#study-summary .summary-caption').innerText(), /Translation unavailable/);
+    await curated.locator('[data-close-study]').click();
+  }
+  await curated.close();
+  mark('Curadoria simulada conserva português em cartões e fichas novos ou revisados e traduz o estudo inalterado.');
 
   const mobile = await prepare({ locale: 'pt-BR', viewport: { width: 360, height: 800 }, isMobile: true, hasTouch: true });
   await mobile.goto(base); await ready(mobile);
